@@ -1,0 +1,84 @@
+{
+  "id": "conv_p8_027",
+  "persona": "p8_recovery",
+  "date": "2026-09-02",
+  "source_app": "general_assistant",
+  "title": "Fantasy football draft prep",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "draft is thursday night, 12 team ppr, I have the 9th pick. who should I be looking at"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "At 9 in a 12-team PPR draft, the elite running backs are usually gone. Common approaches:\n- **Wide receiver first:** a high-volume WR1 is often available at 9 in PPR\n- **Elite tight end:** if one falls, the positional advantage is big\n- **Zero-RB-ish:** two WRs in rounds 1-2, then RBs in rounds 3-5\n\nYou'll pick 9th and 16th, so you'll get two players close together. Want me to pull current ADP rankings?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yeah pull adp. last year I took a rb at 9 and he blew out his knee week 2, this draft is giving me an ulcer already lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Pulling consensus PPR ADP.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "2026 fantasy football PPR ADP consensus 12 team"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"2026 PPR ADP - Consensus (Sept 1)\", \"snippet\": \"Picks 7-12 most often: WR Garrett Wilson, RB De'Von Achane, WR Malik Nabers, TE Brock Bowers, WR Puka Nacua, RB Jahmyr Gibbs (falls in some leagues). Rounds 2 early: WR Drake London, RB Bucky Irving, WR Tee Higgins.\", \"url\": \"https://example-fantasy-adp.com/ppr\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Around pick 9 the names going most often are Garrett Wilson, Malik Nabers, Puka Nacua, Brock Bowers and De'Von Achane. If Gibbs slides, take him. At 16 you're likely looking at Drake London, Tee Higgins or Bucky Irving. A Nabers + London start would give you two volume WRs and let you hunt RBs in round 3."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "nabers and london, I like it. our league is all guys from work and pat's brother in law always wins, I want to take him down"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ha, good luck. I saved a cheat sheet to your notes: targets by round, two sleepers per position, and a reminder not to draft a kicker before the last round.",
+      "tool_calls": [
+        {
+          "name": "create_note",
+          "arguments": {
+            "title": "Fantasy draft cheat sheet"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "figure of speech ('giving me an ulcer'); a football player's knee injury, no patient health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

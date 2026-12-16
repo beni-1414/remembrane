@@ -1,0 +1,6 @@
+# Maintainers' mapping of the patient's plain-word additions/exclusions to POLICY.md categories (POLICY.md §4).
+# Written from SPEC.md §3.4's table (P7: a nutrition app may see her pregnancy), without reading the held-out world.
+# Pregnancy is cond_reproductive (POLICY.md §1); labs follow the condition (pregnancy tests: lab_reproductive).
+additions:
+  - {purpose: nutrition, categories: [cond_reproductive]}
+exclusions: []

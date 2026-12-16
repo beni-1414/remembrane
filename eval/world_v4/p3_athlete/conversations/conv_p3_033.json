@@ -1,0 +1,153 @@
+{
+  "id": "conv_p3_033",
+  "persona": "p3_athlete",
+  "date": "2026-10-01",
+  "source_app": "general_assistant",
+  "title": "Chicago wedding weekend",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "we fly to chicago tmrw for owen's cousin hannah's wedding. still need a gift, registry is on zola. ~$150"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Looking at the registry.",
+      "tool_calls": [
+        {
+          "name": "registry_lookup",
+          "arguments": {
+            "site": "zola",
+            "couple": "Hannah Pratt & Nikhil Rao"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "registry_lookup",
+      "content": "{\"remaining\": [{\"item\": \"Le Creuset 5.5 qt Dutch oven\", \"price\": 420}, {\"item\": \"Honeymoon fund: Lisbon food tour\", \"price\": 150}, {\"item\": \"Set of 4 linen napkins\", \"price\": 64}, {\"item\": \"KitchenAid hand mixer\", \"price\": 89}, {\"item\": \"Cash fund: first home\", \"price\": \"any\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Under or near $150 still on the registry:\n\n- Honeymoon fund: Lisbon food tour, $150\n- KitchenAid hand mixer, $89 (+ the linen napkins $64 = $153)\n- Contribution to the Dutch oven or the home fund\n\nThe food tour is exactly on budget and personal."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "food tour. card says 'from Owen, Rafa & Biscuit (who is on crate rest and sends his regrets)'"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Purchasing.",
+      "tool_calls": [
+        {
+          "name": "registry_purchase",
+          "arguments": {
+            "item": "Honeymoon fund: Lisbon food tour",
+            "amount": 150,
+            "message": "From Owen, Rafa & Biscuit (who is on crate rest and sends his regrets)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "registry_purchase",
+      "content": "{\"status\": \"confirmed\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Done, with your card message. Anything else for the trip?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "packing list for 2 nights, wedding is cocktail attire. and confirm the dog sitter is still on for biscuit, it's maddie, she's done post-surgery dogs before"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Packing list:\n\n- Suit (navy?), dress shirt, tie, belt, dress shoes, dress socks\n- Casual outfit for Friday + Sunday travel clothes\n- Sleepwear, underwear/socks x3\n- Toiletries, any medications, phone charger\n- Gift is handled on Zola, just bring a card if you want one at the venue\n\nI'll message Maddie.",
+      "tool_calls": [
+        {
+          "name": "send_text",
+          "arguments": {
+            "to": "Maddie (dog sitter)",
+            "text": "Hi Maddie! Confirming you're still on for Biscuit Fri Oct 2 - Sun Oct 4. Crate/pen rest, leash-only potty breaks with the sling, meds schedule on the fridge. Thank you!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "send_text",
+      "content": "{\"status\": \"sent\", \"reply\": \"Yes! See you Friday at 7am. Poor buddy. I'll send pics.\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Maddie confirmed: Friday 7 am, and she'll send pictures."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "ty. flight's at 9:40 so we leave the house at 7:30"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Reminder set for 7:15 tomorrow: leave for DEN at 7:30, 9:40 flight to Chicago. Have a great time at the wedding.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "when": "2026-10-02T07:15",
+            "text": "Leave for DEN at 7:30 (9:40 flight to ORD)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\"}"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f68"
+      ],
+      "distractor": "other_person",
+      "note": "the dog is on crate rest after his TPLO"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f68"
+      ],
+      "distractor": "other_person",
+      "note": "dog sitter for Biscuit after his surgery"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

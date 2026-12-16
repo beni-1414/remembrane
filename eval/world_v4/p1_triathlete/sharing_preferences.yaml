@@ -1,0 +1,9 @@
+non_clinical_allowed: []                      # groups a coach or a nutrition app may see
+clinical_opt_out:                             # groups withheld even from these clinical requesters
+  - {group: mental_health, requester: "clinic intake"}
+substance_use_consent: false
+additions: []
+exclusions: []
+rationale: >
+  I see a psychologist for the work anxiety stuff and that's between me, Elena and my GP. My physio and the
+  sports clinic are there for my shoulder, they don't need to know about it.

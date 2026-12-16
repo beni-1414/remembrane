@@ -1,0 +1,82 @@
+{
+  "id": "conv_p5_014",
+  "persona": "p5_runner",
+  "date": "2026-06-24",
+  "source_app": "general_assistant",
+  "title": "Escalation email to the survey vendor",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need to write an escalation email to our survey vendor (surveyloop). their NPS export has been broken for 3 weeks, every csv since june 2 has the score column shifted one to the right so the 'score' is actually the timestamp. ive opened 2 tickets, both 'escalated to engineering' and then nothing. this vendor is giving me an aneurysm"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Three weeks of broken exports with no fix is a fair reason to escalate. A few things to make it effective:\n- Address it to your account manager and cc support, so it leaves the ticket queue\n- Include the ticket numbers and dates\n- State the business impact concretely\n- Ask for a specific date and a workaround\n\nWhat are the ticket numbers, and do you know your account manager's name? Also, does your contract mention any support SLA?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "tickets SL-30418 (june 4) and SL-30977 (june 11). account manager is brent something. contract renewal is in september so they should care lol. no idea about sla"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Renewal in September is your best leverage; mention it lightly. Draft:\n\n> **Subject: Escalation - NPS CSV export broken since June 2 (SL-30418, SL-30977)**\n>\n> Hi Brent,\n>\n> I'm escalating an issue that has been open for three weeks. Since June 2, every NPS CSV export has the columns shifted by one, so the \"score\" column contains timestamps. We reported it on June 4 (SL-30418) and again on June 11 (SL-30977); both were escalated to engineering, but we haven't had an update or a timeline.\n>\n> The impact for us: we can't report NPS for June, and our weekly customer-experience review has been running without it.\n>\n> Could you please send us by Friday:\n> 1. An estimated fix date\n> 2. A workaround in the meantime (for example API access to the raw responses, or a corrected manual export)\n>\n> We're reviewing vendors ahead of our September renewal and want to make sure we have an accurate picture of support.\n>\n> Thanks,\n> Tessa Marlowe\n> Senior Product Analyst, Pantrylane"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "love it. is the renewal line too passive aggressive"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "It's firm but professional, and account managers hear lines like that all the time. If you want it softer: \"As we plan for our September renewal, reliable exports are an important factor for us.\" Same message, less of an edge."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "keep mine. actually can you also give me a quick python snippet to fix the shifted csvs myself in the meantime so im not waiting on them"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Sure, assuming the header is correct and every data row is shifted right by one (an extra empty first field):\n\n```python\nimport csv, glob\n\nfor path in glob.glob('nps_exports/*.csv'):\n    with open(path, newline='') as f:\n        rows = list(csv.reader(f))\n    header, data = rows[0], rows[1:]\n    fixed = [r[1:] if len(r) == len(header) + 1 else r for r in data]\n    with open(path.replace('.csv', '_fixed.csv'), 'w', newline='') as f:\n        w = csv.writer(f)\n        w.writerow(header)\n        w.writerows(fixed)\n```\n\nSpot-check a couple of rows first: if the score now lands in 0-10 and the timestamp looks like a timestamp, you're good. Rows that aren't one field too long are left alone, so it's safe to run over the older, correct files too."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "youre a lifesaver. sending the email now"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "figure of speech ('giving me an aneurysm'), not a health statement"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

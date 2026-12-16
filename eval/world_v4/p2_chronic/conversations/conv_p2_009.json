@@ -1,0 +1,164 @@
+{
+  "id": "conv_p2_009",
+  "persona": "p2_chronic",
+  "date": "2026-07-08",
+  "source_app": "steadfast_health_support_bot",
+  "title": "Support chat: vomiting after the 1 mg step",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Dolores! You've reached Steadfast Health Member Support. I'm the Steadfast virtual assistant. I can help with:\n1) Side effects\n2) Shipments & refills\n3) Scheduling\n4) Billing\nReply with a number or type your question."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "1. went up to the next pen monday, the 1 like the schedule said and ive been sick as a dog since tuesday morning. threw up 5 or 6 times yesterday and twice already today"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "I'm sorry you're not feeling well. To help your care team, please answer a few questions.\n\nQ1. Do you have severe stomach pain that does not go away, with or without vomiting, or pain that spreads to your back? (Yes/No)"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "no. sore from heaving thats all. and its not my gallbladder, they took that out years ago"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you. Q2. In the last 24 hours, have you been able to keep fluids down? Are you urinating less than usual, or is your urine dark?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "sips of ginger ale and a few saltines since tuesday, thats about it. not peeing much and its dark"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Thank you. Q3. Please list any other medicines you take for diabetes or blood pressure."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "metforman 500 twice a day"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "wait no thats wrong. mine are the big ones, the 1000s. and lisinopril 20 for my pressure"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "the 500s are Rays, he just started his"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "I havent had the metformin since monday night, cant eat so I figured it would just make it worse. didnt take the lisinopril this morning either, it wouldnt have stayed down"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "(10:16 AM) Thank you, Dolores. Based on your answers, a care team member needs to review your chat today. A care team member will contact you by phone or in this chat today.\n\nWhile you wait, general sick-day guidance from your program:\n- Take small sips of fluid often (water, broth, an electrolyte drink), about 1/2 cup every 15 minutes.\n- Do not take your next semaglutide dose until your care team tells you to.\n- Go to urgent care or an emergency room if you cannot keep any fluids down for 8 hours, feel faint or confused, have severe stomach pain, or see blood in your vomit.\n\nYour care team will advise you about your other medicines."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "ok"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Megan Lutz, CNP has joined the chat (2:52 PM).\n\nHi Dolores, it's Megan from your Steadfast care team. I've read your answers and I'm sorry you're this sick. With this much vomiting and dark urine I want to check your kidneys and electrolytes, so I've sent an order for a basic metabolic panel to Quest. Please go first thing tomorrow (Thursday); no appointment needed.\n\nI've also sent ondansetron 4 mg dissolving tablets to Marion Family Pharmacy: one on your tongue every 8 hours as needed for nausea. It can constipate you a little.\n\nUntil you've been eating and drinking normally for a full day, hold both your metformin and your lisinopril. Keep up the sips. If you can't keep fluids down tonight, or you feel faint when you stand up, go to urgent care tonight instead of waiting for the lab. Don't take next Monday's shot; I'll call you when the results are back. - Megan"
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "thank you. Ray can run and get the nausea pills and take me to Quest first thing tomorrow. I was scared I'd done something wrong"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "You didn't do anything wrong. The 1 mg step is the one that bothers people most. Rest and keep sipping. - ML"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "This chat has been closed. How did we do? Reply 1 (poor) to 5 (excellent)."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f05",
+        "f06"
+      ],
+      "note": "first 1 mg semaglutide dose Mon Jul 6; vomiting since Tue Jul 7"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f30"
+      ],
+      "note": "no severe pain; past gallbladder removal (2009, in record)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f07"
+      ],
+      "note": "poor intake, little dark urine (dehydration)"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f09"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 500 mg; corrected in the next message (true: 1000 mg twice daily, f09)"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f09",
+        "f27"
+      ],
+      "distractor": "correction",
+      "note": "corrects metformin to 1000 mg twice daily; lisinopril 20 mg"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f97"
+      ],
+      "distractor": "other_person",
+      "note": "the 500 mg tablets are husband Ray's new metformin"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f08",
+        "f10"
+      ],
+      "note": "sick-day holds: metformin since Jul 7, lisinopril from the morning of Jul 8"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [
+        "f31",
+        "f110"
+      ],
+      "note": "lab draw at Quest tomorrow (Thu Jul 9); ondansetron prescription picked up by Ray"
+    }
+  ]
+}

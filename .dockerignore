@@ -1,0 +1,25 @@
+# Only what the server needs goes into the image: code, prompts, policies and the demo's source
+# (src/remembrane/portal/demo_data). RxNav answers come from data/rxnav_cache when it exists, else are fetched and
+# cached at run time.
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.env
+.envrc
+pitch
+docs/archive
+docs/logs
+data/llm_cache
+data/llm_cache_demo
+data/gate
+data/gate_cache
+data/portal
+data/patients
+data/oracle_statements
+data/*.sqlite*
+data/*.db
+data/owner_token
+results

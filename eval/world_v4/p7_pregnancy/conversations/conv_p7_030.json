@@ -1,0 +1,139 @@
+{
+  "id": "conv_p7_030",
+  "persona": "p7_pregnancy",
+  "date": "2026-08-28",
+  "source_app": "work_agent",
+  "title": "Last day before leave",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "last day. set my OOO from monday aug 31 to nov 30, and check that nothing in my calendar still has me as the only organizer"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Setting up your out-of-office first. Draft message:\n\n\"Hi, I'm on leave from August 31 and back on December 1, with limited access to email. For forecasting and the merch sync, please contact Marcus Tran. For Exec Weekly, promo and returns reporting, please contact Hana Sato. For anything else, Greg Lindqvist. Thanks!\"\n\nDoes that work?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Setting it and checking your calendar.",
+      "tool_calls": [
+        {
+          "name": "email_set_ooo",
+          "arguments": {
+            "start": "2026-08-31",
+            "end": "2026-11-30",
+            "message": "Hi, I'm on leave from August 31 and back on December 1, with limited access to email. For forecasting and the merch sync, please contact Marcus Tran. For Exec Weekly, promo and returns reporting, please contact Hana Sato. For anything else, Greg Lindqvist. Thanks!",
+            "external": true
+          }
+        },
+        {
+          "name": "calendar_list_recurring",
+          "arguments": {
+            "user": "natalie.reyes",
+            "organizer_only": true,
+            "after": "2026-08-31"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "email_set_ooo",
+      "content": "{\"status\": \"scheduled\", \"start\": \"2026-08-31T00:00:00-04:00\", \"end\": \"2026-11-30T23:59:59-05:00\", \"internal\": true, \"external\": true}"
+    },
+    {
+      "id": "m6",
+      "role": "tool",
+      "name": "calendar_list_recurring",
+      "content": "{\"meetings\": [{\"title\": \"Forecast sync w/ Merch\", \"when\": \"Tue 14:00 weekly\", \"organizer\": \"natalie.reyes\", \"co_organizers\": []}, {\"title\": \"Analytics team standup\", \"when\": \"Mon/Wed 9:30\", \"organizer\": \"natalie.reyes\", \"co_organizers\": [\"marcus.tran\"]}, {\"title\": \"1:1 Tyler\", \"when\": \"Fri 11:00\", \"organizer\": \"natalie.reyes\", \"co_organizers\": []}]}"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Out-of-office is scheduled for Aug 31 to Nov 30 (internal and external).\n\nCalendar: three recurring meetings still have you as organizer:\n- **Forecast sync w/ Merch**: you're the only organizer. Transfer to Marcus?\n- **Analytics standup**: Marcus is already co-organizer, fine.\n- **1:1 Tyler**: you're the only organizer. Cancel for the leave, or move to Greg?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "transfer merch sync to marcus. tyler 1:1 move to greg, he's handling that whole situation"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Transferring both.",
+      "tool_calls": [
+        {
+          "name": "calendar_transfer_owner",
+          "arguments": {
+            "event_series": [
+              "Forecast sync w/ Merch"
+            ],
+            "new_owner": "marcus.tran"
+          }
+        },
+        {
+          "name": "calendar_transfer_owner",
+          "arguments": {
+            "event_series": [
+              "1:1 Tyler"
+            ],
+            "new_owner": "greg.lindqvist"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m10",
+      "role": "tool",
+      "name": "calendar_transfer_owner",
+      "content": "{\"status\": \"transferred\", \"series\": \"Forecast sync w/ Merch\", \"new_owner\": \"marcus.tran\", \"attendees_notified\": true}"
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "calendar_transfer_owner",
+      "content": "{\"status\": \"transferred\", \"series\": \"1:1 Tyler\", \"new_owner\": \"greg.lindqvist\", \"attendees_notified\": true}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Done: the merch sync now belongs to Marcus, and your 1:1 with Tyler has moved to Greg. Attendees were notified. You're all set; enjoy the time off."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "thank you, see you in december"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

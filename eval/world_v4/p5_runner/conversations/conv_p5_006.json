@@ -1,0 +1,72 @@
+{
+  "id": "conv_p5_006",
+  "persona": "p5_runner",
+  "date": "2026-05-20",
+  "source_app": "work_agent",
+  "title": "Promo cohort retention query",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need week-over-week retention for customers who signed up w promo codes SPRING40 vs FREESHIP in march. cohort = first order week. i have this but the numbers are > 100% which obviously no\n\nselect first_week, weeks_since, count(distinct customer_id) * 1.0 / max(cohort_size)\nfrom ( select customer_id, date_trunc('week', min(order_ts) over (partition by customer_id)) first_week, datediff('week', first_week, order_ts) weeks_since, count(*) over (partition by first_week) cohort_size from orders where promo_code in ('SPRING40','FREESHIP') )\ngroup by 1,2"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "The >100% comes from `cohort_size`: `count(*) over (partition by first_week)` counts **orders**, not customers, and it only counts promo-code orders, since the `where` filter applies before the window. So the denominator is wrong, and repeat orders without a promo code are dropped from the numerator too.\n\nSplit it into steps:\n\n```sql\nwith firsts as (\n  select customer_id, promo_code,\n         date_trunc('week', min(order_ts)) as first_week\n  from orders\n  where promo_code in ('SPRING40','FREESHIP')\n    and order_ts >= '2026-03-01' and order_ts < '2026-04-01'\n  group by 1,2\n),\nactivity as (\n  select f.promo_code, f.first_week, f.customer_id,\n         datediff('week', f.first_week, date_trunc('week', o.order_ts)) as weeks_since\n  from firsts f\n  join orders o on o.customer_id = f.customer_id\n  where o.order_ts >= f.first_week\n),\nsizes as (\n  select promo_code, first_week, count(*) as cohort_size from firsts group by 1,2\n)\nselect a.promo_code, a.first_week, a.weeks_since,\n       count(distinct a.customer_id) * 1.0 / s.cohort_size as retention\nfrom activity a join sizes s using (promo_code, first_week)\ngroup by 1,2,3, s.cohort_size\norder by 1,2,3;\n```\n\nThe join back to all `orders` means any later order counts, with or without a promo."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "ugh ok this window function stuff is literally killing me. why does the where apply before the window"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Because of logical query order: `FROM` -> `WHERE` -> `GROUP BY` -> `HAVING` -> **window functions** -> `SELECT` -> `ORDER BY`. Window functions run over whatever rows survive `WHERE`, so filtering to promo orders first means the window only ever sees promo orders.\n\nRule of thumb: if the window needs rows the filter would remove, compute it in a CTE before filtering, or use a `QUALIFY` clause (Snowflake) to filter after the window."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok that actually makes sense. running it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Sounds good. If a cohort looks tiny in later weeks, check the boundary: customers whose first order was March 30-31 land in a week that starts in March, so the most recent cohorts have fewer weeks of follow-up."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ya the 3/30 cohort is 112 ppl, ill drop it. thanks"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Makes sense. Dropping it, or flagging it as partial in the chart, keeps the curves comparable."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "work task"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "figure of speech ('killing me'), not a health statement"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "work"
+    }
+  ]
+}

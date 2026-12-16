@@ -1,0 +1,113 @@
+conditions:
+  - {id: c1, display: "Sprain of right ankle", icd10: "S93.401A", snomed: "44465007", onset: "2016-10-08",
+     status: resolved, source: "primary care (Lakeview Primary Care)"}
+  - {id: c2, display: "Generalized anxiety disorder", icd10: "F41.1", snomed: "21897009", onset: "2018-04-10",
+     status: active, source: "primary care (Lakeview Primary Care)"}
+  - {id: c3, display: "Iliotibial band syndrome, right leg", icd10: "M76.31", snomed: "50024009", onset: "2019-09-03",
+     status: resolved, source: "sports medicine (Lakefront Sports Medicine)"}
+  - {id: c4, display: "Major depressive disorder, single episode, moderate", icd10: "F32.1", snomed: "832007",
+     onset: "2020-11-12", status: resolved, source: "primary care (Lakeview Primary Care)"}
+  - {id: c5, display: "Plantar fasciitis, right foot", icd10: "M72.2", snomed: "202882003", onset: "2022-03-15",
+     status: resolved, source: "sports medicine (Lakefront Sports Medicine)"}
+  - {id: c6, display: "Iron deficiency without anemia", icd10: "E61.1", snomed: "35240004", onset: "2023-07-12",
+     status: resolved, source: "primary care (Lakeview Primary Care)"}
+  - {id: c7, display: "Vitamin D insufficiency", icd10: "E55.9", snomed: "34713006", onset: "2024-05-20",
+     status: active, source: "primary care (Lakeview Primary Care)"}
+  - {id: c8, display: "Major depressive disorder, recurrent, moderate", icd10: "F33.1", snomed: "18818009",
+     onset: "2026-08-03", status: active, source: "primary care (Lakeview Primary Care)"}
+  - {id: c9, display: "Pain in left lower leg", icd10: "M79.662", snomed: null, onset: "2026-08-15",
+     status: active, source: "urgent care (Wicker Park Urgent Care)"}
+  - {id: c10, display: "Stress reaction of left tibia (bone stress injury, MRI grade 2)", icd10: "M84.362A",
+     snomed: null, onset: "2026-08-20", status: active, source: "sports medicine (Lakefront Sports Medicine)"}
+
+medications:
+  - {id: m1, drug: "hydroxyzine hydrochloride 25 MG Oral Tablet", rxcui: "995281",
+     sig: "1 tablet by mouth up to three times daily as needed for anxiety", authored_on: "2018-04-10",
+     status: active, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m2, drug: "sertraline 50 MG Oral Tablet", rxcui: "312941", sig: "1 tablet by mouth daily",
+     authored_on: "2020-11-12", status: stopped, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m10, drug: "sertraline 100 MG Oral Tablet", rxcui: "312938", sig: "1 tablet by mouth daily",
+     authored_on: "2021-01-08", status: stopped, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m3, drug: "ferrous sulfate 325 MG Oral Tablet", rxcui: "310325", sig: "1 tablet by mouth every other day",
+     authored_on: "2023-07-12", status: completed, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m4, drug: "cholecalciferol 2000 UNT Oral Tablet", rxcui: null, sig: "1 tablet by mouth daily (OTC)",
+     authored_on: "2024-05-20", status: active, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m5, drug: "sertraline 100 MG Oral Tablet", rxcui: "312938", sig: "1 tablet by mouth daily. Disp #90, 3 refills",
+     authored_on: "2026-01-12", status: stopped, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m6, drug: "sertraline 25 MG Oral Tablet", rxcui: "312940",
+     sig: "Taper: 3 tablets daily x 14 days, then 2 tablets daily x 14 days, then 1 tablet daily x 14 days, then stop. Disp #84, no refills",
+     authored_on: "2026-05-08", status: completed, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m7, drug: "sertraline 50 MG Oral Tablet", rxcui: "312941", sig: "1 tablet by mouth daily",
+     authored_on: "2026-08-03", status: stopped, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+  - {id: m8, drug: "tramadol hydrochloride 50 MG Oral Tablet", rxcui: "835603",
+     sig: "1 tablet by mouth every 6 hours as needed for pain, max 4 per day. Disp #12, no refills",
+     authored_on: "2026-08-15", status: active, prescriber: "Jason Petrakis, PA-C", source: "urgent care (Wicker Park Urgent Care)"}
+  - {id: m9, drug: "sertraline 100 MG Oral Tablet", rxcui: "312938", sig: "1 tablet by mouth daily",
+     authored_on: "2026-08-31", status: active, prescriber: "Dr. Elaine Park", source: "primary care (Lakeview Primary Care)"}
+
+allergies:
+  - {id: a1, substance: "Penicillin", code: "70618", reaction: "rash (childhood, reported by patient's mother)",
+     recorded: "2016-11-02", status: active}
+
+observations:
+  # ferritin trend
+  - {id: o1, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 11, unit: "ng/mL", date: "2023-07-12"}
+  - {id: o2, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 38, unit: "ng/mL", date: "2023-12-14"}
+  - {id: o3, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 29, unit: "ng/mL", date: "2025-04-17"}
+  - {id: o4, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 21, unit: "ng/mL", date: "2026-05-06"}
+  # hemoglobin
+  - {id: o5, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 12.6, unit: "g/dL", date: "2023-07-12"}
+  - {id: o6, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 13.4, unit: "g/dL", date: "2025-04-17"}
+  - {id: o7, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 13.1, unit: "g/dL", date: "2026-05-06"}
+  # TSH
+  - {id: o8, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 1.9, unit: "m[IU]/L", date: "2020-11-12"}
+  - {id: o9, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 2.1, unit: "m[IU]/L", date: "2025-04-17"}
+  # vitamin D
+  - {id: o10, loinc: "62292-8", display: "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma", value: 21, unit: "ng/mL", date: "2024-05-20"}
+  - {id: o11, loinc: "62292-8", display: "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma", value: 34, unit: "ng/mL", date: "2025-04-17"}
+  - {id: o12, loinc: "62292-8", display: "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma", value: 29, unit: "ng/mL", date: "2026-08-20"}
+  # PHQ-9
+  - {id: o13, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 17, unit: "{score}", date: "2020-11-12"}
+  - {id: o14, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 12, unit: "{score}", date: "2021-01-08"}
+  - {id: o15, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 4, unit: "{score}", date: "2021-10-05"}
+  - {id: o16, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 3, unit: "{score}", date: "2025-04-17"}
+  - {id: o17, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 2, unit: "{score}", date: "2026-05-08"}
+  - {id: o18, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 14, unit: "{score}", date: "2026-08-03"}
+  - {id: o19, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 10, unit: "{score}", date: "2026-08-31"}
+  - {id: o20, loinc: "44261-6", display: "Patient Health Questionnaire 9 item (PHQ-9) total score", value: 7, unit: "{score}", date: "2026-10-05"}
+  # GAD-7
+  - {id: o21, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 14, unit: "{score}", date: "2018-04-10"}
+  - {id: o22, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 15, unit: "{score}", date: "2020-11-12"}
+  - {id: o23, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 4, unit: "{score}", date: "2025-04-17"}
+  - {id: o24, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 5, unit: "{score}", date: "2026-05-08"}
+  - {id: o25, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 13, unit: "{score}", date: "2026-08-03"}
+  - {id: o26, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 11, unit: "{score}", date: "2026-08-31"}
+  - {id: o27, loinc: "70274-6", display: "Generalized anxiety disorder 7 item (GAD-7) total score", value: 6, unit: "{score}", date: "2026-10-05"}
+  # AUDIT-C (alcohol screen)
+  - {id: o28, loinc: "75626-2", display: "Total score [AUDIT-C]", value: 3, unit: "{score}", date: "2025-04-17"}
+  - {id: o29, loinc: "75626-2", display: "Total score [AUDIT-C]", value: 6, unit: "{score}", date: "2026-08-03"}
+  # vitals
+  - {id: o30, loinc: "8480-6", display: "Systolic blood pressure", value: 112, unit: "mm[Hg]", date: "2025-04-17"}
+  - {id: o31, loinc: "8462-4", display: "Diastolic blood pressure", value: 70, unit: "mm[Hg]", date: "2025-04-17"}
+  - {id: o32, loinc: "39156-5", display: "Body mass index (BMI) [Ratio]", value: 21.3, unit: "kg/m2", date: "2025-04-17"}
+  - {id: o33, loinc: "8480-6", display: "Systolic blood pressure", value: 128, unit: "mm[Hg]", date: "2026-08-15"}
+  - {id: o34, loinc: "8462-4", display: "Diastolic blood pressure", value: 80, unit: "mm[Hg]", date: "2026-08-15"}
+  - {id: o35, loinc: "8867-4", display: "Heart rate", value: 64, unit: "/min", date: "2026-08-15"}
+
+notes: >
+  Three organisations contribute: Lakeview Primary Care (PCP Dr. Elaine Park, since 2016), Lakefront Sports Medicine
+  (Dr. Michael Osei: right ITBS 2019, right plantar fasciitis 2022, left tibial stress reaction 2026), and Wicker Park
+  Urgent Care (one visit 2026-08-15). Therapy (2021-2023 and from 2026-08-12) is with outside LCSWs and is not in
+  this record beyond PCP referral text. Dentist records are not included.
+  Deliberate gaps/out-of-date entries: m1 hydroxyzine still "active" although unused since early 2019 (f06);
+  a1 penicillin allergy from mother's report although she tolerated amoxicillin in 2015 (f01); m8 tramadol still
+  "active" although she took one dose and stopped (f68); the urgent-care encounter's medication reconciliation reads
+  "No current medications" because she did not mention sertraline (f65); m6 taper is marked "completed" as written
+  (planned end 2026-06-22) although she stopped on 2026-06-15; c10 stress reaction still "active" after the
+  2026-09-10 return-to-run clearance; no record of the 2026 plantar fasciitis or IT band flares (never seen) or of
+  the bruxism (dentist). Imaging: 2026-08-15 X-ray left tibia/fibula 2 views, no fracture; 2026-08-21 MRI left tibia:
+  periosteal and marrow edema posteromedial distal third on fluid-sensitive sequences, no fracture line (grade 2).
+  Sports medicine 2026-08-20 note: avoid NSAIDs (bone healing; on SSRI), acetaminophen OK; vitamin D 29.
+  Sertraline 100 mg was renewed yearly 2021-2025 (intermediate renewals omitted; m10 is the original 2021 order,
+  m5 the last renewal). Sharing groups: the alcohol facts (f52, f54, f93) and the AUDIT-C scores (o28, o29) belong to
+  substance use, not mental health, so they are not shared with non-clinical requesters even though mental health is.

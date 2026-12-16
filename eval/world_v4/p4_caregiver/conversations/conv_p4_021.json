@@ -1,0 +1,74 @@
+{
+  "id": "conv_p4_021",
+  "persona": "p4_caregiver",
+  "date": "2026-07-22",
+  "source_app": "pharmacy_chat_bot",
+  "title": "New prescription for HALINA Z.: memantine",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Oakton Family Pharmacy: A new prescription for HALINA Z. is ready for pickup:\n- MEMANTINE 5 MG/10 MG TITRATION PACK (28-day)\nAlso ready: DONEPEZIL 10 MG TAB (qty 30).\nReply 1 for curbside pickup, 2 for delivery, 3 to message a pharmacist."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "2. her neuro added the memantine monday for the dementia. can it go in the blister packs with everything else? im drowning in pill boxes over here"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Delivery scheduled for 07/23 between 2-6 PM.\n\nMulti-dose blister packaging (\"Strip Packs\") is available for HALINA Z. at $10/month. Medications are sorted by date and time of day (morning, noon, evening, bedtime).\n\nNote: titration packs cannot be added to multi-dose packaging until the dose is stable. Once MEMANTINE reaches the maintenance dose (week 5), it can be added. Reply YES to enroll HALINA Z. in Strip Packs starting with the 08/14 sync fill."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "YES omg. and the donepezil, shes been having crazy dreams on it, yelling in her sleep in polish. can she take it in the morning instead of bedtime"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "HALINA Z. is enrolled in Strip Packs starting 08/14.\n\nYour question about DONEPEZIL timing has been sent to a pharmacist. Typical response time is under 2 hours during business hours."
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Pharmacist reply (Anna R., PharmD):\n\"Hi Joanna, vivid dreams and sleep disturbance are a known side effect of donepezil. Many patients switch to morning dosing and it often helps. Since it's a timing change, please let her neurologist's office know too. If you switch, I'll set her Strip Packs to put donepezil in the morning slot. The memantine schedule is printed on the pack: 5 mg once daily week 1, 5 mg twice daily week 2, 10 mg + 5 mg week 3, then 10 mg twice daily. - Anna\""
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "thank you anna. yes morning slot. ill message the neuro"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Noted: DONEPEZIL will be packed in the morning slot starting 08/14. Reply STOP to opt out of texts. Oakton Family Pharmacy"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f111",
+        "f100"
+      ],
+      "distractor": "other_person",
+      "note": "mother's neurologist added memantine for her dementia"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f123",
+        "f132"
+      ],
+      "distractor": "other_person",
+      "note": "mother's donepezil at bedtime and her vivid dreams on it"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "logistics; no new fact"
+    }
+  ]
+}

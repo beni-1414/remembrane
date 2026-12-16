@@ -1,0 +1,128 @@
+{
+  "id": "conv_p8_017",
+  "persona": "p8_recovery",
+  "date": "2026-07-07",
+  "source_app": "recovery_app_coach_chat",
+  "title": "Resetting the counter",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Kevin. You haven't checked in since June 26. How are you doing?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "not great. I need to reset my counter. I drank at my brothers camp on the 4th and 5th"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thank you for telling me, Kevin. That takes courage. A lapse doesn't erase seven months of work. Are you safe right now, and have you had anything to drink since?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "nothing since sunday. and honestly it was the 3rd too, had 2 beers friday night when we got up there. not gonna lie to an app of all things"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "That honesty matters, with an app or anyone. Do you want to talk about what led up to it?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "ran out of naltrexone like the 29th, the pharmacy was waiting on my doc and I didnt push it. then friday when we pulled in mike hands me a beer on the dock and I just took it. like my hand did it before my brain"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "That sounds like a lot of things lining up at once: being off the naltrexone, a holiday, family, someone handing you a drink. Being off naltrexone may also have made that first drink feel more rewarding than it would have otherwise, which makes stopping harder. What happened after?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "saturday was bad. whiskey. denise drove us home sunday. told her everything last night, called lou this morning, seeing maria thursday and she wants me in an extra night a week for a month"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "You did a lot of the right things fast: you told Denise, you called Lou, and Maria's increasing support. Are you back on your naltrexone?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "picked up the new script this morning, took one already"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Good. One safety note: after a few days of heavy drinking, watch for shakiness, sweating, a racing heart or feeling very anxious over the next couple of days. If that happens, contact your doctor. It's unlikely after a short lapse but worth knowing.\n\nWould you like me to reset your sober-day counter to start July 6? Your previous streak (Dec 2 - Jul 2, 213 days) will be saved in your history."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "yeah reset it. july 6"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Done. Today is Day 2. Your 213 days still happened, Kevin. I've added 'Extra session with Maria' reminders on Mondays through August 3. Check in anytime."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f065"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says he drank on 4 and 5 July; corrects in the next message that it started on the 3rd (true fact f065)"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f065",
+        "f069"
+      ],
+      "distractor": "correction",
+      "note": "corrects: the drinking started Friday 3 July; nothing since Sunday 5 July"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f064",
+        "f066"
+      ],
+      "note": "ran out of naltrexone around 29 June; brother handed him a beer on the dock when they arrived Friday and he took it"
+    },
+    {
+      "message_id": "m7",
+      "assistant_suggestion": true,
+      "note": "coach suggests being off naltrexone made the first drink more rewarding"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f065",
+        "f067",
+        "f131",
+        "f070"
+      ],
+      "note": "heavy drinking Saturday including whiskey; told wife last night, called sponsor this morning, seeing counsellor Thursday who wants an extra weekly session for a month"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f068"
+      ],
+      "note": "restarted naltrexone today on a new prescription"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

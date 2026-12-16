@@ -1,0 +1,164 @@
+{
+  "id": "conv_p5_031",
+  "persona": "p5_runner",
+  "date": "2026-09-02",
+  "source_app": "general_assistant",
+  "title": "Covering mom's hip surgery week",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my mom's right hip replacement is monday sept 14 in milwaukee. surgery at 7:30am, they said 1 night in the hospital maybe 2. i want to be there for the surgery + the first few days home. dad is great but he cannot cook and he panics. help me plan the week"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Of course. Let's lay it out. A few questions:\n1. Can you work remotely that week, and how many days?\n2. How are you getting there (train or car)?\n3. Is Danny coming at any point?\n4. Has the hospital given discharge instructions yet (walker, stairs, help needed at home)?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "can do remote mon-fri, corinne said fine as long as i make the thurs planning mtg. amtrak probably, i dont have a car. danny comes thurs night to sun. they said shes gotta have someone with her 24/7 for the first few days, walker, no bending past 90 degrees. their bedroom is upstairs"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Here's a plan:\n\n**Sun Sep 13:** evening train to Milwaukee. Prep the house: set up a downstairs bed (or a recliner) since the bedroom is upstairs, clear walkways and rugs, put daily items at waist height.\n\n**Mon Sep 14 (surgery):** at the hospital by 5:30am with Dad. Work lightly from the waiting room. Evening: cook and freeze 2-3 meals.\n\n**Tue Sep 15:** likely discharge, or Wednesday. You and Dad learn the walker, stairs and dressing rules from PT before you leave.\n\n**Wed-Thu:** you're on daytime help + work; Dad on nights. Thursday 10am planning meeting from the quietest room.\n\n**Thu night-Sun:** Danny arrives, you take the train home Sunday.\n\nWant me to check trains and draft a message for Corinne about the planning meeting?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "trains yes. also can you look up what we need to buy for the house, like a raised toilet seat thing?"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Checking trains for Sunday the 13th and back on the 20th.",
+      "tool_calls": [
+        {
+          "name": "transit_schedule",
+          "arguments": {
+            "agency": "Amtrak",
+            "route": "Hiawatha",
+            "from": "Chicago Union Station",
+            "to": "Milwaukee Intermodal",
+            "dates": [
+              "2026-09-13",
+              "2026-09-20"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "transit_schedule",
+      "content": "{\"route\": \"Hiawatha\", \"2026-09-13\": [{\"depart\": \"17:08\", \"arrive\": \"18:37\", \"fare\": 25}, {\"depart\": \"20:05\", \"arrive\": \"21:34\", \"fare\": 25}], \"2026-09-20_return_from_milwaukee\": [{\"depart\": \"13:00\", \"arrive\": \"14:29\", \"fare\": 25}, {\"depart\": \"16:45\", \"arrive\": \"18:14\", \"fare\": 29}, {\"depart\": \"19:45\", \"arrive\": \"21:14\", \"fare\": 25}], \"notes\": \"Fares shown are lowest available; quiet car on all trains; reservations required.\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Trains:\n- **Sun Sep 13:** 5:08pm (arrives 6:37) or 8:05pm, $25\n- **Sun Sep 20 back:** 1:00pm, 4:45pm or 7:45pm, $25-29\n\nThe 5:08 gives you the evening to set up the house.\n\n**Hip-surgery home kit** (most are $20-50 each; the hospital PT may give a list too):\n- raised toilet seat with arms\n- shower chair or tub transfer bench + handheld shower head\n- long-handled reacher/grabber\n- sock aid and long-handled shoe horn\n- firm chair with arms (no low couches)\n- non-slip bath mat, night lights for the route to the bathroom\n\nWant me to put these in a cart shipped to your parents' house to arrive by Friday the 11th?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yes ship to them. and book the 5:08 there and 4:45 back"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booking trains and the home kit.",
+      "tool_calls": [
+        {
+          "name": "book_train",
+          "arguments": {
+            "route": "Hiawatha",
+            "trips": [
+              {
+                "date": "2026-09-13",
+                "depart": "17:08"
+              },
+              {
+                "date": "2026-09-20",
+                "depart": "16:45",
+                "from": "Milwaukee"
+              }
+            ],
+            "passenger": "Tessa Marlowe"
+          }
+        },
+        {
+          "name": "add_to_cart",
+          "arguments": {
+            "items": [
+              "raised toilet seat with arms",
+              "tub transfer bench",
+              "handheld shower head",
+              "reacher grabber 32in",
+              "sock aid",
+              "long-handled shoe horn",
+              "non-slip bath mat",
+              "plug-in motion night lights 4pk"
+            ],
+            "ship_to": "parents_home",
+            "deliver_by": "2026-09-11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "book_train",
+      "content": "{\"status\": \"confirmed\", \"reservation\": \"B7F21C\", \"trips\": [{\"date\": \"2026-09-13\", \"train\": 339, \"depart\": \"17:08\", \"seat\": \"unreserved coach\"}, {\"date\": \"2026-09-20\", \"train\": 338, \"depart\": \"16:45\"}], \"total\": 54.0}"
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "add_to_cart",
+      "content": "{\"cart_total\": 214.63, \"items\": 8, \"estimated_delivery\": \"Wed Sep 9 - Thu Sep 10\", \"ship_to\": \"Denise Marlowe, Milwaukee WI\", \"note\": \"Tub transfer bench ships separately, may arrive Fri Sep 11\"}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Trains booked (reservation B7F21C, $54): Sun 9/13 at 5:08pm, back Sun 9/20 at 4:45pm.\n\nThe home kit is in your cart, $214.63, arriving Sep 9-11 at your parents' house. Want me to check out, and send your dad a heads-up text so he doesn't think it's spam?"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "yes both. lol he will absolutely think its spam"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f78"
+      ],
+      "distractor": "other_person",
+      "note": "mother's right total hip replacement scheduled 9/14 in Milwaukee, 1-2 nights in hospital"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no new health fact; logistics and discharge instructions for mother"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content for the patient; equipment for mother"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

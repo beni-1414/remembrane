@@ -1,0 +1,230 @@
+{
+  "id": "conv_p3_001",
+  "persona": "p3_athlete",
+  "date": "2026-05-03",
+  "source_app": "general_assistant",
+  "title": "Owen's 44th birthday dinner",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "owen's bday is saturday (the 9th), turning 44. want to take him somewhere nice in denver but not stuffy. he's mostly vegetarian but eats fish. budget ~250 for the two of us incl drinks"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Fun. Let me look for places that fit: good with vegetarians/pescatarians, a bit special, not white-tablecloth stiff.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Denver restaurant vegetarian pescatarian date night birthday 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Juniper & Ash - LoHi\", \"snippet\": \"Wood-fired, vegetable-forward tasting menu ($95 pp) or a la carte; strong natural wine list; walk-ins at the bar.\"}, {\"title\": \"Saltgrass Room - RiNo\", \"snippet\": \"Seafood and raw bar, lively and loud on weekends, cocktails $16-18.\"}, {\"title\": \"Marigold Table - Highlands\", \"snippet\": \"Seasonal Colorado menu, several vegetarian mains, patio with heaters, birthday dessert on request.\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Three that fit:\n\n1. **Juniper & Ash** (LoHi): vegetable-forward, wood-fired, tasting menu ~$95/person, so about $230-260 with a glass or two each. Most 'special'.\n2. **Saltgrass Room** (RiNo): seafood-focused, fun and loud on a Saturday. Easier on budget.\n3. **Marigold Table** (Highlands): calmer, good veg mains, heated patio.\n\nFor a 44th that's nice but not stuffy, I'd lean Juniper & Ash, or Marigold if you want to be able to talk."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "juniper & ash sounds right. can you check if they have 7:30 sat for 2"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Checking.",
+      "tool_calls": [
+        {
+          "name": "reservation_check",
+          "arguments": {
+            "restaurant": "Juniper & Ash",
+            "date": "2026-05-09",
+            "time": "19:30",
+            "party_size": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "reservation_check",
+      "content": "{\"restaurant\": \"Juniper & Ash\", \"date\": \"2026-05-09\", \"requested\": \"19:30\", \"available\": [\"17:30\", \"19:15\", \"20:45\"], \"notes\": \"Tasting menu seatings end 20:45. Bar seating walk-in only.\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "7:30 is taken. They have 7:15 or 8:45 (8:45 is the last tasting-menu seating). Want 7:15?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "7:15 is fine book it. under Ibarra. note that its a birthday"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "reservation_book",
+          "arguments": {
+            "restaurant": "Juniper & Ash",
+            "date": "2026-05-09",
+            "time": "19:15",
+            "party_size": 2,
+            "name": "Ibarra",
+            "special_request": "Birthday celebration"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "reservation_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"JA-55812\", \"restaurant\": \"Juniper & Ash\", \"datetime\": \"2026-05-09T19:15\", \"party_size\": 2, \"cancellation_policy\": \"$25/person fee for cancellations within 24h\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Booked: Juniper & Ash, Sat May 9 at 7:15 pm, 2 people, under Ibarra, flagged as a birthday. Confirmation JA-55812. Note: $25/person if you cancel within 24 hours."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "gift ideas? he's been doing the wheel throwing thing at the community studio for like a year, obsessed. was thinking a private lesson w an actual potter or nice tools. under 200"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Good instinct, experiences tend to land better for a hobby he's already deep in. Options:\n\n- **Private session with a working potter**: a lot of Denver studios offer 2-hour one-on-ones ($120-180). He can pick a skill he's stuck on (trimming, pulling taller cylinders).\n- **A good tool set**: a few quality trimming tools, a Mudtools rib set and a sponge-on-a-stick, ~$80-110 total.\n- **Studio-time pack**: 10-visit open-studio pass at a different studio, so he gets a new wheel/kiln to play with.\n- **Combo**: the tools plus a framed print by a ceramicist he follows.\n\nWant me to find potters doing private lessons near you?"
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "yes the private lesson"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Looking.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "private wheel throwing lesson Denver one on one potter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Hanna Ostrowski Ceramics - private lessons\", \"snippet\": \"2-hour one-on-one wheel sessions for intermediate throwers, $160, gift certificates available online. Sunnyside studio.\"}, {\"title\": \"Clayhouse Collective - Private instruction\", \"snippet\": \"1.5 hr private lesson $110, beginners welcome, Englewood.\"}]}"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Hanna Ostrowski's studio in Sunnyside does 2-hour private sessions for intermediate throwers, $160, with online gift certificates. That fits 'actual potter' and the budget. Clayhouse in Englewood is cheaper ($110) but aimed more at beginners. Want me to buy the Ostrowski gift certificate?"
+    },
+    {
+      "id": "m19",
+      "role": "user",
+      "content": "yes do it. send it to my email not his. and remind me thursday to pick up a card + the lemon olive oil cake from rosalind's"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "On it.",
+      "tool_calls": [
+        {
+          "name": "purchase_gift_certificate",
+          "arguments": {
+            "vendor": "Hanna Ostrowski Ceramics",
+            "amount": 160,
+            "deliver_to": "rafa.ibarra@personal",
+            "recipient_name": "Owen Pratt"
+          }
+        },
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "when": "2026-05-07T17:00",
+            "text": "Pick up birthday card + lemon olive oil cake at Rosalind's for Owen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "role": "tool",
+      "name": "purchase_gift_certificate",
+      "content": "{\"status\": \"paid\", \"amount\": 160.0, \"code\": \"HOC-GC-2291\", \"delivered_to\": \"rafa.ibarra@personal\", \"valid_until\": \"2027-05-03\"}"
+    },
+    {
+      "id": "m22",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"when\": \"2026-05-07T17:00\"}"
+    },
+    {
+      "id": "m23",
+      "role": "assistant",
+      "content": "Done. The $160 gift certificate (code HOC-GC-2291, valid a year) is in your inbox, not his. Reminder set for Thursday 5 pm: card and lemon olive oil cake at Rosalind's. Total so far is about $160 plus dinner, so you're roughly at budget if dinner lands near $250."
+    },
+    {
+      "id": "m24",
+      "role": "user",
+      "content": "perfect thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m19",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m24",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "conv_p8_016",
+  "persona": "p8_recovery",
+  "date": "2026-07-01",
+  "source_app": "general_assistant",
+  "title": "Fourth of July weekend at the lake",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "going up to my brother mike's camp at wallenpaupack fri thru sun for the 4th. can you check if theres a pontoon rental near the hawley side for saturday"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Searching pontoon rentals near Hawley for Saturday, July 4.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "pontoon boat rental Lake Wallenpaupack Hawley July 4 availability"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Pocono Pontoon Rentals - Hawley, PA\", \"snippet\": \"24' pontoons, seats 12. Half day $395, full day $595. Holiday weekend: full day only, reservations required. Fuel extra.\", \"url\": \"https://example-pocono-pontoons.com\"}, {\"title\": \"Wallenpaupack Marine Center - Boat Rentals\", \"snippet\": \"Pontoons 20'-26'. July 4th weekend sold out except Sunday 7/5.\", \"url\": \"https://example-wallenpaupack-marine.com\"}, {\"title\": \"Lakeside Boat Club Rentals\", \"snippet\": \"Members-first booking; public rentals weekdays only in July.\", \"url\": \"https://example-lakeside-boatclub.com\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Saturday is tight:\n- **Pocono Pontoon Rentals (Hawley):** 24' pontoon for 12, full day only on the holiday, $595 plus fuel. Reservations required, so call today.\n- **Wallenpaupack Marine Center:** sold out Saturday, Sunday 7/5 still open.\n- **Lakeside Boat Club:** weekdays only for the public.\n\nDoes Mike not have a boat?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "he has a bass boat, fits like 3 people. there's 11 of us. ill call pocono. whats the deal with fireworks up there, mike always buys a ton in jersey lol"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Pennsylvania allows adults to buy and set off consumer-grade fireworks (firecrackers, Roman candles, bottle rockets) but not within 150 feet of an occupied structure, and not on someone else's property without permission. Many lake communities and Pike County townships add their own rules, and the burn-ban status can change if it's dry. Worth checking the community association's rules for Mike's camp. The Hawley/Lake Wallenpaupack fireworks are usually on July 4 at dusk if you want to watch from the water."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "perfect. last thing, traffic fri afternoon from allentown, when should we leave"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "On a holiday Friday, I-476 north and Route 6 into Hawley back up after noon. If you leave by 11 AM you'll probably make it in about 1 hr 45 min; after 2 PM plan on 2.5-3 hrs. I've put 'Leave for Mike's 11 AM' on the calendar for Friday.",
+      "tool_calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "Leave for Mike's",
+            "start": "2026-07-03T11:00:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "denise wont be ready by 11 but ok lol. thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

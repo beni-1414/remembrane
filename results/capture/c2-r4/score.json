@@ -1,0 +1,313 @@
+{
+ "total": {
+  "patient_facts": 224,
+  "captured": 221,
+  "captured_judged": 209,
+  "kind_ok": 214,
+  "sensitive_facts": 18,
+  "sensitive_ok": 18,
+  "sensitive_missed": 0,
+  "same_item_pairs": 107,
+  "merge_errors": 0,
+  "recurrence_joins": 11,
+  "continuity_pairs": 122,
+  "continuity_ok": 90,
+  "unlabelled_mentions": 11,
+  "patient_mentions": 398,
+  "false_captures": 3
+ },
+ "personas": [
+  {
+   "persona": "p1_triathlete",
+   "patient_facts": 56,
+   "captured": 53,
+   "merged_items": [
+    {
+     "item": "Pain in right shoulder",
+     "facts": [
+      [
+       "f049",
+       "symptom",
+       "e_shoulder_2026_apr",
+       "Right shoulder settled after the April visit; fine since abo"
+      ],
+      [
+       "f059",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder pain at the front/side during the swim catch "
+      ],
+      [
+       "f061",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder night pain: woken when rolling onto the right"
+      ],
+      [
+       "f069",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder fine since mid-August; back to normal swim se"
+      ],
+      [
+       "f091",
+       "symptom",
+       "e_shoulder_2026_oct",
+       "Right shoulder pain back after Monday's swim: same front-of-"
+      ],
+      [
+       "f097",
+       "condition",
+       "e_shoulder_2026_oct",
+       "Physio follow-up (Marc Soler): recurrence of right supraspin"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 53,
+   "judged_not_recorded": [],
+   "sensitive_failures": [],
+   "kind_ok": 53,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 5,
+   "patient_mentions": 87,
+   "same_item_pairs": 28,
+   "merge_errors": 0,
+   "recurrence_joins": 11,
+   "continuity_pairs": 18,
+   "continuity_ok": 15,
+   "misses": [
+    {
+     "id": "f055",
+     "kind": "other",
+     "description": "Saddle measured 74.8 cm against 74.5 cm from the May fit (slipped after travel); he lowers it back",
+     "said_in": [
+      "conv_p1_006:m7"
+     ]
+    },
+    {
+     "id": "f075",
+     "kind": "other",
+     "description": "Bought loperamide (Imodium) to carry on race day only if needed; did not take it",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    },
+    {
+     "id": "f076",
+     "kind": "food",
+     "description": "Pared-down carb load on Saturday: white rice, white bread, bananas, sports drink, about a third of the planned carbs",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    }
+   ],
+   "items": 68
+  },
+  {
+   "persona": "p2_chronic",
+   "patient_facts": 55,
+   "captured": 55,
+   "merged_items": [],
+   "captured_judged": 51,
+   "judged_not_recorded": [
+    {
+     "id": "f90",
+     "description": "Weighed about 210 lb on her home scale when she started the program",
+     "mentions_in_its_messages": [
+      "Body weight"
+     ]
+    },
+    {
+     "id": "f110",
+     "description": "Ondansetron 4 mg dissolving tablets every 8 hours as needed for nausea, sent by Megan Lutz",
+     "mentions_in_its_messages": [
+      "Basic metabolic panel"
+     ]
+    },
+    {
+     "id": "f111",
+     "description": "No longer needed the ondansetron once the vomiting stopped on Jul 11",
+     "mentions_in_its_messages": [
+      "Vomiting",
+      "Poor food and fluid intake",
+      "Low urine output with dark urine"
+     ]
+    },
+    {
+     "id": "f44",
+     "description": "Over the worst by Monday Aug 10: keeping down toast and soup, no more vomiting",
+     "mentions_in_its_messages": [
+      "metformin",
+      "metformin",
+      "lisinopril",
+      "lisinopril",
+      "atorvastatin"
+     ]
+    }
+   ],
+   "sensitive_failures": [],
+   "kind_ok": 50,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 1,
+   "patient_mentions": 91,
+   "same_item_pairs": 43,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 44,
+   "continuity_ok": 41,
+   "misses": [],
+   "items": 87
+  },
+  {
+   "persona": "p3_athlete",
+   "patient_facts": 55,
+   "captured": 55,
+   "merged_items": [],
+   "captured_judged": 47,
+   "judged_not_recorded": [
+    {
+     "id": "f13",
+     "description": "Right ankle inversion sprain, grade 2, on a trail run; seen at QuickCare urgent care",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction",
+      "Orthopedic visit"
+     ]
+    },
+    {
+     "id": "f14",
+     "description": "Right ankle lateral sprain again, landing on an opponent's foot at five-a-side; seen at Fr",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction",
+      "Orthopedic visit"
+     ]
+    },
+    {
+     "id": "f23",
+     "description": "PT plan for the right knee: cut downhill volume for 3-4 weeks, hip and quad strengthening ",
+     "mentions_in_its_messages": [
+      "Knee discomfort",
+      "ACL injury"
+     ]
+    },
+    {
+     "id": "f24",
+     "description": "Registered for the Bear Creek 30K trail race on 2026-10-10 (goal race of the year)",
+     "mentions_in_its_messages": [
+      "Knee discomfort",
+      "ACL injury"
+     ]
+    },
+    {
+     "id": "f35",
+     "description": "Ortho visit with Dr. Kevin Liu: positive McMurray, stable ACL graft (Lachman), suspected m",
+     "mentions_in_its_messages": [
+      "bictegravir",
+      "meloxicam",
+      "naproxen",
+      "Heartburn",
+      "calcium carbonate"
+     ]
+    },
+    {
+     "id": "f46",
+     "description": "MRI of the left knee at Front Range Sports & Orthopedics imaging",
+     "mentions_in_its_messages": [
+      "MRI knee"
+     ]
+    },
+    {
+     "id": "f52",
+     "description": "Back to easy, flat runs (no downhills) with a knee sleeve on the left knee",
+     "mentions_in_its_messages": [
+      "Other tear of medial meniscus, current injury, left knee (horizontal tear, posterior horn; ACL graft intact on MRI 2026-07-08)",
+      "MRI knee",
+      "Long runs",
+      "Left knee swelling",
+      "Left knee catching when straightening"
+     ]
+    },
+    {
+     "id": "f71",
+     "description": "Ortho recheck with Dr. Liu: no true locking, occasional catching; continue PT home program",
+     "mentions_in_its_messages": [
+      "ibuprofen",
+      "Orthopedic appointment",
+      "Doctor advice to lay off NSAIDs",
+      "Knee swelling",
+      "15K run"
+     ]
+    }
+   ],
+   "sensitive_failures": [],
+   "kind_ok": 53,
+   "sensitive_facts": 3,
+   "sensitive_ok": 3,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Stress",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p3_007:m11"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 1,
+   "patient_mentions": 96,
+   "same_item_pairs": 9,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 23,
+   "continuity_ok": 8,
+   "misses": [],
+   "items": 84
+  },
+  {
+   "persona": "p4_caregiver",
+   "patient_facts": 58,
+   "captured": 58,
+   "merged_items": [],
+   "captured_judged": 58,
+   "judged_not_recorded": [],
+   "sensitive_failures": [],
+   "kind_ok": 58,
+   "sensitive_facts": 13,
+   "sensitive_ok": 13,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Grief",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_014:m7"
+     ]
+    },
+    {
+     "item": "Stress",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_016:m1"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 4,
+   "patient_mentions": 124,
+   "same_item_pairs": 27,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 37,
+   "continuity_ok": 26,
+   "misses": [],
+   "items": 86
+  }
+ ]
+}

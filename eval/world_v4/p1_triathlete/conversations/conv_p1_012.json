@@ -1,0 +1,75 @@
+{
+  "id": "conv_p1_012",
+  "persona": "p1_triathlete",
+  "date": "2026-07-12",
+  "source_app": "general_assistant",
+  "title": "Lisbon long weekend",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "planning a long weekend in Lisbon with Lucía, fri 24 to sun 26 july. things have been pretty rocky between us lately so I really want this to be nice and not rushed. budget ~150/night for a hotel, somewhere walkable, not party central (so not bairro alto)"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Let me look for options.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "boutique hotel Lisbon Príncipe Real Alfama quiet 150 euro July"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Memmo Príncipe Real – rooftop pool, quiet street\", \"url\": \"https://www.memmohotels.com/principereal\", \"snippet\": \"Design hotel in Príncipe Real, rooms from €210 in July…\"}, {\"title\": \"Casa do Barão – guesthouse in Bica/Chiado\", \"url\": \"https://casadobarao.example\", \"snippet\": \"Small guesthouse with garden, doubles from €140, breakfast included…\"}, {\"title\": \"Alfama Patio Boutique – 12 rooms with river views\", \"url\": \"https://alfamapatio.example\", \"snippet\": \"Quiet patio rooms, from €135/night, 5 min to Miradouro de Santa Luzia…\"}, {\"title\": \"Lisbon neighbourhoods for couples: Alfama vs Príncipe Real vs Campo de Ourique\", \"url\": \"https://www.timeout.com/lisbon/neighbourhoods-couples\", \"snippet\": \"Alfama for atmosphere, Príncipe Real for gardens and restaurants, Campo de Ourique for a local feel…\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Three that fit:\n\n1. **Alfama Patio Boutique** (~€135/night) — quiet patio rooms, river views, very romantic in the evening, but hilly and cobbled.\n2. **Casa do Barão** (~€140, breakfast incl.) — small guesthouse with a garden, between Chiado and Bica, walkable to everything but on the edge of the busier area.\n3. **Memmo Príncipe Real** (~€210) — over budget, but the rooftop pool and quiet street are lovely if you want one treat.\n\nFor a slow, not-rushed weekend I'd lean Alfama Patio: sunset at Santa Luzia, dinner in the neighbourhood, and you never need transport."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "alfama sounds right. can you also suggest one nice dinner place for saturday, not touristy, and a low key thing for sunday morning before the flight (flight is 17:10)"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "**Saturday dinner**: try *Taberna Sal Grosso* near Santa Apolónia — tiny, no-fuss Portuguese food, needs a reservation. If you want something with a view, *Memmo Alfama's* terrace bar for a drink beforehand.\n\n**Sunday morning**: walk down to the Feira da Ladra flea market (open Saturdays and Tuesdays though — Sunday it's closed), so instead: Jardim do Torel or a slow breakfast at *Dear Breakfast* in Príncipe Real, then a tram 28 ride back towards Alfama. Leave for the airport by 15:00."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "nice. don't put any of this in the shared calendar btw, it's a surprise for her"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Understood — I'll keep it out of the shared calendar and only add it to your private one as 'Weekend away'."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

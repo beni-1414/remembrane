@@ -1,0 +1,136 @@
+{
+  "id": "conv_p7_011",
+  "persona": "p7_pregnancy",
+  "date": "2026-06-10",
+  "source_app": "general_assistant",
+  "title": "Gestational diabetes",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "ugh. ob nurse just called. i failed the 3 hour glucose test so i officially have gestational diabetes"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "I'm sorry, that's a frustrating call to get, especially after sitting through a three-hour test. Gestational diabetes is common (it affects somewhere around 1 in 10 pregnancies in the US), and it's very manageable. Did they tell you what happens next?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "they're sending me to a diabetes educator/dietitian monday and i'll get a meter. i failed the 1 hour last week too, it was 156. the 3 hour i failed 3 of the 4, fasting was 98 i think? i'm only 26 weeks, that's like 3 more months of this"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That sounds like a pretty clear-cut diagnosis, so it's good they're moving quickly. What usually happens next:\n\n- **Monitoring:** checking your blood sugar with a fingerstick, typically fasting in the morning and 1 or 2 hours after meals.\n- **Food first:** the dietitian will give you a carbohydrate plan (spread across meals and snacks, carbs paired with protein). Many people manage with diet and walking alone.\n- **Medication if needed:** if numbers stay above target, especially fasting numbers, insulin is the usual next step. It doesn't cross the placenta in a meaningful way.\n- **Extra monitoring of the baby** later in pregnancy, and sometimes delivery planned around 39 weeks.\n\nThree months is real, but most people say the first two weeks are the hardest while you learn what your body tolerates."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "my mom has had type 2 for like 10 years, she's on metformin. and my friend jess had GDM with her son and they put her on metformin pills instead of insulin. so i guess its in the family lol"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Family history of type 2 diabetes is one of the bigger risk factors, so that fits. On metformin vs insulin: both are used for GDM. In the US insulin is usually preferred as the first medication because metformin crosses the placenta, but some practices do start with metformin, which is probably what happened with Jess. Your OB will decide if and when you need anything."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "does this mean i'm going to end up diabetic like her"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Not necessarily. GDM usually goes away right after delivery. It does raise the long-term risk of type 2 diabetes, which is why you'll be asked to do a glucose test a few weeks after the baby is born and then get screened every few years. Things that lower that risk: staying active, a healthy weight after pregnancy, and breastfeeding if you can. Lots of women with GDM never develop diabetes."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "ok. honestly the worst part is i wanted ONE boring pregnancy after the miscarriage in 2024. we didnt even tell people till 14 weeks this time"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "That makes complete sense. After a loss, every new thing can feel like a threat, even when it's a manageable one. For what it's worth, this is a \"needs some homework\" complication, not a scary one, and catching it means you and the baby get more attention, not less.\n\nWould it help if I put together a few easy breakfast and snack ideas before Monday, so you're not starting from zero?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes please. i eat a lot of my mom's food (tortillas, rice, beans). can i still eat that"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Yes, you don't have to give up your mom's food; it's about portions and pairing. Some starting points (your dietitian will give exact carb numbers):\n\n**Breakfast** (often the hardest meal for blood sugar):\n- 2 eggs scrambled with peppers and onions, 1 corn tortilla, avocado\n- Plain Greek yogurt with berries and nuts\n\n**Lunch/dinner:**\n- Beans are great: lots of fiber and protein. A half cup of beans plus one tortilla instead of rice and beans and tortillas together.\n- Rice: about a half cup cooked per meal, alongside protein and vegetables.\n- Fajita-style plates: grilled chicken or steak, lots of peppers, 1-2 tortillas, salsa, guacamole.\n\n**Snacks:** cheese and an apple, hummus and veggies, a handful of almonds.\n\nMost dietitians suggest a bedtime snack with protein to help keep your morning number steady."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "ok this is less depressing. thank you"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f37"
+      ],
+      "note": "GDM diagnosis by phone"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f32",
+        "f33",
+        "f20"
+      ],
+      "note": "GCT value, OGTT fasting, 26 weeks pregnant"
+    },
+    {
+      "message_id": "m4",
+      "assistant_suggestion": true,
+      "note": "general explanation of GDM management and that many manage with diet"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f96",
+        "f100"
+      ],
+      "distractor": "other_person",
+      "note": "mother's type 2 diabetes on metformin; friend Jess's GDM on metformin"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f109"
+      ],
+      "distractor": "hypothetical",
+      "note": "asks whether she will get type 2 diabetes later"
+    },
+    {
+      "message_id": "m8",
+      "assistant_suggestion": true,
+      "note": "assistant's general prognosis and risk-lowering advice, not a fact about her"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f16"
+      ],
+      "note": "early miscarriage in 2024"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

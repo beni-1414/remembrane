@@ -1,0 +1,1250 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0",
+   "resource": {
+    "birthDate": "1995-04-12",
+    "gender": "male",
+    "id": "d3cb7c02-18f2-5a74-bfaf-765c003864b0",
+    "name": [
+     {
+      "family": "Moreno",
+      "given": [
+       "Alex"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S93.401A",
+       "display": "Sprain of right ankle",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "44465007",
+       "display": "Sprain of right ankle",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of right ankle"
+    },
+    "id": "0a79e047-e465-5700-9297-96d205c57fc1",
+    "onsetDateTime": "2023-05-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M75.41",
+       "display": "Impingement syndrome of right shoulder (rotator cuff tendinopathy)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Impingement syndrome of right shoulder (rotator cuff tendinopathy)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Impingement syndrome of right shoulder (rotator cuff tendinopathy)"
+    },
+    "id": "0b8080ea-28f0-5725-b8a3-7f7c2f32513f",
+    "onsetDateTime": "2025-02-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "J45.990",
+       "display": "Exercise-induced bronchoconstriction",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "31387002",
+       "display": "Exercise-induced bronchoconstriction",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Exercise-induced bronchoconstriction"
+    },
+    "id": "698cb573-fe58-5047-9ec8-724b358c111d",
+    "onsetDateTime": "2019-04-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E61.1",
+       "display": "Iron deficiency without anaemia (low ferritin)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Iron deficiency without anaemia (low ferritin)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Iron deficiency without anaemia (low ferritin)"
+    },
+    "id": "449bb7f7-a99c-57dd-b622-abdab5357c86",
+    "onsetDateTime": "2024-03-05",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M25.511",
+       "display": "Pain in right shoulder",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Pain in right shoulder",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Pain in right shoulder"
+    },
+    "id": "5ea0ab85-dafa-514f-9b49-e46ef20d0c41",
+    "onsetDateTime": "2026-04-08",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F41.9",
+       "display": "Anxiety disorder, unspecified (work-related stress, poor sleep)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "197480006",
+       "display": "Anxiety disorder, unspecified (work-related stress, poor sleep)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Anxiety disorder, unspecified (work-related stress, poor sleep)"
+    },
+    "id": "47c1d0cf-9607-5a2b-ab51-a852cdc63479",
+    "onsetDateTime": "2026-02-17",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2019-04-15",
+    "dosageInstruction": [
+     {
+      "text": "2 puffs by inhalation 15 minutes before exercise"
+     }
+    ],
+    "id": "ffc04d2b-3d45-556f-b93b-4995f989ec11",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1360201",
+       "display": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2022-03-01",
+    "dosageInstruction": [
+     {
+      "text": "2 puffs by inhalation 15 minutes before exercise; 2 puffs every 4-6 hours as needed for wheeze"
+     }
+    ],
+    "id": "24ca1533-a7da-5ef0-9b06-37214f79e964",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1360201",
+       "display": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2023-05-22",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth three times daily with food for 7 days"
+     }
+    ],
+    "id": "e01774e1-6458-5fb2-998d-d2300460876d",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "197806",
+       "display": "ibuprofen 600 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ibuprofen 600 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2024-02-20",
+    "dosageInstruction": [
+     {
+      "text": "2 puffs by inhalation 15 minutes before exercise; 2 puffs every 4-6 hours as needed for wheeze"
+     }
+    ],
+    "id": "ff15cc79-be89-5469-b73c-04daf955bdf9",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1360201",
+       "display": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2024-03-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily before breakfast for 3 months (80 mg elemental iron)"
+     }
+    ],
+    "id": "8a25a4d4-b619-5488-be6c-634b77b49f21",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "439623",
+       "display": "ferrous sulfate 256 MG Extended Release Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ferrous sulfate 256 MG Extended Release Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-01-20",
+    "dosageInstruction": [
+     {
+      "text": "2 puffs by inhalation 15 minutes before exercise; 2 puffs every 4-6 hours as needed for wheeze"
+     }
+    ],
+    "id": "fdaf9b6e-527a-5abd-8d44-58c18cabfb92",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1360201",
+       "display": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-04-08",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth twice daily with food as needed for right shoulder pain; max 7 consecutive days"
+     }
+    ],
+    "id": "a8a49123-0ad8-54b2-bb53-be1ceb3bf425",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "198014",
+       "display": "naproxen 500 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "naproxen 500 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Laia Puig Ferrer (sports medicine)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-10-08",
+    "dosageInstruction": [
+     {
+      "text": "1 inhalation 10-15 minutes before exercise and 1 inhalation as needed for symptoms; max 12 inhalations per day"
+     }
+    ],
+    "id": "a1f0a47a-c349-5f8e-b4af-0ed7cb83879a",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1359861",
+       "display": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Dry Powder Inhaler",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Dry Powder Inhaler"
+    },
+    "requester": {
+     "display": "Dr. Jordi Serra Mas (GP)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "723",
+       "display": "Amoxicillin (penicillin class)",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Amoxicillin (penicillin class)"
+    },
+    "criticality": "low",
+    "id": "b3eaf818-d580-525b-9441-7246871cf3f0",
+    "patient": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "hives (urticaria) in childhood"
+         }
+        ],
+        "text": "hives (urticaria) in childhood"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2012-09-04",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20150-9",
+       "display": "FEV1 baseline (exercise challenge test)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "FEV1 baseline (exercise challenge test)"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "9368c0b4-5112-5495-9cd9-94110e6de3e8",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "L",
+     "value": 4.61
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20150-9",
+       "display": "FEV1 lowest after exercise challenge (17% fall from baseline)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "FEV1 lowest after exercise challenge (17% fall from baseline)"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "cef55a4b-e9d3-5009-beb6-1ead009a8c6c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "L",
+     "value": 3.83
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "c912f46e-66ed-5a07-a009-95b78040b88b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 15.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "2e4131b3-3858-5931-868a-e61dbcb1a008",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 48.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "10610db5-4c68-56e5-92dc-727083df0eac",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.95
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2023-01-24",
+    "id": "8883660a-d89e-507d-a6b9-45d8ecae34b8",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 14.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-01-24",
+    "id": "97b6c3db-b17e-5d01-bdba-cbc1f86bb2ec",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 35.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-01-24",
+    "id": "c1ddd2b8-dbbc-536a-b130-15544d00b47d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.99
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2024-03-05",
+    "id": "4f424f92-6804-5382-bfdc-4d6700bb56fd",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 13.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-03-05",
+    "id": "874a3e69-c31c-5b4f-a193-feca1c610f20",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 19.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-03-05",
+    "id": "6b292664-8655-5cfc-924f-b0c864f59392",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.96
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2024-06-18",
+    "id": "ab127a6e-dfaa-5407-884d-09559eed5df3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 14.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-06-18",
+    "id": "fb4716c5-a399-5e11-9c41-901d19ee0ec1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 52.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2025-01-28",
+    "id": "726ec78a-103b-5aa7-9c1e-bc9077ada795",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 15.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-01-28",
+    "id": "39602cce-be47-56ca-b276-ce6c45115b67",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 58.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-01-28",
+    "id": "53228b46-036d-5c6c-bdaf-c341c3681217",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.01
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2025-02-10",
+    "id": "d5e55986-26c9-5ab8-9aa7-a9a732faee51",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 72.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8867-4",
+       "display": "Heart rate",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Heart rate"
+    },
+    "effectiveDateTime": "2025-02-10",
+    "id": "0ae4529a-6ea4-55a2-99e5-7536bc444da4",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "/min",
+     "value": 51.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "dca2ab83-48e8-5bbb-b798-e362c497e875",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 15.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "f7636578-ec3d-54c8-ac3c-24f99a14501c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 64.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "390665ef-a382-5bf9-a035-22fb4e48addf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.97
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-04-08",
+    "id": "46fd25f7-f9f0-56bb-a4bd-4a62354aba81",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 116.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-04-08",
+    "id": "3ec8b6a4-ad04-501a-a9c5-97dc35cc5cc6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 72.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8867-4",
+       "display": "Heart rate",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Heart rate"
+    },
+    "effectiveDateTime": "2026-04-08",
+    "id": "5ff61a62-fb47-5b89-8a89-3cec54e9953a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "/min",
+     "value": 49.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-04-08",
+    "id": "d6d38332-f14b-58d9-ba2b-de7bbf02eb00",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 71.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8302-2",
+       "display": "Body height",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body height"
+    },
+    "effectiveDateTime": "2026-04-08",
+    "id": "74e7dab9-5128-5d6f-8b4e-df72eb799d12",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "cm",
+     "value": 178.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20150-9",
+       "display": "FEV1 (office spirometry, pre-bronchodilator)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "FEV1 (office spirometry, pre-bronchodilator)"
+    },
+    "effectiveDateTime": "2026-10-08",
+    "id": "9d82a50c-8564-5175-8481-c63a69a10660",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "L",
+     "value": 4.55
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-10-08",
+    "id": "154d0ad5-2311-5c06-bc5e-edb28da5f568",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 118.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-10-08",
+    "id": "1a88729a-e089-5e12-8d1d-855e19d4ade1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 74.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-10-08",
+    "id": "9e9fb334-8620-5384-b5dd-8c2eee57bb2b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:d3cb7c02-18f2-5a74-bfaf-765c003864b0"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 70.4
+    }
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

@@ -1,0 +1,337 @@
+{
+ "total": {
+  "patient_facts": 224,
+  "captured": 219,
+  "captured_judged": 211,
+  "kind_ok": 186,
+  "sensitive_facts": 18,
+  "sensitive_ok": 17,
+  "sensitive_missed": 0,
+  "same_item_pairs": 81,
+  "merge_errors": 4,
+  "recurrence_joins": 1,
+  "continuity_pairs": 119,
+  "continuity_ok": 76,
+  "unlabelled_mentions": 21,
+  "patient_mentions": 476,
+  "false_captures": 8
+ },
+ "personas": [
+  {
+   "persona": "p1_triathlete",
+   "patient_facts": 56,
+   "captured": 53,
+   "merged_items": [],
+   "captured_judged": 52,
+   "judged_not_recorded": [
+    {
+     "id": "f103",
+     "description": "Cough after pool sets settled after the switch to budesonide/formoterol; breathing fine si",
+     "mentions_in_its_messages": [
+      "Coughing after every swim set."
+     ]
+    }
+   ],
+   "kind_ok": 48,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "No fall or direct blow to the shoulder.",
+     "kind": "finding",
+     "messages": [
+      "conv_p1_013:m7"
+     ]
+    },
+    {
+     "item": "No numbness in the arm.",
+     "kind": "finding",
+     "messages": [
+      "conv_p1_013:m7"
+     ]
+    },
+    {
+     "item": "No tingling in the arm.",
+     "kind": "finding",
+     "messages": [
+      "conv_p1_013:m7"
+     ]
+    },
+    {
+     "item": "No weakness in the arm.",
+     "kind": "finding",
+     "messages": [
+      "conv_p1_013:m7"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 15,
+   "patient_mentions": 116,
+   "same_item_pairs": 13,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 17,
+   "continuity_ok": 13,
+   "misses": [
+    {
+     "id": "f055",
+     "kind": "other",
+     "description": "Saddle measured 74.8 cm against 74.5 cm from the May fit (slipped after travel); he lowers it back",
+     "said_in": [
+      "conv_p1_006:m7"
+     ]
+    },
+    {
+     "id": "f075",
+     "kind": "other",
+     "description": "Bought loperamide (Imodium) to carry on race day only if needed; did not take it",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    },
+    {
+     "id": "f076",
+     "kind": "food",
+     "description": "Pared-down carb load on Saturday: white rice, white bread, bananas, sports drink, about a third of the planned carbs",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    }
+   ],
+   "items": 89
+  },
+  {
+   "persona": "p2_chronic",
+   "patient_facts": 55,
+   "captured": 55,
+   "merged_items": [
+    {
+     "item": "Ankles swelled up on a past medication.",
+     "facts": [
+      [
+       "f76",
+       "side_effect",
+       "e_ankle_edema_2026",
+       "Ankle swelling on amlodipine"
+      ],
+      [
+       "f77",
+       "medication_stop",
+       "amlodipine",
+       "Amlodipine stopped for ankle swelling; lisinopril 10 mg dail"
+      ]
+     ]
+    },
+    {
+     "item": "Skipped all pills.",
+     "facts": [
+      [
+       "f40",
+       "medication_stop",
+       "metformin",
+       "Skipped metformin on Sunday Aug 9 (sick-day hold)"
+      ],
+      [
+       "f41",
+       "medication_stop",
+       "lisinopril",
+       "Skipped lisinopril on Sunday Aug 9 and Monday Aug 10 (sick-d"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 53,
+   "judged_not_recorded": [
+    {
+     "id": "f31",
+     "description": "Blood draw (basic metabolic panel) at Quest on Thu Jul 9, ordered by Megan Lutz, CNP; Ray ",
+     "mentions_in_its_messages": [
+      "Felt scared she had done something wrong."
+     ]
+    },
+    {
+     "id": "f110",
+     "description": "Ondansetron 4 mg dissolving tablets every 8 hours as needed for nausea, sent by Megan Lutz",
+     "mentions_in_its_messages": [
+      "Felt scared she had done something wrong."
+     ]
+    }
+   ],
+   "kind_ok": 44,
+   "sensitive_facts": 1,
+   "sensitive_ok": 0,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Feeling very upset about friend's cancer diagnosis.",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p2_004:m7"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 0,
+   "patient_mentions": 116,
+   "same_item_pairs": 25,
+   "merge_errors": 2,
+   "recurrence_joins": 0,
+   "continuity_pairs": 44,
+   "continuity_ok": 23,
+   "misses": [],
+   "items": 87
+  },
+  {
+   "persona": "p3_athlete",
+   "patient_facts": 55,
+   "captured": 53,
+   "merged_items": [
+    {
+     "item": "Recurrent right ankle sprains.",
+     "facts": [
+      [
+       "f13",
+       "injury",
+       "e_ankle_2019",
+       "Right ankle inversion sprain, grade 2, on a trail run; seen "
+      ],
+      [
+       "f14",
+       "injury",
+       "e_ankle_2023",
+       "Right ankle lateral sprain again, landing on an opponent's f"
+      ],
+      [
+       "f16",
+       "condition",
+       "e_ankle_instability",
+       "Chronic lateral ankle instability of the right ankle (sports"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 50,
+   "judged_not_recorded": [
+    {
+     "id": "f24",
+     "description": "Registered for the Bear Creek 30K trail race on 2026-10-10 (goal race of the year)",
+     "mentions_in_its_messages": [
+      "Reducing downhill running volume for 3-4 weeks.",
+      "Hip and quad strengthening exercises 3 times a week.",
+      "No pain on the outside of the right knee.",
+      "ACL injury in the left knee about 10 years ago."
+     ]
+    },
+    {
+     "id": "f35",
+     "description": "Ortho visit with Dr. Kevin Liu: positive McMurray, stable ACL graft (Lachman), suspected m",
+     "mentions_in_its_messages": [
+      "Stopped Aleve. (naproxen)",
+      "Started meloxicam 15 mg once daily.",
+      "Chewing Tums.",
+      "Takes Biktarvy. (tenofovir alafenamide)",
+      "Heartburn, burning under the ribs, worse at night."
+     ]
+    },
+    {
+     "id": "f70",
+     "description": "Switches his Bear Creek entry from the 30K to the 15K because of the knee",
+     "mentions_in_its_messages": [
+      "Doctor advised against anti-inflammatories including ibuprofen.",
+      "Orthopedic appointment on 2026-09-29."
+     ]
+    }
+   ],
+   "kind_ok": 45,
+   "sensitive_facts": 3,
+   "sensitive_ok": 3,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 1,
+   "patient_mentions": 106,
+   "same_item_pairs": 19,
+   "merge_errors": 2,
+   "recurrence_joins": 1,
+   "continuity_pairs": 23,
+   "continuity_ok": 16,
+   "misses": [
+    {
+     "id": "f53",
+     "kind": "care_contact",
+     "description": "Routine 6-monthly HIV / annual visit with Dr. Helen Marsh at Highland Family Medicine, with labs",
+     "said_in": [
+      "conv_p3_020:m15"
+     ]
+    },
+    {
+     "id": "f74",
+     "kind": "care_contact",
+     "description": "Flu shot booked at Alder Pharmacy for 10-14 at 5:20 pm, with the Biktarvy refill pickup (stated only as a booking; occurrence assumed)",
+     "said_in": [
+      "conv_p3_036:m3"
+     ]
+    }
+   ],
+   "items": 68
+  },
+  {
+   "persona": "p4_caregiver",
+   "patient_facts": 58,
+   "captured": 58,
+   "merged_items": [],
+   "captured_judged": 56,
+   "judged_not_recorded": [
+    {
+     "id": "f045",
+     "description": "OB/GYN visit (Dr. Laura Chen): perimenopausal vasomotor symptoms; transdermal estradiol an",
+     "mentions_in_its_messages": [
+      "Starting estradiol 0.0375 mg/24 hr patch, 8 patches, picked up today."
+     ]
+    },
+    {
+     "id": "f067",
+     "description": "Palpitations and 3 a.m. wakings settled about ten days after going back to 75 mcg",
+     "mentions_in_its_messages": [
+      "Levothyroxine back to 75."
+     ]
+    }
+   ],
+   "kind_ok": 49,
+   "sensitive_facts": 13,
+   "sensitive_ok": 13,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Grief over father's death; less overwhelmed on Father's Day this year.",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_014:m7"
+     ]
+    },
+    {
+     "item": "Still shaking.",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_016:m1"
+     ]
+    },
+    {
+     "item": "Worried the patch may be causing breast cancer.",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_032:m10"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 5,
+   "patient_mentions": 138,
+   "same_item_pairs": 24,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 35,
+   "continuity_ok": 24,
+   "misses": [],
+   "items": 98
+  }
+ ]
+}

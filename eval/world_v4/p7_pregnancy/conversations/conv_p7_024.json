@@ -1,0 +1,75 @@
+{
+  "id": "conv_p7_024",
+  "persona": "p7_pregnancy",
+  "date": "2026-08-03",
+  "source_app": "general_assistant",
+  "title": "Virtual shower for Amara",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "i'm co-hosting a virtual baby shower for my friend amara with her sister on aug 22 (she's in atlanta, i can't travel rn). need a run of show for 90 min on zoom + game ideas that actually work on video"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a 90-minute run of show:\n\n| Time | Segment |\n|---|---|\n| 0:00-0:10 | Welcome, everyone says name + how they know Amara |\n| 0:10-0:25 | Game 1: \"Who said it?\" (Amara vs her partner quotes) |\n| 0:25-0:40 | Advice round: each guest gets 30 seconds of advice or a wish for the baby |\n| 0:40-0:55 | Game 2: Baby photo guess (guests submit their own baby photos ahead of time) |\n| 0:55-1:20 | Gift opening (guests ship gifts ahead, Amara opens on camera) |\n| 1:20-1:30 | Thank-yous, group screenshot |\n\nVideo-friendly games: \"Who said it?\", baby photo guess, \"The Price is Right\" with baby items, and baby-themed Pictionary on Zoom's whiteboard."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "love it. one thing, amara's BP has been high, her OB put her on labetalol and she has to go in every week for checks. she's stressed so i want it short and low key. maybe cut to 75 min"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That makes sense. Here's a 75-minute version that's gentler on her:\n\n| Time | Segment |\n|---|---|\n| 0:00-0:08 | Welcome |\n| 0:08-0:20 | \"Who said it?\" |\n| 0:20-0:35 | Advice and wishes (written in the chat or read by her sister, so Amara can just listen) |\n| 0:35-0:65 | Gift opening |\n| 0:65-0:75 | Thank-yous and group screenshot |\n\nI dropped the photo game, and the advice round no longer needs Amara to respond to each person. A quick note in the invite like \"she'll be on the couch with her feet up\" sets a relaxed tone."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. can you write the invite. send gifts to her address by aug 19"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Here's a draft:\n\n\"You're invited to a (virtual!) baby shower for Amara\nSaturday, August 22, 2:00-3:15 PM ET, on Zoom (link below)\n\nAmara will be on the couch with her feet up, so come as you are. If you'd like to send a gift, please ship it to her home by August 19 so she can open it with us. Registry: [link]\n\nHosted by Natalie and Ama\""
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "good. her sister is Efua not ama, fix that. planning this is going to give me an ulcer lol"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Fixed: \"Hosted by Natalie and Efua.\" And you've done the hard part already. The rest is sending a link and letting Efua press \"share screen\"."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f103"
+      ],
+      "distractor": "other_person",
+      "note": "friend's high blood pressure and labetalol"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "figure of speech: planning stress, not a symptom"
+    }
+  ]
+}

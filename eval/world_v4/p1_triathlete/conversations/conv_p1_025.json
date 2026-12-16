@@ -1,0 +1,92 @@
+{
+  "id": "conv_p1_025",
+  "persona": "p1_triathlete",
+  "date": "2026-09-12",
+  "source_app": "general_assistant",
+  "title": "Race packing list",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "make me a packing list for the 70.3. flying thu, race sun, bike in the hard case. I always forget something stupid like my race belt"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a full list, grouped:\n\n**Swim**: wetsuit (+ Body Glide), 2 pairs of goggles (clear + tinted), race cap (given), own cap for practice swim, earplugs\n**Bike**: bike + tools for reassembly (torque wrench!), pedals, helmet, shoes, sunglasses, bottles x3, CO2 x2 + tube + levers, Garmin + mount, power meter battery, Di2 charger, track pump (or borrow)\n**Run**: shoes (with elastic laces), **race belt** ✔, visor/cap, socks\n**Nutrition**: Maurten 160 sachets x6, gels x8 + 2 caffeine, electrolyte tabs, breakfast oats\n**Admin**: passport/DNI, licence, race confirmation, printed nutrition table, European health card (TSE)\n**Meds & first aid**: inhaler, plasters, chamois cream\n**Other**: tri suit, compression socks, warm layer, flip-flops, chargers, sunscreen, Vaseline"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "add my resistance band for the warm up"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Added: **resistance band** under Swim."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "also add a little bag for the transition towel and a ziploc for the phone"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Added: **transition towel bag** and **ziploc for phone** under Other. Want this as a checklist in your notes app?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Creating it.",
+      "tool_calls": [
+        {
+          "name": "notes_create",
+          "arguments": {
+            "title": "70.3 Cervia packing",
+            "checklist": true,
+            "items_count": 47
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "notes_create",
+      "content": "{\"status\": \"created\", \"id\": \"note_5c1e0\", \"title\": \"70.3 Cervia packing\", \"items\": 47}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Done — '70.3 Cervia packing' is in your notes with 47 checkboxes."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content (warm-up equipment)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

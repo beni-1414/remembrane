@@ -1,0 +1,89 @@
+{
+  "id": "conv_p6_022",
+  "persona": "p6_polypharmacy",
+  "date": "2026-08-08",
+  "source_app": "general_assistant",
+  "title": "Diane's 50th birthday",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "Rob is throwing Diane a surprise 50th at their house saturday the 29th. he wants me to do a slideshow of old pictures. I have boxes of Joan's albums. where do I even start"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "What a nice job to be given. A 50th slideshow usually works best at about 5-8 minutes, which is 60-100 photos. A plan:\n\n1. **Pick decades**: baby years, school, teenage years, wedding, Tyler and Emma, recent. Aim for 10-15 photos each.\n2. **Pull photos out** of the albums onto the table by decade; don't scan anything yet.\n3. **Scan** with your phone using a free app like Google PhotoScan, which removes glare from glossy prints, or take them to a drugstore photo counter.\n4. I can help put them in order and pick music.\n\nDo you have help going through the boxes? It's a lot of sorting for one person."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "I was going to have Bev help me sort, she's good at that, but she just had her hip replaced 2 weeks ago and she's on Eliquis for clots for a few weeks and can barely get around. so its me"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Sorry to hear Bev's laid up; I hope her recovery goes smoothly. (Funny coincidence, that's the same blood thinner on your list.) Doing it yourself is fine; just spread it out: one decade per evening this week and you'll be done by the weekend.\n\nFor music, what did Diane like growing up?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "she wore out a Fleetwood Mac tape in high school. and Joan and her used to sing Sto Lat at every birthday, its the polish happy birthday"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Then a good structure:\n- Open with **\"Sto Lat\"** over the baby pictures (a recording from YouTube, or better, get everyone in the room to sing it at the end).\n- Middle: **Fleetwood Mac, \"Dreams\"** and **\"Landslide\"** for the school and wedding years. \"Landslide\" (\"I've been afraid of changing...\") lands well at a 50th.\n- Finish with the grandkids and a recent photo, then everyone sings Sto Lat live.\n\nThree songs is about 11 minutes, so you can trim."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "landslide will get her crying. good. can you make it from my phone pictures once I scan them"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Yes. Once they're scanned into an album on your phone (call it \"Diane 50\"), tell me and I'll build the slideshow in order with the music cues, and export it as a video file Rob can play from a laptop or TV. Keep the surprise safe: don't name the album anything Diane might see in a shared family album."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "good point, she's on our shared google photos. I'll call it Historical Society"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Ha, perfect cover. She'll never open that one. Let me know when the scans are done."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f211"
+      ],
+      "distractor": "other_person",
+      "note": "neighbor Bev's hip replacement and short course of apixaban after surgery"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "family memories; no health"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

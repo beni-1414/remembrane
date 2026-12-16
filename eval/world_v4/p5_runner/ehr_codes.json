@@ -1,0 +1,62 @@
+[
+ {
+  "drug": "hydroxyzine hydrochloride 25 MG Oral Tablet",
+  "authored_rxcui": "995281",
+  "rxcui": "995258",
+  "rxnorm_name": "hydroxyzine hydrochloride 25 MG Oral Tablet"
+ },
+ {
+  "drug": "sertraline 50 MG Oral Tablet",
+  "authored_rxcui": "312941",
+  "rxcui": "312941",
+  "rxnorm_name": "sertraline 50 MG Oral Tablet"
+ },
+ {
+  "drug": "sertraline 100 MG Oral Tablet",
+  "authored_rxcui": "312938",
+  "rxcui": "312938",
+  "rxnorm_name": "sertraline 100 MG Oral Tablet"
+ },
+ {
+  "drug": "ferrous sulfate 325 MG Oral Tablet",
+  "authored_rxcui": "310325",
+  "rxcui": "310325",
+  "rxnorm_name": "ferrous sulfate 325 MG Oral Tablet"
+ },
+ {
+  "drug": "cholecalciferol 2000 UNT Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "801662",
+  "rxnorm_name": "cholecalciferol 2000 UNT"
+ },
+ {
+  "drug": "sertraline 100 MG Oral Tablet",
+  "authored_rxcui": "312938",
+  "rxcui": "312938",
+  "rxnorm_name": "sertraline 100 MG Oral Tablet"
+ },
+ {
+  "drug": "sertraline 25 MG Oral Tablet",
+  "authored_rxcui": "312940",
+  "rxcui": "312940",
+  "rxnorm_name": "sertraline 25 MG Oral Tablet"
+ },
+ {
+  "drug": "sertraline 50 MG Oral Tablet",
+  "authored_rxcui": "312941",
+  "rxcui": "312941",
+  "rxnorm_name": "sertraline 50 MG Oral Tablet"
+ },
+ {
+  "drug": "tramadol hydrochloride 50 MG Oral Tablet",
+  "authored_rxcui": "835603",
+  "rxcui": "835603",
+  "rxnorm_name": "tramadol hydrochloride 50 MG Oral Tablet"
+ },
+ {
+  "drug": "sertraline 100 MG Oral Tablet",
+  "authored_rxcui": "312938",
+  "rxcui": "312938",
+  "rxnorm_name": "sertraline 100 MG Oral Tablet"
+ }
+]

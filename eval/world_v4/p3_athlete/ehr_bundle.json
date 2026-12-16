@@ -1,0 +1,2376 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd",
+   "resource": {
+    "birthDate": "1984-03-11",
+    "gender": "male",
+    "id": "99218b0d-d14f-54b1-af83-5390bc33a7cd",
+    "name": [
+     {
+      "family": "\"Rafa\" Ibarra",
+      "given": [
+       "Rafael"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S83.512A",
+       "display": "Sprain of anterior cruciate ligament of left knee (rupture), status post ACL reconstruction with hamstring autograft 2016-04-28; cleared for return to sport 2016-11-10",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Sprain of anterior cruciate ligament of left knee (rupture), status post ACL reconstruction with hamstring autograft 2016-04-28; cleared for return to sport 2016-11-10",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of anterior cruciate ligament of left knee (rupture), status post ACL reconstruction with hamstring autograft 2016-04-28; cleared for return to sport 2016-11-10"
+    },
+    "id": "9168a39c-636b-5038-8901-c33d3cb7b662",
+    "onsetDateTime": "2016-03-17",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "Z21",
+       "display": "Asymptomatic human immunodeficiency virus [HIV] infection status",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "165816005",
+       "display": "Asymptomatic human immunodeficiency virus [HIV] infection status",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Asymptomatic human immunodeficiency virus [HIV] infection status"
+    },
+    "id": "22e7e3eb-cd0f-5784-bdf1-7c79902e288e",
+    "onsetDateTime": "2017-02-21",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S93.401A",
+       "display": "Sprain of unspecified ligament of right ankle",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "44465007",
+       "display": "Sprain of unspecified ligament of right ankle",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of unspecified ligament of right ankle"
+    },
+    "id": "34db9120-8c8b-5a81-95b5-e8ef1e02e3fc",
+    "onsetDateTime": "2019-09-14",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S93.401A",
+       "display": "Sprain of unspecified ligament of right ankle (discharged from PT 2023-07-11)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "44465007",
+       "display": "Sprain of unspecified ligament of right ankle (discharged from PT 2023-07-11)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of unspecified ligament of right ankle (discharged from PT 2023-07-11)"
+    },
+    "id": "bdbfb031-300f-593b-b2fd-801c19991d1a",
+    "onsetDateTime": "2023-05-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M25.371",
+       "display": "Chronic lateral instability of right ankle",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Chronic lateral instability of right ankle",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Chronic lateral instability of right ankle"
+    },
+    "id": "ac540b48-00bf-57c6-986a-33a165aad965",
+    "onsetDateTime": "2023-07-11",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E55.9",
+       "display": "Vitamin D deficiency",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "34713006",
+       "display": "Vitamin D deficiency",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Vitamin D deficiency"
+    },
+    "id": "3a750d57-24c3-5b2e-a0d7-65990cd487d0",
+    "onsetDateTime": "2025-10-21",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M22.2X1",
+       "display": "Patellofemoral pain syndrome, right knee",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Patellofemoral pain syndrome, right knee",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Patellofemoral pain syndrome, right knee"
+    },
+    "id": "ad3e3f80-16f1-553e-9290-e03eb6d41e5d",
+    "onsetDateTime": "2026-05-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "Z88.2",
+       "display": "Allergy to sulfonamide (status)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Allergy to sulfonamide (status)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Allergy to sulfonamide (status)"
+    },
+    "id": "33cc31a4-8b2d-51b0-8769-acb4ff81ea7c",
+    "onsetDateTime": "2018-08-06",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M25.561",
+       "display": "Pain in right knee",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Pain in right knee",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Pain in right knee"
+    },
+    "id": "23756faa-a808-543d-acf5-bcf3d949d76b",
+    "onsetDateTime": "2026-06-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S83.242A",
+       "display": "Other tear of medial meniscus, current injury, left knee (horizontal tear, posterior horn; ACL graft intact on MRI 2026-07-08)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Other tear of medial meniscus, current injury, left knee (horizontal tear, posterior horn; ACL graft intact on MRI 2026-07-08)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Other tear of medial meniscus, current injury, left knee (horizontal tear, posterior horn; ACL graft intact on MRI 2026-07-08)"
+    },
+    "id": "c647c829-c03d-5dab-84e0-58ee8122154a",
+    "onsetDateTime": "2026-06-11",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S93.491A",
+       "display": "Sprain of other ligament of right ankle (anterior talofibular), grade 1-2",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Sprain of other ligament of right ankle (anterior talofibular), grade 1-2",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of other ligament of right ankle (anterior talofibular), grade 1-2"
+    },
+    "id": "4c0647db-b485-5a94-9b6b-322712c5bd42",
+    "onsetDateTime": "2026-08-22",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E78.5",
+       "display": "Hyperlipidemia, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "55822004",
+       "display": "Hyperlipidemia, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hyperlipidemia, unspecified"
+    },
+    "id": "b3255fd8-d5cf-558e-9449-04a946fc5f1f",
+    "onsetDateTime": "2026-08-04",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2016-04-28",
+    "dosageInstruction": [
+     {
+      "text": "1-2 tablets every 6 hours as needed for pain, #30, no refills"
+     }
+    ],
+    "id": "dca89774-654f-5612-9cbf-130b95f2a739",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1049221",
+       "display": "acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Kevin Liu"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2017-03-01",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily with food"
+     }
+    ],
+    "id": "59c2f9ad-9681-50af-b374-48ae852b360c",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1721613",
+       "display": "cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Helen Marsh"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2019-01-15",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "32221962-cae7-5f23-b7cb-b23d94d64133",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1999667",
+       "display": "bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Helen Marsh"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2018-07-31",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet twice daily for 10 days"
+     }
+    ],
+    "id": "5880efa7-a04a-55c7-b6d3-8748cc2d9db6",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "198335",
+       "display": "sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Helen Marsh"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2023-05-22",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet three times daily as needed with food"
+     }
+    ],
+    "id": "814cabad-938d-546b-a1a8-3fb36017af2d",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "197807",
+       "display": "ibuprofen 800 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ibuprofen 800 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Kevin Liu"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-10-23",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet daily (OTC)"
+     }
+    ],
+    "id": "98768cc6-eb04-5033-8001-1cb7a523f01a",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "801662",
+       "display": "cholecalciferol 2000 UNT",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "cholecalciferol 2000 UNT Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Helen Marsh"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-06-18",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily with food"
+     }
+    ],
+    "id": "2bef399d-9431-57a0-b2df-30b76c4aeb40",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "152695",
+       "display": "meloxicam 15 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "meloxicam 15 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Kevin Liu"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-04",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "330dad36-c166-5386-88e7-dbbda0fba083",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "617310",
+       "display": "atorvastatin 20 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "atorvastatin 20 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Helen Marsh"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "",
+       "display": "sulfamethoxazole / trimethoprim",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "sulfamethoxazole / trimethoprim"
+    },
+    "criticality": "low",
+    "id": "db4e41d3-d077-5ec8-bcb0-579ef27eafd0",
+    "patient": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "generalized pruritic rash (day 7 of course)"
+         }
+        ],
+        "text": "generalized pruritic rash (day 7 of course)"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2018-08-06",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "061d5239-2133-5147-900d-805c8a830f41",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "copies/mL",
+     "value": 48200.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "935cd2f4-6163-58eb-a331-7ca99e6ef856",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 410.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "83d7668a-6958-5a51-a3e7-db7f0e72f32d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.94
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "02c0f59a-f696-5fcd-afea-0d96c6cc8057",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 110.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "e91ed9bc-7f48-5c4f-8139-6b350c9789bf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 31.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "5196-1",
+       "display": "Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "636c1e89-591c-5fa9-96e0-a55c6b04a62e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "Negative"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "16935-9",
+       "display": "Hepatitis B virus surface Ab [Units/volume] in Serum",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hepatitis B virus surface Ab [Units/volume] in Serum"
+    },
+    "effectiveDateTime": "2017-02-21",
+    "id": "dd4ce1ab-8148-50b5-917d-6c8696109140",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<10"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2017-04-04",
+    "id": "72e98493-9a0a-58e4-b577-06a6e8110b27",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "copies/mL",
+     "value": 310.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2017-06-05",
+    "id": "379bd925-c728-5d86-9d9d-2333721a6497",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2017-06-05",
+    "id": "b21e9ba7-848c-5f3e-ae29-707b4ee928fd",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 512.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "16935-9",
+       "display": "Hepatitis B virus surface Ab [Units/volume] in Serum",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hepatitis B virus surface Ab [Units/volume] in Serum"
+    },
+    "effectiveDateTime": "2017-09-12",
+    "id": "7ca31d7d-c805-5640-910e-84135d9f67cc",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "m[IU]/mL",
+     "value": 118.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2017-12-05",
+    "id": "e0753287-22fb-5dce-bc30-4b19a63cf9d1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2018-06-12",
+    "id": "8f737aec-9c14-5ea3-a44b-ec140ae35e05",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2018-06-12",
+    "id": "dc51a1a2-e900-5733-9169-273725804c1e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 566.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2018-06-12",
+    "id": "5f80e859-ca1a-5e93-b8b3-0762e5d960dd",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.95
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2018-06-12",
+    "id": "36761fdb-14eb-5e23-af7b-829413b83f35",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 108.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2018-12-11",
+    "id": "118acc01-7c5d-5028-a76a-f381bf9132e3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-01-08",
+    "id": "f7eb34b7-4d00-5be8-8bf3-384df62d7461",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2019-01-08",
+    "id": "9c88eae5-d144-5f0e-93be-b21b67b6f2b5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 610.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-01-08",
+    "id": "e4256050-9687-5666-8dae-4475b2126cd1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.96
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2019-01-08",
+    "id": "a2aa457c-e3d3-5744-abba-9f23493a2719",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 106.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2019-01-08",
+    "id": "d72aa68e-460e-51e8-ab62-7f4836ee4978",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 118.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-07-16",
+    "id": "bcbef8ba-f728-5fdb-9fbe-e55768317406",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2020-01-14",
+    "id": "665ae406-b236-5d0c-b22f-755ec7fd47f9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2020-01-14",
+    "id": "ecad52db-4030-576f-8282-77d30f10a7f1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 634.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2020-01-14",
+    "id": "eae9334f-37ba-53cf-865d-1600ff9b97cc",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.98
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2020-01-14",
+    "id": "ce1a44cf-c2c9-52d1-9893-62c975c2a90a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 103.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2020-08-11",
+    "id": "8b08a19b-d4b6-578b-b79c-c40846d53c1e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2021-02-10",
+    "id": "a1ca1537-22c6-5af0-bce5-92cb38375bb5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2021-02-10",
+    "id": "4c148895-9c48-5238-a723-494809ded182",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 655.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2021-02-10",
+    "id": "0cb15dba-e358-5b99-a90b-9d97977aa0d7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.99
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2021-02-10",
+    "id": "f54b7102-cae3-5e2d-b0a5-9bde422cc3f5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 101.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2021-02-10",
+    "id": "c8fc3851-1e87-575a-b383-ba2659160227",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 124.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2021-08-17",
+    "id": "a8ad95c2-4e4d-5e58-84c4-3bf20f4d4747",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "d208a90d-707b-581b-a287-1d0ab48e58d5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "e5b0c468-4c3b-50d7-8049-1a462ef5d103",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 672.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "c6805eca-6f9f-52a8-8154-cae825f42477",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.01
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2022-02-15",
+    "id": "9c331adf-7c2f-5c66-8e6c-637ef887b0f0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 98.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-08-16",
+    "id": "cfe56714-7841-59de-8721-4a8b8848a876",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-02-15",
+    "id": "1f4abecb-5198-586c-bb50-7ed1330d6eb5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2023-02-15",
+    "id": "84f9d287-66f7-544e-bf7f-83b92ac50a2b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 688.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-02-15",
+    "id": "bddd53be-e490-5992-a672-de6a1491bbcf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2023-02-15",
+    "id": "ff5a5234-675d-55f3-b7c0-d55cf8f174c0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 98.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2023-02-15",
+    "id": "82a0e8fd-3dad-5c1e-9054-43879e3d567b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 131.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-08-15",
+    "id": "d9ac1dc1-1a7e-5bfd-982b-7de1d1fcc215",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-02-14",
+    "id": "d63f4450-b65c-58e2-b486-f36bc5618175",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "copies/mL",
+     "value": 42.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2024-02-14",
+    "id": "246a7a32-dd62-5b86-b273-57e07b305285",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 695.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-02-14",
+    "id": "6950d046-b391-599b-8fd1-a728272cf6d3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.03
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2024-02-14",
+    "id": "5d6570b2-e4e3-5661-8ee1-f9b0ac0a76bf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 94.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-03-13",
+    "id": "ccc47dc7-19a7-57c5-aedf-c0c274ec49ac",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-08-13",
+    "id": "822baf34-ed1c-5d31-af00-a42464f39b3d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-02-12",
+    "id": "43669b14-35a0-529c-bbfa-446777cb3f86",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2025-02-12",
+    "id": "ba6ef965-199a-5536-a15b-b219a9df94fa",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 701.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-02-12",
+    "id": "6a055e7e-3550-5c1e-9f1a-a3f04f7f56ce",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.02
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2025-02-12",
+    "id": "f9c9933c-90ae-5cd0-926b-3f47840bd41e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 95.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-08-12",
+    "id": "b4fab8d0-e1a9-50be-af10-0cc496bc7f8f",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-10-21",
+    "id": "8db81303-6e97-51a6-a51d-636622ae0220",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.04
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2025-10-21",
+    "id": "22be82a3-1582-5092-8807-1d4cf5164d36",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 92.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2025-10-21",
+    "id": "2da19b63-986b-5edb-871a-5de909fe8ce7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 138.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1989-3",
+       "display": "25-hydroxyvitamin D3+25-hydroxyvitamin D2 [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "25-hydroxyvitamin D3+25-hydroxyvitamin D2 [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-10-21",
+    "id": "7d5653e2-271a-504a-8e82-4aee78333c36",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 22.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "e4c07272-2970-50ca-a7fe-92abf69d292d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "0824bbad-6ec7-5d5b-92ff-123faab838fa",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 731.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20447-9",
+       "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "731b9531-e7c0-569d-bdbf-4a9e26659d9a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueString": "<20"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "24467-3",
+       "display": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "CD3+CD4+ (T4 helper) cells [#/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "712da1b1-23d4-5fb2-92f9-44ddeb2ba89d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "cells/uL",
+     "value": 742.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "cdc79d73-24bc-59bb-a294-ff2095d65656",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.02
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "ea271ab0-b003-55cf-a2ba-f4ada08675f9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 94.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "e1d5d2df-3b9c-5ea1-9e99-eb1da17d674c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 141.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "85034dcf-1006-51c1-895d-38d608d26850",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 24.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "5fe13c67-b128-55bc-805e-d48ec4e05e95",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 122.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-04",
+    "id": "5094fd9f-1bc4-5271-b70c-32910fa8bbc7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:99218b0d-d14f-54b1-af83-5390bc33a7cd"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 78.0
+    }
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

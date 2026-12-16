@@ -1,0 +1,130 @@
+{
+  "id": "conv_p5_030",
+  "persona": "p5_runner",
+  "date": "2026-08-28",
+  "source_app": "general_assistant",
+  "title": "Labor Day cabin changes",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "change of plans for labor day. my brother danny is flying in from denver and wants to come to the door county cabin. its 2br for 4 ppl. can a 5th person sleep on the couch or does the host charge"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Let me check the listing rules and message the host.",
+      "tool_calls": [
+        {
+          "name": "lodging_details",
+          "arguments": {
+            "confirmation": "BH-904-2231"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "lodging_details",
+      "content": "{\"listing\": \"Birch Hollow Cabin - Egg Harbor\", \"max_guests\": 5, \"beds\": [\"queen (BR1)\", \"queen (BR2)\", \"sleeper sofa (living room)\"], \"extra_guest_fee\": \"$35/night per guest above 4\", \"house_rules\": [\"No parties\", \"Quiet hours 10pm-7am\", \"Kayaks: life jackets required, return to rack by sunset\", \"Wood stove: use only provided firewood\"], \"check_in\": \"4:00 PM\", \"check_out\": \"10:00 AM\", \"address_release\": \"2026-08-28\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Good news: max occupancy is 5 and there's a sleeper sofa. The extra guest fee is **$35/night**, so $105 for the three nights. Want me to add Danny to the booking?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes add him. how do we split it now, he can pay the extra since its his"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Adding him.",
+      "tool_calls": [
+        {
+          "name": "lodging_modify",
+          "arguments": {
+            "confirmation": "BH-904-2231",
+            "guests": 5,
+            "message_to_host": "Hi Linda & Paul! My brother is joining us, so we'll be 5. Happy to pay the extra guest fee. Thank you!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "lodging_modify",
+      "content": "{\"status\": \"updated\", \"confirmation\": \"BH-904-2231\", \"guests\": 5, \"new_total\": 1245.0, \"charged_difference\": 105.0, \"message_to_host\": \"sent\", \"address_release\": \"today (2026-08-28)\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Done: Danny's added and your message went to the hosts. New total **$1,245**.\n\nSplit options:\n- Original four still pay $285 each, Danny pays the $105 extra\n- Or split evenly: $249 each, and you'd refund the others $36\n\nThe first keeps things simple since everyone's already paid."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "first one. he'll be thrilled its cheap lol. also we need a grocery plan for 5 for 3 nights, theres a grill. jo is gluten free"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "**Groceries for 5, Fri dinner to Mon breakfast**\n\n- **Fri:** grill night: burgers + gluten-free buns, corn, salad\n- **Sat:** fish boil-style dinner (whitefish, potatoes, onions; naturally gluten-free) or local whitefish on the grill\n- **Sun:** tacos with corn tortillas, rice and beans, guac\n- **Breakfasts:** eggs, bacon, fruit, GF toast + regular bread, coffee\n- **Lunches:** sandwich stuff, chips, cherries from a farm stand\n- **Snacks:** trail mix, s'mores (GF graham crackers for Jo)\n\nWant this as a shopping list grouped by store section?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes and well get the fish there"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Here's the list. Also, the hosts just replied, let me pull it up.",
+      "tool_calls": [
+        {
+          "name": "check_messages",
+          "arguments": {
+            "booking": "BH-904-2231"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "check_messages",
+      "content": "{\"messages\": [{\"from\": \"Linda & Paul (hosts)\", \"sent\": \"2026-08-28T15:02:00-05:00\", \"text\": \"Of course! Sofa bed linens are in the hall closet. Address: 7148 Birch Hollow Ln, Egg Harbor. Lockbox code arrives day-of. Have fun!\"}]}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Hosts' reply: sofa bed linens are in the hall closet, address is 7148 Birch Hollow Ln, Egg Harbor, and the lockbox code comes the day you arrive.\n\n**Shopping list (Chicago, before you leave)**\n- Produce: corn x6, salad kits x2, onions x3, avocados x4, limes, cilantro, tomatoes, berries\n- Meat: ground beef 2 lb, bacon 1 lb\n- Bakery: buns x8, GF buns x2, sandwich bread, GF bread\n- Pantry: corn tortillas x2 packs, rice, black beans x2, salsa, chips, trail mix, marshmallows, chocolate, graham + GF grahams, coffee\n- Dairy: eggs x24, cheese, butter\n\n**Buy in Door County:** whitefish, cherries, potatoes."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

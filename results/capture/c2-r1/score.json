@@ -1,0 +1,339 @@
+{
+ "total": {
+  "patient_facts": 224,
+  "captured": 217,
+  "captured_judged": 200,
+  "kind_ok": 203,
+  "sensitive_facts": 17,
+  "sensitive_ok": 15,
+  "sensitive_missed": 1,
+  "same_item_pairs": 91,
+  "merge_errors": 0,
+  "recurrence_joins": 8,
+  "continuity_pairs": 111,
+  "continuity_ok": 78,
+  "unlabelled_mentions": 9,
+  "patient_mentions": 350,
+  "false_captures": 0
+ },
+ "personas": [
+  {
+   "persona": "p1_triathlete",
+   "patient_facts": 56,
+   "captured": 51,
+   "merged_items": [
+    {
+     "item": "Pain in right shoulder",
+     "facts": [
+      [
+       "f049",
+       "symptom",
+       "e_shoulder_2026_apr",
+       "Right shoulder settled after the April visit; fine since abo"
+      ],
+      [
+       "f059",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder pain at the front/side during the swim catch "
+      ],
+      [
+       "f069",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder fine since mid-August; back to normal swim se"
+      ],
+      [
+       "f091",
+       "symptom",
+       "e_shoulder_2026_oct",
+       "Right shoulder pain back after Monday's swim: same front-of-"
+      ],
+      [
+       "f096",
+       "symptom",
+       "e_shoulder_2026_oct",
+       "Right shoulder pain woke him twice during the night"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 51,
+   "judged_not_recorded": [],
+   "kind_ok": 51,
+   "sensitive_facts": 0,
+   "sensitive_ok": 0,
+   "sensitive_missed": 1,
+   "false_captures": [],
+   "unlabelled_mentions": 2,
+   "patient_mentions": 76,
+   "same_item_pairs": 24,
+   "merge_errors": 0,
+   "recurrence_joins": 8,
+   "continuity_pairs": 18,
+   "continuity_ok": 14,
+   "misses": [
+    {
+     "id": "f040",
+     "kind": "condition",
+     "description": "Work-related anxiety with poor sleep after a reorganisation at work; GP Dr. Serra recorded anxiety and referred him to psychology",
+     "said_in": [
+      "conv_p1_014:m10"
+     ]
+    },
+    {
+     "id": "f055",
+     "kind": "other",
+     "description": "Saddle measured 74.8 cm against 74.5 cm from the May fit (slipped after travel); he lowers it back",
+     "said_in": [
+      "conv_p1_006:m7"
+     ]
+    },
+    {
+     "id": "f075",
+     "kind": "other",
+     "description": "Bought loperamide (Imodium) to carry on race day only if needed; did not take it",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    },
+    {
+     "id": "f076",
+     "kind": "food",
+     "description": "Pared-down carb load on Saturday: white rice, white bread, bananas, sports drink, about a third of the planned carbs",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    },
+    {
+     "id": "f077",
+     "kind": "exercise",
+     "description": "Finished the Cervia 70.3 but faded badly in the last 5 km of the run",
+     "said_in": [
+      "conv_p1_027:m3"
+     ]
+    }
+   ],
+   "items": 60
+  },
+  {
+   "persona": "p2_chronic",
+   "patient_facts": 55,
+   "captured": 55,
+   "merged_items": [],
+   "captured_judged": 48,
+   "judged_not_recorded": [
+    {
+     "id": "f54",
+     "description": "Started hydrochlorothiazide 25 mg daily for blood pressure (her 'water pill', taken for ye",
+     "mentions_in_its_messages": [
+      "lisinopril"
+     ]
+    },
+    {
+     "id": "f76",
+     "description": "Ankle swelling on amlodipine",
+     "mentions_in_its_messages": [
+      "lisinopril"
+     ]
+    },
+    {
+     "id": "f90",
+     "description": "Weighed about 210 lb on her home scale when she started the program",
+     "mentions_in_its_messages": [
+      "Body weight"
+     ]
+    },
+    {
+     "id": "f77",
+     "description": "Amlodipine stopped for ankle swelling; lisinopril 10 mg daily started (office BP 144/90)",
+     "mentions_in_its_messages": [
+      "lisinopril"
+     ]
+    },
+    {
+     "id": "f110",
+     "description": "Ondansetron 4 mg dissolving tablets every 8 hours as needed for nausea, sent by Megan Lutz",
+     "mentions_in_its_messages": [
+      "Basic metabolic panel blood test"
+     ]
+    },
+    {
+     "id": "f35",
+     "description": "Stepped back down from 1 mg to 0.5 mg semaglutide weekly for 4 weeks (Jul 16, 23, 30, Aug ",
+     "mentions_in_its_messages": [
+      "semaglutide",
+      "semaglutide"
+     ]
+    },
+    {
+     "id": "f44",
+     "description": "Over the worst by Monday Aug 10: keeping down toast and soup, no more vomiting",
+     "mentions_in_its_messages": [
+      "lisinopril",
+      "lisinopril",
+      "metformin",
+      "metformin",
+      "atorvastatin"
+     ]
+    }
+   ],
+   "kind_ok": 49,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 0,
+   "patient_mentions": 76,
+   "same_item_pairs": 39,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 39,
+   "continuity_ok": 37,
+   "misses": [],
+   "items": 77
+  },
+  {
+   "persona": "p3_athlete",
+   "patient_facts": 55,
+   "captured": 53,
+   "merged_items": [],
+   "captured_judged": 46,
+   "judged_not_recorded": [
+    {
+     "id": "f13",
+     "description": "Right ankle inversion sprain, grade 2, on a trail run; seen at QuickCare urgent care",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction",
+      "Ankle visit"
+     ]
+    },
+    {
+     "id": "f14",
+     "description": "Right ankle lateral sprain again, landing on an opponent's foot at five-a-side; seen at Fr",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction",
+      "Ankle visit"
+     ]
+    },
+    {
+     "id": "f24",
+     "description": "Registered for the Bear Creek 30K trail race on 2026-10-10 (goal race of the year)",
+     "mentions_in_its_messages": [
+      "Physical therapy visit",
+      "ACL injury"
+     ]
+    },
+    {
+     "id": "f46",
+     "description": "MRI of the left knee at Front Range Sports & Orthopedics imaging",
+     "mentions_in_its_messages": [
+      "Knee MRI"
+     ]
+    },
+    {
+     "id": "f52",
+     "description": "Back to easy, flat runs (no downhills) with a knee sleeve on the left knee",
+     "mentions_in_its_messages": [
+      "Other tear of medial meniscus, current injury, left knee (horizontal tear, posterior horn; ACL graft intact on MRI 2026-07-08)",
+      "Knee MRI",
+      "Knee catching when straightening",
+      "Knee swelling"
+     ]
+    },
+    {
+     "id": "f70",
+     "description": "Switches his Bear Creek entry from the 30K to the 15K because of the knee",
+     "mentions_in_its_messages": [
+      "Doctor advised avoiding anti-inflammatories",
+      "Orthopedic appointment"
+     ]
+    },
+    {
+     "id": "f87",
+     "description": "Back playing Thursday five-a-side, full game on 2026-10-22, with a sleeve on the left (men",
+     "mentions_in_its_messages": [
+      "Sprain of other ligament of right ankle (anterior talofibular), grade 1-2"
+     ]
+    }
+   ],
+   "kind_ok": 48,
+   "sensitive_facts": 3,
+   "sensitive_ok": 3,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 3,
+   "patient_mentions": 79,
+   "same_item_pairs": 8,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 23,
+   "continuity_ok": 7,
+   "misses": [
+    {
+     "id": "f53",
+     "kind": "care_contact",
+     "description": "Routine 6-monthly HIV / annual visit with Dr. Helen Marsh at Highland Family Medicine, with labs",
+     "said_in": [
+      "conv_p3_020:m15"
+     ]
+    },
+    {
+     "id": "f58",
+     "kind": "medication_start",
+     "description": "Dr. Marsh starts atorvastatin 20 mg daily (primary prevention for people with HIV aged 40-75)",
+     "said_in": [
+      "conv_p3_036:m1"
+     ]
+    }
+   ],
+   "items": 76
+  },
+  {
+   "persona": "p4_caregiver",
+   "patient_facts": 58,
+   "captured": 58,
+   "merged_items": [],
+   "captured_judged": 55,
+   "judged_not_recorded": [
+    {
+     "id": "f028",
+     "description": "TSH 4.4 on levothyroxine 75 mcg; borderline, dose unchanged, recheck in about four months",
+     "mentions_in_its_messages": [
+      "levothyroxine"
+     ]
+    },
+    {
+     "id": "f038",
+     "description": "TSH 6.2 (high) on levothyroxine 75 mcg",
+     "mentions_in_its_messages": [
+      "levothyroxine"
+     ]
+    },
+    {
+     "id": "f041",
+     "description": "Takes levothyroxine on waking (about 5:30) with water, at least 45 minutes before coffee a",
+     "mentions_in_its_messages": [
+      "levothyroxine"
+     ]
+    }
+   ],
+   "kind_ok": 55,
+   "sensitive_facts": 13,
+   "sensitive_ok": 11,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 4,
+   "patient_mentions": 119,
+   "same_item_pairs": 20,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 31,
+   "continuity_ok": 20,
+   "misses": [],
+   "items": 88
+  }
+ ]
+}

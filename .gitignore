@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[codz]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets: Remembrane reads keys from the environment only, never from a file
+.env
+.envrc
+
+# Local data: stores, tokens and caches stay on your machine
+data/*.sqlite*
+data/*.db
+data/owner_token
+data/portal/
+data/llm_cache*/
+data/gate/
+data/gate_cache/
+data/rxnav_cache/
+results/llm_calls.jsonl
+data/llm_calls.jsonl
+
+# Editors
+.vscode/
+.idea/

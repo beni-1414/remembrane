@@ -1,0 +1,74 @@
+{
+  "id": "conv_p8_039",
+  "persona": "p8_recovery",
+  "date": "2026-11-06",
+  "source_app": "general_assistant",
+  "title": "Hosting Thanksgiving",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "we're hosting thanksgiving, 14 people. need a menu and a shopping plan. turkey for 14, the usual sides, denise's mom does the pies"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "For 14 people:\n- **Turkey:** 18-20 lb (about 1.25-1.5 lb per person, with leftovers). If frozen, it needs 4-5 days in the fridge to thaw; start Saturday Nov 21.\n- **Sides:** mashed potatoes (10 lb), stuffing (2 large pans), green bean casserole, sweet potatoes, corn, cranberry sauce, rolls (3 dozen), gravy\n- **Pies:** covered by Denise's mom\n\nShopping in two trips: non-perishables and the turkey by Nov 20, fresh produce and dairy Nov 24-25."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "good. drinks: no alcohol in the house this year. my brother mike gets out of his 30 day program on the 13th and he's coming. so I need good stuff that isnt just soda"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Good for Mike, and a thoughtful call. Ideas that feel festive:\n- **Apple cider bar:** hot spiced cider in a slow cooker with cinnamon sticks, orange slices and star anise\n- **Sparkling:** sparkling cider (Martinelli's), cranberry spritzers with club soda and rosemary\n- **NA beer:** Athletic Brewing has a seasonal Oktoberfest-style, plus Guinness 0\n- **Coffee bar** for dessert with whipped cream and cinnamon\n\nWant me to add these to the shopping list?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes add all of it. the cider thing is a great idea"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Added to 'Thanksgiving 2026' in your notes: 2 gallons fresh cider, cinnamon sticks, oranges, star anise, 6 bottles sparkling cider, cranberry juice, club soda, fresh rosemary, 2 cases Athletic Brewing, 1 case Guinness 0, coffee, heavy cream. The turkey thaw reminder is set for Saturday Nov 21.",
+      "tool_calls": [
+        {
+          "name": "create_note",
+          "arguments": {
+            "title": "Thanksgiving 2026"
+          }
+        },
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "text": "Move turkey to fridge to thaw",
+            "time": "2026-11-21T09:00:00-05:00"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f130"
+      ],
+      "distractor": "other_person",
+      "note": "brother finishing a 30-day residential programme on the 13th (other person); dry Thanksgiving"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

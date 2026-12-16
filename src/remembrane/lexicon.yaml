@@ -1,0 +1,476 @@
+# Curated offline lexicon. Drug RxCUIs verified against RxNav on 2026-10-23 (lexicon.v1); ATC codes are WHO
+# ATC level 4/5. Lay terms map to ATC prefixes and are only ever matched against the person's own medications.
+version: 'lexicon.v7 (from lexicon.v1: lay terms, drugs, observations)'
+lay_terms:
+  water pill:
+  - C03
+  fluid pill:
+  - C03
+  diuretic:
+  - C03
+  blood thinner:
+  - B01A
+  blood pressure pill:
+  - C02
+  - C03
+  - C07
+  - C08
+  - C09
+  blood pressure medicine:
+  - C02
+  - C03
+  - C07
+  - C08
+  - C09
+  bp pill:
+  - C02
+  - C03
+  - C07
+  - C08
+  - C09
+  heart pill:
+  - C01
+  - C07
+  beta blocker:
+  - C07
+  cholesterol pill:
+  - C10
+  statin:
+  - C10AA
+  diabetes pill:
+  - A10B
+  sugar pill:
+  - A10B
+  insulin:
+  - A10A
+  inhaler:
+  - R03
+  puffer:
+  - R03
+  rescue inhaler:
+  - R03AC
+  painkiller:
+  - N02
+  - M01A
+  pain pill:
+  - N02
+  - M01A
+  allergy pill:
+  - R06
+  antihistamine:
+  - R06
+  bone pill:
+  - M05B
+  sleeping pill:
+  - N05C
+  sleep aid:
+  - N05C
+  antibiotic:
+  - J01
+  thyroid pill:
+  - H03A
+  antidepressant:
+  - N06A
+drugs:
+  hydrochlorothiazide:
+    rxcui: 5487
+    atc:
+    - C03AA03
+    aliases:
+    - hctz
+    - microzide
+    - hydrochlorthiazide
+  furosemide:
+    rxcui: 4603
+    atc:
+    - C03CA01
+    aliases:
+    - lasix
+  chlorthalidone:
+    rxcui: 2409
+    atc:
+    - C03BA04
+    aliases:
+    - thalitone
+  lisinopril:
+    rxcui: 29046
+    atc:
+    - C09AA03
+    aliases:
+    - prinivil
+    - zestril
+  losartan:
+    rxcui: 52175
+    atc:
+    - C09CA01
+    aliases:
+    - cozaar
+  amlodipine:
+    rxcui: 17767
+    atc:
+    - C08CA01
+    aliases:
+    - norvasc
+  alendronate:
+    rxcui: 46041
+    atc:
+    - M05BA04
+    aliases:
+    - alendronic acid
+    - fosamax
+  doxycycline:
+    rxcui: 3640
+    atc:
+    - J01AA02
+    aliases:
+    - vibramycin
+    - doxy
+  metoprolol:
+    rxcui: 6918
+    atc:
+    - C07AB02
+    aliases:
+    - lopressor
+    - toprol
+    - toprol xl
+  metformin:
+    rxcui: 6809
+    atc:
+    - A10BA02
+    aliases:
+    - glucophage
+  insulin:
+    rxcui: 253182
+    atc:
+    - A10AB01
+    - A10AD01
+    aliases:
+    - humulin
+    - novolin
+    - insulin regular
+    - insulin isophane
+  aspirin:
+    rxcui: 1191
+    atc:
+    - B01AC06
+    - N02BA01
+    aliases:
+    - asa
+    - baby aspirin
+    - ecotrin
+  clopidogrel:
+    rxcui: 32968
+    atc:
+    - B01AC04
+    aliases:
+    - plavix
+  prasugrel:
+    rxcui: 613391
+    atc:
+    - B01AC22
+    aliases:
+    - effient
+  warfarin:
+    rxcui: 11289
+    atc:
+    - B01AA03
+    aliases:
+    - coumadin
+    - jantoven
+  apixaban:
+    rxcui: 1364430
+    atc:
+    - B01AF02
+    aliases:
+    - eliquis
+  atorvastatin:
+    rxcui: 83367
+    atc:
+    - C10AA05
+    aliases:
+    - lipitor
+  simvastatin:
+    rxcui: 36567
+    atc:
+    - C10AA01
+    aliases:
+    - zocor
+  rosuvastatin:
+    rxcui: 301542
+    atc:
+    - C10AA07
+    aliases:
+    - crestor
+  naproxen:
+    rxcui: 7258
+    atc:
+    - M01AE02
+    aliases:
+    - aleve
+    - naprosyn
+  ibuprofen:
+    rxcui: 5640
+    atc:
+    - M01AE01
+    aliases:
+    - advil
+    - motrin
+  acetaminophen:
+    rxcui: 161
+    atc:
+    - N02BE01
+    aliases:
+    - tylenol
+    - paracetamol
+  oxycodone:
+    rxcui: 7804
+    atc:
+    - N02AA05
+    aliases:
+    - oxycontin
+    - percocet
+    - roxicodone
+  tramadol:
+    rxcui: 10689
+    atc:
+    - N02AX02
+    aliases:
+    - ultram
+  carbamazepine:
+    rxcui: 2002
+    atc:
+    - N03AF01
+    aliases:
+    - tegretol
+  diphenhydramine:
+    rxcui: 3498
+    atc:
+    - R06AA02
+    aliases:
+    - benadryl
+  chlorpheniramine:
+    rxcui: 2400
+    atc:
+    - R06AB04
+    aliases:
+    - chlor-trimeton
+  loratadine:
+    rxcui: 28889
+    atc:
+    - R06AX13
+    aliases:
+    - claritin
+  fexofenadine:
+    rxcui: 87636
+    atc:
+    - R06AX26
+    aliases:
+    - allegra
+  epinephrine:
+    rxcui: 3992
+    atc:
+    - C01CA24
+    aliases:
+    - epipen
+    - epi pen
+    - adrenaline
+  albuterol:
+    rxcui: 435
+    atc:
+    - R03AC02
+    aliases:
+    - proair
+    - ventolin
+    - salbutamol
+  fluticasone:
+    rxcui: 41126
+    atc:
+    - R03BA05
+    aliases:
+    - flovent
+    - flonase
+  budesonide:
+    rxcui: 19831
+    atc:
+    - R03BA02
+    aliases:
+    - pulmicort
+  nitroglycerin:
+    rxcui: 4917
+    atc:
+    - C01DA02
+    aliases:
+    - nitro
+    - nitrostat
+  hydrocortisone:
+    rxcui: 5492
+    atc:
+    - D07AA02
+    aliases:
+    - cortaid
+  vitamin b12:
+    rxcui: 11248
+    atc:
+    - B03BA01
+    aliases:
+    - cyanocobalamin
+    - b12
+  penicillin v:
+    rxcui: 7984
+    atc:
+    - J01CE02
+    aliases:
+    - penicillin
+    - pen vk
+  amoxicillin:
+    rxcui: 723
+    atc:
+    - J01CA04
+    aliases:
+    - amoxil
+  melatonin:
+    rxcui: 6711
+    atc:
+    - N05CH01
+    aliases: []
+  levothyroxine:
+    rxcui: 10582
+    atc:
+    - H03AA01
+    aliases:
+    - synthroid
+    - levoxyl
+  sertraline:
+    rxcui: 36437
+    atc:
+    - N06AB06
+    aliases:
+    - zoloft
+  dolutegravir:
+    rxcui: 1433868
+    atc:
+    - J05AJ03
+    aliases:
+    - tivicay
+  emtricitabine:
+    rxcui: 276237
+    atc:
+    - J05AF09
+    aliases:
+    - emtriva
+  tenofovir:
+    rxcui: 117466
+    atc:
+    - J05AF07
+    aliases:
+    - viread
+    - truvada
+  bictegravir:
+    rxcui: 1999660
+    atc:
+    - J05AR20
+    aliases:
+    - biktarvy
+observations:
+  hba1c:
+    loinc: 4548-4
+    display: Hemoglobin A1c
+  a1c:
+    loinc: 4548-4
+    display: Hemoglobin A1c
+  hemoglobin a1c:
+    loinc: 4548-4
+    display: Hemoglobin A1c
+  glycated hemoglobin:
+    loinc: 4548-4
+    display: Hemoglobin A1c
+  blood pressure:
+    loinc: 85354-9
+    display: Blood pressure
+  bp:
+    loinc: 85354-9
+    display: Blood pressure
+  systolic blood pressure:
+    loinc: 8480-6
+    display: Systolic blood pressure
+  diastolic blood pressure:
+    loinc: 8462-4
+    display: Diastolic blood pressure
+  heart rate:
+    loinc: 8867-4
+    display: Heart rate
+  pulse:
+    loinc: 8867-4
+    display: Heart rate
+  weight:
+    loinc: 29463-7
+    display: Body weight
+  body weight:
+    loinc: 29463-7
+    display: Body weight
+  height:
+    loinc: 8302-2
+    display: Body height
+  bmi:
+    loinc: 39156-5
+    display: Body mass index
+  body mass index:
+    loinc: 39156-5
+    display: Body mass index
+  glucose:
+    loinc: 2339-0
+    display: Glucose
+  blood glucose:
+    loinc: 2339-0
+    display: Glucose
+  blood sugar:
+    loinc: 2339-0
+    display: Glucose
+  fasting glucose:
+    loinc: 2339-0
+    display: Glucose
+  cholesterol:
+    loinc: 2093-3
+    display: Total cholesterol
+  total cholesterol:
+    loinc: 2093-3
+    display: Total cholesterol
+  ldl:
+    loinc: 18262-6
+    display: LDL cholesterol
+  ldl cholesterol:
+    loinc: 18262-6
+    display: LDL cholesterol
+  hdl:
+    loinc: 2085-9
+    display: HDL cholesterol
+  triglycerides:
+    loinc: 2571-8
+    display: Triglycerides
+  creatinine:
+    loinc: 2160-0
+    display: Creatinine
+  egfr:
+    loinc: 33914-3
+    display: eGFR
+  potassium:
+    loinc: 6298-4
+    display: Potassium
+  sodium:
+    loinc: 2947-0
+    display: Sodium
+  hemoglobin:
+    loinc: 718-7
+    display: Hemoglobin
+  oxygen saturation:
+    loinc: 59408-5
+    display: Oxygen saturation
+  spo2:
+    loinc: 59408-5
+    display: Oxygen saturation
+  temperature:
+    loinc: 8310-5
+    display: Body temperature
+  inr:
+    loinc: 6301-6
+    display: INR

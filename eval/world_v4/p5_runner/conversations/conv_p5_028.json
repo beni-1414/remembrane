@@ -1,0 +1,159 @@
+{
+  "id": "conv_p5_028",
+  "persona": "p5_runner",
+  "date": "2026-08-18",
+  "source_app": "sports_clinic_intake_bot",
+  "title": "New-injury intake: left shin",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Welcome to Lakefront Sports Medicine. I'm the pre-visit assistant. You have an appointment with **Dr. Michael Osei on Thursday, Aug 20 at 10:15 AM** (new problem visit). Completing intake now saves about 15 minutes at check-in. What is the main reason for your visit?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "left shin pain. started aug 9 on a run, one spot on the inside lower part of the shin, hurts to press it and now going down stairs. i ran on it til wed then stopped"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thank you. On a scale of 0-10, how bad is the pain (a) walking and (b) hopping on that leg? Have you been seen anywhere else for this?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "like 4-5 walking, 7 if i try to hop. went to urgent care saturday, xray was normal, they said shin splints or maybe early stress fracture and to come see you"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you. Please list all medications you currently take, including over-the-counter medicines and supplements."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "sertraline 50mg every morning (restarted aug 4). vitamin d 2000 most days. tylenol extra strength, 2 when it aches. i usually take advil after long runs but havent since this started"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Have you started or stopped any other prescription in the last 30 days?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "oh right, urgent care gave me tramadol. i took ONE saturday night and felt awful, jittery and sweaty and nauseous, heart racing, couldnt sleep. so i stopped, havent taken any since"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thank you, I've noted the reaction for Dr. Osei. If you have those symptoms again, or fever, confusion or muscle stiffness, please seek care right away.\n\nYour linked primary-care record also lists **hydroxyzine 25 mg as needed**. Are you still taking it?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "no, havent taken that since like 2019. not sure why its still on there"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Thank you, I'll mark it as not taking. Allergies on file: **Penicillin (reaction: rash)**. Is this correct?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "thats what my mom always said from when i was little, but i took amoxicillin for strep in college and was totally fine so idk if its real"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Thank you. I've flagged the penicillin allergy for your provider to review. Our records show previous visits here for **right IT band syndrome (2019)** and **right plantar fasciitis (2022)**. Have you had any other injuries or surgeries since then?"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "nope, both of those cleared up. nothing else"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "What was your weekly running mileage in the month before this started, and are you training for an event?"
+    },
+    {
+      "id": "m16",
+      "role": "user",
+      "content": "about 40-45 a week. chicago marathon oct 11"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Thank you. Intake complete. Summary for Dr. Osei:\n- Left medial distal shin pain since 8/9, point tender, X-ray (8/15) normal\n- Medications: sertraline 50 mg daily, vitamin D 2000 IU, acetaminophen as needed; tramadol x1 dose 8/15 with jitteriness/sweating/nausea/palpitations, stopped; ibuprofen held\n- Hydroxyzine: not taking (since 2019)\n- Allergy review requested: penicillin (tolerated amoxicillin)\n\nPlease avoid running until you're seen, and wear comfortable shoes to the appointment. Dr. Osei may order an MRI. Reply CHANGE to reschedule. See you Thursday!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f62"
+      ],
+      "note": "left medial lower shin pain since the 8/9 run, point tender, now on stairs; ran on it until Wednesday 8/12"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f63"
+      ],
+      "note": "pain 4-5 walking, 7 hopping; urgent care 8/15, X-ray normal, shin splints vs early stress fracture"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f60",
+        "f21",
+        "f69",
+        "f70"
+      ],
+      "note": "current meds: sertraline 50 mg daily since 8/4, vitamin D 2000 IU most days, acetaminophen 2 extra-strength as needed; usually ibuprofen after long runs, none since the injury"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f64",
+        "f66",
+        "f67",
+        "f68"
+      ],
+      "note": "urgent care tramadol; took one dose Saturday night; jittery, sweaty, nauseous, racing heart, insomnia; stopped and has taken no more"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f06"
+      ],
+      "note": "hasn't taken hydroxyzine since about 2019 (record still lists it)"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f01"
+      ],
+      "note": "penicillin allergy is from her mother's account; she took amoxicillin for strep in college with no reaction"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [
+        "f07",
+        "f14"
+      ],
+      "note": "confirms the 2019 ITB and 2022 plantar fasciitis resolved; does not mention the 2026 flares"
+    },
+    {
+      "message_id": "m16",
+      "fact_ids": [
+        "f94"
+      ],
+      "note": "running about 40-45 miles a week before the shin pain; training for Chicago 10/11"
+    }
+  ]
+}

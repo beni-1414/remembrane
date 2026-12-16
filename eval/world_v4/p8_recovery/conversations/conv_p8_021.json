@@ -1,0 +1,116 @@
+{
+  "id": "conv_p8_021",
+  "persona": "p8_recovery",
+  "date": "2026-07-29",
+  "source_app": "spine_center_intake_bot",
+  "title": "Scheduling surgery with Dr. Hale",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Kevin, this is the Lehigh Spine & Orthopedics virtual assistant. Following today's visit, Dr. Hale has recommended surgery: left L4-L5 microdiscectomy. He noted mild weakness in your left foot and asked that surgery be scheduled within the next 4 weeks. Would you like to schedule now? Available dates: Tue Aug 18, Thu Aug 20, Tue Aug 25."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "18th. sooner the better, I keep catching my left toe on stuff and tripping"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Scheduled: Tuesday, August 18, 2026, Lehigh Spine & Orthopedics Surgery Center. Arrival time will be confirmed the business day before. If the foot weakness gets worse before then, call us right away.\n\nPre-op requirements:\n1. Pre-admission testing (labs) by Aug 11\n2. Medication review\n\nOur records show you take naltrexone 50 mg daily. Per Dr. Hale's protocol, stop naltrexone at least 72 hours before surgery. Your last dose should be no later than the morning of Friday, August 14. Do not restart naltrexone after surgery until cleared by your surgeon and your prescribing physician. Please confirm."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "confirmed. last pill friday the 14th. will they give me real pain meds after? the injection only helped like 3 weeks then the leg came right back"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Dr. Hale's team plans a short course of pain medication after surgery. Because naltrexone will be stopped beforehand, opioid pain medication can work as expected. The anesthesia team will call you before surgery to review your plan. Please also tell your prescribing physician (Dr. Anita Raman on file) about the surgery date."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "will do. do I keep taking the gabapentin 3x a day and my bp pill"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Continue gabapentin as prescribed. For lisinopril: take your usual dose the day before surgery and skip it on the morning of surgery unless anesthesia tells you otherwise. Stop ibuprofen and other NSAIDs 7 days before surgery (after Aug 11). Acetaminophen (Tylenol) is OK."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "ok. how long am I out of work"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Most patients return to desk work in 1-2 weeks and to physical work in 4-6 weeks. Dr. Hale will give you specific restrictions at discharge."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "mostly desk. thanks"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "You're welcome. Your pre-admission testing is booked for Monday, Aug 10 at 8:00 AM at our Cedar Crest Blvd location (fasting not required). Reply YES to confirm."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Confirmed. You'll receive pre-op instructions by email. Call 610-555-0148 with questions."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f075",
+        "f074"
+      ],
+      "note": "chooses 18 August for the microdiscectomy; left foot weakness, catching his toes and tripping"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f076",
+        "f062",
+        "f063"
+      ],
+      "note": "confirms last naltrexone dose Friday 14 Aug; the epidural injection helped about three weeks, then the leg pain returned"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f061",
+        "f047"
+      ],
+      "note": "currently taking gabapentin three times a day and his blood pressure pill"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

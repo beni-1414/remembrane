@@ -1,0 +1,12 @@
+id: owner
+version: 1
+name: The person's own agent
+class: owner
+categories: []
+card:
+  - {kinds: [allergy]}
+  - {kinds: [medication], status: [active, contested]}
+  - {kinds: [diagnosis, finding], status: [active, contested], timescale: chronic}
+questions:
+  - "What is going on with my health right now?"
+  - "Which medicines am I taking, and at what dose?"

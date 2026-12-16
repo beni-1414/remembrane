@@ -1,0 +1,79 @@
+{
+  "id": "conv_p3_004",
+  "persona": "p3_athlete",
+  "date": "2026-05-14",
+  "source_app": "switchback_coach_chat",
+  "title": "Plan adjustment: runner's knee",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "hey. need to change my plan. saw a PT tuesday for my knee, she said patello-something, basically runner's knee. right knee, front of the kneecap, mostly on downhills and stairs"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Thanks for the update, Rafa, and sorry to hear it. A few quick questions so I can adjust your plan:\n\n1. Is the pain at the front/around the kneecap, or more on the outside of the knee? Outside-of-the-knee pain that shows up at a predictable point in a run can be IT band syndrome instead, which we'd handle a bit differently.\n2. What did your PT recommend for running volume?\n3. Are you still targeting the Bear Creek 30K on Oct 10?\n4. Any previous injuries I should know about?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "front, around/under the kneecap. not the outside. PT (megan) said cut the downhill volume for 3-4 wks and do her hip + quad stuff 3x a week. yes still doing bear creek, signed up 2 weeks ago, it's THE race this year. and acl on the other knee like 10 yrs ago, fine now"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Got it, that sounds like classic patellofemoral pain, and your PT's plan is the right call. Here's what I'll change for the next 4 weeks:\n\n- **Long run (Sat)**: moved from Mount Falcon/Apex to flatter routes (Clear Creek Trail, Bear Creek greenway), same time on feet, minimal descending.\n- **Hill workout (Tue)**: swapped for flat tempo intervals.\n- **Strength**: added 3 x 20-min sessions (Mon/Wed/Fri) labelled 'PT program' so they show up in your week.\n- **Pain rule**: if knee pain goes above 3/10 during a run or is worse the next morning, cut that run short.\n\nI've logged **'Knee pain (patellofemoral)'** as an active injury and noted the old ACL in your history. Bear Creek is 21 weeks out, so we have plenty of time to rebuild descending in July."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. and can you push all the hill repeat workouts out til june"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Done. Hill repeats are paused until the week of June 8, and I'll check in before re-adding them. Your next two weeks:\n\n- Sat 5/16: 1h45 flat long run\n- Tue 5/19: 6 x 4 min tempo, flat\n- Thu: football (you logged it as recurring, I left it)\n- Mon/Wed/Fri: PT strength\n\nLog how the knee feels after each run and I'll adjust."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f21",
+        "f22"
+      ],
+      "note": "right knee anterior pain; the physio's diagnosis (PFPS) reported only as 'patello-something, basically runner's knee'"
+    },
+    {
+      "message_id": "m2",
+      "assistant_suggestion": true,
+      "note": "coach raises IT band syndrome as an alternative diagnosis"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f23",
+        "f24",
+        "f01",
+        "f02"
+      ],
+      "note": "PT plan; registered for Bear Creek 30K; prior ACL (reconstruction) on the other (left) knee ~10 years ago"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

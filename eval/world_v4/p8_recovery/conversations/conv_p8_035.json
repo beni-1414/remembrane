@@ -1,0 +1,83 @@
+{
+  "id": "conv_p8_035",
+  "persona": "p8_recovery",
+  "date": "2026-10-24",
+  "source_app": "pharmacy_chat_bot",
+  "title": "Lisinopril change and profile cleanup",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Kevin! Welcome back to Hometown Pharmacy chat. What can I help you with today?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "dr raman sent a new lisinopril 20 on tuesday. please cancel the 40 auto refill"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Lisinopril 20 mg tablet, 1 daily (Dr. Anita Raman, 10/20/2026) was filled 10/20 and is ready for pickup at Tilghman St. Lisinopril 40 mg auto-refill is canceled and that prescription has been inactivated."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "also take trazodone off my list, havent taken it since like april"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Your Hometown profile shows trazodone 50 mg (Dr. Raman, 01/14/2026), last filled 03/02/2026. I've marked it inactive in our pharmacy profile. Note: this does not update your doctor's records. Please let Dr. Raman's office know as well."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "ok. is melatonin ok with naltrexone? been taking 3mg some nights instead of zzzquil"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "There are no known interactions between melatonin and naltrexone. A pharmacist can confirm if you have other questions. Would you like a call back? (Yes/No)"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "no thats fine"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Reminder: your profile note about naltrexone is active at all Hometown locations. Have a great weekend, Kevin."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f095"
+      ],
+      "note": "new lisinopril 20 mg prescription; cancel the 40 mg auto-refill"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f034"
+      ],
+      "note": "hasn't taken trazodone since around April; asks to remove it"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f099",
+        "f043"
+      ],
+      "note": "takes melatonin 3 mg some nights instead of ZzzQuil; on naltrexone"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

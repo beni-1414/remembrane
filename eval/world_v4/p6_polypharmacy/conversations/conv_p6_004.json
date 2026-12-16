@@ -1,0 +1,143 @@
+{
+  "id": "conv_p6_004",
+  "persona": "p6_polypharmacy",
+  "date": "2026-05-13",
+  "source_app": "general_assistant",
+  "title": "Walleye charter with Gus",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "want to book a walleye charter out of Erie for me and 2 buddies, late May or early June. half day is plenty, we're old"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sounds like a good outing. Late May into June is prime walleye time on the Erie side. A few questions so I can narrow it down:\n- Any days that work best?\n- Morning or afternoon trip?\n- Rough budget? Half-day private charters for 3 usually run $500 to $750 total."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "mornings. has to be a monday wednesday or friday, Ernie is on dialysis tues thurs sat and he hasnt been out on the lake in 2 years so I want him to come. Gus can do any day, he's retired like me. Gus had his bypass last fall and his wife makes him keep the nitro pills in his tackle box so we'll be fine lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Got it: weekday mornings, Monday, Wednesday or Friday, so Ernie can make it. Let me look at charters out of Erie.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Erie PA walleye charter half day morning booking 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Reel Erie Sportfishing - Capt. Dave Mroz\", \"url\": \"https://reelerie.example.com\", \"snippet\": \"Walleye & perch charters from Presque Isle Bay. Half-day (5 hrs) $560 for up to 3 anglers, $650 for 4. All tackle provided. Online calendar. Boat: 31' Tiara with enclosed cabin and marine head.\"}, {\"title\": \"Lake Erie Walleye Express\", \"url\": \"https://walleyeexpress.example.com\", \"snippet\": \"6-hour morning trips depart 6:00 AM from Erie Public Dock. $725 up to 4 people. 28' Baha, open deck. Fish cleaning included.\"}, {\"title\": \"Bayfront Charter Co.\", \"url\": \"https://bayfrontcharter.example.com\", \"snippet\": \"Half-day $600 (up to 4). Departs 6:30 AM from Dobbins Landing. Wheelchair-accessible boarding ramp on request.\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Three options:\n\n1. **Reel Erie Sportfishing** (Capt. Dave Mroz): 5-hour half day, **$560 for 3**. 31-ft boat with an enclosed cabin and a bathroom on board.\n2. **Lake Erie Walleye Express**: 6-hour morning, $725 for up to 4, open deck, leaves at 6:00 AM.\n3. **Bayfront Charter Co.**: half day $600 for up to 4, leaves 6:30 AM from Dobbins Landing, accessible boarding ramp on request.\n\nFor three guys who'd like a cabin and a head on board, Reel Erie looks like the best fit, and it's the cheapest. Want me to check their calendar for Mondays, Wednesdays and Fridays?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yeah the head on board matters at our age. check reel erie"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Checking Reel Erie's calendar.",
+      "tool_calls": [
+        {
+          "name": "web_fetch",
+          "arguments": {
+            "url": "https://reelerie.example.com/calendar?from=2026-05-25&to=2026-06-12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "web_fetch",
+      "content": "{\"page_title\": \"Reel Erie Sportfishing - Availability\", \"availability\": [{\"date\": \"2026-05-25\", \"day\": \"Mon (Memorial Day)\", \"am\": \"booked\", \"pm\": \"open\"}, {\"date\": \"2026-05-27\", \"day\": \"Wed\", \"am\": \"open\", \"pm\": \"booked\"}, {\"date\": \"2026-05-29\", \"day\": \"Fri\", \"am\": \"booked\", \"pm\": \"booked\"}, {\"date\": \"2026-06-01\", \"day\": \"Mon\", \"am\": \"open\", \"pm\": \"open\"}, {\"date\": \"2026-06-03\", \"day\": \"Wed\", \"am\": \"open\", \"pm\": \"open\"}, {\"date\": \"2026-06-05\", \"day\": \"Fri\", \"am\": \"booked\", \"pm\": \"open\"}, {\"date\": \"2026-06-08\", \"day\": \"Mon\", \"am\": \"open\", \"pm\": \"booked\"}, {\"date\": \"2026-06-10\", \"day\": \"Wed\", \"am\": \"booked\", \"pm\": \"open\"}], \"booking\": \"Morning trips 6:30-11:30 AM. $200 deposit to hold the date, balance due on the boat (cash or card). PA fishing license required for anglers 16+ (1-day tourist or annual; seniors 65+ may purchase a lifetime senior license for $51.97).\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Open mornings at Reel Erie (6:30 to 11:30 AM):\n- **Wed May 27**\n- **Mon June 1**\n- **Wed June 3**\n- **Mon June 8**\n\nIt's a $200 deposit to hold the date, balance on the boat. Everyone 16+ needs a PA fishing license. If any of you only has an annual license, a lifetime senior license (65+) is $51.97. Which date should I note down?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "Wed June 3. I already have the lifetime license, I'll tell the other two. split 3 ways thats what, 187 each?"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "$560 / 3 = **$186.67 each**, so call it $187 and the captain gets a little extra for the tip jar, or add a proper tip of 15-20% ($85-110 total, about $30-37 each).\n\nFor Wednesday June 3: you'll need to pay the $200 deposit on their site or by phone. Want me to draft a quick text to Gus and Ernie with the details?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes. keep it short, Ernie hates long texts"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "\"Walleye trip is ON: Wed June 3, 6:30-11:30am, Reel Erie Sportfishing at the Presque Isle Bay dock. Boat has a cabin and a head. $187 each plus tip. Bring your fishing license. Ray\""
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "good. I'll put down the deposit tonight"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Sounds good. The deposit is $200 on reelerie.example.com or by calling Capt. Mroz. Want me to put Wednesday June 3, 6:30 AM on your calendar? Tight lines!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f202",
+        "f201"
+      ],
+      "distractor": "other_person",
+      "note": "friends' health: Ernie's dialysis schedule; Gus's bypass and nitroglycerin"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "joke about age; no health fact"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "logistics; no health"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

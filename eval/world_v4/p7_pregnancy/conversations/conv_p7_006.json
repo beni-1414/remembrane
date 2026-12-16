@@ -1,0 +1,92 @@
+{
+  "id": "conv_p7_006",
+  "persona": "p7_pregnancy",
+  "date": "2026-05-21",
+  "source_app": "ob_clinic_portal_bot",
+  "title": "Message from Dr. Kessler's office",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Cedar Fork OB/GYN: You have a new message from Dr. Kessler's care team about your recent lab results. Reply here or call 919-555-0148 during office hours.\n\n\"Hi Natalie, your TSH from Tuesday came back at 3.2 (free T4 0.9). In pregnancy we like TSH under 3.0, so Dr. Kessler is increasing your levothyroxine from 88 mcg to 100 mcg daily. A new prescription was sent to Oakline Pharmacy - Glenwood Ave. We'll recheck in 6-8 weeks. Also, please schedule your 1-hour glucose screening for between 24 and 28 weeks. - Megan, RN\""
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "thanks. is 3.2 bad? it was 2.2 in march"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "A TSH of 3.2 is slightly above the pregnancy target. It is common for thyroid needs to increase as pregnancy progresses, which is why your dose is being adjusted. If you have more questions, a nurse can call you back."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "ok. so i just start the 100 tomorrow morning instead of the 88? i still have like 20 of the 88s left"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Yes, start levothyroxine 100 mcg tomorrow morning in place of 88 mcg. Do not take both. Per Megan, RN: you may keep the remaining 88 mcg tablets in case your dose changes again later, but do not combine them with the new prescription."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "ok. and for the glucose test, do i need to fast"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "No fasting is needed for the 1-hour glucose screening. You will drink a glucose solution and have blood drawn 1 hour later. Please stay in the lab during the hour. Available lab appointments at Cedar Fork OB/GYN:\n- Tue Jun 2, 8:00 AM\n- Tue Jun 2, 8:30 AM\n- Thu Jun 4, 7:30 AM\n- Mon Jun 8, 9:00 AM"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "jun 2 8am"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "You're scheduled: 1-hour glucose screening, Tue Jun 2, 8:00 AM, Cedar Fork OB/GYN lab (Suite 210). Your next OB visit is also on Tue Jun 2 at 9:30 AM with Rachel Dunn, CNM."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "great thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f28",
+        "f26"
+      ],
+      "note": "repeats the new TSH value and states the March TSH"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f23",
+        "f30"
+      ],
+      "note": "currently on 88 mcg, switching to 100 mcg"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "conv_p3_024",
+  "persona": "p3_athlete",
+  "date": "2026-08-18",
+  "source_app": "general_assistant",
+  "title": "Santa Fe itinerary",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "make me a loose itinerary for the santa fe trip (sept 4-7). owen still doesn't know. we like food, galleries, a bit of hiking, not a packed schedule"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a relaxed plan around what's already booked (Casa Alameda Inn, Kiva Casita; Ten Thousand Waves private tub Sat 4:15):\n\n**Fri Sept 4**: leave Denver ~1 pm, coffee stop in Trinidad, check in ~7:30. Dinner close to the inn.\n**Sat Sept 5 (anniversary)**: slow breakfast at the inn, Santa Fe Farmers' Market at the Railyard, wander the Railyard galleries. Tub at 4:15, then anniversary dinner.\n**Sun Sept 6**: morning hike (Dale Ball trails or Atalaya, 2-3 hrs), lunch, afternoon on Canyon Road galleries.\n**Mon Sept 7**: breakfast, Georgia O'Keeffe Museum when it opens, drive home.\n\nWant restaurant suggestions for Friday and the anniversary dinner?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yes. anniversary dinner should be the nice one. friday something easy, green chile obviously"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Searching.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Santa Fe best anniversary dinner restaurant and casual green chile near Plaza"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Sierra Azul - Santa Fe fine dining\", \"snippet\": \"Seasonal New Mexican tasting menu, intimate dining room, reservations recommended weeks ahead.\"}, {\"title\": \"La Choza-style favorites\", \"snippet\": \"Casual New Mexican, famous green chile stew and blue corn enchiladas, no reservations, short waits on Fridays after 8.\"}, {\"title\": \"Tia Rosa's Cantina\", \"snippet\": \"Walkable from the Plaza, Christmas-style enchiladas, margaritas, open till 10.\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "- **Anniversary (Sat)**: Sierra Azul, a seasonal New Mexican tasting menu in an intimate room. Book soon, Labor Day weekend fills up. 7:30 pm after the spa works.\n- **Friday**: Tia Rosa's Cantina, walkable from the inn, open till 10, green chile everything.\n\nWant me to try Sierra Azul for Saturday 7:30?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes 7:30 sat, and if they ask, it's an anniversary"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "reservation_book",
+          "arguments": {
+            "restaurant": "Sierra Azul",
+            "date": "2026-09-05",
+            "time": "19:30",
+            "party_size": 2,
+            "special_request": "Anniversary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "reservation_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"SA-3319\", \"notes\": \"Tasting menu $125 pp. 48h cancellation policy.\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booked: Sierra Azul, Sat Sept 5, 7:30 pm, anniversary noted ($125/person tasting menu, 48h cancellation). Confirmation SA-3319."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

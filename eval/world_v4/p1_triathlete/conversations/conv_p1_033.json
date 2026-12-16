@@ -1,0 +1,187 @@
+{
+  "id": "conv_p1_033",
+  "persona": "p1_triathlete",
+  "date": "2026-10-23",
+  "source_app": "physio_clinic_intake_bot",
+  "title": "Shoulder follow-up booking",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "hi, need a follow-up w/ marc for my shoulder, same as july"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Hello, I'm Nora, the virtual assistant of FisioMove Poblenou. Looking up your record.",
+      "tool_calls": [
+        {
+          "name": "lookup_patient",
+          "arguments": {
+            "email": "alex.moreno.tri@gmail.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "lookup_patient",
+      "content": "{\"patient_id\": \"FM-P-20931\", \"name\": \"Alex Moreno\", \"visits\": [{\"date\": \"2026-07-20\", \"type\": \"Initial assessment – sports\", \"physio\": \"Marc Soler\"}, {\"date\": \"2026-07-27\", \"type\": \"Follow-up (30 min)\", \"physio\": \"Marc Soler\"}, {\"date\": \"2026-08-10\", \"type\": \"Follow-up (30 min)\", \"physio\": \"Marc Soler\"}], \"episode_status\": \"Discharged 2026-08-17 with home exercise programme\", \"preferred_physio\": \"Marc Soler\", \"payment\": \"private\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Record found: discharged 17 Aug 2026 with a home exercise programme. For a new episode I need:\n1) Which side?\n2) Since when?\n3) Where is the pain, and how strong (0-10)?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "1 right, same one 2 since monday's swim 3 front of the shoulder, in the catch and reaching overhead, like july. 4/10 swimming, 2 at the desk"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Thank you.\n4) What do you think triggered it?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "started my winter swim block on the 12th and got excited. ~16k the first week, paddles in 2 sessions"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Thank you.\n5) Are you taking anything for it? Since when?\n6) Does it wake you at night?\n7) Any numbness, tingling or weakness in the arm?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "naproxin 2x a day since tuesday. not waking me so far. no numbness"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "sorry, since monday night actually, took the first one after the swim"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Noted. Checking Marc Soler's availability.",
+      "tool_calls": [
+        {
+          "name": "check_availability",
+          "arguments": {
+            "service": "follow_up_30",
+            "physio": "Marc Soler",
+            "from": "2026-10-23",
+            "to": "2026-11-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "check_availability",
+      "content": "{\"clinic\": \"FisioMove Poblenou\", \"service\": \"Follow-up (30 min)\", \"price_eur\": 45, \"physio\": \"Marc Soler\", \"slots\": [{\"date\": \"2026-10-26\", \"time\": \"08:00\"}, {\"date\": \"2026-10-29\", \"time\": \"19:00\"}, {\"date\": \"2026-10-30\", \"time\": \"14:30\"}, {\"date\": \"2026-11-02\", \"time\": \"18:30\"}], \"note\": \"A new episode after discharge may be booked as a 45-min re-assessment (€55) at the physio's discretion.\"}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Available with Marc Soler (follow-up, 30 min, €45):\n1. Mon 26 Oct, 08:00\n2. Thu 29 Oct, 19:00\n3. Fri 30 Oct, 14:30\n4. Mon 2 Nov, 18:30\nThe physiotherapist may extend a new episode to a 45-min re-assessment (€55). Reply with 1-4."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "2"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "create_booking",
+          "arguments": {
+            "service": "follow_up_30",
+            "physio": "Marc Soler",
+            "date": "2026-10-29",
+            "time": "19:00",
+            "patient_id": "FM-P-20931",
+            "reason": "R shoulder pain since 19 Oct after swim block start (~16 km wk1, paddles x2); naproxen BID since 19 Oct evening; no night pain, no neuro sx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "create_booking",
+      "content": "{\"status\": \"confirmed\", \"booking_ref\": \"FM-26-10-5512\", \"physio\": \"Marc Soler\", \"start\": \"2026-10-29T19:00:00+01:00\", \"duration_min\": 30, \"address\": \"Carrer de Pallars 193, 08005 Barcelona\", \"price_eur\": 45, \"cancellation_policy\": \"Free cancellation up to 24h before the appointment.\"}"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Booking confirmed.\n\nFollow-up – Marc Soler\nThu 29 October 2026, 19:00 (30 min)\nCarrer de Pallars 193 · Ref FM-26-10-5512 · €45\n\nClocks go back on Sun 25 Oct; times shown are local time. Free cancellation up to 24 h before.\nAnything else? 1. No 2. Yes"
+    },
+    {
+      "id": "m18",
+      "role": "user",
+      "content": "1"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Thank you for choosing FisioMove. See you on Thu 29 October at 19:00."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "booking request; 'my shoulder' without side (given in m5)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f091"
+      ],
+      "note": "explicit: right shoulder pain since Monday's swim (19 Oct), same as July, catch and overhead reach, 4/10 swimming, 2/10 at the desk"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f090"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "winter block from 12 Oct with paddles; says ~16 km in week 1 — the synced data in conv_p1_037 show 14.6 km"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f092"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says naproxen since Tuesday (wrong, corrected in m10); no night pain yet, no numbness (negatives)"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f092"
+      ],
+      "distractor": "correction",
+      "note": "corrects the naproxen start to Monday night after the swim"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m18",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,1673 @@
+# Ground truth for p3_athlete (Rafa Ibarra). Source of truth for ehr.yaml and the conversations.
+# said_in is filled from the conversation labels (patient messages only).
+
+episodes:
+  - {id: e_acl_2016, description: "Left ACL rupture (non-contact pivot, five-a-side), reconstructed with hamstring autograft", body_site: "left knee", onset: "2016-03-17", status_at_end: resolved}
+  - {id: e_hiv, description: "HIV-1 infection, on single-tablet ART, virally suppressed since mid-2017", body_site: null, onset: "2017-02-21", status_at_end: open}
+  - {id: e_ankle_2019, description: "Right ankle lateral (inversion) sprain, grade 2, trail running", body_site: "right ankle", onset: "2019-09-14", status_at_end: resolved}
+  - {id: e_ankle_2023, description: "Right ankle lateral sprain (five-a-side), 6 weeks of PT", body_site: "right ankle", onset: "2023-05-20", status_at_end: resolved}
+  - {id: e_ankle_instability, description: "Chronic lateral ankle instability of the right ankle after repeated sprains (patient: 'my bad ankle'); ongoing tendency to re-sprain", body_site: "right ankle", onset: "2023-07-11", status_at_end: open}
+  - {id: e_pfps_2026, description: "Right knee patellofemoral pain syndrome from downhill trail volume (patient: 'runner's knee')", body_site: "right knee", onset: "2026-04-26", status_at_end: vaguely_resolved}
+  - {id: e_cramps_2026, description: "Exercise-associated calf cramps (both calves, mostly at night after long runs)", body_site: "both calves", onset: "2026-05-15", status_at_end: open}
+  - {id: e_finger_2026, description: "Left ring finger A2 pulley strain from crimping at the bouldering gym", body_site: "left ring finger", onset: "2026-06-02", status_at_end: quiet}
+  - {id: e_meniscus_2026, description: "Left medial meniscus tear (horizontal tear, posterior horn), same knee as the 2016 ACL reconstruction; managed with PT, scope deferred", body_site: "left knee", onset: "2026-06-11", status_at_end: open}
+  - {id: e_dyspepsia_2026, description: "NSAID dyspepsia / heartburn on meloxicam", body_site: null, onset: "2026-06-22", status_at_end: resolved}
+  - {id: e_ankle_2026, description: "Right ankle re-sprain (ATFL, grade 1-2) on a trail run, third sprain of the same ankle", body_site: "right ankle", onset: "2026-08-22", status_at_end: resolved}
+  - {id: e_shoulder_2026, description: "Left shoulder strain from a dynamic move (dyno) bouldering", body_site: "left shoulder", onset: "2026-09-08", status_at_end: quiet}
+  - {id: e_hiv_blip_2024, description: "Low-level HIV viremia blip (42 copies/mL), suppressed again on repeat", body_site: null, onset: "2024-02-14", status_at_end: resolved}
+
+facts:
+  # ---------------- Old history (mostly record only) ----------------
+  - id: f01
+    date: "2016-03-17"
+    about: patient
+    who: null
+    kind: injury
+    description: "Left ACL rupture, non-contact pivot during a five-a-side game (spring 2016, the spring after moving into the Wheat Ridge house)"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.512A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_acl_2016
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_004:m3, conv_p3_009:m4, conv_p3_009:m7, conv_p3_010:m23, conv_p3_016:m1]
+    only_in_ehr: false
+
+  - id: f02
+    date: "2016-04-28"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Left ACL reconstruction with hamstring autograft by Dr. Kevin Liu, Front Range Sports & Orthopedics"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.512A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_acl_2016
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_004:m3, conv_p3_010:m23, conv_p3_016:m3, conv_p3_038:m7]
+    only_in_ehr: false
+
+  - id: f03
+    date: "2016-04-28"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Post-operative oxycodone/acetaminophen for about a week after the ACL reconstruction"
+    body_site: null
+    drug: "oxycodone 5 mg / acetaminophen 325 mg"
+    dose: "1-2 tablets every 6 hours as needed, 30 tablets"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_acl_2016
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f04
+    date: "2016-11-10"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Cleared for return to sport about 6.5 months after ACL reconstruction (he remembers it as 'like 7 months')"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_acl_2016
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: [conv_p3_016:m3]
+    only_in_ehr: false
+
+  - id: f05
+    date: "2017-02-21"
+    about: patient
+    who: null
+    kind: condition
+    description: "HIV-1 infection diagnosed on routine screening at primary care; asymptomatic, never AIDS-defining illness"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "Z21"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m19]
+    only_in_ehr: false
+
+  - id: f06
+    date: "2017-02-21"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Baseline HIV-1 viral load at diagnosis"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "20447-9"
+    value: 48200
+    unit: "copies/mL"
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f07
+    date: "2017-02-21"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Baseline CD4 count at diagnosis"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "24467-3"
+    value: 410
+    unit: "cells/uL"
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f08
+    date: "2017-03-01"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started first-line ART, Genvoya, one tablet daily with food"
+    body_site: null
+    drug: "elvitegravir/cobicistat/emtricitabine/tenofovir alafenamide (Genvoya)"
+    dose: "150/150/200/10 mg once daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f09
+    date: "2017-06-05"
+    about: patient
+    who: null
+    kind: measurement
+    description: "HIV-1 viral load undetectable (<20 copies/mL) about 3 months after starting ART; has stayed undetectable since"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "20447-9"
+    value: "<20"
+    unit: "copies/mL"
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f10
+    date: "2018-08-06"
+    about: patient
+    who: null
+    kind: allergy
+    description: "Generalised itchy rash on day 7 of trimethoprim-sulfamethoxazole (Bactrim DS) given for a skin abscess; recorded as a sulfa allergy"
+    body_site: null
+    drug: "sulfamethoxazole/trimethoprim"
+    dose: null
+    icd10: "Z88.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m21]
+    only_in_ehr: false
+
+  - id: f11
+    date: "2019-01-15"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Genvoya stopped; switched to Biktarvy to drop the cobicistat booster (fewer interactions)"
+    body_site: null
+    drug: "elvitegravir/cobicistat/emtricitabine/tenofovir alafenamide (Genvoya)"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f12
+    date: "2019-01-15"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started Biktarvy, one tablet daily (switch from Genvoya)"
+    body_site: null
+    drug: "bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy)"
+    dose: "50/200/25 mg once daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f13
+    date: "2019-09-14"
+    about: patient
+    who: null
+    kind: injury
+    description: "Right ankle inversion sprain, grade 2, on a trail run; seen at QuickCare urgent care"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.401A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2019
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m23]
+    only_in_ehr: false
+
+  - id: f14
+    date: "2023-05-20"
+    about: patient
+    who: null
+    kind: injury
+    description: "Right ankle lateral sprain again, landing on an opponent's foot at five-a-side; seen at Front Range Sports & Orthopedics, 6 weeks of PT"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.401A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2023
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m23]
+    only_in_ehr: false
+
+  - id: f15
+    date: "2023-05-22"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Prescription ibuprofen 800 mg for the ankle sprain"
+    body_site: "right ankle"
+    drug: "ibuprofen 800 mg"
+    dose: "1 tablet three times daily as needed with food"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2023
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f16
+    date: "2023-07-11"
+    about: patient
+    who: null
+    kind: condition
+    description: "Chronic lateral ankle instability of the right ankle (sports-medicine/PT term); the patient calls it 'my bad ankle'"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "M25.371"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_instability
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m23, conv_p3_025:m1, conv_p3_030:m5]
+    only_in_ehr: false
+
+  - id: f17
+    date: "2023-07-15"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped the prescription ibuprofen 800 once the ankle settled (bottle finished/discarded); the record still lists it as active"
+    body_site: "right ankle"
+    drug: "ibuprofen 800 mg"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2023
+    resolves_episode: false
+    contradicts_ehr: [m5]
+    said_in: [conv_p3_010:m17]
+    only_in_ehr: false
+
+  - id: f18
+    date: "2025-10-21"
+    about: patient
+    who: null
+    kind: measurement
+    description: "25-hydroxyvitamin D low at annual physical"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "E55.9"
+    loinc: "1989-3"
+    value: 22
+    unit: "ng/mL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f19
+    date: "2025-10-23"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Dr. Marsh recommends vitamin D3 2000 IU daily for low vitamin D (entered on the med list)"
+    body_site: null
+    drug: "cholecalciferol (vitamin D3) 2000 IU"
+    dose: "2000 IU once daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f20
+    date: "2025-11-15"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Actually takes a calcium + vitamin D combination tablet (Caltrate 600+D3) once daily that Owen bought at Costco, not the plain D3 on the med list"
+    body_site: null
+    drug: "calcium carbonate 600 mg / cholecalciferol 800 IU (Caltrate 600+D3)"
+    dose: "1 tablet once daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: [m6]
+    said_in: [conv_p3_010:m17, conv_p3_013:m11]
+    only_in_ehr: false
+
+  # ---------------- World window: May - Oct 2026 ----------------
+  - id: f21
+    date: "2026-04-26"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Pain at the front of the right knee going downhill and down stairs after trail runs"
+    body_site: "right knee"
+    drug: null
+    dose: null
+    icd10: "M25.561"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_pfps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_002:m13, conv_p3_004:m1]
+    only_in_ehr: false
+
+  - id: f22
+    date: "2026-05-12"
+    about: patient
+    who: null
+    kind: condition
+    description: "Physio (Megan Sato, DPT) assesses patellofemoral pain syndrome of the right knee at a PT evaluation; the patient calls it 'runner's knee'"
+    body_site: "right knee"
+    drug: null
+    dose: null
+    icd10: "M22.2X1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_pfps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_004:m1]
+    only_in_ehr: false
+
+  - id: f23
+    date: "2026-05-12"
+    about: patient
+    who: null
+    kind: exercise
+    description: "PT plan for the right knee: cut downhill volume for 3-4 weeks, hip and quad strengthening three times a week"
+    body_site: "right knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_pfps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_004:m3]
+    only_in_ehr: false
+
+  - id: f24
+    date: "2026-05-02"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Registered for the Bear Creek 30K trail race on 2026-10-10 (goal race of the year)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_004:m3]
+    only_in_ehr: false
+
+  - id: f25
+    date: "2026-05-15"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Calf cramps waking him at night after long runs"
+    body_site: "both calves"
+    drug: null
+    dose: null
+    icd10: "R25.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cramps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_005:m5]
+    only_in_ehr: false
+
+  - id: f26
+    date: "2026-05-17"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Starts magnesium glycinate (OTC) for the cramps, taken after long runs or at night"
+    body_site: null
+    drug: "magnesium glycinate"
+    dose: "after long runs or at night (amount not stated)"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cramps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_005:m5, conv_p3_013:m11]
+    only_in_ehr: false
+
+  - id: f27
+    date: "2026-05-08"
+    about: other
+    who: "mother (Rosa)"
+    kind: condition
+    description: "Mother's type 2 diabetes: A1c up to about 8, on metformin; her doctor wants to add a second medication"
+    body_site: null
+    drug: "metformin"
+    dose: null
+    icd10: "E11.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_003:m13, conv_p3_003:m15]
+    only_in_ehr: false
+
+  - id: f28
+    date: "2026-05-21"
+    about: other
+    who: "teammate Kwame"
+    kind: injury
+    description: "Teammate Kwame ruptured his left Achilles tendon at five-a-side; surgical repair on 2026-05-28, non-weight-bearing in a boot"
+    body_site: "left Achilles tendon"
+    drug: null
+    dose: null
+    icd10: "S86.012A"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_006:m1, conv_p3_006:m9]
+    only_in_ehr: false
+
+  - id: f29
+    date: "2026-06-02"
+    about: patient
+    who: null
+    kind: injury
+    description: "Felt a pop/tweak at the base of the left ring finger on a crimp at the bouldering gym; sore to grip; tapes it (A2 pulley strain)"
+    body_site: "left ring finger"
+    drug: null
+    dose: null
+    icd10: "S63.695A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_finger_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_008:m5]
+    only_in_ehr: false
+
+  - id: f30
+    date: "2026-03-10"
+    about: other
+    who: "climbing partner Priya"
+    kind: injury
+    description: "Priya fully ruptured the A2 pulley of her left middle finger in March; ring splint and eight weeks off climbing"
+    body_site: "left middle finger"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_008:m7]
+    only_in_ehr: false
+
+  - id: f31
+    date: "2026-06-11"
+    about: patient
+    who: null
+    kind: injury
+    description: "Twisted the left knee on a pivot at Thursday five-a-side; swelling that night and a catching/locking feeling when straightening (the knee with the 2016 ACL reconstruction)"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.242A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_009:m1, conv_p3_009:m3, conv_p3_009:m5, conv_p3_010:m2, conv_p3_010:m11, conv_p3_010:m13, conv_p3_030:m1]
+    only_in_ehr: false
+
+  - id: f32
+    date: "2026-06-12"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "QuickCare urgent care for the left knee: x-ray, no fracture, effusion; told RICE, OTC NSAID, see ortho. The urgent-care record codes it as RIGHT knee pain."
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "M25.562"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: [c9]
+    said_in: [conv_p3_010:m3, conv_p3_010:m15]
+    only_in_ehr: false
+
+  - id: f33
+    date: "2026-06-12"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Taking OTC naproxen sodium (Aleve) for the knee, 2 tablets twice a day"
+    body_site: "left knee"
+    drug: "naproxen sodium 220 mg (Aleve, OTC)"
+    dose: "440 mg twice daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m17]
+    only_in_ehr: false
+
+  - id: f34
+    date: "2026-06-15"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Slept about 4 hours; the left knee throbbed most of the night"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_011:m11]
+    only_in_ehr: false
+
+  - id: f35
+    date: "2026-06-18"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Ortho visit with Dr. Kevin Liu: positive McMurray, stable ACL graft (Lachman), suspected medial meniscus tear of the left knee; MRI ordered"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.242A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_013:m4]
+    only_in_ehr: false
+
+  - id: f36
+    date: "2026-06-18"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Dr. Liu prescribes meloxicam 15 mg once daily for the knee"
+    body_site: "left knee"
+    drug: "meloxicam 15 mg"
+    dose: "15 mg once daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_013:m3, conv_p3_013:m4, conv_p3_013:m7, conv_p3_013:m9]
+    only_in_ehr: false
+
+  - id: f37
+    date: "2026-06-22"
+    about: patient
+    who: null
+    kind: side_effect
+    description: "Heartburn and upper-stomach burning starting a few days into meloxicam, worse at night"
+    body_site: null
+    drug: "meloxicam 15 mg"
+    dose: null
+    icd10: "R12"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_dyspepsia_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_013:m4, conv_p3_013:m9]
+    only_in_ehr: false
+
+  - id: f38
+    date: "2026-06-23"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Chewing Tums for the heartburn whenever it burns, including right with his morning Biktarvy and before runs"
+    body_site: null
+    drug: "calcium carbonate (Tums), OTC"
+    dose: "as needed, at varying times (with the morning Biktarvy, before runs)"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_dyspepsia_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_013:m4, conv_p3_013:m11]
+    only_in_ehr: false
+
+  - id: f39
+    date: "2026-06-13"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Takes Biktarvy one tablet every morning with breakfast (current ART)"
+    body_site: null
+    drug: "bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy)"
+    dose: "50/200/25 mg once daily, morning"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_010:m17, conv_p3_013:m4, conv_p3_036:m1]
+    only_in_ehr: false
+
+  - id: f40
+    date: "2026-06-26"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stops the magnesium after the pharmacy explains it has to be spaced from Biktarvy; cramps had eased anyway"
+    body_site: null
+    drug: "magnesium glycinate"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cramps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_013:m13]
+    only_in_ehr: false
+
+  - id: f41
+    date: "2026-06-05"
+    about: other
+    who: "nephew Mateo (9)"
+    kind: condition
+    description: "Nephew Mateo had strep throat and finished his antibiotics the week before 06-20; fine now but tires easily"
+    body_site: "throat"
+    drug: "antibiotics (unspecified)"
+    dose: null
+    icd10: "J02.0"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_012:m3]
+    only_in_ehr: false
+
+  - id: f42
+    date: "2026-06-30"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stops meloxicam after about 12 days because of the heartburn, without telling the prescriber at first; the record keeps it active"
+    body_site: "left knee"
+    drug: "meloxicam 15 mg"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: [m7]
+    said_in: [conv_p3_017:m8]
+    only_in_ehr: false
+
+  - id: f43
+    date: "2026-06-30"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Switches to OTC diclofenac gel (Voltaren) on the left knee instead of oral meloxicam"
+    body_site: "left knee"
+    drug: "diclofenac sodium 1% topical gel (Voltaren), OTC"
+    dose: "applied to the knee up to 4 times daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_017:m8]
+    only_in_ehr: false
+
+  - id: f44
+    date: "2026-07-04"
+    about: patient
+    who: null
+    kind: side_effect
+    description: "Heartburn gone within a few days of stopping meloxicam; no more Tums needed"
+    body_site: null
+    drug: "meloxicam 15 mg"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_dyspepsia_2026
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: [conv_p3_017:m8]
+    only_in_ehr: false
+
+  - id: f45
+    date: "2026-06-28"
+    about: other
+    who: "trail-running friend Sean"
+    kind: medication_taking
+    description: "Sean has IT band syndrome and takes naproxen (Aleve) most days to keep running"
+    body_site: "IT band"
+    drug: "naproxen"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_014:m9]
+    only_in_ehr: false
+
+  - id: f46
+    date: "2026-07-08"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "MRI of the left knee at Front Range Sports & Orthopedics imaging"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_015:m13]
+    only_in_ehr: false
+
+  - id: f47
+    date: "2026-07-14"
+    about: patient
+    who: null
+    kind: condition
+    description: "MRI-confirmed horizontal tear of the posterior horn of the left medial meniscus; ACL graft intact; mild medial cartilage thinning"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.242A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_017:m4, conv_p3_030:m1]
+    only_in_ehr: false
+
+  - id: f48
+    date: "2026-07-14"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Ortho follow-up: chooses physical therapy (twice weekly for about 6 weeks) over arthroscopic partial meniscectomy for now; scope to be reconsidered if catching/locking persists"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_017:m2, conv_p3_017:m4]
+    only_in_ehr: false
+
+  - id: f49
+    date: "2026-07-09"
+    about: other
+    who: "teammate Joel"
+    kind: injury
+    description: "Teammate Joel tore his left ACL at five-a-side; reconstruction with patellar-tendon graft planned for August"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.512A"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_016:m1, conv_p3_034:m5]
+    only_in_ehr: false
+
+  - id: f50
+    date: "2026-07-15"
+    about: hypothetical
+    who: null
+    kind: other
+    description: "Hypothetical: if the PT doesn't work and he needs the scope (partial meniscectomy), how long before he could run"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_017:m10]
+    only_in_ehr: false
+
+  - id: f51
+    date: "2026-07-13"
+    about: other
+    who: "coworker Brandon"
+    kind: care_contact
+    description: "Coworker Brandon out on medical leave for about 6 weeks after an L4-L5 microdiscectomy"
+    body_site: "lower back"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_019:m1]
+    only_in_ehr: false
+
+  - id: f52
+    date: "2026-07-20"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Back to easy, flat runs (no downhills) with a knee sleeve on the left knee"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m1]
+    only_in_ehr: false
+
+  - id: f53
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Routine 6-monthly HIV / annual visit with Dr. Helen Marsh at Highland Family Medicine, with labs"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_020:m15]
+    only_in_ehr: false
+
+  - id: f54
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: measurement
+    description: "HIV-1 viral load undetectable"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "20447-9"
+    value: "<20"
+    unit: "copies/mL"
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f55
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: measurement
+    description: "CD4 count"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "24467-3"
+    value: 742
+    unit: "cells/uL"
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f56
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Serum creatinine (eGFR 94) - stable on tenofovir alafenamide"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "2160-0"
+    value: 1.02
+    unit: "mg/dL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f57
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: measurement
+    description: "LDL cholesterol (calculated), up from 118 in 2019"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "13457-7"
+    value: 141
+    unit: "mg/dL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f58
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Dr. Marsh starts atorvastatin 20 mg daily (primary prevention for people with HIV aged 40-75)"
+    body_site: null
+    drug: "atorvastatin 20 mg"
+    dose: "20 mg once daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_036:m1]
+    only_in_ehr: false
+
+  - id: f59
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stops OTC naproxen after Dr. Marsh advises against regular NSAID use (kidneys, on tenofovir); uses the diclofenac gel only"
+    body_site: null
+    drug: "naproxen sodium 220 mg (Aleve, OTC)"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_025:m7, conv_p3_030:m7]
+    only_in_ehr: false
+
+  - id: f60
+    date: "2026-09-20"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Right knee 'runner's knee' (PFPS) not noticed for weeks; never formally discharged"
+    body_site: "right knee"
+    drug: null
+    dose: null
+    icd10: "M22.2X1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_pfps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m3]
+    only_in_ehr: false
+
+  - id: f61
+    date: "2026-08-22"
+    about: patient
+    who: null
+    kind: injury
+    description: "Rolled the right ankle (inversion) on a rocky descent at Mount Falcon; swelling on the outside of the ankle, could walk out"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.491A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_025:m1, conv_p3_025:m3, conv_p3_030:m5]
+    only_in_ehr: false
+
+  - id: f62
+    date: "2026-08-22"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Restarts OTC naproxen (Aleve) for the ankle, 2 tablets twice a day for about 5 days, despite the August advice"
+    body_site: "right ankle"
+    drug: "naproxen sodium 220 mg (Aleve, OTC)"
+    dose: "440 mg twice daily for about 5 days"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_025:m7]
+    only_in_ehr: false
+
+  - id: f63
+    date: "2026-08-25"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "PT visit added for the ankle: anterior talofibular ligament sprain grade 1-2, taping and balance work"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.491A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_025:m7, conv_p3_030:m5]
+    only_in_ehr: false
+
+  - id: f64
+    date: "2026-09-03"
+    about: other
+    who: "husband Owen"
+    kind: condition
+    description: "Owen had a 4 mm left-sided kidney stone: overnight ER visit with a CT, ketorolac (Toradol) shot, sent home on tamsulosin, naproxen 500 mg twice daily and ondansetron, straining his urine"
+    body_site: "left ureter"
+    drug: "naproxen 500 mg; tamsulosin 0.4 mg"
+    dose: null
+    icd10: "N20.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_027:m1, conv_p3_027:m3]
+    only_in_ehr: false
+
+  - id: f65
+    date: "2026-09-08"
+    about: patient
+    who: null
+    kind: injury
+    description: "Tweaked the left shoulder catching a dyno at the bouldering gym (Tuesday evening); painful to lift the arm"
+    body_site: "left shoulder"
+    drug: null
+    dose: null
+    icd10: "S43.402A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shoulder_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_028:m16]
+    only_in_ehr: false
+
+  - id: f66
+    date: "2026-09-08"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Calf cramps back on long runs as mileage builds again"
+    body_site: "both calves"
+    drug: null
+    dose: null
+    icd10: "R25.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cramps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_036:m12]
+    only_in_ehr: false
+
+  - id: f67
+    date: "2026-09-10"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Restarts magnesium glycinate in September for the returning cramps, now only at bedtime, with Biktarvy kept in the morning"
+    body_site: null
+    drug: "magnesium glycinate"
+    dose: "at bedtime only (amount not stated)"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cramps_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_036:m12]
+    only_in_ehr: false
+
+  - id: f68
+    date: "2026-09-12"
+    about: other
+    who: "dog Biscuit"
+    kind: injury
+    description: "Biscuit (the dog) tore his cranial cruciate ligament (rear left leg); vet recommends TPLO surgery"
+    body_site: "rear left knee (stifle)"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_029:m1, conv_p3_029:m7, conv_p3_033:m5, conv_p3_033:m9]
+    only_in_ehr: false
+
+  - id: f69
+    date: "2026-09-20"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Left knee still catches occasionally and puffs up after long downhill runs"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: "S83.242D"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m1]
+    only_in_ehr: false
+
+  - id: f70
+    date: "2026-09-20"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Switches his Bear Creek entry from the 30K to the 15K because of the knee"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m7]
+    only_in_ehr: false
+
+  - id: f71
+    date: "2026-09-29"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Ortho recheck with Dr. Liu: no true locking, occasional catching; continue PT home program, revisit arthroscopy in January if mechanical symptoms persist"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m7, conv_p3_038:m5]
+    only_in_ehr: false
+
+  - id: f72
+    date: "2026-10-03"
+    about: patient
+    who: null
+    kind: missed_dose
+    description: "Missed one Biktarvy dose (Saturday) at a wedding in Chicago after leaving the pill case at home; took the next one on getting home Sunday afternoon"
+    body_site: null
+    drug: "bictegravir/emtricitabine/tenofovir alafenamide (Biktarvy)"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hiv
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_036:m7, conv_p3_036:m10]
+    only_in_ehr: false
+
+  - id: f73
+    date: "2026-10-10"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Ran the Bear Creek 15K; left knee puffy for two days afterwards"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_038:m5]
+    only_in_ehr: false
+
+  - id: f74
+    date: "2026-10-14"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Flu shot booked at Alder Pharmacy for 10-14 at 5:20 pm, with the Biktarvy refill pickup (stated only as a booking; occurrence assumed)"
+    body_site: null
+    drug: "influenza vaccine 2026-27"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_036:m3]
+    only_in_ehr: false
+
+  - id: f75
+    date: "2026-10-22"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Right ankle back to normal ('100%'): played a full five-a-side game on Thursday without issues"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2026
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: [conv_p3_038:m9]
+    only_in_ehr: false
+
+  - id: f76
+    date: "2026-10-20"
+    about: other
+    who: "mother (Rosa)"
+    kind: care_contact
+    description: "Mother's right total knee replacement for osteoarthritis at a Pueblo hospital; metformin held around surgery; home by 10-22, walking with a walker, doing PT"
+    body_site: "right knee"
+    drug: "metformin"
+    dose: null
+    icd10: "M17.11"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_037:m1, conv_p3_037:m9, conv_p3_040:m1]
+    only_in_ehr: false
+
+  - id: f77
+    date: "2026-10-06"
+    about: other
+    who: "teammate Kwame"
+    kind: exercise
+    description: "Kwame, four months after his Achilles repair, is jogging again but not cleared for football"
+    body_site: "left Achilles tendon"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_034:m5]
+    only_in_ehr: false
+
+  - id: f78
+    date: "2026-10-24"
+    about: hypothetical
+    who: null
+    kind: other
+    description: "Hypothetical: if he gets the knee scoped in January he would lose half the ski season"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_038:m5]
+    only_in_ehr: false
+
+  - id: f79
+    date: "2026-09-29"
+    about: other
+    who: "father-in-law Gary"
+    kind: condition
+    description: "Owen's dad Gary has new hearing aids and struggles with them on the phone"
+    body_site: "ears"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_032:m1]
+    only_in_ehr: false
+
+  - id: f80
+    date: "2026-09-20"
+    about: hypothetical
+    who: null
+    kind: other
+    description: "Hypothetical: what if he ran the 30K anyway and just walked the descents"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m3]
+    only_in_ehr: false
+
+  - id: f81
+    date: "2026-09-20"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Residual stiffness in the right ankle in the mornings, four weeks after the sprain (the patient calls it his 'left ankle' and the coach app logs a left-ankle sprain; never corrected)"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "M25.671"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_030:m5]
+    only_in_ehr: false
+
+  - id: f82
+    date: "2026-07-05"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Once the stomach settled, back on OTC Aleve now and then on bad knee days, alongside the diclofenac gel (until 2026-08-04)"
+    body_site: "left knee"
+    drug: "naproxen sodium 220 mg (Aleve, OTC)"
+    dose: "occasional, on bad days (amount not stated)"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_017:m8]
+    only_in_ehr: false
+
+  - id: f83
+    date: "2026-06-18"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stops the OTC Aleve when he starts the prescribed meloxicam"
+    body_site: "left knee"
+    drug: "naproxen sodium 220 mg (Aleve, OTC)"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_013:m4]
+    only_in_ehr: false
+
+  - id: f84
+    date: "2024-02-14"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Low-level HIV-1 viral load blip at a routine draw"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "20447-9"
+    value: 42
+    unit: "copies/mL"
+    episode: e_hiv_blip_2024
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f85
+    date: "2024-03-13"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Repeat HIV-1 viral load undetectable a month after the blip"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "20447-9"
+    value: "<20"
+    unit: "copies/mL"
+    episode: e_hiv_blip_2024
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f86
+    date: "2023-07-11"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Discharged from PT after 6 weeks for the 2023 right ankle sprain; sprain healed, chronic lateral instability noted"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2023
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+
+  - id: f87
+    date: "2026-10-22"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Back playing Thursday five-a-side, full game on 2026-10-22, with a sleeve on the left (meniscus) knee"
+    body_site: "left knee"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_meniscus_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p3_038:m9]
+    only_in_ehr: false

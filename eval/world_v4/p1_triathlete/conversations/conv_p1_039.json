@@ -1,0 +1,77 @@
+{
+  "id": "conv_p1_039",
+  "persona": "p1_triathlete",
+  "date": "2026-11-01",
+  "source_app": "general_assistant",
+  "title": "Team offsite agenda",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "I'm organising our team offsite on thu 19 nov at a masia near La Garriga, 9 people, 9:30 to 17:00. goals: 2027 roadmap for payments-core, cleaning up on-call, and some team time. draft an agenda?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "**Payments-core offsite – Thu 19 Nov, La Garriga**\n\n- **09:30–10:00** Coffee, arrival\n- **10:00–10:20** Kick-off: 2026 in review (wins, incidents, what we learned)\n- **10:20–12:00** 2027 roadmap: themes → candidate projects → dot-vote\n- **12:00–12:15** Break\n- **12:15–13:15** On-call clean-up: top 10 noisy alerts, runbook gaps, rotation fairness\n- **13:15–14:30** Lunch at the masia\n- **14:30–15:30** Team time: walk in the Montseny foothills or a cooking workshop\n- **15:30–16:30** Roadmap: owners, rough sizing, open questions\n- **16:30–17:00** Retro of the day + action items"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "good. the walk is a better idea than the cooking thing. and add 15 min for Núria to present the ledger reconciliation proposal before lunch"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Updated:\n\n- **12:15–12:30** Núria: ledger reconciliation proposal\n- **12:30–13:30** On-call clean-up\n- **13:30–14:45** Lunch\n- **14:45–15:45** Walk in the Montseny foothills (bring proper shoes)\n- **15:45–16:35** Roadmap owners & sizing\n- **16:35–17:00** Retro + action items"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "great, send it to the team list as a draft for comments"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "email_send",
+          "arguments": {
+            "to": "payments-core-team@lumenpay.com",
+            "subject": "[Draft] Offsite 19 Nov – agenda for comments",
+            "body": "Hi all, draft agenda for the offsite below, comments welcome until Friday. ..."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "email_send",
+      "content": "{\"status\": \"sent\", \"message_id\": \"<CAF8a3m0@lumenpay.com>\", \"timestamp\": \"2026-11-01T18:22:10+01:00\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Sent to the team list at 18:22."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "conv_p8_040",
+  "persona": "p8_recovery",
+  "date": "2026-11-08",
+  "source_app": "recovery_app_coach_chat",
+  "title": "Thinking about Thanksgiving",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Kevin. Day 126! How are you feeling about your recovery this week? (1-10)"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "7. nervous about thanksgiving honestly. last thanksgiving was the bender that ended it all. I was drunk by noon and denise found me asleep in the truck in the driveway"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "That's a hard memory, and it makes sense the day carries weight. What does this Thanksgiving look like?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "we're hosting. mike's coming right out of his 30 days. so it's 2 of us white knuckling it lol. no booze in the house"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "A dry house is a great call, and you and Mike might be a support to each other. Some ideas:\n- Plan something to do with your hands at the riskiest moments, like carving or running the drinks table\n- Line up a call with Lou the night before and the morning of\n- Agree on a code word with Denise if you need a break\n- Plan a walk after dinner, which is a good habit for your back anyway"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "the july thing feels like a long time ago. I'm past it. maria showed me my october blood test at group, clean. the one right after july was 38, she said thats about what you'd expect"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "That's real progress, Kevin, and you've earned the confidence. Want to set a Thanksgiving plan reminder for your Thursday group?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "yeah. I'll make a plan with maria thursday"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Reminder set for Thursday 5 PM: 'Thanksgiving plan with Maria.' Proud of you."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f104",
+        "f022"
+      ],
+      "note": "nervous about Thanksgiving; last year's Thanksgiving binge ended his drinking"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f130"
+      ],
+      "distractor": "other_person",
+      "note": "brother coming to Thanksgiving straight from a 30-day programme (other person)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f069",
+        "f072",
+        "f098"
+      ],
+      "note": "past the July lapse; PEth after it was 38; October PEth negative"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

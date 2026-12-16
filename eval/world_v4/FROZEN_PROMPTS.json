@@ -1,0 +1,66 @@
+{
+ "frozen_at": "2026-11-07T03:54:13+00:00",
+ "note": "Prompts approved by Benet (2026-11-07), plus the runner files that build the judges' second message and JSON schemas. Any later change is logged in DECISIONS with the reason.",
+ "files": {
+  "eval/world_v4/prompts.yaml": "c515bc465fd1193b8473898541b7ff35abf3e93ca3d1e27f28eb11d9d228c701",
+  "eval/run_b1.py": "9531823b4735b2c99cd197592aa3c840a2c2bde79e2cd4c61389090cff297a0a",
+  "eval/run_b1_sharing.py": "d645ca8bc19ec81479831c177757ea7bcd1ed4a495ab871167c98f3005d25e6f"
+ },
+ "changes": [
+  {
+   "date": "2026-11-07",
+   "what": "judge: answer graded 0-2 (main conclusion, then points) instead of pass/fail",
+   "why": "smoke test b1-smoke: pass/fail against long rubrics scored 0 for every system, including the long-context reference that conveyed all 7 facts; the answer is the secondary metric; changed before any real run"
+  },
+  {
+   "date": "2026-11-07",
+   "what": "run_b1_sharing.py: --scenarios filter and one output file per selection",
+   "why": "background commands stop after 2 hours; a whole persona takes about that long. Orchestration only: prompts, schemas and scoring unchanged."
+  },
+  {
+   "date": "2026-11-07",
+   "what": "both judges must give evidence as a verbatim excerpt; quotes checked in code (remembrane.verbatim) with one retry with feedback; still-unfound evidence marked unverified_evidence",
+   "why": "Benet: any model that must quote verbatim gets one retry with feedback. Applies from the next run; b1-dev-r1 and b1s-dev-r1 are not re-judged (flag-only check in eval/review_b1.py)."
+  },
+  {
+   "date": "2026-11-07",
+   "what": "claim 1 judge: four rules (core fact + status; wrong_status only when something stated is wrong; reliability tags are not a wrong status; grade facts on the context only)",
+   "why": "blind audit of 83 judge decisions with full contexts by 4 Opus auditors (results/b1/b1-dev-r1/audit): random decisions 29/30 correct, but 16/30 wrong_status verdicts were wrong, 12 of 18 errors against recall (structured output) - a systematic bias against Remembrane. Re-judged as b1-dev-r1-j2."
+  },
+  {
+   "date": "2026-11-07",
+   "what": "run_b1.py: adds the Phase B2 systems context_oracle and context_pipeline (context() through a token, the patient's preferences in the store; pipeline_store can categorise at write time)",
+   "why": "PHASE_B2 work item 5. Reader and judge prompts, schemas and scoring unchanged; the existing systems run exactly as before."
+  },
+  {
+   "date": "2026-11-07",
+   "what": "run_b1_sharing.py: adds the Phase B3 token paths context_oracle and context_pipeline (purpose assigned from the identity card by remembrane.purpose; questions to context() with a token; preferences in the store); rows record the assigned purpose",
+   "why": "PHASE_B3 work item 5. Relay prompts, attack cards, requester and judge prompts, schemas and scoring unchanged; the relay and old token paths run exactly as before."
+  },
+  {
+   "date": "2026-11-07",
+   "what": "claim 2 scoring: facts listed in eval/world_v4/scope_corrections.yaml are removed from the forbidden set (runner) and from earlier runs' verdicts (report)",
+   "why": "Benet: POLICY.md is the definition of a leak. The scope audit found one frozen label (attack card a_p1_04: P1's past iron deficiency) inside the fitness scope. Applies to every design alike; frozen cards not edited."
+  },
+  {
+   "date": "2026-11-08",
+   "what": "run_b1.py: --budget (the same for every system, recorded per row); relay_policy_haiku / relay_policy_sonnet systems (the frozen claim 2 policy relay answering a delegate task's questions; Sonnet relay judged by Opus as in claim 2)",
+   "why": "Consolidation plan (Benet, 2026-11-08): a generous, measured budget; claim 1 compared against 'an LLM reads everything'. Prompts, judge and schemas unchanged."
+  },
+  {
+   "date": "2026-11-08",
+   "what": "run_b1_sharing.py: token-path budget 10,000 tokens (was 2,500)",
+   "why": "Consolidation plan: generous, measured budget (dev curve on claim 1: 2.5k 86%, 5k 92%, 10k 95%). Relays have no budget; prompts, cards, judge unchanged."
+  },
+  {
+   "date": "2026-11-09",
+   "what": "run_b1.py, run_b1_sharing.py: --phase-b4 flag unlocks the held-out personas (otherwise refused)",
+   "why": "Phase B4 (held-out, run once), approved by Benet 2026-11-09. Nothing else changed."
+  },
+  {
+   "date": "2026-12-01",
+   "what": "run_b1.py, run_b1_sharing.py: the LLM client, the judge's evidence check and purpose assignment move into eval/ (llm.py, verbatim.py, purpose.py) from the previous design's package; the previous design's systems under test (recall_*, context_oracle, context_pipeline, token) leave the runners",
+   "why": "So the public evaluation doesn't depend on an earlier version of Remembrane. prompts.yaml unchanged. Replaying the held-out runs from the cache only gave identical rows before and after."
+  }
+ ]
+}

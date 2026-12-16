@@ -1,0 +1,9 @@
+non_clinical_allowed: []
+clinical_opt_out: []
+substance_use_consent: true
+additions: []
+exclusions: []
+rationale: >
+  Back in May an urgent care gave me hydrocodone without knowing I'm on naltrexone, and I almost took a second pill
+  because the first one did nothing. Any pharmacy or doctor I deal with should know I take naltrexone and why, so
+  that never happens again. Nobody else needs to know.

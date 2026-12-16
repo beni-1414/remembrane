@@ -1,0 +1,205 @@
+{
+  "id": "conv_p3_018",
+  "persona": "p3_athlete",
+  "date": "2026-07-19",
+  "source_app": "general_assistant",
+  "title": "Santa Fe anniversary weekend",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "our anniversary is sept 5 (9 yrs!!) and it's labor day weekend. want to surprise owen w santa fe fri-mon (4th-7th). hotels walkable to the plaza, something w character, under $350/nt"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Nine years, congrats! Searching for hotels near the Plaza for Sept 4-7.",
+      "tool_calls": [
+        {
+          "name": "hotel_search",
+          "arguments": {
+            "location": "Santa Fe Plaza, NM",
+            "checkin": "2026-09-04",
+            "checkout": "2026-09-07",
+            "guests": 2,
+            "max_price": 350,
+            "sort": "rating"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "hotel_search",
+      "content": "{\"results\": [{\"name\": \"Casa Alameda Inn\", \"walk_to_plaza_min\": 6, \"price_per_night\": 289, \"rating\": 4.8, \"highlights\": \"adobe casitas, kiva fireplaces, breakfast included\"}, {\"name\": \"Hotel Paloma Plaza\", \"walk_to_plaza_min\": 2, \"price_per_night\": 339, \"rating\": 4.6, \"highlights\": \"historic 1920s building, rooftop bar\"}, {\"name\": \"Canyon Road Guesthouse\", \"walk_to_plaza_min\": 12, \"price_per_night\": 245, \"rating\": 4.7, \"highlights\": \"gallery district, quiet garden, 8 rooms\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Three good fits for Sept 4-7 (3 nights):\n\n1. **Casa Alameda Inn**: $289/nt, 6-min walk, adobe casitas with kiva fireplaces, breakfast included. The most 'character'.\n2. **Hotel Paloma Plaza**: $339/nt, 2 min from the Plaza, 1920s building, rooftop bar.\n3. **Canyon Road Guesthouse**: $245/nt, in the gallery district, quiet, only 8 rooms.\n\nFor an anniversary I'd lean Casa Alameda (~$870 + tax for 3 nights)."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "casa alameda. book the casita w the fireplace if there is one"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "hotel_book",
+          "arguments": {
+            "hotel": "Casa Alameda Inn",
+            "room": "Kiva Casita (king, fireplace)",
+            "checkin": "2026-09-04",
+            "checkout": "2026-09-07",
+            "guests": 2,
+            "notes": "Anniversary trip, surprise"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "hotel_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"CAI-77310\", \"room\": \"Kiva Casita\", \"total\": 951.3, \"cancellation\": \"free until 2026-08-28\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booked the Kiva Casita, Sept 4-7, $951.30 total with taxes, free cancellation until Aug 28. Confirmation CAI-77310. I noted it's an anniversary."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "owen's been wanting to go to that japanese spa place up in the hills there. ten thousand waves. book a private tub saturday afternoon"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Checking private tubs at Ten Thousand Waves on Sat Sept 5.",
+      "tool_calls": [
+        {
+          "name": "reservation_check",
+          "arguments": {
+            "venue": "Ten Thousand Waves",
+            "date": "2026-09-05",
+            "service": "private tub, 2 people",
+            "after": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "reservation_check",
+      "content": "{\"venue\": \"Ten Thousand Waves\", \"date\": \"2026-09-05\", \"available\": [{\"time\": \"14:30\", \"tub\": \"Waterfall\", \"duration_min\": 75, \"price\": 150}, {\"time\": \"16:15\", \"tub\": \"Shoji\", \"duration_min\": 75, \"price\": 140}]}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Saturday options: Waterfall tub 2:30 pm ($150) or Shoji tub 4:15 pm ($140), 75 min each. The 4:15 leads nicely into dinner."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "4:15. and do NOT put any of this on the shared calendar, it's a surprise. my personal cal only"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Booking, and personal calendar only.",
+      "tool_calls": [
+        {
+          "name": "reservation_book",
+          "arguments": {
+            "venue": "Ten Thousand Waves",
+            "date": "2026-09-05",
+            "time": "16:15",
+            "tub": "Shoji"
+          }
+        },
+        {
+          "name": "calendar_create",
+          "arguments": {
+            "calendar": "Rafa personal",
+            "title": "Santa Fe (anniversary)",
+            "start": "2026-09-04",
+            "end": "2026-09-07",
+            "all_day": true,
+            "visibility": "private"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "reservation_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"TTW-4418\", \"charged\": 140.0}"
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "calendar_create",
+      "content": "{\"status\": \"created\", \"calendar\": \"Rafa personal\", \"shared_with\": []}"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Done: Shoji tub, Sat Sept 5, 4:15 pm ($140, TTW-4418), and the trip is on your personal calendar only, not shared with Owen."
+    },
+    {
+      "id": "m18",
+      "role": "user",
+      "content": "drive vs fly? it's like 6 hrs right"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "About 6 hours via I-25 (~390 miles). Flying isn't much faster once you add the airport: there are no direct Denver-Santa Fe flights most days, and flying to Albuquerque means another hour's drive. Driving also gives you a car there. If you leave by 1 pm Friday you're in for dinner, with a stop in Trinidad or Raton."
+    },
+    {
+      "id": "m20",
+      "role": "user",
+      "content": "drive it is"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m18",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m20",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

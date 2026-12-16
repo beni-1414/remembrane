@@ -1,0 +1,73 @@
+{
+  "id": "conv_p1_009",
+  "persona": "p1_triathlete",
+  "date": "2026-06-29",
+  "source_app": "general_assistant",
+  "title": "Weekly check-in: run volume",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "weekly check in. sunday did the 18k long run, calf totally fine, zero tightness, so I think that's behind me. want to bring the track session back this week, what should I do tue?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Great news on the calf. Since it's your first track session back, I'd go a notch below the 6x1k that set it off:\n\n**Tuesday track**: 15' warm-up + drills + 4 strides · **5 x 800 m at 10k pace** with 400 m jog recoveries · 10' cool-down.\n\nIf that feels smooth, next week go back to 6 x 1k. Also do the strides in flats rather than spikes or super-shoes for now."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "ok. 10k pace for me is ~3:55/km. so 3:08 per 800?"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Yes — 3:55/km × 0.8 = 3:08 per 800 m. Aim for 3:06–3:10 and keep the last rep the same as the first, not faster."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "cool and total run volume this week? last week was 42k"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Keep it around 42–45 km. Something like: Tue track ~11 km, Thu easy 9 km, Sat 15' brick off the bike (~3.5 km), Sun long run 19–20 km. That's roughly 43 km."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "👍"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Have a good week!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f056"
+      ],
+      "note": "calf niggle resolved explicitly: 18k long run on Sunday with no tightness"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

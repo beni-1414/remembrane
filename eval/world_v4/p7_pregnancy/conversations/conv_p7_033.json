@@ -1,0 +1,69 @@
+{
+  "id": "conv_p7_033",
+  "persona": "p7_pregnancy",
+  "date": "2026-09-29",
+  "source_app": "general_assistant",
+  "title": "Thank-you notes",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need to write like 30 thank you notes for baby gifts and meals. can you help me with a template i can tweak, so they don't all sound the same"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sure. A flexible template with swappable lines:\n\n\"Dear [Name],\nThank you so much for the [gift]. [Specific line about the gift.] [Personal line.] We can't wait for you to meet Nora [in person / soon].\nLove, Natalie, Dan & Nora\"\n\nSpecific lines:\n- Clothes: \"She's already worn it twice, and it's the cutest thing she owns.\"\n- Meals: \"Your [dish] fed us for three nights during the hardest week.\"\n- Books: \"We've started reading it to her during night feeds.\"\n- Practical items: \"We use it every single day; it's a lifesaver.\"\n\nPersonal lines:\n- \"It meant so much to know you were thinking of us.\"\n- \"Dan says thank you too, between diaper changes.\""
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "good. also my mom's been here 2 weeks and her ankles are really swollen, like puffy all day. she says it's the flight and being on her feet but it hasn't gone down. she's diabetic, should i make her see someone here"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Swelling that hasn't gone down after two weeks is worth getting checked, especially in someone with diabetes. It can just be from the flight and long days on her feet, but it can also be a sign of something that needs attention (heart, kidneys, a medication side effect, or a clot if one leg is worse than the other).\n\nGet her seen urgently or call 911 if she has shortness of breath, chest pain, or one calf that is suddenly red, hot or painful.\n\nOtherwise, an urgent care or a telehealth visit this week is reasonable. Her own doctor in San Antonio may also be able to do a video visit, since they know her medications."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok she has a telehealth thing with her doctor's office. i'll make her do it. she says \"no es nada, mija\" about everything lol"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "A very mom response. Maybe frame it as \"do it so I can stop worrying\" since you're the one who's supposed to be resting. Want me to help find her doctor's portal or phone number?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "no i got it. thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f107"
+      ],
+      "distractor": "other_person",
+      "note": "mother's swollen ankles"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

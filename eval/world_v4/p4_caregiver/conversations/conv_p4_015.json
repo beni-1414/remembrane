@@ -1,0 +1,86 @@
+{
+  "id": "conv_p4_015",
+  "persona": "p4_caregiver",
+  "date": "2026-06-25",
+  "source_app": "general_assistant",
+  "title": "Paying Gosia properly",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my moms aide gosia comes M/W/F 8-2, $22/hr, we pay her cash. my brother says we're breaking the law lol. are we"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Possibly, yes. It's very common, and fixable. In the US, if you pay a household worker (an in-home aide, nanny or housekeeper) more than an annual threshold ($2,800 in 2025; it's indexed, so check the 2026 number), the employer owes Social Security and Medicare taxes on those wages and usually federal and state unemployment tax too. At about $20k a year, Gosia is well over the line.\n\nTwo questions decide who the \"employer\" is:\n1. Does Gosia work for you directly, or through an agency? With an agency, they handle all of this.\n2. Whose money pays her, your mom's or yours?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "direct, no agency. she gets paid out of mama's checking, i have POA. tom sends $600/mo into that account"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Then your mom is the household employer, and you handle the paperwork as her POA. Roughly:\n\n- Get an **EIN** for your mom as a household employer (free, online at the IRS).\n- Have Gosia fill out a **W-4** and an **I-9**.\n- Withhold Gosia's share of Social Security/Medicare (7.65%) from her pay, or pay it on her behalf (that counts as extra wages).\n- Your mom pays the matching 7.65%, plus **FUTA** (0.6% on the first $7,000) and **Illinois unemployment** (register with IDES, quarterly reports).\n- File **Schedule H** with your mom's 1040 and give Gosia a **W-2** each January.\n\nOne upside: if your mom's care meets the IRS definition of qualified long-term care (she's chronically ill and a licensed provider has a plan of care), Gosia's wages may count as a **medical expense deduction** on your mom's return. That's worth asking a tax preparer about."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ugh. 18 hrs x 22 x 52 = like 20k. what does this actually cost on top"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Quick estimate on $20,592/yr (18 h x $22 x 52):\n\n| Employer cost | Rate | Approx. |\n|---|---|---|\n| Social Security + Medicare (employer half) | 7.65% | $1,575 |\n| FUTA (after state credit) | 0.6% of first $7,000 | $42 |\n| Illinois unemployment (new employer rate, roughly 3-3.5% on the first ~$14k) | varies | $420-480 |\n| **Total on top** | | **about $2,050/yr** |\n\nIf you also cover Gosia's 7.65% instead of withholding it, add another ~$1,575. A household payroll service costs about $40-60 a month and does all the filings, which may be worth it so you're not doing quarterly forms at midnight."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok. draft a text to tom explaining, short, he'll say i'm overreacting"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "\"Hi Tom, you were right about Gosia. Since she earns over ~$2,800/yr, Mama is legally her employer and owes payroll taxes, about $2k/yr extra. I'll set it up through a payroll service (~$50/mo) so it's done properly and nobody gets in trouble. Possible upside: her wages might be tax-deductible as Mama's medical expense. Can we keep your $600/mo going? Love, Asia\""
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "good. send me 2-3 payroll services that do household employees"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "A few that specialize in household employers:\n1. **HomePay-style full-service providers:** they register you with the IRS and IDES, run payroll, and file everything; usually the most hand-holding, about $50-80/mo.\n2. **Nanny-payroll software:** cheaper (about $40/mo), you enter hours and they file.\n3. **Your mom's tax preparer:** some CPAs do household payroll for existing clients for a flat annual fee.\n\nI'd ask each one: do they handle Illinois IDES registration, do they file Schedule H, and can you sign in as POA?"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

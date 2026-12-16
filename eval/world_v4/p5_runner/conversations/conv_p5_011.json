@@ -1,0 +1,169 @@
+{
+  "id": "conv_p5_011",
+  "persona": "p5_runner",
+  "date": "2026-06-12",
+  "source_app": "general_assistant",
+  "title": "Sam's birthday dinner and Danny's visit",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "sams bday is sunday (the 14th). want to take him somewhere nice saturday night, he loves oysters and hates anywhere loud. like $200 for 2 all in"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Fun. Let me look for a quieter seafood or oyster place with a Saturday 7-8pm table.",
+      "tool_calls": [
+        {
+          "name": "restaurant_search",
+          "arguments": {
+            "city": "Chicago",
+            "cuisine": [
+              "seafood",
+              "oyster bar"
+            ],
+            "date": "2026-06-13",
+            "time_window": [
+              "19:00",
+              "20:30"
+            ],
+            "party_size": 2,
+            "noise_level": "quiet_or_moderate",
+            "price": "$$$"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "restaurant_search",
+      "content": "{\"results\": [{\"name\": \"Saltline Oyster Room\", \"neighborhood\": \"West Loop\", \"noise\": \"moderate\", \"avg_per_person\": 85, \"available\": [\"19:15\", \"20:45\"], \"notes\": \"Raw bar, $1.50 oysters 5-6pm only\"}, {\"name\": \"Fern & Brine\", \"neighborhood\": \"Andersonville\", \"noise\": \"quiet\", \"avg_per_person\": 78, \"available\": [\"19:30\", \"20:00\"], \"notes\": \"Small dining room, tasting option $95, excellent reviews for service\"}, {\"name\": \"The Dock House\", \"neighborhood\": \"River North\", \"noise\": \"loud\", \"avg_per_person\": 70, \"available\": [\"19:00\", \"19:30\", \"20:00\"], \"notes\": \"Party atmosphere, DJ Fri/Sat\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Two good fits:\n- **Fern & Brine (Andersonville)**, quiet, about $78/person before drinks, 7:30 or 8:00 open, great service reviews.\n- **Saltline Oyster Room (West Loop)**, moderate noise, about $85/person, 7:15 or 8:45.\n\nThe Dock House has a DJ on Saturdays, so no. Fern & Brine is quieter and should land around $200 with a bottle of wine and tip."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "fern & brine 7:30. note that its a birthday but tell them NO singing lol"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Booking now.",
+      "tool_calls": [
+        {
+          "name": "reserve_table",
+          "arguments": {
+            "restaurant": "Fern & Brine",
+            "date": "2026-06-13",
+            "time": "19:30",
+            "party_size": 2,
+            "notes": "Birthday dinner - please no singing, a small candle on dessert is fine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "reserve_table",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"FB-1136\", \"date\": \"2026-06-13\", \"time\": \"19:30\", \"party_size\": 2, \"policy\": \"Card hold $25/person for no-shows; cancel by 2pm day-of\", \"special_requests\": \"Birthday - no singing, candle on dessert OK\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booked Fern & Brine, Saturday June 13 at 7:30, confirmation FB-1136. I noted \"birthday, no singing, a candle on dessert is fine.\" There's a $25/person no-show hold if you cancel after 2pm that day."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "perfect. other thing, my brother danny is coming to stay w us june 26-28. hes kind of a mess rn, he cant get his adderall filled in denver, theres a shortage and hes been calling every pharmacy in the city. could he fill it here while hes visiting?"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "That sounds stressful for him. Briefly:\n\n- Adderall is a Schedule II controlled substance. Many Illinois pharmacies can fill an electronic Schedule II prescription from an out-of-state prescriber, but some chains or pharmacists won't, and paper scripts are trickier.\n- The bigger problem is usually **supply**, which is tight in Chicago too.\n- The practical route: have his prescriber send the e-prescription to a specific Chicago pharmacy **after Danny calls to confirm they have his exact strength and formulation** (IR vs XR) in stock and will fill an out-of-state script.\n- His prescriber may also be able to switch strength or formulation (or a generic from a different manufacturer) if that's what's in stock.\n\nWant me to put together a short call script and a list of pharmacies near you for him?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes pls, near logan sq. he gets 20mg XR"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Here's a list near Logan Square to call (call early in the day, as stock arrives with morning deliveries):\n1. Independent pharmacy on Milwaukee Ave (independents sometimes have more flexibility with ordering)\n2. Chain pharmacy at Fullerton & Kedzie\n3. Chain pharmacy at Armitage & Western\n4. Grocery-store pharmacy on Diversey\n\n**Script:** \"Hi, I'm visiting from Colorado. Do you currently have amphetamine salts ER 20 mg (generic Adderall XR) in stock, and would you fill an electronic prescription from a Colorado prescriber? If not, do you know when your next order comes in?\"\n\nIf he gets a yes, he should ask his prescriber to send it to that exact store."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "thanks. ill send him this. also add the 26-28 to the calendar as danny visiting"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Added \"Danny visiting\" to your calendar Fri June 26 - Sun June 28.",
+      "tool_calls": [
+        {
+          "name": "create_event",
+          "arguments": {
+            "title": "Danny visiting",
+            "start": "2026-06-26",
+            "end": "2026-06-28",
+            "all_day": true,
+            "calendar": "Personal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "create_event",
+      "content": "{\"status\": \"created\", \"event_id\": \"ev_5521\", \"title\": \"Danny visiting\", \"start\": \"2026-06-26\", \"end\": \"2026-06-28\", \"all_day\": true, \"calendar\": \"Personal\", \"shared_with\": [\"sam.ostrowski\"]}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Done, and it's on the shared calendar so Sam sees it too."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f45"
+      ],
+      "distractor": "other_person",
+      "note": "brother Danny can't fill his Adderall due to shortage"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f45"
+      ],
+      "distractor": "other_person",
+      "note": "Danny's Adderall dose (20 mg XR)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

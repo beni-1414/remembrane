@@ -1,0 +1,61 @@
+{
+  "id": "conv_p2_028",
+  "persona": "p2_chronic",
+  "date": "2026-09-17",
+  "source_app": "general_assistant",
+  "title": "Remembrance for Mom in the church bulletin",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "Sunday is 2 years since Mom passed. our church lets you put a short remembrance in the bulletin, 50 words max. her name was Ruth Ellen Carver, she was 89, she taught Sunday school for 40 years and made the best sour cream coffee cake in Morrow County"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "In loving memory of Ruth Ellen Carver (1935-2024)\n\nFor 40 years she taught Sunday school with patience, humor and a firm hand, and she welcomed everyone to her table. We miss her voice, her faith, and her kindness every day.\n\nLovingly remembered by her daughters, Dolores and Beverly, and their families.\n\n(48 words)"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "that made me cry, in a good way. its been a hard week. I've been going to the hospice grief group on thursday nights since spring and it helps but this time of year is rough. Bev wont even talk about it"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "I'm so sorry, Dolores. Anniversaries can bring everything back up, and it makes sense that this week is hard. It's good that you have the grief group, and it's okay if Bev grieves differently or isn't ready to talk. Be gentle with yourself this weekend."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "can you make one more version that mentions the coffee cake"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "In loving memory of Ruth Ellen Carver (1935-2024)\n\nSunday school teacher for 40 years, keeper of the best sour cream coffee cake in Morrow County, and the warmest welcome anyone ever had. We miss her every day.\n\nLovingly remembered by Dolores, Beverly and their families.\n\n(41 words)"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f96"
+      ],
+      "distractor": "other_person",
+      "note": "mother's death two years ago; not the patient"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f18"
+      ],
+      "note": "goes to a hospice grief group on Thursday nights since spring (sensitive, mental health)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

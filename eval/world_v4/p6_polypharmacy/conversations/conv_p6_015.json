@@ -1,0 +1,140 @@
+{
+  "id": "conv_p6_015",
+  "persona": "p6_polypharmacy",
+  "date": "2026-07-06",
+  "source_app": "work_agent",
+  "title": "June hours invoice",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need to send Walt my June invoice. pull my hours from the tracker"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling June entries from the project tracker.",
+      "tool_calls": [
+        {
+          "name": "timesheet_query",
+          "arguments": {
+            "user": "rkowalczyk",
+            "from": "2026-06-01",
+            "to": "2026-06-30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "timesheet_query",
+      "content": "{\"user\": \"rkowalczyk\", \"period\": \"2026-06-01 to 2026-06-30\", \"entries\": [{\"date\": \"2026-06-03\", \"project\": \"2026-014 Hidden Creek Commons\", \"task\": \"Pre-resubmittal mtg w/ Brightwater (Teams)\", \"hours\": 1.0}, {\"date\": \"2026-06-04\", \"project\": \"2026-011 Glenwood Hills Ph. 3\", \"task\": \"As-built review, Basin 2\", \"hours\": 3.25}, {\"date\": \"2026-06-09\", \"project\": \"2026-011 Glenwood Hills Ph. 3\", \"task\": \"Letter to Twp re: as-built deficiencies\", \"hours\": 1.5}, {\"date\": \"2026-06-12\", \"project\": \"2026-019 Asbury Rd Self Storage\", \"task\": \"Grading & E&S review\", \"hours\": 2.5}, {\"date\": \"2026-06-15\", \"project\": \"2026-019 Asbury Rd Self Storage\", \"task\": \"E&S review cont., sequence\", \"hours\": 3.0}, {\"date\": \"2026-06-16\", \"project\": \"2026-019 Asbury Rd Self Storage\", \"task\": \"Finalize comments\", \"hours\": 1.75}, {\"date\": \"2026-06-18\", \"project\": \"GEN-Millcreek\", \"task\": \"Twp staff mtg (monthly)\", \"hours\": 1.5}, {\"date\": \"2026-06-23\", \"project\": \"2026-021 Zuck Rd Dental Office\", \"task\": \"SWM review\", \"hours\": 4.0}, {\"date\": \"2026-06-24\", \"project\": \"2026-021 Zuck Rd Dental Office\", \"task\": \"SWM review cont., comments\", \"hours\": 2.25}, {\"date\": \"2026-06-29\", \"project\": \"2026-007 Harborcreek Twp MS4\", \"task\": \"Outfall inspection report QC\", \"hours\": 2.0}, {\"date\": \"2026-06-30\", \"project\": \"2026-021 Zuck Rd Dental Office\", \"task\": \"Call w/ applicant engineer\", \"hours\": 0.5}], \"total_hours\": 23.25, \"rate_on_file\": 95.0}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "June: **23.25 hours** across 11 entries, at your rate of $95/hr = **$2,208.75**.\n\nBy project:\n- 2026-019 Asbury Rd Self Storage: 7.25 h\n- 2026-021 Zuck Rd Dental Office: 6.75 h\n- 2026-011 Glenwood Hills Ph. 3: 4.75 h\n- 2026-007 Harborcreek MS4: 2.0 h\n- GEN-Millcreek staff meeting: 1.5 h\n- 2026-014 Hidden Creek Commons: 1.0 h\n\nAnything missing? You had a site visit on Glenwood Hills in June per your calendar that isn't in the tracker."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes the site visit, june 5, 2 hours with the drive. and mileage 18 miles round trip"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Adding it and building the invoice.",
+      "tool_calls": [
+        {
+          "name": "timesheet_add",
+          "arguments": {
+            "user": "rkowalczyk",
+            "date": "2026-06-05",
+            "project": "2026-011 Glenwood Hills Ph. 3",
+            "task": "Site visit, Basin 2 as-built",
+            "hours": 2.0,
+            "mileage": 18
+          }
+        },
+        {
+          "name": "create_invoice",
+          "arguments": {
+            "template": "RK_Consulting_Invoice",
+            "client": "Kessler & Ostrowski Engineering",
+            "period": "June 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "timesheet_add",
+      "content": "{\"status\": \"added\", \"entry_id\": \"TS-2026-0611\", \"new_total_hours\": 25.25}"
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "create_invoice",
+      "content": "{\"status\": \"draft\", \"invoice_no\": \"RK-2026-06\", \"bill_to\": \"Kessler & Ostrowski Engineering, Attn: Walter Kessler, P.E., 1420 Peach Street, Erie PA 16501\", \"lines\": [{\"desc\": \"Professional engineering review services, June 2026 (25.25 h @ $95.00)\", \"amount\": 2398.75}, {\"desc\": \"Mileage, 18 mi @ $0.70 (IRS 2026 rate)\", \"amount\": 12.6}], \"total\": 2411.35, \"terms\": \"Net 30\", \"attachment\": \"RK_June2026_timesheet_detail.pdf\"}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Invoice RK-2026-06 is drafted:\n- Services: 25.25 h × $95 = $2,398.75\n- Mileage: 18 mi × $0.70 = $12.60\n- **Total: $2,411.35**, Net 30, timesheet detail attached.\n\nEmail it to Walt?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "yes, usual note. and remind me I'm out the week of the 13th, no wait, I'm not, thats August. just send it"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "wkessler@kessler-ostrowski.example.com",
+            "subject": "Invoice RK-2026-06 (June 2026)",
+            "attachments": [
+              "RK-2026-06.pdf",
+              "RK_June2026_timesheet_detail.pdf"
+            ],
+            "body": "Walt,\n\nAttached is my invoice for June, 25.25 hours plus mileage for the Glenwood Hills site visit. Detail by project is in the second attachment.\n\nThanks,\nRay"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"timestamp\": \"2026-07-06T09:22:17-04:00\", \"to\": [\"wkessler@kessler-ostrowski.example.com\"]}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Sent to Walt at 9:22 AM."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "self-correction about his own schedule, not health"
+    }
+  ]
+}

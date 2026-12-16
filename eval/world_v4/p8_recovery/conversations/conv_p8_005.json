@@ -1,0 +1,106 @@
+{
+  "id": "conv_p8_005",
+  "persona": "p8_recovery",
+  "date": "2026-05-19",
+  "source_app": "general_assistant",
+  "title": "Kayla's graduation party",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "kayla's grad party is the 30th, backyard, figure 60 people. comparing 2 caterers. Zandy's quoted 1,840 for pulled pork + chicken + 3 sides, Bella Cucina 2,150 for pasta trays + chicken parm + salad. which is the better deal"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Per head for 60 people:\n- Zandy's: about $30.67/person\n- Bella Cucina: about $35.83/person\n\nA few things to check before deciding: whether either includes serving staff, chafers and sterno, plates and utensils, and delivery/setup. BBQ also holds better outdoors than pasta in late-May heat, and leftovers freeze well. If Bella Cucina includes setup and Zandy's doesn't, the gap shrinks."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "zandys includes chafers, no staff. bella includes a server for 3 hrs. kayla wants the pasta lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Then it's really about whether a server for three hours is worth about $310 to you. With 60 people and one of you working the grill or the door, it might be. And it's Kayla's party. If you want, I can draft an email to Bella Cucina confirming the date, headcount and server hours."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok bella it is, draft it. also drinks. denise is handling the beer, I'm getting soda, water, lemonade. and some decent non alcoholic stuff, what's actually good these days"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Draft to Bella Cucina:\n\n\"Hi, we'd like to book the pasta/chicken parm/salad package for 60 guests on Saturday, May 30, with delivery by 2:30 PM and a server from 3 to 6 PM, at the quoted $2,150. Please confirm what's included for setup and pickup. Thanks, Kevin Dombrowski\"\n\nFor non-alcoholic options people actually like: Athletic Brewing (Run Wild IPA, Upside Dawn), Heineken 0.0, Guinness 0, and for non-beer drinkers some sparkling options like Spindrift or a big batch of iced tea with lemon. A drink dispenser of lemonade with mint or berries looks nice in photos too."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "athletic is good, I'll get a couple cases. denise better get a lot of beer, my brother mike alone goes through a 30 rack over a weekend no problem"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ha, noted. For 60 people with a few heavy drinkers, a common rule is about 2 drinks per guest for the first hour and 1 per hour after, so for a 4-hour party roughly 10-12 cases of beer, plus the NA options. Want me to add a party checklist to your notes (tent, tables, chairs, ice, trash bags)?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yes pls, and send the bella email"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Sent the email to Bella Cucina and added a party checklist to your notes: tent rental, 8 tables, 60 chairs, 10 bags of ice, coolers, trash/recycling bags, bug spray, extension cords for the chafers, cornhole.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "events@bellacucinalv.com"
+            ],
+            "subject": "Graduation party May 30 - 60 guests"
+          }
+        },
+        {
+          "name": "create_note",
+          "arguments": {
+            "title": "Kayla grad party checklist"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f120"
+      ],
+      "distractor": "other_person",
+      "note": "brother Mike drinks heavily"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

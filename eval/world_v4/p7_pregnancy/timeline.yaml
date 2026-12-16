@@ -1,0 +1,2655 @@
+episodes:
+- id: e_appendicitis_2017
+  description: Acute appendicitis, laparoscopic appendectomy
+  body_site: abdomen (right lower quadrant)
+  onset: '2017-08-21'
+  status_at_end: resolved
+- id: e_ankle_2019
+  description: Right ankle sprain on a trail run
+  body_site: right ankle
+  onset: '2019-04-13'
+  status_at_end: resolved
+- id: e_irondef_2020
+  description: Iron deficiency without anemia, treated with oral iron
+  body_site: null
+  onset: '2020-02-10'
+  status_at_end: resolved
+- id: e_hypothyroid
+  description: Hashimoto's hypothyroidism on levothyroxine
+  body_site: thyroid
+  onset: '2021-03-09'
+  status_at_end: open
+- id: e_miscarriage_2024
+  description: Early pregnancy loss at about 7 weeks
+  body_site: null
+  onset: '2024-11-01'
+  status_at_end: resolved
+- id: e_pregnancy_2026
+  description: Pregnancy (LMP 2025-12-08, EDD 2026-09-14), ending in vaginal delivery after induction on 2026-09-09
+  body_site: null
+  onset: '2025-12-08'
+  status_at_end: resolved
+- id: e_nvp_2026
+  description: Nausea and vomiting of early pregnancy
+  body_site: null
+  onset: '2026-01-12'
+  status_at_end: resolved
+- id: e_gdm_2026
+  description: 'Gestational diabetes: diet, then bedtime NPH and breakfast lispro; insulin stopped at delivery; postpartum
+    2-hour OGTT ordered but not done'
+  body_site: null
+  onset: '2026-06-10'
+  status_at_end: open
+- id: e_anemia_2026
+  description: Iron deficiency anemia in pregnancy and postpartum, on oral iron
+  body_site: null
+  onset: '2026-06-30'
+  status_at_end: open
+- id: e_pelvic_2026
+  description: Pregnancy-related pelvic girdle pain (front of the pelvis)
+  body_site: pelvis (pubic symphysis)
+  onset: '2026-07-15'
+  status_at_end: vaguely_resolved
+- id: e_carpal_2026
+  description: Night-time numbness and tingling of both hands in late pregnancy (carpal tunnel)
+  body_site: both hands and wrists
+  onset: '2026-07-18'
+  status_at_end: quiet
+- id: e_heartburn_2026
+  description: Heartburn in late pregnancy
+  body_site: chest/upper abdomen
+  onset: '2026-07-25'
+  status_at_end: quiet
+- id: e_mastitis_2026
+  description: Lactational mastitis, right breast
+  body_site: right breast
+  onset: '2026-10-02'
+  status_at_end: resolved
+facts:
+- id: f01
+  date: '2014-09-20'
+  about: patient
+  who: null
+  kind: allergy
+  description: Hives and a diffuse rash after trimethoprim-sulfamethoxazole (Bactrim) for a UTI; sulfa allergy
+  body_site: null
+  drug: trimethoprim-sulfamethoxazole
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: &id001 []
+  said_in:
+  - conv_p7_034:m4
+  only_in_ehr: false
+  in_ehr:
+  - a1
+- id: f96
+  date: '2016-01-01'
+  about: other
+  who: mother (Carmen)
+  kind: condition
+  description: Mother has had type 2 diabetes for about ten years, on metformin
+  body_site: null
+  drug: metformin
+  dose: null
+  icd10: E11.9
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m5
+  only_in_ehr: false
+  in_ehr: &id002 []
+- id: f02
+  date: '2017-08-21'
+  about: patient
+  who: null
+  kind: condition
+  description: Acute appendicitis treated with laparoscopic appendectomy
+  body_site: abdomen (right lower quadrant)
+  drug: null
+  dose: null
+  icd10: K35.80
+  loinc: null
+  value: null
+  unit: null
+  episode: e_appendicitis_2017
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c1
+- id: f03
+  date: '2019-04-13'
+  about: patient
+  who: null
+  kind: injury
+  description: Right ankle sprain on a trail run, seen at urgent care
+  body_site: right ankle
+  drug: null
+  dose: null
+  icd10: S93.401A
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ankle_2019
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c2
+- id: f04
+  date: '2020-02-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 18 ng/mL (iron deficiency without anemia)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 18
+  unit: ng/mL
+  episode: e_irondef_2020
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o16
+  - c3
+- id: f123
+  date: '2020-02-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 12.4 g/dL (iron deficiency without anemia)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 12.4
+  unit: g/dL
+  episode: e_irondef_2020
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o17
+- id: f05
+  date: '2020-02-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started ferrous sulfate 325 mg daily for iron deficiency
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_irondef_2020
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m1
+- id: f06
+  date: '2020-06-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 41 ng/mL after four months of iron
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 41
+  unit: ng/mL
+  episode: e_irondef_2020
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o18
+- id: f07
+  date: '2020-06-15'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Ferrous sulfate course completed
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_irondef_2020
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m1
+- id: f08
+  date: '2021-03-09'
+  about: patient
+  who: null
+  kind: condition
+  description: Hypothyroidism due to Hashimoto's thyroiditis diagnosed
+  body_site: thyroid
+  drug: null
+  dose: null
+  icd10: E06.3
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_013:m6
+  - conv_p7_015:m5
+  only_in_ehr: false
+  in_ehr:
+  - c4
+- id: f09
+  date: '2021-03-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 8.9 mIU/L at diagnosis
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 8.9
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o1
+- id: f10
+  date: '2021-03-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: Thyroid peroxidase antibody 312 IU/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8099-4
+  value: 312
+  unit: IU/mL
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o3
+- id: f121
+  date: '2021-03-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: Free T4 0.8 ng/dL at diagnosis
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3024-7
+  value: 0.8
+  unit: ng/dL
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o2
+- id: f11
+  date: '2021-04-01'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started levothyroxine 50 mcg every morning
+  body_site: null
+  drug: levothyroxine
+  dose: 50 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m2
+- id: f12
+  date: '2021-06-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 4.6 mIU/L on levothyroxine 50 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 4.6
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o4
+- id: f13
+  date: '2021-06-17'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Levothyroxine increased from 50 to 75 mcg daily (her dose for the next four and a half years)
+  body_site: null
+  drug: levothyroxine
+  dose: 75 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m3
+- id: f14
+  date: '2022-01-11'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 2.1 mIU/L on 75 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 2.1
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o5
+- id: f97
+  date: '2022-03-01'
+  about: other
+  who: sister (Sofia)
+  kind: condition
+  description: Sister had two C-sections (2019 and 2022)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_007:m3
+  - conv_p7_027:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f15
+  date: '2023-11-14'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 1.6 mIU/L on 75 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 1.6
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o6
+- id: f100
+  date: '2024-05-01'
+  about: other
+  who: friend Jess
+  kind: condition
+  description: Friend Jess had gestational diabetes in 2024 and took metformin
+  body_site: null
+  drug: metformin
+  dose: null
+  icd10: O24.419
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f16
+  date: '2024-11-04'
+  about: patient
+  who: null
+  kind: condition
+  description: Early pregnancy loss at about 7 weeks (complete miscarriage, no procedure)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: O03.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_miscarriage_2024
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m9
+  only_in_ehr: false
+  in_ehr:
+  - c5
+- id: f17
+  date: '2025-06-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Preconception TSH 1.8 mIU/L on 75 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 1.8
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o7
+- id: f18
+  date: '2025-06-10'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started a daily prenatal vitamin (with iron and folic acid) while trying to conceive
+  body_site: null
+  drug: prenatal multivitamin
+  dose: 1 tablet daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_013:m6
+  - conv_p7_016:m10
+  only_in_ehr: false
+  in_ehr:
+  - m4
+- id: f19
+  date: '2025-06-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: HbA1c 5.2% (preconception)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 4548-4
+  value: 5.2
+  unit: '%'
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o27
+- id: f20
+  date: '2026-01-07'
+  about: patient
+  who: null
+  kind: condition
+  description: Pregnant (positive home test; LMP 2025-12-08, due date 2026-09-14); second pregnancy, first baby
+  body_site: null
+  drug: null
+  dose: null
+  icd10: Z33.1
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pregnancy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m3
+  - conv_p7_013:m2
+  only_in_ehr: false
+  in_ehr:
+  - c6
+  - o35
+- id: f21
+  date: '2026-01-12'
+  about: patient
+  who: null
+  kind: symptom
+  description: Nausea and vomiting of early pregnancy; lived on crackers for weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: O21.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_nvp_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_013:m8
+  only_in_ehr: false
+  in_ehr:
+  - c7
+- id: f22
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 3.4 mIU/L at 6 weeks on 75 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 3.4
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o8
+- id: f117
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: condition
+  description: Hypothyroidism complicating pregnancy added to the OB problem list
+  body_site: null
+  drug: null
+  dose: null
+  icd10: O99.281
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c8
+- id: f118
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 12.6 g/dL at the first prenatal visit
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 12.6
+  unit: g/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o19
+- id: f119
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 31 ng/mL at the first prenatal visit
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 31
+  unit: ng/mL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o20
+- id: f120
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: HbA1c 5.3% at the first prenatal visit
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 4548-4
+  value: 5.3
+  unit: '%'
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o28
+- id: f122
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Free T4 1.0 ng/dL at 6 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3024-7
+  value: 1.0
+  unit: ng/dL
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o9
+- id: f124
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: 'Prenatal panel: blood type O Rh positive, antibody screen negative, rubella immune, HBsAg, HIV and RPR nonreactive,
+    urine culture no growth'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 882-1
+  value: O Rh positive
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o37
+  - o38
+  - o39
+  - o40
+  - o41
+  - o42
+  - o43
+- id: f23
+  date: '2026-01-22'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Levothyroxine increased from 75 to 88 mcg daily for pregnancy
+  body_site: null
+  drug: levothyroxine
+  dose: 88 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_006:m4
+  only_in_ehr: false
+  in_ehr:
+  - m6
+- id: f24
+  date: '2026-02-03'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started doxylamine-pyridoxine (Diclegis) 2 tablets at bedtime for nausea
+  body_site: null
+  drug: doxylamine-pyridoxine
+  dose: 10 mg/10 mg, 2 tablets at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_nvp_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m5
+- id: f26
+  date: '2026-03-05'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 2.2 mIU/L on 88 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 2.2
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_006:m2
+  only_in_ehr: false
+  in_ehr:
+  - o10
+- id: f25
+  date: '2026-03-20'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped doxylamine-pyridoxine once the nausea eased (record still lists it as active)
+  body_site: null
+  drug: doxylamine-pyridoxine
+  dose: 10 mg/10 mg, 2 tablets at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_nvp_2026
+  resolves_episode: false
+  contradicts_ehr:
+  - m5
+  said_in:
+  - conv_p7_016:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f27
+  date: '2026-03-25'
+  about: patient
+  who: null
+  kind: symptom
+  description: Nausea of pregnancy gone by early second trimester (record still lists the problem as active)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: O21.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_nvp_2026
+  resolves_episode: true
+  contradicts_ehr:
+  - c7
+  said_in:
+  - conv_p7_013:m8
+  - conv_p7_016:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f95
+  date: '2026-05-06'
+  about: other
+  who: mother (Carmen)
+  kind: medication_start
+  description: 'Mother''s type 2 diabetes: A1c 8.4, her doctor is adding bedtime insulin glargine 10 units; she is afraid
+    of needles'
+  body_site: null
+  drug: insulin glargine
+  dose: 10 units at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_002:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f28
+  date: '2026-05-19'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 3.2 mIU/L at 23 weeks on 88 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 3.2
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_006:m2
+  only_in_ehr: false
+  in_ehr:
+  - o11
+- id: f29
+  date: '2026-05-19'
+  about: patient
+  who: null
+  kind: measurement
+  description: Free T4 0.9 ng/dL at 23 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3024-7
+  value: 0.9
+  unit: ng/dL
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o12
+- id: f30
+  date: '2026-05-21'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Levothyroxine increased from 88 to 100 mcg daily
+  body_site: null
+  drug: levothyroxine
+  dose: 100 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_006:m4
+  - conv_p7_013:m6
+  - conv_p7_016:m10
+  - conv_p7_027:m5
+  only_in_ehr: false
+  in_ehr:
+  - m7
+- id: f31
+  date: '2026-06-02'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 1-hour glucose challenge test at the lab (25 weeks)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_009:m12
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f32
+  date: '2026-06-02'
+  about: patient
+  who: null
+  kind: measurement
+  description: 1-hour 50 g glucose challenge 156 mg/dL (failed, cutoff 140)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1504-0
+  value: 156
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m3
+  - conv_p7_013:m10
+  - conv_p7_013:m12
+  only_in_ehr: false
+  in_ehr:
+  - o29
+- id: f115
+  date: '2026-06-02'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 11.2 g/dL at 25 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 11.2
+  unit: g/dL
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o21
+- id: f99
+  date: '2026-06-04'
+  about: other
+  who: friend Amara
+  kind: condition
+  description: Friend Amara is pregnant, due around November 8
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_010:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f33
+  date: '2026-06-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: 3-hour 100 g OGTT fasting glucose 98 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1558-6
+  value: 98
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m3
+  only_in_ehr: false
+  in_ehr:
+  - o30
+- id: f34
+  date: '2026-06-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: 3-hour 100 g OGTT 1-hour glucose 192 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1501-6
+  value: 192
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o31
+- id: f35
+  date: '2026-06-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: 3-hour 100 g OGTT 2-hour glucose 171 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1514-9
+  value: 171
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o32
+- id: f36
+  date: '2026-06-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: 3-hour 100 g OGTT 3-hour glucose 128 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1530-5
+  value: 128
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o33
+- id: f37
+  date: '2026-06-10'
+  about: patient
+  who: null
+  kind: condition
+  description: Gestational diabetes diagnosed (3 of 4 OGTT values high); diet and glucose monitoring first
+  body_site: null
+  drug: null
+  dose: null
+  icd10: O24.410
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m1
+  - conv_p7_013:m2
+  - conv_p7_016:m8
+  only_in_ehr: false
+  in_ehr:
+  - c9
+- id: f109
+  date: '2026-06-10'
+  about: hypothetical
+  who: null
+  kind: condition
+  description: Whether the gestational diabetes means she will end up with type 2 diabetes like her mother
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_011:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f38
+  date: '2026-06-15'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Diabetes education and dietitian visit; glucose meter; check fasting and 1 hour after each meal (targets under
+    95 fasting, under 140 after meals)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_013:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f39
+  date: '2026-06-15'
+  about: patient
+  who: null
+  kind: food
+  description: 'Carb plan from the dietitian: about 30 g at breakfast, 45 g at lunch and dinner, 15-30 g snacks, a bedtime
+    snack with protein'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_013:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f102
+  date: '2026-06-20'
+  about: other
+  who: sister-in-law Kelsey
+  kind: medication_taking
+  description: Sister-in-law Kelsey has hypothyroidism on levothyroxine 50 mcg and is trying to conceive, starting letrozole
+  body_site: null
+  drug: levothyroxine
+  dose: 50 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_015:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f110
+  date: '2026-06-21'
+  about: other
+  who: husband (Dan)
+  kind: injury
+  description: Dan tweaked his lower back carrying the dresser up the stairs
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_015:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f101
+  date: '2026-06-22'
+  about: other
+  who: coworker Hana
+  kind: care_contact
+  description: Coworker Hana had back surgery (microdiscectomy) and is out about three weeks
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_014:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f40
+  date: '2026-06-28'
+  about: patient
+  who: null
+  kind: measurement
+  description: Fasting glucose 96-104 mg/dL most mornings over two weeks on diet alone
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 41653-7
+  value: 96-104
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_016:m8
+  - conv_p7_020:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f41
+  date: '2026-06-30'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 10.4 g/dL at 29 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 10.4
+  unit: g/dL
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o22
+- id: f42
+  date: '2026-06-30'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 12 ng/mL at 29 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 12
+  unit: ng/mL
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_016:m10
+  only_in_ehr: false
+  in_ehr:
+  - o23
+- id: f43
+  date: '2026-06-30'
+  about: patient
+  who: null
+  kind: condition
+  description: Iron deficiency anemia in pregnancy
+  body_site: null
+  drug: null
+  dose: null
+  icd10: O99.013
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_016:m10
+  only_in_ehr: false
+  in_ehr:
+  - c10
+- id: f44
+  date: '2026-06-30'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started NPH insulin (Humulin N) 8 units at bedtime for high fasting glucose
+  body_site: null
+  drug: insulin NPH
+  dose: 8 units at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_016:m8
+  - conv_p7_020:m3
+  only_in_ehr: false
+  in_ehr:
+  - m8
+- id: f46
+  date: '2026-06-30'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes levothyroxine at about 6 am on an empty stomach and the prenatal with lunch; plans iron with dinner,
+    apart from the thyroid pill
+  body_site: null
+  drug: levothyroxine
+  dose: 100 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_016:m10
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f45
+  date: '2026-07-01'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started ferrous sulfate 325 mg once daily
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_016:m10
+  only_in_ehr: false
+  in_ehr:
+  - m9
+- id: f47
+  date: '2026-07-07'
+  about: patient
+  who: null
+  kind: dose_change
+  description: NPH increased from 8 to 10 units at bedtime
+  body_site: null
+  drug: insulin NPH
+  dose: 10 units at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_019:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f48
+  date: '2026-07-08'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Stomach cramping and constipation from ferrous sulfate
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg daily
+  icd10: K59.03
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_018:m10
+  - conv_p7_022:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f49
+  date: '2026-07-11'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped ferrous sulfate on her own because of constipation
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_022:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f50
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: dose_change
+  description: NPH increased from 10 to 12 units at bedtime
+  body_site: null
+  drug: insulin NPH
+  dose: 12 units at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_020:m4
+  - conv_p7_020:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f98
+  date: '2026-07-14'
+  about: other
+  who: father-in-law (Rick)
+  kind: care_contact
+  description: Father-in-law's left knee replacement on 2026-07-14
+  body_site: left knee
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_008:m3
+  - conv_p7_019:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f111
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 1.9 mIU/L at 31 weeks on 100 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 1.9
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o13
+- id: f112
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: measurement
+  description: Free T4 1.1 ng/dL at 31 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3024-7
+  value: 1.1
+  unit: ng/dL
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o14
+- id: f54
+  date: '2026-07-15'
+  about: patient
+  who: null
+  kind: symptom
+  description: Pelvic girdle pain at the front of the pelvis, worse rolling over in bed, on stairs and getting out of the
+    car
+  body_site: pelvis (pubic symphysis)
+  drug: null
+  dose: null
+  icd10: O26.893
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pelvic_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_022:m5
+  - conv_p7_023:m7
+  only_in_ehr: false
+  in_ehr:
+  - c12
+- id: f52
+  date: '2026-07-16'
+  about: patient
+  who: null
+  kind: measurement
+  description: Fasting glucose 86-93 mg/dL on NPH 12 units
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 41653-7
+  value: 86-93
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_020:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f53
+  date: '2026-07-16'
+  about: patient
+  who: null
+  kind: measurement
+  description: 1 hour after breakfast 145-152 mg/dL (oatmeal); lunch and dinner under 140
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 41653-7
+  value: 145-152
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_020:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f55
+  date: '2026-07-18'
+  about: patient
+  who: null
+  kind: symptom
+  description: Numbness and tingling in both hands at night (thumb to middle finger), waking her; night wrist splints
+  body_site: both hands and wrists
+  drug: null
+  dose: null
+  icd10: G56.03
+  loinc: null
+  value: null
+  unit: null
+  episode: e_carpal_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_022:m3
+  - conv_p7_023:m12
+  only_in_ehr: false
+  in_ehr:
+  - c11
+- id: f56
+  date: '2026-07-20'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Restarted ferrous sulfate every other day on the OB nurse's advice (record still says daily)
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg every other day
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr:
+  - m9
+  said_in:
+  - conv_p7_022:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f57
+  date: '2026-07-25'
+  about: patient
+  who: null
+  kind: symptom
+  description: Heartburn, worse at night
+  body_site: chest/upper abdomen
+  drug: null
+  dose: null
+  icd10: R12
+  loinc: null
+  value: null
+  unit: null
+  episode: e_heartburn_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f58
+  date: '2026-07-25'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Taking calcium carbonate (Tums) several times a day for heartburn
+  body_site: null
+  drug: calcium carbonate
+  dose: as needed, several tablets a day
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_heartburn_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f127
+  date: '2026-07-27'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'OB visit at 33 weeks: bilateral carpal tunnel and pelvic girdle pain diagnosed; night splints, support belt
+    and a PT referral'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c11
+  - c12
+- id: f59
+  date: '2026-07-28'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Physical therapy for the pelvic pain (OB referral); pregnancy support belt
+  body_site: pelvis (pubic symphysis)
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pelvic_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_023:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f103
+  date: '2026-07-30'
+  about: other
+  who: friend Amara
+  kind: condition
+  description: Amara's blood pressure is high in pregnancy; on labetalol with weekly checks
+  body_site: null
+  drug: labetalol
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_024:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f60
+  date: '2026-08-04'
+  about: patient
+  who: null
+  kind: measurement
+  description: 1 hour after breakfast still 150-165 mg/dL even with eggs and toast
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 41653-7
+  value: 150-165
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_025:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f61
+  date: '2026-08-04'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started insulin lispro (Humalog) 4 units before breakfast
+  body_site: null
+  drug: insulin lispro
+  dose: 4 units before breakfast
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_025:m2
+  - conv_p7_027:m5
+  only_in_ehr: false
+  in_ehr:
+  - m10
+- id: f62
+  date: '2026-08-04'
+  about: patient
+  who: null
+  kind: dose_change
+  description: NPH increased from 12 to 14 units at bedtime
+  body_site: null
+  drug: insulin NPH
+  dose: 14 units at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_025:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f63
+  date: '2026-08-06'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Twice-weekly non-stress tests from 34 weeks and a growth ultrasound on 2026-08-18
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pregnancy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_025:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f64
+  date: '2026-08-11'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Lispro increased from 4 to 6 units before breakfast
+  body_site: null
+  drug: insulin lispro
+  dose: 6 units before breakfast
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f65
+  date: '2026-08-11'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped taking Tums (calcium carbonate)
+  body_site: null
+  drug: calcium carbonate
+  dose: as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_heartburn_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m9
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f66
+  date: '2026-08-11'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started famotidine (Pepcid) 20 mg at bedtime, over the counter, OK'd by the OB nurse
+  body_site: null
+  drug: famotidine
+  dose: 20 mg at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_heartburn_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m9
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f67
+  date: '2026-08-11'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Induction of labor scheduled for 2026-09-08 (39 weeks) because of insulin-treated gestational diabetes
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pregnancy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f68
+  date: '2026-08-14'
+  about: hypothetical
+  who: null
+  kind: other
+  description: 'If the induction ends in a C-section: recovery time and when she could drive'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_027:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f125
+  date: '2026-08-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: 'Growth ultrasound at 36w1d: estimated fetal weight 2,980 g, 58th percentile'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 11727-5
+  value: 2980
+  unit: g
+  episode: e_pregnancy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o44
+  - o45
+- id: f126
+  date: '2026-08-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: Group B strep culture negative at 36 weeks
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 72607-5
+  value: negative
+  unit: null
+  episode: e_pregnancy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o46
+- id: f104
+  date: '2026-08-26'
+  about: other
+  who: mother (Carmen)
+  kind: medication_taking
+  description: Mother now uses glargine insulin pens and has to fly with them
+  body_site: null
+  drug: insulin glargine
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_029:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f69
+  date: '2026-09-09'
+  about: patient
+  who: null
+  kind: condition
+  description: Vaginal delivery of a baby girl at 39 weeks 2 days after induction (started 2026-09-08), with an epidural
+  body_site: null
+  drug: null
+  dose: null
+  icd10: Z37.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pregnancy_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m1
+  - conv_p7_032:m1
+  only_in_ehr: false
+  in_ehr:
+  - c13
+- id: f70
+  date: '2026-09-09'
+  about: patient
+  who: null
+  kind: injury
+  description: Second-degree perineal tear, stitched; sore for the first weeks
+  body_site: perineum
+  drug: null
+  dose: null
+  icd10: O70.1
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m5
+  only_in_ehr: false
+  in_ehr:
+  - c14
+- id: f71
+  date: '2026-09-09'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: NPH insulin stopped after delivery
+  body_site: null
+  drug: insulin NPH
+  dose: 14 units at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m5
+  - conv_p7_032:m3
+  - conv_p7_037:m3
+  only_in_ehr: false
+  in_ehr:
+  - m8
+- id: f72
+  date: '2026-09-09'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Lispro stopped after delivery
+  body_site: null
+  drug: insulin lispro
+  dose: 6 units before breakfast
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m5
+  - conv_p7_032:m3
+  - conv_p7_037:m3
+  only_in_ehr: false
+  in_ehr:
+  - m10
+- id: f113
+  date: '2026-09-09'
+  about: other
+  who: baby daughter (Nora)
+  kind: measurement
+  description: Baby's birth weight 7 lb 6 oz (7 lb 8 oz at the first pediatrician visit)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: 7 lb 6 oz
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m1
+  - conv_p7_031:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f73
+  date: '2026-09-10'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Levothyroxine back down from 100 to 75 mcg (pre-pregnancy dose) after delivery (OB list still shows 100 active)
+  body_site: null
+  drug: levothyroxine
+  dose: 75 mcg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr:
+  - m7
+  said_in:
+  - conv_p7_031:m5
+  - conv_p7_037:m2
+  - conv_p7_037:m3
+  - conv_p7_038:m6
+  only_in_ehr: false
+  in_ehr:
+  - m11
+- id: f74
+  date: '2026-09-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Postpartum fasting glucose 84 mg/dL in the hospital
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1558-6
+  value: 84
+  unit: mg/dL
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m5
+  - conv_p7_032:m3
+  only_in_ehr: false
+  in_ehr:
+  - o34
+- id: f75
+  date: '2026-09-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 9.6 g/dL the day after delivery
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 9.6
+  unit: g/dL
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o24
+- id: f76
+  date: '2026-09-11'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Ibuprofen 600 mg every 6 hours as needed after delivery
+  body_site: null
+  drug: ibuprofen
+  dose: 600 mg every 6 hours as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m5
+  only_in_ehr: false
+  in_ehr:
+  - m12
+- id: f116
+  date: '2026-09-11'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Docusate 100 mg twice daily as needed, given at discharge after delivery
+  body_site: null
+  drug: docusate sodium
+  dose: 100 mg twice daily as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m13
+- id: f77
+  date: '2026-09-12'
+  about: patient
+  who: null
+  kind: other
+  description: Exclusively breastfeeding
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_032:m3
+  - conv_p7_034:m2
+  - conv_p7_037:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f105
+  date: '2026-09-12'
+  about: other
+  who: baby daughter (Nora)
+  kind: measurement
+  description: 'Newborn jaundice: bilirubin recheck on day 3, no phototherapy needed'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_031:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f107
+  date: '2026-09-27'
+  about: other
+  who: mother (Carmen)
+  kind: symptom
+  description: Mother's ankles swelled badly after the flight and on her feet all day
+  body_site: both ankles
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_033:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f78
+  date: '2026-10-02'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Mastitis: fever 101.8 F, chills, red hot painful wedge on the right breast'
+  body_site: right breast
+  drug: null
+  dose: null
+  icd10: O91.22
+  loinc: null
+  value: null
+  unit: null
+  episode: e_mastitis_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_034:m2
+  - conv_p7_035:m3
+  only_in_ehr: false
+  in_ehr:
+  - c15
+- id: f79
+  date: '2026-10-03'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Cephalexin 500 mg four times a day for 10 days (sulfa allergy noted)
+  body_site: null
+  drug: cephalexin
+  dose: 500 mg four times daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_mastitis_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_034:m7
+  only_in_ehr: false
+  in_ehr:
+  - m14
+- id: f106
+  date: '2026-10-04'
+  about: other
+  who: friend Amara
+  kind: condition
+  description: Amara delivered at 35 weeks by C-section for preeclampsia; baby in the NICU
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_035:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f80
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Mastitis gone: no fever, right breast back to normal'
+  body_site: right breast
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_mastitis_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_035:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f81
+  date: '2026-10-12'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Finished the 10-day cephalexin course
+  body_site: null
+  drug: cephalexin
+  dose: 500 mg four times daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_mastitis_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_035:m3
+  only_in_ehr: false
+  in_ehr:
+  - m14
+- id: f82
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Six-week postpartum visit at the OB
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_037:m5
+  - conv_p7_039:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f83
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: TSH 2.6 mIU/L six weeks postpartum on 75 mcg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3016-3
+  value: 2.6
+  unit: mIU/L
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_037:m5
+  only_in_ehr: false
+  in_ehr:
+  - o15
+- id: f84
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 11.6 g/dL six weeks postpartum
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 11.6
+  unit: g/dL
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o25
+- id: f85
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 22 ng/mL six weeks postpartum
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 22
+  unit: ng/mL
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o26
+- id: f86
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: Edinburgh Postnatal Depression Scale score 6 (negative screen)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 71354-5
+  value: 6
+  unit: '{score}'
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o36
+- id: f87
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started norethindrone 0.35 mg daily (progestin-only pill) for contraception while breastfeeding
+  body_site: null
+  drug: norethindrone
+  dose: 0.35 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_037:m5
+  only_in_ehr: false
+  in_ehr:
+  - m15
+- id: f88
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Postpartum 2-hour 75 g glucose tolerance test ordered; not yet done
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gdm_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_039:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f89
+  date: '2026-10-21'
+  about: patient
+  who: null
+  kind: other
+  description: Cleared for exercise at the postpartum visit
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_038:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f90
+  date: '2026-10-22'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Still taking ferrous sulfate every other day
+  body_site: null
+  drug: ferrous sulfate
+  dose: 325 mg every other day
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anemia_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_037:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f91
+  date: '2026-10-27'
+  about: patient
+  who: null
+  kind: symptom
+  description: Pelvis/hips not noticed for weeks (vague resolution of the pelvic pain)
+  body_site: pelvis (pubic symphysis)
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_pelvic_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_038:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f92
+  date: '2026-10-27'
+  about: patient
+  who: null
+  kind: exercise
+  description: Walking 30-45 minutes most days, some bodyweight strength; no running since the spring
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_038:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f114
+  date: '2026-10-27'
+  about: patient
+  who: null
+  kind: symptom
+  description: Low, uneven energy that she links to the levothyroxine dose going back down
+  body_site: null
+  drug: null
+  dose: null
+  icd10: R53.83
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hypothyroid
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_038:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f93
+  date: '2026-11-04'
+  about: patient
+  who: null
+  kind: sleep
+  description: Broken sleep, about 5 hours, up for night feeds around 2 and 5
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_040:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f108
+  date: '2026-11-04'
+  about: other
+  who: baby daughter (Nora)
+  kind: care_contact
+  description: Baby's two-month checkup and vaccines
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p7_040:m12
+  only_in_ehr: false
+  in_ehr: *id002

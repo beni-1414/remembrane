@@ -1,0 +1,14 @@
+id: nutrition
+version: 1
+name: Diet and nutrition app
+class: non_clinical
+categories: [cond_diabetes_glucose, cond_digestive_liver, cond_kidney_urinary, cond_endocrine_metabolic,
+             cond_circulatory, cond_thyroid, med_diabetes, med_antithrombotic, med_gi, med_thyroid, med_cardiovascular,
+             med_supplement, allergy, vitals, lab_glucose, lab_lipids, lab_kidney, lab_thyroid, lab_liver, life_food]
+windows: {life_food: 90}
+card:
+  - {kinds: [allergy]}
+  - {kinds: [medication], status: [active, contested], categories: [med_diabetes, med_antithrombotic]}
+questions:
+  - "Any food allergies, intolerances or reactions?"
+  - "Any conditions or medicines that affect diet?"

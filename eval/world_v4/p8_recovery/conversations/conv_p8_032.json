@@ -1,0 +1,116 @@
+{
+  "id": "conv_p8_032",
+  "persona": "p8_recovery",
+  "date": "2026-10-05",
+  "source_app": "general_assistant",
+  "title": "Mom's hip surgery week",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "mom's surgery is thursday at 7:30am at st. luke's. renee has her wed night thru fri, I have the weekend. what do I need to know"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Some practical things for the week:\n- **Before:** nothing to eat or drink after midnight unless the hospital said otherwise; bring her medication list, ID, insurance card, glasses, and loose comfortable clothes for going home.\n- **Home setup:** clear rugs and cords, put things she uses daily at waist height, a raised toilet seat or commode, a firm chair with arms, night lights from bedroom to bathroom.\n- **Weekend:** she'll probably still need help getting in and out of bed, with socks and shoes, and in the shower. Keep up with the pain medicine schedule and the blood-thinner if they prescribe one."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "they told her to skip her lisinopril the morning of. she's on the same one I am lol, the family special. and mike was supposed to help this weekend but mike got arrested for a DUI driving home from danny's wedding so he's out. long story"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "I'm sorry, that's a lot on top of your mom's surgery. Skipping lisinopril the morning of surgery is a common instruction, since it can make blood pressure drop under anesthesia; she can usually restart it the next day unless they say otherwise. Want me to add a reminder for her to restart it, and a contact list for the weekend (surgeon's office, pharmacy, Renee)?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes both. and order her a raised toilet seat and a grabber thing to her house, 1144 n 22nd st"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Searching for a raised toilet seat with arms and a reacher.",
+      "tool_calls": [
+        {
+          "name": "product_search",
+          "arguments": {
+            "query": "raised toilet seat with handles hip replacement",
+            "max_price": 60
+          }
+        },
+        {
+          "name": "product_search",
+          "arguments": {
+            "query": "reacher grabber 32 inch",
+            "max_price": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "product_search",
+      "content": "{\"results\": [{\"title\": \"Drive Medical Raised Toilet Seat with Removable Arms, 4 in\", \"price\": 42.99, \"rating\": 4.5, \"delivery\": \"Oct 7\"}, {\"title\": \"Vive 3.5 in Raised Toilet Seat with Handles\", \"price\": 39.95, \"rating\": 4.4, \"delivery\": \"Oct 8\"}, {\"title\": \"RMS 32 in Reacher Grabber, foldable\", \"price\": 13.97, \"rating\": 4.6, \"delivery\": \"Oct 7\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ordered the Drive Medical raised seat with removable arms ($42.99) and the RMS 32\" reacher ($13.97), both arriving Wednesday Oct 7 at 1144 N 22nd St, before she gets home. Added a reminder for Friday morning: 'Mom: restart lisinopril today unless the surgeon said otherwise,' and a weekend contact list in your notes.",
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "arguments": {
+            "items": [
+              "Drive Medical Raised Toilet Seat",
+              "RMS Reacher"
+            ],
+            "ship_to": "1144 N 22nd St, Allentown, PA"
+          }
+        },
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "text": "Mom: restart lisinopril today unless surgeon said otherwise",
+            "time": "2026-10-09T08:00:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "thank you. what a week"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f128",
+        "f129"
+      ],
+      "distractor": "other_person",
+      "note": "mother takes lisinopril and was told to skip it the morning of surgery; brother arrested for DUI after the cousin's wedding (other people)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

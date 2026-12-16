@@ -1,0 +1,1750 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b",
+   "resource": {
+    "birthDate": "1974-02-17",
+    "gender": "female",
+    "id": "89b67df4-caa6-5a3e-abdf-bf581384045b",
+    "name": [
+     {
+      "family": "Brennan",
+      "given": [
+       "Joanna"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "G43.009",
+       "display": "Migraine without aura, not intractable, without status migrainosus",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "56097005",
+       "display": "Migraine without aura, not intractable, without status migrainosus",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Migraine without aura, not intractable, without status migrainosus"
+    },
+    "id": "22fc8221-b114-5bf4-8d87-f97ff8843782",
+    "onsetDateTime": "2018-03-05",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E06.3",
+       "display": "Hashimoto's thyroiditis",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "21983002",
+       "display": "Hashimoto's thyroiditis",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hashimoto's thyroiditis"
+    },
+    "id": "ef1ef1ce-830d-5e71-b76a-581f36f4fc24",
+    "onsetDateTime": "2019-03-18",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E03.9",
+       "display": "Hypothyroidism, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "40930008",
+       "display": "Hypothyroidism, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hypothyroidism, unspecified"
+    },
+    "id": "524f7e9c-0964-5a2c-8997-9ec1d915527f",
+    "onsetDateTime": "2019-03-18",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S82.65XA",
+       "display": "Nondisplaced fracture of lateral malleolus of left fibula, initial encounter for closed fracture",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Nondisplaced fracture of lateral malleolus of left fibula, initial encounter for closed fracture",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Nondisplaced fracture of lateral malleolus of left fibula, initial encounter for closed fracture"
+    },
+    "id": "f2a459b2-fe05-50d2-8ddd-f5c66964d5bb",
+    "onsetDateTime": "2017-01-14",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F43.22",
+       "display": "Adjustment disorder with anxiety",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "192611004",
+       "display": "Adjustment disorder with anxiety",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Adjustment disorder with anxiety"
+    },
+    "id": "ebb68907-2ae6-5983-93e5-740c566c9e4b",
+    "onsetDateTime": "2020-12-07",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E55.9",
+       "display": "Vitamin D deficiency, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "34713006",
+       "display": "Vitamin D deficiency, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Vitamin D deficiency, unspecified"
+    },
+    "id": "98477520-8a7f-5d7f-a438-ee9e6d40f3d5",
+    "onsetDateTime": "2024-09-23",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E78.5",
+       "display": "Hyperlipidemia, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "55822004",
+       "display": "Hyperlipidemia, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hyperlipidemia, unspecified"
+    },
+    "id": "353a7e35-1571-5dbe-a2f6-3a57b84a6960",
+    "onsetDateTime": "2023-11-06",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "N95.1",
+       "display": "Menopausal and female climacteric states (perimenopausal vasomotor symptoms)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Menopausal and female climacteric states (perimenopausal vasomotor symptoms)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Menopausal and female climacteric states (perimenopausal vasomotor symptoms)"
+    },
+    "id": "02994aad-8b10-5126-8523-30d48e55633a",
+    "onsetDateTime": "2025-10-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S39.012A",
+       "display": "Strain of muscle, fascia and tendon of lower back, initial encounter",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Strain of muscle, fascia and tendon of lower back, initial encounter",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Strain of muscle, fascia and tendon of lower back, initial encounter"
+    },
+    "id": "db681d2f-eb53-561c-9a74-94d4b56c6c7f",
+    "onsetDateTime": "2026-07-08",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "R00.2",
+       "display": "Palpitations",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "80313002",
+       "display": "Palpitations",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Palpitations"
+    },
+    "id": "732de082-0120-5062-a4bf-8ba15a89bf68",
+    "onsetDateTime": "2026-08-11",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "G43.109",
+       "display": "Migraine with aura, not intractable, without status migrainosus",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "4473006",
+       "display": "Migraine with aura, not intractable, without status migrainosus",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Migraine with aura, not intractable, without status migrainosus"
+    },
+    "id": "37838c69-4087-5954-aa26-39673926ce7d",
+    "onsetDateTime": "2026-06-09",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2018-03-05",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet at migraine onset, may repeat in 2 hours, max 200 mg/day"
+     }
+    ],
+    "id": "9a16b7eb-9829-5ab9-9660-1eaa60ccfabb",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "313161",
+       "display": "sumatriptan 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sumatriptan 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2022-04-11",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet at migraine onset, may repeat in 2 hours, max 200 mg/day"
+     }
+    ],
+    "id": "bbca423e-4b14-51ff-89bc-2cb57a52d5a7",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "313160",
+       "display": "sumatriptan 100 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sumatriptan 100 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2019-03-18",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily on an empty stomach"
+     }
+    ],
+    "id": "f0d8ceed-ff50-5fe6-a83d-cee13b5236bb",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966221",
+       "display": "levothyroxine sodium 0.05 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.05 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2019-05-21",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily on an empty stomach"
+     }
+    ],
+    "id": "9878c802-44f0-59b3-81aa-562c724b0c36",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966222",
+       "display": "levothyroxine sodium 0.075 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.075 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-14",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily, 30-60 min before breakfast or coffee"
+     }
+    ],
+    "id": "efad6c4c-cb47-52fb-b4cf-8024cfe7a4ae",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966253",
+       "display": "levothyroxine sodium 0.088 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.088 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily, 30-60 min before breakfast or coffee"
+     }
+    ],
+    "id": "8cd63d56-0ac3-57bd-9064-2613a3978112",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966222",
+       "display": "levothyroxine sodium 0.075 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.075 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2024-09-23",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet daily (OTC)"
+     }
+    ],
+    "id": "895d0eb0-3124-537f-9098-764408cbefc9",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "801663",
+       "display": "cholecalciferol 0.05 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "cholecalciferol 50 MCG (2000 UNT) Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-06-09",
+    "dosageInstruction": [
+     {
+      "text": "Apply 1 patch to lower abdomen twice weekly"
+     }
+    ],
+    "id": "3f00b2b8-499b-5fd1-91b4-433273688191",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "403922",
+       "display": "168 HR estradiol 0.00156 MG/HR Transdermal System",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "estradiol 0.0375 MG/Day Transdermal System"
+    },
+    "requester": {
+     "display": "Dr. Laura Chen"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-06-09",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule by mouth at bedtime"
+     }
+    ],
+    "id": "6ebbf459-dbdb-547c-8c4a-70f6d684416d",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "260243",
+       "display": "progesterone 100 MG Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "progesterone 100 MG Oral Capsule"
+    },
+    "requester": {
+     "display": "Dr. Laura Chen"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-07-08",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth at bedtime as needed for muscle spasm, #15"
+     }
+    ],
+    "id": "38bf9435-9ef8-584b-8321-dc406a700391",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "828320",
+       "display": "cyclobenzaprine hydrochloride 5 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "cyclobenzaprine hydrochloride 5 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Mark Feeney, PA-C"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-07-08",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth three times daily with food for 7 days"
+     }
+    ],
+    "id": "388e66ed-a08e-57f2-86a1-490428af6549",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "197806",
+       "display": "ibuprofen 600 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ibuprofen 600 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Mark Feeney, PA-C"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-11",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet at migraine onset, may repeat in 2 hours, max 30 mg/day"
+     }
+    ],
+    "id": "cefbe75a-5559-5018-825a-53aee26bc07c",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "314209",
+       "display": "rizatriptan 10 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "rizatriptan 10 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raghunathan"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "2670",
+       "display": "Codeine",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Codeine"
+    },
+    "criticality": "low",
+    "id": "16c339f8-2d7e-5156-8a30-aa81a875c2e3",
+    "patient": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "nausea and vomiting (intolerance)"
+         }
+        ],
+        "text": "nausea and vomiting (intolerance)"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2018-03-05",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "37418",
+       "display": "Sumatriptan",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Sumatriptan"
+    },
+    "criticality": "low",
+    "id": "c8cdcad6-eb4f-5aba-a7b0-0d5c20aeb517",
+    "patient": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "chest tightness and jaw tightness for about an hour (intolerance)"
+         }
+        ],
+        "text": "chest tightness and jaw tightness for about an hour (intolerance)"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2026-08-11",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-03-11",
+    "id": "219ebe03-7d1e-5a47-901f-fd7bf4264d0a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 8.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8099-4",
+       "display": "Thyroperoxidase Ab [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyroperoxidase Ab [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-03-11",
+    "id": "9bf6eff0-08aa-5f3a-b635-5950dc016fb5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "IU/mL",
+     "value": 312.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-03-11",
+    "id": "59e464ad-d02c-5fc6-9a00-f8ffbafb97e5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 0.7
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-05-20",
+    "id": "35b5798a-f578-5407-912d-c1e92fdfbb0d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 5.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-08-26",
+    "id": "26e14282-4e3f-5be9-b5df-49137a4d51cf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2020-09-14",
+    "id": "8944a0d9-f2cf-57ec-8483-ff84dd5ddb7d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 1.7
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2021-10-04",
+    "id": "490cdfda-9575-5f84-b4ce-6627b8912951",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-10-17",
+    "id": "4bd01ec2-5a54-51db-96f5-6c92f66afb2b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 1.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-11-06",
+    "id": "5c9ef3bd-d9d7-5001-a6f8-35dbb8bfc5e0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-09-23",
+    "id": "692a9641-b024-5351-be9c-ddfba35ee2ba",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "7cb35307-65f2-58d7-99e9-ce951a585c66",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 3.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-01-26",
+    "id": "bb3f013d-1257-52d5-a316-4acb5f84174c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 4.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-12",
+    "id": "d1693af1-0157-54e3-8fc4-86ceb2789823",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 6.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-12",
+    "id": "5a3cc806-d3e7-5fb6-ac34-43a8aa61a254",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 0.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-11",
+    "id": "e31ba89e-2a44-5aeb-857b-cdbb44ea0fe9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 0.31
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyroxine (T4) free [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-11",
+    "id": "7985e2fa-f345-5d19-8e31-c5bd35282fb7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 1.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-14",
+    "id": "e4a39b70-68a0-52c9-b199-56ee0c844bbd",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 1.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2093-3",
+       "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-11-06",
+    "id": "d27e8290-d59c-5a4e-a138-13119d5316b4",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 228.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2023-11-06",
+    "id": "6e005697-8ed3-5f48-9f16-29acf7155ec8",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 142.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2085-9",
+       "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-11-06",
+    "id": "e2ee617d-8408-5286-a678-595a41d162e3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 61.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "62292-8",
+       "display": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-09-23",
+    "id": "db53cd91-6690-5035-907b-3edcdb37a9a7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 22.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2093-3",
+       "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "ca888d75-45e6-5aa0-93d5-0f6f0671b976",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 236.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "5ed7de5d-a527-5203-aaab-a6e76e7a433b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 151.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2085-9",
+       "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "0a8c4fd6-293f-5eaa-8d10-d4b3c7d5d815",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 58.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "15067-2",
+       "display": "Follitropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Follitropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "3b635ee1-0f96-5ff6-9da3-847f7b4ca53c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mIU/mL",
+     "value": 41.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c/Hemoglobin.total in Blood"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "b1db827e-b468-5d6b-81da-f567c905d120",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "11f3632e-8e67-5002-aaa2-9e9a9391e912",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 126.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "b129dcdc-f3d6-52a6-8bcc-27a665098dcf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 80.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2025-10-20",
+    "id": "07fee24e-d18d-51ff-bdd0-5af7a466b6c1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 71.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-01-26",
+    "id": "384b3020-8fd1-5319-9d9b-8888d1fc15c6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 132.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-01-26",
+    "id": "e096d5bb-be2b-5545-b18b-def4f6fb43f7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 84.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-07-08",
+    "id": "6a17954a-2050-534d-95b1-050a628426e3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 138.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-07-08",
+    "id": "bfa9194a-6d8a-54c5-9a71-c05dc6ebde83",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 86.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8867-4",
+       "display": "Heart rate",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Heart rate"
+    },
+    "effectiveDateTime": "2026-08-11",
+    "id": "bf96f078-ad8e-511a-866b-19feac49439a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "/min",
+     "value": 102.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-08-11",
+    "id": "a202f504-32e3-5a08-8442-f30419170bdc",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 69.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-11",
+    "id": "fb4fbf4b-6b6e-58f8-a7cb-ef1610eed57b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 134.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-11",
+    "id": "128525ed-174d-5619-9c59-9f4db74b0413",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:89b67df4-caa6-5a3e-abdf-bf581384045b"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 78.0
+    }
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

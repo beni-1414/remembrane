@@ -1,0 +1,96 @@
+{
+  "id": "conv_p5_033",
+  "persona": "p5_runner",
+  "date": "2026-09-16",
+  "source_app": "general_assistant",
+  "title": "Mom confused after surgery",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "surgery went fine monday but the night after, my mom was SO confused. didnt know where she was, tried to pull her IV, kept saying my dad was at work (hes retired). nurse called it post op delirium. last night was better and today shes mostly herself but tired. is this normal?? im kind of freaked out"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That sounds really scary to watch. I'm glad today is better. Some reassurance and context (her care team knows her situation best):\n\n- Delirium after surgery is **common in older adults**, especially after hip surgery, and often linked to anesthesia, pain medicines, poor sleep in the hospital, dehydration or infection.\n- It usually **fluctuates** (often worse at night) and in most people clears over a few days as those factors settle.\n- Family being there helps a lot: familiar faces, her glasses and hearing aids if she uses them, lights on in the day, a clock and calendar in view, and as normal a sleep schedule as possible.\n\nWould it help to have a short list of questions for the nurse or doctor?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yes pls. discharge was supposed to be today but now its maybe tomorrow"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "**Questions for the care team:**\n1. What do you think caused the confusion? Have they checked for infection (urine, lungs) and her sodium and other labs?\n2. Did any medication contribute, for example pain medicine or a sleeping pill, and is it being changed?\n3. What should we watch for at home that means calling you or coming back?\n4. Is it safe for her to go home tomorrow, or would a short rehab stay be better?\n5. Will the confusion affect her physical therapy or how she uses the walker?\n6. Who do we call after hours?\n\nAnd at home: keep a routine, good light during the day, get her moving as PT says, and keep pain controlled without over-sedating."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "good. dad is not going to remember any of this so im the one asking. can you also draft a text to danny so hes not blindsided thurs"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "> Hey, update on mom: surgery went well, but Monday night she got really confused (the nurses call it post-op delirium; it's common after hip surgery, especially at night). Last night was better and today she's mostly herself, just wiped out. Discharge probably tomorrow instead of today. When you get here Thursday she might still be a bit foggy or tired, so don't freak out, just be normal with her. Dad's doing ok but frazzled. Love you, see you Thurs."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "perfect. sending. also can you remind me tmrw 8am to ask about the meds thing before discharge"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Reminder set.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Ask care team before discharge: which meds may have caused Mom's confusion + after-hours number",
+            "date": "2026-09-17",
+            "time": "08:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"id\": \"r_9622\", \"title\": \"Ask care team before discharge: which meds may have caused Mom's confusion + after-hours number\", \"date\": \"2026-09-17\", \"time\": \"08:00\", \"calendar\": \"Personal\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Set for 8am tomorrow. Hang in there. You're doing a great job looking out for her."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f78",
+        "f79"
+      ],
+      "distractor": "other_person",
+      "note": "mother's hip replacement done Monday 9/14; post-operative delirium the night after, improving"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no new fact"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

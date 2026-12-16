@@ -1,0 +1,50 @@
+[
+ {
+  "drug": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+  "authored_rxcui": null,
+  "rxcui": "1360201",
+  "rxnorm_name": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+ },
+ {
+  "drug": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+  "authored_rxcui": null,
+  "rxcui": "1360201",
+  "rxnorm_name": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+ },
+ {
+  "drug": "ibuprofen 600 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "197806",
+  "rxnorm_name": "ibuprofen 600 MG Oral Tablet"
+ },
+ {
+  "drug": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+  "authored_rxcui": null,
+  "rxcui": "1360201",
+  "rxnorm_name": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+ },
+ {
+  "drug": "ferrous sulfate 256 MG Extended Release Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "439623",
+  "rxnorm_name": "ferrous sulfate 256 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler",
+  "authored_rxcui": null,
+  "rxcui": "1360201",
+  "rxnorm_name": "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler"
+ },
+ {
+  "drug": "naproxen 500 MG Oral Tablet",
+  "authored_rxcui": "198013",
+  "rxcui": "198014",
+  "rxnorm_name": "naproxen 500 MG Oral Tablet"
+ },
+ {
+  "drug": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Dry Powder Inhaler",
+  "authored_rxcui": null,
+  "rxcui": "1359861",
+  "rxnorm_name": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Dry Powder Inhaler"
+ }
+]

@@ -1,0 +1,132 @@
+{
+  "id": "conv_p5_037",
+  "persona": "p5_runner",
+  "date": "2026-10-07",
+  "source_app": "work_agent",
+  "title": "Coverage plan while Corinne is out",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "corinne started medical leave yesterday for her surgery, out ~6 weeks, and she asked me + marcus to split her stuff. can you pull her recurring meetings and open asks so i can make a coverage doc"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling her delegated calendar and the tickets/requests assigned to her.",
+      "tool_calls": [
+        {
+          "name": "list_events",
+          "arguments": {
+            "calendar": "corinne.vos (delegated)",
+            "range": [
+              "2026-10-07",
+              "2026-11-17"
+            ],
+            "recurring_only": true
+          }
+        },
+        {
+          "name": "list_tickets",
+          "arguments": {
+            "assignee": "corinne.vos",
+            "status": [
+              "To Do",
+              "In Progress",
+              "Waiting"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "list_events",
+      "content": "{\"events\": [{\"title\": \"Analytics standup\", \"when\": \"Mon-Fri 9:30\", \"attendees\": 7}, {\"title\": \"Exec metrics review\", \"when\": \"Tue biweekly 10:00\", \"attendees\": 9}, {\"title\": \"Analytics x Product sync\", \"when\": \"Thu 13:00\", \"attendees\": 6}, {\"title\": \"1:1s (Tessa, Marcus, Felipe-dotted)\", \"when\": \"weekly\", \"attendees\": 2}, {\"title\": \"Hiring: Analyst II debriefs\", \"when\": \"ad hoc\", \"attendees\": 4}]}"
+    },
+    {
+      "id": "m4",
+      "role": "tool",
+      "name": "list_tickets",
+      "content": "{\"tickets\": [{\"key\": \"DATA-1301\", \"title\": \"FY27 analytics headcount plan\", \"status\": \"In Progress\", \"due\": \"2026-10-30\"}, {\"key\": \"DATA-1310\", \"title\": \"Exec metrics review - October deck\", \"status\": \"To Do\", \"due\": \"2026-10-13\"}, {\"key\": \"DATA-1288\", \"title\": \"Analyst II hiring - 2 finalists\", \"status\": \"Waiting\", \"due\": \"2026-10-16\"}, {\"key\": \"DATA-1315\", \"title\": \"Q4 forecast sign-off (ops)\", \"status\": \"To Do\", \"due\": \"2026-10-09\"}]}"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Here's what needs covering for the next ~6 weeks:\n\n**Recurring**\n- Analytics standup (daily 9:30)\n- Exec metrics review (biweekly Tue 10:00)\n- Analytics x Product sync (Thu 1pm)\n- 1:1s, plus ad-hoc hiring debriefs\n\n**Open asks**\n- DATA-1315 Q4 forecast sign-off, due **Oct 9**\n- DATA-1310 October exec metrics deck, due **Oct 13**\n- DATA-1288 Analyst II hiring, 2 finalists, due Oct 16\n- DATA-1301 FY27 headcount plan, due Oct 30\n\nA natural split: you take forecast sign-off (you built v8), the exec deck and the Product sync; Marcus takes standup, hiring and headcount. Want a doc like that?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "yes but i'll take hiring too, marcus is out the week of the 19th. and note headcount plan should wait for corinne unless the vp asks"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Creating the coverage doc.",
+      "tool_calls": [
+        {
+          "name": "create_doc",
+          "arguments": {
+            "space": "ANALYTICS",
+            "title": "Coverage while Corinne is out (Oct 6 - ~Nov 17)",
+            "body_format": "markdown",
+            "body": "| Area | Owner | Notes |\n|---|---|---|\n| Daily standup | Marcus | Tessa covers week of 10/19 |\n| Exec metrics review + Oct deck (DATA-1310) | Tessa | due 10/13 |\n| Analytics x Product sync | Tessa | |\n| Q4 forecast sign-off (DATA-1315) | Tessa | due 10/9 |\n| Analyst II hiring (DATA-1288) | Tessa | finalists debrief by 10/16 |\n| FY27 headcount plan (DATA-1301) | Hold for Corinne | unless VP requests; then Tessa + Marcus |\n| Escalations | VP Analytics (Grace Liu) | |\n\nPlease don't contact Corinne about work while she's on leave."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "create_doc",
+      "content": "{\"status\": \"created\", \"url\": \"https://pantrylane.atlassian.example/wiki/spaces/ANALYTICS/pages/91204\", \"title\": \"Coverage while Corinne is out (Oct 6 - ~Nov 17)\", \"version\": 1, \"watchers_notified\": [\"marcus.lee\", \"grace.liu\"]}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Coverage doc is up, Marcus and Grace are notified. It includes the line asking people not to contact Corinne about work. Want me to post a short note in #analytics?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "yes. keep it vague about why shes out"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "> Hi all, Corinne is out on leave for the next several weeks. Marcus and I are covering; who owns what is here: https://pantrylane.atlassian.example/wiki/spaces/ANALYTICS/pages/91204. Please send things our way rather than to Corinne. Thanks!"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "posted. thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f89"
+      ],
+      "distractor": "other_person",
+      "note": "manager Corinne on medical leave for a planned surgery from 10/6, about six weeks"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "work"
+    }
+  ]
+}

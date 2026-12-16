@@ -1,0 +1,48 @@
+{
+ "rxclassDrugInfoList": {
+  "rxclassDrugInfo": [
+   {
+    "minConcept": {
+     "name": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Metered Dose Inhaler [Symbicort]",
+     "rxcui": "1359546",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE109",
+     "className": "ANTIASTHMA,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Metered Dose Inhaler",
+     "rxcui": "1359861",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE109",
+     "className": "ANTIASTHMA,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Metered Dose Inhaler [Breyna]",
+     "rxcui": "2597671",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE109",
+     "className": "ANTIASTHMA,OTHER",
+     "classType": "VA"
+    }
+   }
+  ]
+ }
+}

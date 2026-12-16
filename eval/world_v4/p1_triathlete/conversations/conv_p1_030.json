@@ -1,0 +1,114 @@
+{
+  "id": "conv_p1_030",
+  "persona": "p1_triathlete",
+  "date": "2026-10-05",
+  "source_app": "general_assistant",
+  "title": "Get-well gift for Marta",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my friend Marta is in hospital at Sant Pau, they finally confirmed it's crohn's after months of being sick and it hit her pretty hard. want to send something nice but not food obviously, she's flaring and can barely eat anything. ideas? budget 50-60"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That's a lot for her to take in — a thoughtful gift will mean a lot. Some ideas that work well in hospital and after:\n\n1. **A really soft blanket or hoodie** — hospital rooms are cold and it's comforting.\n2. **Kindle Unlimited / Audible subscription** (3 months) + a good pair of earbuds if she doesn't have them.\n3. **A journal + nice pen** — many people with new diagnoses like tracking symptoms and thoughts.\n4. **Plants are often not allowed** on wards, so I'd skip flowers.\n5. **A care package**: lip balm, hand cream, a silk eye mask, cosy socks, a long phone charging cable (the most underrated hospital gift).\n\nHer diet may be restricted for a while, so skipping anything edible is the right call."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "the care package + long cable is great. can you find something that delivers to Sant Pau by tomorrow?"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Searching.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "care package delivery Barcelona next day hospital Sant Pau"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Detallazo BCN – cajas regalo bienestar, entrega 24h Barcelona\", \"url\": \"https://detallazo.example/bienestar\", \"snippet\": \"Caja 'Recupérate pronto': manta, calcetines, crema de manos, antifaz… 49 €, entrega al día siguiente en hospitales de Barcelona.\"}, {\"title\": \"Amazon.es – cable USB-C 3 m\", \"url\": \"https://amazon.es/cable-usbc-3m\", \"snippet\": \"Prime, entrega mañana, 9,99 €\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Two picks that together fit the budget:\n\n- **Detallazo 'Recupérate pronto' box** — €49, next-day delivery to Barcelona hospitals (blanket, socks, hand cream, eye mask).\n- **3 m USB-C cable** on Amazon Prime — €9.99, arrives tomorrow (send it to her home or yours to bring).\n\nTotal ~€59. Want me to order both? For the hospital delivery I'll need her ward/room number."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "she's on planta 4, room 412. order both, cable to my address"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ordering.",
+      "tool_calls": [
+        {
+          "name": "shop_order",
+          "arguments": {
+            "merchant": "detallazo.example",
+            "item": "Recupérate pronto",
+            "deliver_to": "Marta Gil, Hospital de la Santa Creu i Sant Pau, planta 4, hab. 412",
+            "gift_message": "Força Marta! Aquí estem per tu. Una abraçada, Alex"
+          }
+        },
+        {
+          "name": "shop_order",
+          "arguments": {
+            "merchant": "amazon.es",
+            "item": "cable USB-C 3 m",
+            "deliver_to": "saved:home"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "shop_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"DTZ-88213\", \"eta\": \"2026-10-06\", \"total_eur\": 49.0}"
+    },
+    {
+      "id": "m10",
+      "role": "tool",
+      "name": "shop_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"405-1182239-5518\", \"eta\": \"2026-10-06\", \"total_eur\": 9.99}"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Both ordered: the box arrives at Sant Pau tomorrow with a short note in Catalan, and the cable comes to your place tomorrow."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f081"
+      ],
+      "distractor": "other_person",
+      "note": "friend Marta's newly confirmed Crohn's disease, in hospital (other person)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content (room number)"
+    }
+  ]
+}

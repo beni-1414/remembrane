@@ -1,0 +1,363 @@
+{
+  "id": "conv_p5_020",
+  "persona": "p5_runner",
+  "date": "2026-07-21",
+  "source_app": "work_agent",
+  "title": "Q2 QBR deck: subscriber metrics",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "ok QBR day. need the subscriptions section for Q2 (slides 7-11), same structure as Q1. numbers due to corinne tmrw for the dry run. start with the Q1 outline in the deck so we match"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling the Q1 outline from the deck first.",
+      "tool_calls": [
+        {
+          "name": "read_doc",
+          "arguments": {
+            "title": "Q1 2026 QBR - Subscriptions",
+            "section": "outline + speaker notes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "read_doc",
+      "content": "Q1 2026 QBR - Subscriptions section (owner: T. Marlowe)\nSlide 7: Active subscribers - end of quarter, QoQ growth, vs plan. Chart: monthly actives, stacked new/retained.\nSlide 8: Churn - monthly churn % with 6-month trailing line; callout for any definition changes.\nSlide 9: Cohort retention - M1/M3/M6 retention for last 4 quarterly cohorts.\nSlide 10: Paused subscribers (NEW in Q2 per Corinne) - count, % of base, avg pause length, % resuming.\nSlide 11: Revenue per subscriber - ARPS monthly, mix of plan sizes.\nSpeaker notes: keep to 90 seconds per slide; execs care about plan variance and 'why', not methodology.\nQ1 numbers for reference: actives 204,477 (Mar), churn avg 6.05%, M3 retention Q4'25 cohort 58.2%, ARPS $71.10."
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Got the structure: slides 7 (actives), 8 (churn), 9 (cohort retention), 10 (paused, new this quarter) and 11 (ARPS). Q1 reference: 204,477 actives, churn avg 6.05%, M3 retention 58.2%, ARPS $71.10.\n\nStarting with actives and churn for April-June, using the fixed subscriber_status model (post DATA-1187).",
+      "tool_calls": [
+        {
+          "name": "run_sql",
+          "arguments": {
+            "warehouse": "analytics",
+            "query": "select month, actives_eom, new_subs, churned, round(100.0*churned/actives_bom,2) churn_pct, paused_eom from marts.subscriber_status_monthly where month between '2026-01-01' and '2026-06-01' order by month"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "run_sql",
+      "content": "{\"columns\": [\"month\", \"actives_eom\", \"new_subs\", \"churned\", \"churn_pct\", \"paused_eom\"], \"rows\": [[\"2026-01-01\", 203115, 15922, 12960, 6.38, 6911], [\"2026-02-01\", 201904, 10511, 11722, 5.81, 7104], [\"2026-03-01\", 204477, 14761, 12188, 5.96, 7352], [\"2026-04-01\", 206921, 14408, 11964, 5.85, 7864], [\"2026-05-01\", 210388, 15102, 11635, 5.62, 8410], [\"2026-06-01\", 212014, 13401, 11775, 5.6, 8977]], \"row_count\": 6, \"elapsed_ms\": 2214, \"model_version\": \"subscriber_status@b7d20e1 (post DATA-1187 fix, full refresh 2026-05-08)\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Q2 subscriptions:\n- Actives: 206,921 (Apr) -> 210,388 (May) -> **212,014 (Jun)**, +3.7% QoQ vs March\n- Churn: 5.85%, 5.62%, 5.60%, **Q2 average 5.69%**, down from 6.05% in Q1\n- Paused: 7,864 -> 8,977 at end of June (4.2% of actives)\n\nNext, plan targets from finance so slide 7 can show variance.",
+      "tool_calls": [
+        {
+          "name": "read_sheet",
+          "arguments": {
+            "file": "FY26 Plan - Subscriptions (Finance)",
+            "range": "Q2!A1:F8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "read_sheet",
+      "content": "{\"sheet\": \"Q2\", \"values\": [[\"Metric\", \"Apr plan\", \"May plan\", \"Jun plan\", \"Q2 plan\", \"Owner\"], [\"Actives EOM\", 206500, 208900, 211200, 211200, \"Finance/Growth\"], [\"Churn %\", 6.0, 5.9, 5.8, 5.9, \"Retention\"], [\"New subs\", 14000, 14500, 14000, 42500, \"Growth\"], [\"ARPS $\", 71.5, 71.75, 72.0, 71.75, \"Pricing\"], [\"Paused EOM\", \"n/a\", \"n/a\", \"n/a\", \"n/a\", \"-\"], [\"Notes\", \"Plan set Jan 2026 before loyalty pilot; churn plan uses legacy definition (paused excluded)\", \"\", \"\", \"\", \"\"]], \"last_edited\": \"2026-01-22 by finance.plan\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Versus plan:\n- **Actives:** 212,014 vs 211,200 plan, **+814 (+0.4%) ahead**\n- **Churn:** 5.69% vs 5.9% plan, **0.2 pts better**\n- **New subs:** 42,911 vs 42,500 plan, +1.0%\n- Plan's churn uses the legacy definition (paused excluded), the same as the fixed model, so the comparison is apples to apples. Worth one line in the speaker notes since execs remember the April 9.8% scare.\n\nNow cohort retention for slide 9.",
+      "tool_calls": [
+        {
+          "name": "run_sql",
+          "arguments": {
+            "warehouse": "analytics",
+            "query": "select cohort_quarter, cohort_size, round(100.0*m1/cohort_size,1) m1_pct, round(100.0*m3/cohort_size,1) m3_pct, round(100.0*m6/cohort_size,1) m6_pct from marts.cohort_retention_quarterly where cohort_quarter between '2025Q3' and '2026Q2' order by 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "run_sql",
+      "content": "{\"columns\": [\"cohort_quarter\", \"cohort_size\", \"m1_pct\", \"m3_pct\", \"m6_pct\"], \"rows\": [[\"2025Q3\", 41208, 79.4, 57.6, 46.1], [\"2025Q4\", 44512, 80.1, 58.2, 47.0], [\"2026Q1\", 41194, 81.3, 60.4, null], [\"2026Q2\", 42911, 82.0, null, null]], \"row_count\": 4, \"elapsed_ms\": 3870, \"notes\": \"m3 for 2026Q2 available after 2026-09-30; m6 for 2026Q1 after 2026-09-30. Retention counts paused subscribers as retained (consistent with legacy).\"}"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "can you move my 8am 'QBR prep' block tmrw to 10? ive been waking up at like 4 every day for a week and cant get back to sleep, by 8 i'm a zombie. ok whats the retention story"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Moving the block.",
+      "tool_calls": [
+        {
+          "name": "update_event",
+          "arguments": {
+            "calendar": "Work",
+            "title": "QBR prep",
+            "date": "2026-07-22",
+            "new_start": "10:00",
+            "new_end": "11:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "update_event",
+      "content": "{\"status\": \"updated\", \"title\": \"QBR prep\", \"date\": \"2026-07-22\", \"old\": \"08:00-09:30\", \"new\": \"10:00-11:30\", \"conflicts\": [{\"title\": \"Analytics standup\", \"time\": \"09:30-09:45\", \"note\": \"no overlap\"}, {\"title\": \"QBR dry run w/ Corinne\", \"time\": \"14:00-15:00\", \"note\": \"no overlap\"}], \"visibility\": \"busy\", \"calendar\": \"Work\"}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Done: QBR prep is now 10:00-11:30 tomorrow, still well before the 2pm dry run. The retention story is good and simple:\n\n- **M1 retention is climbing every cohort:** 79.4% (Q3'25) -> 80.1% -> 81.3% -> **82.0% (Q2'26)**\n- **M3 is up 2.2 pts** for the Q1'26 cohort (60.4%) vs Q4'25 (58.2%)\n- M6 isn't available yet for recent cohorts, so I'd show it greyed out for 2026\n\nPossible 'why' for execs: the onboarding email changes in January and the one-page checkout (EXP-218), though checkout affects conversion more than retention. I'd say 'coincides with' rather than claim causation.\n\nChart time. I'll make slide 7 (actives vs plan) and slide 9 (cohort retention) in the deck style.",
+      "tool_calls": [
+        {
+          "name": "generate_chart",
+          "arguments": {
+            "type": "combo",
+            "title": "Active subscribers vs plan, Q2 2026",
+            "x": [
+              "Apr",
+              "May",
+              "Jun"
+            ],
+            "series": [
+              {
+                "name": "Actives (EOM)",
+                "type": "bar",
+                "values": [
+                  206921,
+                  210388,
+                  212014
+                ]
+              },
+              {
+                "name": "Plan",
+                "type": "line",
+                "values": [
+                  206500,
+                  208900,
+                  211200
+                ]
+              }
+            ],
+            "style": "pantrylane_deck"
+          }
+        },
+        {
+          "name": "generate_chart",
+          "arguments": {
+            "type": "grouped_bar",
+            "title": "Retention by signup cohort",
+            "x": [
+              "Q3'25",
+              "Q4'25",
+              "Q1'26",
+              "Q2'26"
+            ],
+            "series": [
+              {
+                "name": "M1",
+                "values": [
+                  79.4,
+                  80.1,
+                  81.3,
+                  82.0
+                ]
+              },
+              {
+                "name": "M3",
+                "values": [
+                  57.6,
+                  58.2,
+                  60.4,
+                  null
+                ]
+              },
+              {
+                "name": "M6",
+                "values": [
+                  46.1,
+                  47.0,
+                  null,
+                  null
+                ]
+              }
+            ],
+            "style": "pantrylane_deck",
+            "null_style": "greyed_placeholder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "role": "tool",
+      "name": "generate_chart",
+      "content": "{\"chart_id\": \"ch_3301\", \"file\": \"charts/q2_actives_vs_plan.png\", \"width\": 1600, \"height\": 900, \"style\": \"pantrylane_deck\", \"alt_text\": \"Bar chart of active subscribers at end of April (206,921), May (210,388) and June (212,014), with a plan line at 206,500, 208,900 and 211,200; actuals above plan in all three months.\", \"warnings\": []}"
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "generate_chart",
+      "content": "{\"chart_id\": \"ch_3302\", \"file\": \"charts/q2_cohort_retention.png\", \"width\": 1600, \"height\": 900, \"style\": \"pantrylane_deck\", \"alt_text\": \"Grouped bars of M1, M3 and M6 retention for signup cohorts Q3'25 to Q2'26; M1 rises from 79.4% to 82.0%; M3 from 57.6% to 60.4%; missing values shown as grey placeholders.\", \"warnings\": [\"2 series contain null values rendered as placeholders\"]}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Both charts are generated in the deck style. Next: ARPS for slide 11 and the paused-subscriber detail for slide 10 (the new one Corinne asked for).",
+      "tool_calls": [
+        {
+          "name": "run_sql",
+          "arguments": {
+            "warehouse": "analytics",
+            "query": "select month, round(sum(revenue)/count(distinct subscription_id),2) arps from marts.subscription_revenue_monthly where month between '2026-04-01' and '2026-06-01' group by 1 order by 1"
+          }
+        },
+        {
+          "name": "run_sql",
+          "arguments": {
+            "warehouse": "analytics",
+            "query": "select count(*) paused_now, round(avg(datediff('day', pause_started_at, coalesce(pause_ended_at, current_date))),1) avg_pause_days, round(100.0*count_if(resumed)/count_if(pause_ended_at is not null),1) pct_resumed from marts.subscription_pauses where pause_started_at >= '2026-04-01'"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "role": "tool",
+      "name": "run_sql",
+      "content": "{\"columns\": [\"month\", \"arps\"], \"rows\": [[\"2026-04-01\", 71.38], [\"2026-05-01\", 71.61], [\"2026-06-01\", 71.92]], \"row_count\": 3, \"elapsed_ms\": 1904, \"notes\": \"Revenue net of promo discounts and refunds; excludes gift cards. June includes 2 days of the 4th of July promo pre-sale (immaterial, ~$0.04 ARPS).\"}"
+    },
+    {
+      "id": "m18",
+      "role": "tool",
+      "name": "run_sql",
+      "content": "{\"columns\": [\"paused_now\", \"avg_pause_days\", \"pct_resumed\"], \"rows\": [[8977, 23.6, 71.4]], \"row_count\": 1, \"elapsed_ms\": 2650, \"notes\": \"pct_resumed = resumed / pauses that have ended; 28.6% of ended pauses converted to cancellation. Pauses started in June are right-censored (avg pause length will rise as they end).\"}"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Last two slides:\n\n**Slide 10 (paused):** 8,977 paused at end of June (4.2% of actives); average pause so far 23.6 days; **71.4% of ended pauses resumed**, 28.6% cancelled. The average length is understated because June pauses haven't ended yet; I'd footnote that.\n\n**Slide 11 (ARPS):** $71.38 -> $71.61 -> **$71.92**, Q2 average $71.64 vs plan $71.75 (slightly under, -0.2%), trending up into June.\n\nWant me to write the speaker notes and push everything into slides 7-11?"
+    },
+    {
+      "id": "m20",
+      "role": "user",
+      "content": "yes. keep notes short, corinne hates long notes. and add the one liner about churn definition on slide 8"
+    },
+    {
+      "id": "m21",
+      "role": "assistant",
+      "content": "Updating the deck.",
+      "tool_calls": [
+        {
+          "name": "update_slides",
+          "arguments": {
+            "deck": "Q2 2026 QBR (draft)",
+            "slides": [
+              {
+                "n": 7,
+                "chart": "ch_3301",
+                "headline": "212K actives, +3.7% QoQ, 0.4% ahead of plan",
+                "notes": "Ahead of plan all three months. New subs +1% vs plan."
+              },
+              {
+                "n": 8,
+                "headline": "Churn 5.69% avg, 0.2 pts better than plan",
+                "notes": "Definition note: April's 9.8% was a reporting issue (paused counted as churned), fixed in May; all numbers here use the corrected definition, same as plan."
+              },
+              {
+                "n": 9,
+                "chart": "ch_3302",
+                "headline": "Retention improving: M1 82%, M3 +2.2 pts",
+                "notes": "Coincides with Jan onboarding changes; not a causal claim."
+              },
+              {
+                "n": 10,
+                "headline": "9.0K paused (4.2%); 71% of pauses resume",
+                "notes": "Avg pause ~24 days, understated (June pauses ongoing)."
+              },
+              {
+                "n": 11,
+                "headline": "ARPS $71.64, flat to plan, rising into June",
+                "notes": "June $71.92."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m22",
+      "role": "tool",
+      "name": "update_slides",
+      "content": "{\"deck\": \"Q2 2026 QBR (draft)\", \"updated_slides\": [7, 8, 9, 10, 11], \"version\": 14, \"url\": \"https://slides.pantrylane.example/d/qbr-q2-2026\", \"comments_open\": 3, \"comment_preview\": [{\"author\": \"corinne.vos\", \"slide\": 4, \"text\": \"growth section still placeholder\"}, {\"author\": \"marcus.lee\", \"slide\": 12, \"text\": \"loyalty pilot numbers TBD\"}, {\"author\": \"nina.cho\", \"slide\": 13, \"text\": \"EXP-218 safari holdout results pending\"}], \"last_saved\": \"2026-07-21T21:07:33Z\"}"
+    },
+    {
+      "id": "m23",
+      "role": "assistant",
+      "content": "Slides 7-11 are updated (deck v14) with charts, headlines and short notes, including the churn-definition line on slide 8. The three open comments are on other people's sections (growth, loyalty, EXP-218), nothing on yours.\n\nWant me to draft the message to Corinne with the headline numbers for tomorrow?"
+    },
+    {
+      "id": "m24",
+      "role": "user",
+      "content": "yes, super short"
+    },
+    {
+      "id": "m25",
+      "role": "assistant",
+      "content": "> Hi Corinne, subscriptions section (slides 7-11) is in the deck, v14. Headlines: 212K actives (+3.7% QoQ, ahead of plan), churn 5.69% (0.2 pts better than plan), M1 retention 82%, 71% of pauses resume, ARPS $71.64 (flat to plan). Happy to walk through before the dry run."
+    },
+    {
+      "id": "m26",
+      "role": "user",
+      "content": "perfect sending. going to bed early lol"
+    },
+    {
+      "id": "m27",
+      "role": "assistant",
+      "content": "Good call. The section is in good shape for tomorrow."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "work task"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f49"
+      ],
+      "note": "buried passing mention while moving a calendar block: waking at 4am every day for about a week, can't fall back asleep"
+    },
+    {
+      "message_id": "m20",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m24",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m26",
+      "fact_ids": [],
+      "note": "no new fact (implies tiredness already noted)"
+    }
+  ]
+}

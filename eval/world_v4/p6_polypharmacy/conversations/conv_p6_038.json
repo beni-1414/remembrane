@@ -1,0 +1,134 @@
+{
+  "id": "conv_p6_038",
+  "persona": "p6_polypharmacy",
+  "date": "2026-10-16",
+  "source_app": "work_agent",
+  "title": "Out-of-office handoff",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "I'm out the 19th through the 28th. set my auto reply and write Jen a handoff note for anything that might come up"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Checking what's open.",
+      "tool_calls": [
+        {
+          "name": "tracker_query",
+          "arguments": {
+            "assignee": "rkowalczyk",
+            "status": [
+              "open",
+              "awaiting_review",
+              "awaiting_response"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "tracker_query",
+      "content": "{\"open_items\": [{\"project\": \"2026-011 Glenwood Hills Ph 3\", \"item\": \"Bond release inspection report\", \"status\": \"Site visit done 10/12; draft report 80%\", \"due\": \"2026-10-30\"}, {\"project\": \"2026-024 Peach St Retail Pad\", \"item\": \"Resubmittal 1 review\", \"status\": \"Received 10/14\", \"due\": \"2026-11-13\"}, {\"project\": \"2026-019 Asbury Rd Self Storage\", \"item\": \"Revised layout (14-ft buffer, 2-tier wall)\", \"status\": \"Awaiting applicant\", \"due\": \"-\"}, {\"project\": \"GEN-Millcreek\", \"item\": \"Monthly staff meeting\", \"status\": \"Oct 21\", \"due\": \"-\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Open items while you're away:\n1. **Glenwood Hills bond release report**: draft is 80% done, due **Oct 30** (MPC 510). That's the only hard deadline.\n2. **Peach St resubmittal**: came in 10/14, due Nov 13, can wait.\n3. **Asbury Rd**: still waiting on the applicant's revised layout.\n4. Millcreek staff meeting Oct 21.\n\nFor Glenwood, do you want to finish the report before you leave, or hand it to Jen?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "I'll finish Glenwood tomorrow and send it, Jen shouldnt have to sign my inspection. handoff the rest. Jen can go to the staff meeting"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Setting it up.",
+      "tool_calls": [
+        {
+          "name": "set_auto_reply",
+          "arguments": {
+            "start": "2026-10-19",
+            "end": "2026-10-28",
+            "message": "I am out of the office until Wednesday, October 28, with limited email. For time-sensitive Millcreek or Harborcreek review matters, please contact Jen Mattson at jmattson@kessler-ostrowski.example.com or (814) 555-0166. - Ray Kowalczyk, P.E."
+          }
+        },
+        {
+          "name": "draft_email",
+          "arguments": {
+            "to": "jmattson@kessler-ostrowski.example.com",
+            "cc": "wkessler@kessler-ostrowski.example.com",
+            "subject": "Handoff Oct 19-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "set_auto_reply",
+      "content": "{\"status\": \"scheduled\", \"active\": \"2026-10-19 00:00 to 2026-10-28 23:59\"}"
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "draft_email",
+      "content": "{\"status\": \"draft_ready\", \"body\": \"Jen,\\n\\nI'm out Oct 19-28. Glenwood Hills bond report will be done and sent before I go. Otherwise:\\n- Peach St resubmittal (in 10/14, due 11/13): no action needed; I'll pick it up when I'm back.\\n- Asbury Rd: if the revised layout arrives, just log it. If Dan asks, our A4 drainage comment applies regardless of buffer width.\\n- Millcreek staff meeting Oct 21: could you sit in? Agenda is in the shared folder.\\n\\nThanks for covering. Ray\"}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Auto-reply is scheduled for Oct 19-28, pointing to Jen. Handoff note drafted to Jen (cc Walt). Send?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "send"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Sent.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "draft": "Handoff Oct 19-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"timestamp\": \"2026-10-16T15:05:12-04:00\"}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Sent at 3:05 PM. Tomorrow: finish and send the Glenwood report. Enjoy the time off."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

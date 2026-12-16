@@ -1,0 +1,92 @@
+{
+  "id": "conv_p4_031",
+  "persona": "p4_caregiver",
+  "date": "2026-09-08",
+  "source_app": "general_assistant",
+  "title": "Mama's 80th",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my mom turns 80 on the 19th!! saturday. small party at our house, maybe 20 people: family, her polish friends from church, cousins from jackowo. she cant handle a long thing so like 1-4pm. help me plan the the whole thing"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "80 is a big one, and how lovely to do it at home. A 1-4 pm party is a smart window. Some ideas:\n\n**Flow**\n- 1:00: guests arrive; your mom seated in her favorite chair with people coming to her\n- 1:45: food\n- 2:45: cake and singing\n- 3:30: wind down\n\n**Make it easy for her**\n- A quiet room she can step away to, with someone she trusts\n- Name tags in big print (helps with faces she half-remembers, and nobody has to say \"do you remember me?\")\n- A photo board from her life: wedding, Poland, your dad. Those spark conversations she can join.\n\nWhat food are you thinking?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "polish obviously. but she's on the low salt thing for her heart. last time cousin danuta brought kielbasa and mama ate like half of it and her ankles were huge the next day"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Ha, cousins. A plan that keeps it festive without a salt bomb:\n\n- **Make her a plate first** from the low-salt dishes, so she isn't grazing from the kielbasa tray\n- **Low-salt Polish dishes:** homemade pierogi, gołąbki in no-salt tomato sauce, roast chicken, mizeria, beet salad, boiled potatoes with dill and butter\n- **Let guests bring the salty stuff,** but put it at the far end of the table\n- **Cake:** sernik (cheesecake) or a fruit szarlotka are naturally lower in salt than most bakery cakes\n\nAnd tell Danuta the kielbasa can come, but it lives in the kitchen."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "lol yes. also sto lat at the cake, she still knows all the words even when she doesn't know my name some days. i want to record it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "That will be a recording you'll treasure. Music and songs from early life are often among the last memories to fade, so \"Sto lat\" may be the moment she shines.\n\nTips: give one person the job of filming (not you, you'll want to sing), film horizontally from her eye level, and start recording a minute before the cake comes out to catch her face. Maybe a second verse of \"Sto lat\" or another song she loves too, if she's enjoying it."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "danny's driving up from champaign that morning, kasia from milwaukee. tom isn't coming, he's sending flowers. classic tom"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Both kids coming will mean a lot to her, and to you. As for Tom: maybe set up a 5-minute video call during the party so he can sing along. It's less about Tom and more about her seeing his face, and that's easier to organize than resenting him (though you're allowed to do both).\n\nWant a shopping and prep timeline for the week?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "ha. yes timeline. thx"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "**Mama's 80th: prep timeline**\n\n- **Sun 9/13:** make and freeze pierogi; order the sernik; print the photo board\n- **Wed 9/16:** shop for everything except produce; confirm head count\n- **Thu 9/17:** make the gołąbki (better on day 2); set up the quiet room\n- **Fri 9/18:** produce shopping; beet salad; set the table; charge the phone for filming\n- **Sat 9/19 morning:** roast chicken, mizeria, potatoes; Kasia and Danny on setup when they arrive; 12:45 Mama dressed and settled\n- **2:45:** cake, Sto lat, recording, and the Tom video call\n\nSto lat to your mom!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f113"
+      ],
+      "distractor": "other_person",
+      "note": "mother's low-salt diet for heart failure"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f100"
+      ],
+      "distractor": "other_person",
+      "note": "mother's dementia (doesn't always know her daughter's name)"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

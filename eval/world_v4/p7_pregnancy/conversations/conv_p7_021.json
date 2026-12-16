@@ -1,0 +1,92 @@
+{
+  "id": "conv_p7_021",
+  "persona": "p7_pregnancy",
+  "date": "2026-07-20",
+  "source_app": "general_assistant",
+  "title": "Budget for the leave months",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "help me with a budget for sept-nov. my leave is 6 weeks full pay then 7 weeks at 60% (short term disability + company top up is weird, whatever). dan is back at school aug 17"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Happy to. I'll need rough numbers:\n1. Your normal monthly take-home\n2. Dan's monthly take-home\n3. Fixed costs (mortgage, utilities, insurance, car payment, phones, subscriptions)\n4. Anything new coming up (daycare deposit, the car, baby costs)"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "me ~7,400/mo take home, dan ~4,100. mortgage 2,350, utilities ~280, car insurance 190, phones 140, subscriptions ~90, groceries ~900. new car payment ~750 once we buy the sienna. daycare deposit $400 at little acorns due sept 1 and then $1,650/mo starting dec"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Here's a month-by-month view (rounded):\n\n| | Sep | Oct | Nov | Dec |\n|---|---|---|---|---|\n| Your take-home | 7,400 | ~5,900* | 4,440 | 7,400 |\n| Dan | 4,100 | 4,100 | 4,100 | 4,100 |\n| **Income** | 11,500 | 10,000 | 8,540 | 11,500 |\n| Mortgage | 2,350 | 2,350 | 2,350 | 2,350 |\n| Utilities, insurance, phones, subs | 700 | 700 | 700 | 700 |\n| Groceries | 900 | 900 | 900 | 900 |\n| Sienna payment | 750 | 750 | 750 | 750 |\n| Daycare | 400 (deposit) | | | 1,650 |\n| Baby extras (diapers, wipes, misc.) | 250 | 200 | 200 | 200 |\n| **Left over** | 6,150 | 5,100 | 3,640 | 4,950 |\n\n*October is part full pay, part 60%, depending on your exact leave start.\n\nEven November, the tightest month, leaves about $3,600 before discretionary spending, so you're in decent shape. The real change is December onward, when daycare adds $1,650 a month permanently."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok that's less scary than i thought. what if i also stop the 401k contribution during the 60% months"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "You could, but I'd only do it if you need the cash. A few things to weigh:\n- If Bramblewood matches, pausing loses the match for those months, which is free money.\n- At 60% pay, your contribution is smaller anyway.\n- Your numbers show a surplus even in November.\n\nA middle option: drop to just the matched percentage for those months."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "match is 4%. ill drop to 4 for oct/nov. remind me sept 25 to change it in workday"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Setting the reminder.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Workday: change 401k to 4% for Oct/Nov",
+            "date": "2026-09-25",
+            "time": "10:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"id\": \"rem_90311\", \"title\": \"Workday: change 401k to 4% for Oct/Nov\", \"datetime\": \"2026-09-25T10:00:00-04:00\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Reminder set for Friday, Sept 25 at 10:00 AM."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

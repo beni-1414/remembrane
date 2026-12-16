@@ -1,0 +1,1563 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47",
+   "resource": {
+    "birthDate": "1994-03-22",
+    "gender": "female",
+    "id": "f5bdc3c6-2f0c-59e0-8071-995f166d2f47",
+    "name": [
+     {
+      "family": "Marlowe",
+      "given": [
+       "Tessa"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S93.401A",
+       "display": "Sprain of right ankle",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "44465007",
+       "display": "Sprain of right ankle",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of right ankle"
+    },
+    "id": "21fa868d-226a-589f-983b-cdf38aea1a40",
+    "onsetDateTime": "2016-10-08",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F41.1",
+       "display": "Generalized anxiety disorder",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "21897009",
+       "display": "Generalized anxiety disorder",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Generalized anxiety disorder"
+    },
+    "id": "32850d51-5dbf-5df4-a29f-6f1912734e53",
+    "onsetDateTime": "2018-04-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M76.31",
+       "display": "Iliotibial band syndrome, right leg",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "50024009",
+       "display": "Iliotibial band syndrome, right leg",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Iliotibial band syndrome, right leg"
+    },
+    "id": "81971b00-ff77-5e11-8dea-9523693f2cac",
+    "onsetDateTime": "2019-09-03",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F32.1",
+       "display": "Major depressive disorder, single episode, moderate",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "832007",
+       "display": "Major depressive disorder, single episode, moderate",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Major depressive disorder, single episode, moderate"
+    },
+    "id": "a33fb6a4-940c-5084-bf85-f3d6922105b3",
+    "onsetDateTime": "2020-11-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M72.2",
+       "display": "Plantar fasciitis, right foot",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "202882003",
+       "display": "Plantar fasciitis, right foot",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Plantar fasciitis, right foot"
+    },
+    "id": "e9be0600-e409-525e-bd04-ef0019c71167",
+    "onsetDateTime": "2022-03-15",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E61.1",
+       "display": "Iron deficiency without anemia",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "35240004",
+       "display": "Iron deficiency without anemia",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Iron deficiency without anemia"
+    },
+    "id": "8fee54d3-161f-581f-9e1b-8642de7a8546",
+    "onsetDateTime": "2023-07-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E55.9",
+       "display": "Vitamin D insufficiency",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "34713006",
+       "display": "Vitamin D insufficiency",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Vitamin D insufficiency"
+    },
+    "id": "a8e72048-63e3-5859-a99b-c6c4812f0a1f",
+    "onsetDateTime": "2024-05-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F33.1",
+       "display": "Major depressive disorder, recurrent, moderate",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "18818009",
+       "display": "Major depressive disorder, recurrent, moderate",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Major depressive disorder, recurrent, moderate"
+    },
+    "id": "efe35e00-85b8-5d9d-8ec6-b75f196db1df",
+    "onsetDateTime": "2026-08-03",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M79.662",
+       "display": "Pain in left lower leg",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Pain in left lower leg",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Pain in left lower leg"
+    },
+    "id": "55460284-7427-533e-adbb-516e8957d2fc",
+    "onsetDateTime": "2026-08-15",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M84.362A",
+       "display": "Stress reaction of left tibia (bone stress injury, MRI grade 2)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Stress reaction of left tibia (bone stress injury, MRI grade 2)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Stress reaction of left tibia (bone stress injury, MRI grade 2)"
+    },
+    "id": "8c95ca82-d73a-57e7-8e83-da4d83c7d012",
+    "onsetDateTime": "2026-08-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2018-04-10",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth up to three times daily as needed for anxiety"
+     }
+    ],
+    "id": "680db5bf-8dcf-5721-b9e0-bee64ba10e8f",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "995258",
+       "display": "hydroxyzine hydrochloride 25 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "hydroxyzine hydrochloride 25 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2020-11-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "36b70ef6-4351-5095-9373-70d3f0b2a4fc",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "312941",
+       "display": "sertraline 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sertraline 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2021-01-08",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "39c88bf8-0b08-5db4-a036-75cde428311c",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "312938",
+       "display": "sertraline 100 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sertraline 100 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2023-07-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every other day"
+     }
+    ],
+    "id": "bd082173-91c9-5005-9e70-49efbc399510",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310325",
+       "display": "ferrous sulfate 325 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ferrous sulfate 325 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2024-05-20",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily (OTC)"
+     }
+    ],
+    "id": "db2aec3a-c7d9-5218-8a52-fa3b56c3acc5",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "801662",
+       "display": "cholecalciferol 2000 UNT",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "cholecalciferol 2000 UNT Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-01-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily. Disp #90, 3 refills"
+     }
+    ],
+    "id": "a9726134-3b19-5703-9fa6-77c47fbdc072",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "312938",
+       "display": "sertraline 100 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sertraline 100 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-08",
+    "dosageInstruction": [
+     {
+      "text": "Taper: 3 tablets daily x 14 days, then 2 tablets daily x 14 days, then 1 tablet daily x 14 days, then stop. Disp #84, no refills"
+     }
+    ],
+    "id": "e8c4fc3a-e818-52e3-b192-c1cc25aef36c",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "312940",
+       "display": "sertraline 25 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sertraline 25 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-03",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "62eceebf-82ce-507e-a200-0a99bdffea3f",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "312941",
+       "display": "sertraline 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sertraline 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-15",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every 6 hours as needed for pain, max 4 per day. Disp #12, no refills"
+     }
+    ],
+    "id": "515dd597-2a81-5b03-bf21-540667d98f07",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "835603",
+       "display": "tramadol hydrochloride 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "tramadol hydrochloride 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Jason Petrakis, PA-C"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-31",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "45ee3be6-787b-5ad7-9dd5-7582bdc9a330",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "312938",
+       "display": "sertraline 100 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "sertraline 100 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Elaine Park"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "7986",
+       "display": "Penicillin",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Penicillin"
+    },
+    "criticality": "low",
+    "id": "9f9cca74-1b7e-5558-b131-101e2b8b7719",
+    "patient": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "rash (childhood, reported by patient's mother)"
+         }
+        ],
+        "text": "rash (childhood, reported by patient's mother)"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2016-11-02",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-07-12",
+    "id": "26778aae-33e9-5bcc-9084-bdbbeaa53ff4",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 11.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2023-12-14",
+    "id": "1e7151b2-2192-5f7b-acc9-6249e73e76bf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 38.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "3b2e7e5b-57af-5f97-add8-d6eccf118781",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 29.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-06",
+    "id": "9420cd32-3981-5f84-92a5-84da3869aa11",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 21.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2023-07-12",
+    "id": "531700a8-f15e-59ec-8902-7b27a2b6bbd0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 12.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "c4e2217a-5650-5796-9cff-0c47b08e3291",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 13.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-05-06",
+    "id": "cb0689ff-735a-544d-acef-32aa510d6a1e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 13.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2020-11-12",
+    "id": "556a2647-edf4-5449-b06a-c532e0077d22",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "m[IU]/L",
+     "value": 1.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "Thyrotropin [Units/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyrotropin [Units/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "7e1ce59d-5727-5d76-a0ec-0b568beca07c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "m[IU]/L",
+     "value": 2.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "62292-8",
+       "display": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-05-20",
+    "id": "29cacec6-0e64-5532-aac8-ea90260cea65",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 21.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "62292-8",
+       "display": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "d287f638-9452-542a-8d0a-3d40d8fcd8e5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 34.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "62292-8",
+       "display": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-20",
+    "id": "c6d5f8ca-76b7-58da-a7f8-2f7878a85bc0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 29.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2020-11-12",
+    "id": "071002be-a62d-57db-82df-2211676f5846",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 17.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2021-01-08",
+    "id": "aac19533-ac4a-5f11-b47e-ff048ae1d256",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 12.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2021-10-05",
+    "id": "47b782ed-0a4b-567e-beba-c2cf7bab1945",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 4.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "a0f7aa24-aec1-5ded-9a5c-07bc56186a0e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 3.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2026-05-08",
+    "id": "5f7de312-39d9-5c8d-8e1b-1a807a3bd80a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 2.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2026-08-03",
+    "id": "d519ee95-fe64-516e-89bf-922159d60868",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 14.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2026-08-31",
+    "id": "ce2aa8b3-8e86-50df-865a-b148c378be78",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 10.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "Patient Health Questionnaire 9 item (PHQ-9) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Patient Health Questionnaire 9 item (PHQ-9) total score"
+    },
+    "effectiveDateTime": "2026-10-05",
+    "id": "921dba61-227b-57ec-aa53-91fa3eb03dbf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 7.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2018-04-10",
+    "id": "32c40499-f331-5370-885d-5b2b0648f3a1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 14.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2020-11-12",
+    "id": "d9a606f2-e1d5-58a2-88fb-9e1068bb4265",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 15.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "2e68381d-2d7b-5482-a686-6041615d9b30",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 4.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2026-05-08",
+    "id": "2aa7c04d-74ec-5ece-8089-adde2844fce2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 5.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2026-08-03",
+    "id": "e7cc9dda-6f53-58ea-8f9c-2ad6aebb200b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 13.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2026-08-31",
+    "id": "cc3fc3bb-b452-5fbc-a67d-a5989fdb3377",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 11.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "70274-6",
+       "display": "Generalized anxiety disorder 7 item (GAD-7) total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Generalized anxiety disorder 7 item (GAD-7) total score"
+    },
+    "effectiveDateTime": "2026-10-05",
+    "id": "cc0463f2-c100-5a78-965c-0b725151f281",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 6.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "75626-2",
+       "display": "Total score [AUDIT-C]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Total score [AUDIT-C]"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "56ba0198-c535-5bca-9416-c0d964451924",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 3.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "75626-2",
+       "display": "Total score [AUDIT-C]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Total score [AUDIT-C]"
+    },
+    "effectiveDateTime": "2026-08-03",
+    "id": "e0cf2ac8-617f-58c2-a6e4-6f75aff73f23",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 6.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "affea0a9-3603-5c62-b5aa-764a54eda3a4",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 112.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "3ed02937-ec25-597c-b66c-05ca90d60743",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 70.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index (BMI) [Ratio]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index (BMI) [Ratio]"
+    },
+    "effectiveDateTime": "2025-04-17",
+    "id": "3db4f0d0-22da-5269-83ce-cab7743bbba3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 21.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-15",
+    "id": "0adc9d68-5629-55f8-b431-3cd7b15b3b9a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 128.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-15",
+    "id": "2f74b26d-cd49-5f90-9398-d82675b4a4ff",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 80.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8867-4",
+       "display": "Heart rate",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Heart rate"
+    },
+    "effectiveDateTime": "2026-08-15",
+    "id": "2274eaec-712d-560d-82b6-32c38a448b27",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:f5bdc3c6-2f0c-59e0-8071-995f166d2f47"
+    },
+    "valueQuantity": {
+     "unit": "/min",
+     "value": 64.0
+    }
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

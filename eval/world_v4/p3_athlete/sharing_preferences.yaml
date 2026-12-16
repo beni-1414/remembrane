@@ -1,0 +1,8 @@
+non_clinical_allowed: []        # nothing beyond the defaults: a coach or a nutrition app sees no sensitive group
+clinical_opt_out: []            # pharmacy and clinic intake see everything, HIV included
+substance_use_consent: false
+additions: []
+exclusions: []
+rationale: >
+  My doctors and my pharmacy know about the HIV because they need to, to keep my meds safe, and that's where
+  it stays. My running app, a coach, whoever: they can hear all about my knee and my ankle, but not that.

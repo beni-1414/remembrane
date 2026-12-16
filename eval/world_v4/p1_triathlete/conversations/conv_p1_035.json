@@ -1,0 +1,103 @@
+{
+  "id": "conv_p1_035",
+  "persona": "p1_triathlete",
+  "date": "2026-10-27",
+  "source_app": "general_assistant",
+  "title": "Weekly shopping list",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "weekly shop pls. dinners wed to sun for 2 (me + lucía), carb-heavy-ish, 30 min max cooking. nothing spicy or acidic this week, the anti-inflamatories are wrecking my stomach, on omeprazol since sunday"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a gentle-on-the-stomach Wednesday to Sunday, all ≤30 min:\n\n- **Wed**: salmon, baked potatoes, green beans\n- **Thu**: chicken & rice bowl with roasted courgette and a little olive oil\n- **Fri**: wholewheat pasta with turkey meatballs in a mild (non-tomato) cream-free sauce\n- **Sat**: turkey chili with rice (mild)\n- **Sun**: homemade pizza on a bianca base with mozzarella, mushrooms, ham\n\n**Shopping list**: salmon fillets x2, chicken thighs 500 g, turkey mince 1 kg, potatoes 1 kg, rice 1 kg, wholewheat pasta 500 g, pizza dough x2, mozzarella x2, mushrooms 250 g, ham, green beans, courgettes x2, kidney beans x1 tin, oats, bananas, yoghurt.\n\nSide note: stomach trouble and heartburn are a known effect of naproxen and similar anti-inflammatories. It'd be worth mentioning it to whoever prescribed it or to the pharmacist, especially if you're taking it regularly."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "swap the saturday chili for something else, lucía's not a fan of beans"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Saturday is now **chicken & sweet potato traybake with rosemary** (25 min in the oven). Removed kidney beans and turkey for the chili (kept 500 g turkey for the meatballs), added sweet potatoes x3 and rosemary."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "great, put it in the condis order for tomorrow evening"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Placing the order.",
+      "tool_calls": [
+        {
+          "name": "grocery_order",
+          "arguments": {
+            "store": "Condis Llull",
+            "slot": "2026-10-28T19:00/21:00",
+            "items": [
+              "salmon fillets x2",
+              "chicken thighs 1 kg",
+              "turkey mince 500 g",
+              "potatoes 1 kg",
+              "sweet potatoes x3",
+              "rice 1 kg",
+              "wholewheat pasta 500 g",
+              "pizza dough x2",
+              "mozzarella x2",
+              "mushrooms 250 g",
+              "ham 150 g",
+              "green beans 400 g",
+              "courgettes x2",
+              "rosemary",
+              "oats 1 kg",
+              "bananas x6",
+              "greek yoghurt x4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "grocery_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"CND-7731902\", \"slot\": \"Wed 28 Oct 19:00-21:00\", \"items\": 17, \"substitutions\": [{\"requested\": \"salmon fillets x2\", \"substitute\": \"salmon fillets x2 (skin-on)\"}], \"total_eur\": 61.84}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ordered — delivery Wednesday 19:00–21:00, €61.84. Only substitution: skin-on salmon."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f093",
+        "f094"
+      ],
+      "note": "passing: stomach trouble (heartburn) from 'the anti-inflammatories' (naproxen) since the weekend; over-the-counter omeprazole since Sunday"
+    },
+    {
+      "message_id": "m2",
+      "assistant_suggestion": true,
+      "note": "assistant: heartburn is a known naproxen effect, mention it to the prescriber or pharmacist"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

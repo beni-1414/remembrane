@@ -1,0 +1,89 @@
+{
+  "id": "conv_p1_023",
+  "persona": "p1_triathlete",
+  "date": "2026-09-05",
+  "source_app": "general_assistant",
+  "title": "Bike box and flights to Bologna",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need flights BCN -> Bologna for the 70.3 in Cervia (race sun 20 sept). want to fly thu 17, back tue 22. I'm bringing the bike in a hard case (~23kg). which airline won't rip me off for the bike"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Checking flights and bike fees.",
+      "tool_calls": [
+        {
+          "name": "flight_search",
+          "arguments": {
+            "from": "BCN",
+            "to": "BLQ",
+            "depart": "2026-09-17",
+            "return": "2026-09-22",
+            "adults": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "flight_search",
+      "content": "{\"currency\": \"EUR\", \"results\": [{\"airline\": \"Vueling\", \"out\": \"VY6512 07:05-08:55\", \"back\": \"VY6513 09:35-11:20\", \"price\": 148, \"sports_equipment_fee\": 50, \"sports_equipment_max_kg\": 32, \"note\": \"fee per direction\"}, {\"airline\": \"Ryanair\", \"out\": \"FR4512 13:40-15:30\", \"back\": \"FR4513 16:00-17:50\", \"price\": 96, \"sports_equipment_fee\": 60, \"sports_equipment_max_kg\": 30, \"note\": \"fee per direction, must be pre-booked\"}, {\"airline\": \"ITA Airways\", \"out\": \"via FCO 10:15-15:40\", \"back\": \"via FCO 12:30-18:05\", \"price\": 231, \"sports_equipment_fee\": 0, \"sports_equipment_max_kg\": 23, \"note\": \"bike counts as checked bag if within 23kg\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Options with the bike fee included (round trip):\n\n| Airline | Flights | Bike (both ways) | Total | Notes |\n|---|---|---|---|---|\n| **Vueling** | €148 | €100 | **€248** | direct, early morning, 32 kg limit |\n| Ryanair | €96 | €120 | €216 | direct, 30 kg, must pre-book bike |\n| ITA | €231 | €0 | €231 | via Rome, 23 kg exactly — risky with your case |\n\nRyanair is cheapest but Vueling's morning arrival gives you Thursday afternoon to build the bike and do a short spin. ITA's 23 kg limit is too tight for your case."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "vueling. book it with my saved details and add the bike"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Booking Vueling with sports equipment both ways.",
+      "tool_calls": [
+        {
+          "name": "flight_book",
+          "arguments": {
+            "offer": "VY6512/VY6513",
+            "passenger": "saved:alex_moreno",
+            "extras": [
+              "sports_equipment_bike_out",
+              "sports_equipment_bike_back"
+            ],
+            "payment": "saved:card_visa_4417"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "flight_book",
+      "content": "{\"status\": \"confirmed\", \"pnr\": \"K7QX2M\", \"total_eur\": 248.0, \"segments\": [\"VY6512 BCN-BLQ 2026-09-17 07:05\", \"VY6513 BLQ-BCN 2026-09-22 09:35\"], \"extras\": [\"Bike up to 32kg (out)\", \"Bike up to 32kg (back)\"], \"checkin_opens\": \"2026-09-10T07:05:00+02:00\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booked — PNR **K7QX2M**, €248 total. Out Thu 17 Sep 07:05, back Tue 22 Sep 09:35, bike included both ways. Check-in opens 10 Sep. From Bologna to Cervia it's ~1h15 by car or the train via Rimini/Ravenna."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

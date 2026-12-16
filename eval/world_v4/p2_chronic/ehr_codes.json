@@ -1,0 +1,86 @@
+[
+ {
+  "drug": "metformin hydrochloride 1000 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "861004",
+  "rxnorm_name": "metformin hydrochloride 1000 MG Oral Tablet"
+ },
+ {
+  "drug": "lisinopril 20 MG Oral Tablet",
+  "authored_rxcui": "314077",
+  "rxcui": "314077",
+  "rxnorm_name": "lisinopril 20 MG Oral Tablet"
+ },
+ {
+  "drug": "atorvastatin 40 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "617311",
+  "rxnorm_name": "atorvastatin 40 MG Oral Tablet"
+ },
+ {
+  "drug": "0.5 ML semaglutide 2 MG/ML Auto-Injector [Wegovy]",
+  "authored_rxcui": null,
+  "rxcui": "2553803",
+  "rxnorm_name": "0.5 ML semaglutide 2 MG/ML Auto-Injector [Wegovy]"
+ },
+ {
+  "drug": "diclofenac sodium 10 MG/G Topical Gel",
+  "authored_rxcui": null,
+  "rxcui": "855633",
+  "rxnorm_name": "diclofenac sodium 0.01 MG/MG Topical Gel"
+ },
+ {
+  "drug": "amlodipine 5 MG Oral Tablet",
+  "authored_rxcui": "197361",
+  "rxcui": "197361",
+  "rxnorm_name": "amlodipine 5 MG Oral Tablet"
+ },
+ {
+  "drug": "glipizide 5 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "310490",
+  "rxnorm_name": "glipizide 5 MG Oral Tablet"
+ },
+ {
+  "drug": "0.5 ML semaglutide 0.5 MG/ML Auto-Injector [Wegovy]",
+  "authored_rxcui": null,
+  "rxcui": "2553506",
+  "rxnorm_name": "0.5 ML semaglutide 0.5 MG/ML Auto-Injector [Wegovy]"
+ },
+ {
+  "drug": "0.5 ML semaglutide 1 MG/ML Auto-Injector [Wegovy]",
+  "authored_rxcui": null,
+  "rxcui": "2553603",
+  "rxnorm_name": "0.5 ML semaglutide 1 MG/ML Auto-Injector [Wegovy]"
+ },
+ {
+  "drug": "lisinopril 10 MG Oral Tablet",
+  "authored_rxcui": "314076",
+  "rxcui": "314076",
+  "rxnorm_name": "lisinopril 10 MG Oral Tablet"
+ },
+ {
+  "drug": "hydrochlorothiazide 25 MG Oral Tablet",
+  "authored_rxcui": "310798",
+  "rxcui": "310798",
+  "rxnorm_name": "hydrochlorothiazide 25 MG Oral Tablet"
+ },
+ {
+  "drug": "metformin hydrochloride 500 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "860975",
+  "rxnorm_name": "24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "atorvastatin 20 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "617310",
+  "rxnorm_name": "atorvastatin 20 MG Oral Tablet"
+ },
+ {
+  "drug": "naproxen 500 MG Oral Tablet",
+  "authored_rxcui": "198013",
+  "rxcui": "198014",
+  "rxnorm_name": "naproxen 500 MG Oral Tablet"
+ }
+]

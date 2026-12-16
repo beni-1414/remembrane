@@ -1,0 +1,91 @@
+{
+  "id": "conv_p5_035",
+  "persona": "p5_runner",
+  "date": "2026-10-01",
+  "source_app": "running_app_coach_chat",
+  "title": "Back to 14 miles - resetting race goal",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Tessa! 10 days to Chicago. Your logs show walk-run sessions since Sep 11, pool runs, a gap Sep 21-25, and a **14.1 mi run on Sunday** at 9:58/mi. How did it feel, and what did the doctor say at the recheck?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "ok so. sports med cleared me sept 10 for walk-run, build slow. did walk-run around my parents neighborhood the week of my mom's surgery + pool at the Y there. then got a cold the 21st and lost a few days. sunday i did 14 SLOW and the shin didnt hurt at all, not during, not after. cold was mostly just stuffy by then and its totally gone since tues"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "That's a great update. Pain-free during and after 14 miles is exactly what we wanted to see. Your fitness held up better than I expected thanks to the pool running.\n\nHow are you doing otherwise? Sleep scores have been climbing since mid-September."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "better honestly. dr park doubled the sertraline at my check in end of august, been on 100 since sept 1, and the last couple weeks i actually feel like myself. sleeping thru most nights again"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "I'm really glad to hear that. Thanks for keeping me posted; I've updated your profile to 100 mg. Your resting HR is back down to 50-51, which fits with sleeping better.\n\nNow, race day. I don't think sub-3:40 is realistic or smart after 4 weeks off running, and pushing the pace is the biggest risk to that tibia. What are you hoping for?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "yeah 3:40 is dead lol. i just want to finish healthy and enjoy it. like 4 hours ish? is that dumb"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Not dumb, it's the right goal. Here's how I'd run it:\n\n- **Miles 1-13:** 9:20-9:30/mi. It will feel ridiculously easy. That's the point.\n- **Miles 13-20:** settle at 9:10-9:20 if the shin and legs feel good\n- **Miles 20-26.2:** whatever you have left, but no surging\n- **Rule:** any sharp or localized shin pain, not just general soreness, means walk, and if it doesn't go away, stop. A DNF beats three months off.\n- Walk through every aid station and drink; it's a nice reset for your legs too.\n\nThat puts you around **4:00-4:05**.\n\n**Taper (10 days):** easy 4-6 milers, one 8-miler this weekend, two short runs race week with a few strides, and rest the two days before."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "ok i love this. 4:05 is still a marathon"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "It absolutely is. And honestly, getting to that start line after the summer you've had is its own win. I've loaded the taper into your calendar. See you on the other side of Oct 11!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f77",
+        "f80",
+        "f84",
+        "f83"
+      ],
+      "note": "cleared 9/10 for walk-run; built back with walk-run and pool; cold from 9/21; 14 slow miles Sunday 9/27 with no shin pain; cold gone since Tuesday 9/29"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f75",
+        "f85"
+      ],
+      "note": "sertraline back to 100 mg from the start of September; mood better, sleeping through most nights"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f86"
+      ],
+      "note": "revises the marathon goal to finishing healthy around 4:00"
+    },
+    {
+      "message_id": "m7",
+      "assistant_suggestion": true,
+      "note": "coach suggests a conservative pacing plan around 4:00 and a stop rule for localized shin pain"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no new fact"
+    }
+  ]
+}

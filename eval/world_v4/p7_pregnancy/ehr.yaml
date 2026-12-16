@@ -1,0 +1,149 @@
+conditions:
+  - {id: c1, display: "Acute appendicitis (laparoscopic appendectomy)", icd10: "K35.80", snomed: "85189001",
+     onset: "2017-08-21", status: resolved, source: "Raleigh Regional Medical Center"}
+  - {id: c2, display: "Sprain of right ankle", icd10: "S93.401A", snomed: "44465007", onset: "2019-04-13",
+     status: resolved, source: "urgent care"}
+  - {id: c3, display: "Iron deficiency without anemia", icd10: "E61.1", snomed: "234340006", onset: "2020-02-10",
+     status: resolved, source: "primary care"}
+  - {id: c4, display: "Hypothyroidism due to Hashimoto's thyroiditis", icd10: "E06.3", snomed: "21983002",
+     onset: "2021-03-09", status: active, source: "primary care"}
+  - {id: c5, display: "Complete spontaneous abortion, early pregnancy loss at about 7 weeks", icd10: "O03.9",
+     snomed: "156073000", onset: "2024-11-04", status: resolved, source: "OB/GYN"}
+  - {id: c6, display: "Pregnant state (G2P0, LMP 2025-12-08, EDD 2026-09-14)", icd10: "Z33.1", snomed: "77386006",
+     onset: "2026-01-20", status: resolved, source: "OB/GYN"}
+  - {id: c7, display: "Nausea and vomiting of pregnancy", icd10: "O21.9", snomed: "1296685008", onset: "2026-02-03",
+     status: active, source: "OB/GYN"}
+  - {id: c8, display: "Hypothyroidism complicating pregnancy", icd10: "O99.281", snomed: "428165003", onset: "2026-01-20",
+     status: active, source: "OB/GYN"}
+  - {id: c9, display: "Gestational diabetes mellitus in pregnancy, insulin controlled", icd10: "O24.414",
+     snomed: "11687002", onset: "2026-06-10", status: active, source: "OB/GYN"}
+  - {id: c10, display: "Anemia complicating pregnancy, third trimester (iron deficiency)", icd10: "O99.013",
+     snomed: "199248002", onset: "2026-06-30", status: active, source: "OB/GYN"}
+  - {id: c11, display: "Carpal tunnel syndrome, bilateral upper limbs", icd10: "G56.03", snomed: "57406009",
+     onset: "2026-07-27", status: active, source: "OB/GYN"}
+  - {id: c12, display: "Pregnancy-related pelvic girdle pain, third trimester", icd10: "O26.893", snomed: "703619001",
+     onset: "2026-07-27", status: active, source: "OB/GYN"}
+  - {id: c13, display: "Single live birth; vaginal delivery after induction of labor at 39w2d", icd10: "Z37.0",
+     snomed: "169826009", onset: "2026-09-09", status: resolved, source: "Raleigh Regional Medical Center"}
+  - {id: c14, display: "Second degree perineal laceration during delivery", icd10: "O70.1", snomed: "6234006",
+     onset: "2026-09-09", status: resolved, source: "Raleigh Regional Medical Center"}
+  - {id: c15, display: "Nonpurulent mastitis associated with lactation, right breast", icd10: "O91.22",
+     snomed: "86216003", onset: "2026-10-03", status: resolved, source: "OB/GYN"}
+
+medications:
+  - {id: m1, drug: "ferrous sulfate 325 MG Oral Tablet", rxcui: "310325", sig: "1 tablet by mouth daily",
+     authored_on: "2020-02-12", status: completed, prescriber: "Dr. Megan Albright", source: "primary care"}
+  - {id: m2, drug: "levothyroxine sodium 0.05 MG Oral Tablet", rxcui: "966221",
+     sig: "1 tablet by mouth every morning on an empty stomach", authored_on: "2021-04-01", status: stopped,
+     prescriber: "Dr. Megan Albright", source: "primary care"}
+  - {id: m3, drug: "levothyroxine sodium 0.075 MG Oral Tablet", rxcui: "966222",
+     sig: "1 tablet by mouth every morning on an empty stomach", authored_on: "2021-06-17", status: active,
+     prescriber: "Dr. Megan Albright", source: "primary care"}
+  - {id: m4, drug: "ascorbic acid 120 MG / calcium citrate 125 MG / cholecalciferol 400 UNT / folic acid 1 MG / iron carbonyl 20 MG / pyridoxine hydrochloride 25 MG Oral Tablet",
+     rxcui: "1100262",
+     sig: "1 tablet by mouth daily", authored_on: "2025-06-10", status: active, prescriber: "Dr. Megan Albright",
+     source: "primary care"}
+  - {id: m5, drug: "doxylamine succinate 10 MG / pyridoxine hydrochloride 10 MG Delayed Release Oral Tablet",
+     rxcui: "1375948", sig: "2 tablets by mouth at bedtime; may add 1 tablet in the morning", authored_on: "2026-02-03",
+     status: active, prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+  - {id: m6, drug: "levothyroxine sodium 0.088 MG Oral Tablet", rxcui: "966253",
+     sig: "1 tablet by mouth every morning on an empty stomach", authored_on: "2026-01-22", status: stopped,
+     prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+  - {id: m7, drug: "levothyroxine sodium 0.1 MG Oral Tablet", rxcui: "892246",
+     sig: "1 tablet by mouth every morning on an empty stomach", authored_on: "2026-05-21", status: active,
+     prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+  - {id: m8, drug: "3 ML insulin isophane, human 100 UNT/ML Pen Injector [Humulin N]", rxcui: "847199",
+     sig: "Inject 8 units under the skin at bedtime; adjust per OB instructions", authored_on: "2026-06-30",
+     status: stopped, prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+  - {id: m9, drug: "ferrous sulfate 325 MG Oral Tablet", rxcui: "310325", sig: "1 tablet by mouth daily",
+     authored_on: "2026-06-30", status: active, prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+  - {id: m10, drug: "3 ML insulin lispro 100 UNT/ML Pen Injector [Humalog]", rxcui: "1652640",
+     sig: "Inject 4 units under the skin 15 minutes before breakfast; adjust per OB instructions",
+     authored_on: "2026-08-04", status: stopped, prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+  - {id: m11, drug: "levothyroxine sodium 0.075 MG Oral Tablet", rxcui: "966222",
+     sig: "Resume pre-pregnancy dose: 1 tablet by mouth every morning", authored_on: "2026-09-11", status: active,
+     prescriber: "Dr. Priya Raman (hospitalist OB)", source: "Raleigh Regional Medical Center"}
+  - {id: m12, drug: "ibuprofen 600 MG Oral Tablet", rxcui: "197806", sig: "1 tablet by mouth every 6 hours as needed for pain",
+     authored_on: "2026-09-11", status: completed, prescriber: "Dr. Priya Raman (hospitalist OB)",
+     source: "Raleigh Regional Medical Center"}
+  - {id: m13, drug: "docusate sodium 100 MG Oral Capsule", rxcui: "1115005", sig: "1 capsule by mouth twice daily as needed",
+     authored_on: "2026-09-11", status: completed, prescriber: "Dr. Priya Raman (hospitalist OB)",
+     source: "Raleigh Regional Medical Center"}
+  - {id: m14, drug: "cephalexin 500 MG Oral Capsule", rxcui: "309114", sig: "1 capsule by mouth 4 times daily for 10 days",
+     authored_on: "2026-10-03", status: completed, prescriber: "Rachel Dunn, CNM", source: "OB/GYN"}
+  - {id: m15, drug: "norethindrone 0.35 MG Oral Tablet", rxcui: "198042", sig: "1 tablet by mouth daily at the same time",
+     authored_on: "2026-10-21", status: active, prescriber: "Dr. Lauren Kessler", source: "OB/GYN"}
+
+allergies:
+  - {id: a1, substance: "Sulfamethoxazole", code: "10180", reaction: "hives, diffuse rash (trimethoprim-sulfamethoxazole for UTI)",
+     recorded: "2014-09-20", status: active}
+
+observations:
+  # thyroid
+  - {id: o1, loinc: "3016-3", display: "TSH", value: 8.9, unit: "mIU/L", date: "2021-03-09"}
+  - {id: o2, loinc: "3024-7", display: "Free T4", value: 0.8, unit: "ng/dL", date: "2021-03-09"}
+  - {id: o3, loinc: "8099-4", display: "Thyroid peroxidase antibody", value: 312, unit: "IU/mL", date: "2021-03-09"}
+  - {id: o4, loinc: "3016-3", display: "TSH", value: 4.6, unit: "mIU/L", date: "2021-06-15"}
+  - {id: o5, loinc: "3016-3", display: "TSH", value: 2.1, unit: "mIU/L", date: "2022-01-11"}
+  - {id: o6, loinc: "3016-3", display: "TSH", value: 1.6, unit: "mIU/L", date: "2023-11-14"}
+  - {id: o7, loinc: "3016-3", display: "TSH", value: 1.8, unit: "mIU/L", date: "2025-06-10"}
+  - {id: o8, loinc: "3016-3", display: "TSH", value: 3.4, unit: "mIU/L", date: "2026-01-20"}
+  - {id: o9, loinc: "3024-7", display: "Free T4", value: 1.0, unit: "ng/dL", date: "2026-01-20"}
+  - {id: o10, loinc: "3016-3", display: "TSH", value: 2.2, unit: "mIU/L", date: "2026-03-05"}
+  - {id: o11, loinc: "3016-3", display: "TSH", value: 3.2, unit: "mIU/L", date: "2026-05-19"}
+  - {id: o12, loinc: "3024-7", display: "Free T4", value: 0.9, unit: "ng/dL", date: "2026-05-19"}
+  - {id: o13, loinc: "3016-3", display: "TSH", value: 1.9, unit: "mIU/L", date: "2026-07-14"}
+  - {id: o14, loinc: "3024-7", display: "Free T4", value: 1.1, unit: "ng/dL", date: "2026-07-14"}
+  - {id: o15, loinc: "3016-3", display: "TSH", value: 2.6, unit: "mIU/L", date: "2026-10-21"}
+  # iron and blood count
+  - {id: o16, loinc: "2276-4", display: "Ferritin", value: 18, unit: "ng/mL", date: "2020-02-10"}
+  - {id: o17, loinc: "718-7", display: "Hemoglobin", value: 12.4, unit: "g/dL", date: "2020-02-10"}
+  - {id: o18, loinc: "2276-4", display: "Ferritin", value: 41, unit: "ng/mL", date: "2020-06-15"}
+  - {id: o19, loinc: "718-7", display: "Hemoglobin", value: 12.6, unit: "g/dL", date: "2026-01-20"}
+  - {id: o20, loinc: "2276-4", display: "Ferritin", value: 31, unit: "ng/mL", date: "2026-01-20"}
+  - {id: o21, loinc: "718-7", display: "Hemoglobin", value: 11.2, unit: "g/dL", date: "2026-06-02"}
+  - {id: o22, loinc: "718-7", display: "Hemoglobin", value: 10.4, unit: "g/dL", date: "2026-06-30"}
+  - {id: o23, loinc: "2276-4", display: "Ferritin", value: 12, unit: "ng/mL", date: "2026-06-30"}
+  - {id: o24, loinc: "718-7", display: "Hemoglobin", value: 9.6, unit: "g/dL", date: "2026-09-10"}
+  - {id: o25, loinc: "718-7", display: "Hemoglobin", value: 11.6, unit: "g/dL", date: "2026-10-21"}
+  - {id: o26, loinc: "2276-4", display: "Ferritin", value: 22, unit: "ng/mL", date: "2026-10-21"}
+  # glucose
+  - {id: o27, loinc: "4548-4", display: "Hemoglobin A1c", value: 5.2, unit: "%", date: "2025-06-10"}
+  - {id: o28, loinc: "4548-4", display: "Hemoglobin A1c", value: 5.3, unit: "%", date: "2026-01-20"}
+  - {id: o29, loinc: "1504-0", display: "Glucose 1 hour post 50 g glucose challenge", value: 156, unit: "mg/dL",
+     date: "2026-06-02"}
+  - {id: o30, loinc: "1558-6", display: "Fasting glucose (100 g OGTT, fasting)", value: 98, unit: "mg/dL", date: "2026-06-09"}
+  - {id: o31, loinc: "1501-6", display: "Glucose 1 hour post 100 g glucose PO", value: 192, unit: "mg/dL", date: "2026-06-09"}
+  - {id: o32, loinc: "1514-9", display: "Glucose 2 hours post 100 g glucose PO", value: 171, unit: "mg/dL", date: "2026-06-09"}
+  - {id: o33, loinc: "1530-5", display: "Glucose 3 hours post 100 g glucose PO", value: 128, unit: "mg/dL", date: "2026-06-09"}
+  - {id: o34, loinc: "1558-6", display: "Fasting glucose (postpartum day 1)", value: 84, unit: "mg/dL", date: "2026-09-10"}
+  # pregnancy and screening
+  - {id: o37, loinc: "882-1", display: "ABO and Rh group", value: "O Rh positive", unit: null, date: "2026-01-20"}
+  - {id: o38, loinc: "890-4", display: "Blood group antibody screen", value: "negative", unit: null, date: "2026-01-20"}
+  - {id: o39, loinc: "25514-1", display: "Rubella virus IgG Ab", value: "immune", unit: null, date: "2026-01-20"}
+  - {id: o40, loinc: "5196-1", display: "Hepatitis B virus surface Ag", value: "nonreactive", unit: null, date: "2026-01-20"}
+  - {id: o41, loinc: "56888-1", display: "HIV 1+2 Ab + HIV1 p24 Ag", value: "nonreactive", unit: null, date: "2026-01-20"}
+  - {id: o42, loinc: "20507-0", display: "Reagin Ab (RPR)", value: "nonreactive", unit: null, date: "2026-01-20"}
+  - {id: o43, loinc: "630-4", display: "Bacteria identified in Urine by Culture", value: "no growth", unit: null, date: "2026-01-20"}
+  - {id: o44, loinc: "11727-5", display: "Fetal body weight estimated by US (36w1d)", value: 2980, unit: "g", date: "2026-08-18"}
+  - {id: o45, loinc: "80415-3", display: "Fetal body weight growth percentile (Hadlock)", value: 58, unit: "%", date: "2026-08-18"}
+  - {id: o46, loinc: "72607-5", display: "Group B Streptococcus (S. agalactiae) culture, vaginal-rectal", value: "negative", unit: null, date: "2026-08-18"}
+  - {id: o35, loinc: "2106-3", display: "Choriogonadotropin (pregnancy test) [Presence] in Urine", value: "positive",
+     unit: null, date: "2026-01-20"}
+  - {id: o36, loinc: "71354-5", display: "Edinburgh Postnatal Depression Scale total score", value: 6, unit: "{score}",
+     date: "2026-10-21"}
+
+notes: >
+  OB/GYN is Cedar Fork OB/GYN (Dr. Lauren Kessler; Rachel Dunn, CNM; diabetes educator Tamika Hall, RD, CDCES).
+  Primary care is Oakwood Family Medicine (Dr. Megan Albright). Delivery at Raleigh Regional Medical Center.
+  Supplies (Contour Next meter, test strips, lancets, BD Nano 4 mm pen needles) were ordered through the diabetes
+  educator on 2026-06-15 and 2026-06-30 and filled at Oakline Pharmacy, but this extract carries drug orders only, so
+  they are not listed. NST results (twice weekly 2026-08-06 to 2026-09-03, all reactive) live in scanned flowsheets,
+  not as coded observations.
+  Deliberate gaps: the primary-care list (m3, levothyroxine 75) was never touched during the pregnancy; the OB list
+  still shows levothyroxine 100 (m7) active after the hospital resumed 75 (m11); doxylamine-pyridoxine (m5) and the
+  nausea problem (c7) were never closed; ferrous sulfate (m9) still reads daily although she has taken it every other
+  day since late July on a nurse's phone advice. NPH titration (8 -> 10 on 2026-07-07, 12 on 2026-07-14, 14 on
+  2026-08-04) and lispro 4 -> 6 (2026-08-11) were phone/portal instructions only, not new prescriptions. Famotidine and
+  calcium carbonate were OTC and never entered. The postpartum 75 g 2-hour OGTT ordered on 2026-10-21 has no result
+  by the end of the world.

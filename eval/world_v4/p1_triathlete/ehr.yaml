@@ -1,0 +1,100 @@
+# Clinical record for Alex Moreno as his clinics hold it (Catalan shared record: primary care at CAP Poblenou,
+# Hospital del Mar pulmonology, and the private sports-medicine clinic of Dr. Laia Puig, which uploads its reports).
+# Entries dated inside the world window (2026-06-01 .. 2026-11-20) were added on that date.
+# The private physio clinic (FisioMove Poblenou) and the private psychologist do NOT write to this record.
+conditions:
+  - {id: c1, display: "Sprain of right ankle", icd10: "S93.401A", snomed: "44465007", onset: "2023-05-20",
+     status: resolved, source: "primary care"}
+  - {id: c2, display: "Impingement syndrome of right shoulder (rotator cuff tendinopathy)", icd10: "M75.41",
+     snomed: null, onset: "2025-02-10", status: resolved, source: "sports medicine"}
+  - {id: c3, display: "Exercise-induced bronchoconstriction", icd10: "J45.990", snomed: "31387002",
+     onset: "2019-04-10", status: active, source: "hospital pulmonology"}
+  - {id: c4, display: "Iron deficiency without anaemia (low ferritin)", icd10: "E61.1", snomed: null,
+     onset: "2024-03-05", status: resolved, source: "primary care"}
+  - {id: c5, display: "Pain in right shoulder", icd10: "M25.511", snomed: null, onset: "2026-04-08",
+     status: active, source: "sports medicine"}
+  - {id: c6, display: "Anxiety disorder, unspecified (work-related stress, poor sleep)", icd10: "F41.9",
+     snomed: "197480006", onset: "2026-02-17", status: active, source: "primary care"}
+medications:
+  - {id: m5, drug: "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler", rxcui: null,
+     sig: "2 puffs by inhalation 15 minutes before exercise", authored_on: "2019-04-15", status: completed,
+     prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+  - {id: m6, drug: "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler", rxcui: null,
+     sig: "2 puffs by inhalation 15 minutes before exercise; 2 puffs every 4-6 hours as needed for wheeze",
+     authored_on: "2022-03-01", status: completed, prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+  - {id: m3, drug: "ibuprofen 600 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth three times daily with food for 7 days", authored_on: "2023-05-22",
+     status: completed, prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+  - {id: m7, drug: "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler", rxcui: null,
+     sig: "2 puffs by inhalation 15 minutes before exercise; 2 puffs every 4-6 hours as needed for wheeze",
+     authored_on: "2024-02-20", status: completed, prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+  - {id: m4, drug: "ferrous sulfate 256 MG Extended Release Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth once daily before breakfast for 3 months (80 mg elemental iron)",
+     authored_on: "2024-03-12", status: completed, prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+  - {id: m2, drug: "albuterol 0.09 MG/ACTUAT Metered Dose Inhaler", rxcui: null,
+     sig: "2 puffs by inhalation 15 minutes before exercise; 2 puffs every 4-6 hours as needed for wheeze",
+     authored_on: "2026-01-20", status: active, prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+  - {id: m1, drug: "naproxen 500 MG Oral Tablet", rxcui: "198013",
+     sig: "1 tablet by mouth twice daily with food as needed for right shoulder pain; max 7 consecutive days",
+     authored_on: "2026-04-08", status: active, prescriber: "Dr. Laia Puig Ferrer (sports medicine)",
+     source: "sports medicine"}
+  - {id: m8, drug: "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Dry Powder Inhaler",
+     rxcui: null,
+     sig: "1 inhalation 10-15 minutes before exercise and 1 inhalation as needed for symptoms; max 12 inhalations per day",
+     authored_on: "2026-10-08", status: active, prescriber: "Dr. Jordi Serra Mas (GP)", source: "primary care"}
+allergies:
+  - {id: a1, substance: "Amoxicillin (penicillin class)", code: "723", reaction: "hives (urticaria) in childhood",
+     recorded: "2012-09-04", status: active, source: "primary care"}
+observations:
+  - {id: o1, loinc: "20150-9", display: "FEV1 baseline (exercise challenge test)", value: 4.61, unit: "L", date: "2019-04-10", source: "hospital pulmonology"}
+  - {id: o2, loinc: "20150-9", display: "FEV1 lowest after exercise challenge (17% fall from baseline)", value: 3.83, unit: "L", date: "2019-04-10", source: "hospital pulmonology"}
+  - {id: o3, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 15.0, unit: "g/dL", date: "2022-02-15", source: "primary care"}
+  - {id: o4, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 48, unit: "ng/mL", date: "2022-02-15", source: "primary care"}
+  - {id: o5, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.95, unit: "mg/dL", date: "2022-02-15", source: "primary care"}
+  - {id: o6, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 14.8, unit: "g/dL", date: "2023-01-24", source: "primary care"}
+  - {id: o7, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 35, unit: "ng/mL", date: "2023-01-24", source: "primary care"}
+  - {id: o8, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.99, unit: "mg/dL", date: "2023-01-24", source: "primary care"}
+  - {id: o9, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 13.9, unit: "g/dL", date: "2024-03-05", source: "primary care"}
+  - {id: o10, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 19, unit: "ng/mL", date: "2024-03-05", source: "primary care"}
+  - {id: o11, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.96, unit: "mg/dL", date: "2024-03-05", source: "primary care"}
+  - {id: o12, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 14.9, unit: "g/dL", date: "2024-06-18", source: "primary care"}
+  - {id: o13, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 52, unit: "ng/mL", date: "2024-06-18", source: "primary care"}
+  - {id: o14, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 15.1, unit: "g/dL", date: "2025-01-28", source: "primary care"}
+  - {id: o15, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 58, unit: "ng/mL", date: "2025-01-28", source: "primary care"}
+  - {id: o16, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.01, unit: "mg/dL", date: "2025-01-28", source: "primary care"}
+  - {id: o17, loinc: "29463-7", display: "Body weight", value: 72.0, unit: "kg", date: "2025-02-10", source: "sports medicine"}
+  - {id: o18, loinc: "8867-4", display: "Heart rate", value: 51, unit: "/min", date: "2025-02-10", source: "sports medicine"}
+  - {id: o19, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 15.2, unit: "g/dL", date: "2026-01-20", source: "primary care"}
+  - {id: o20, loinc: "2276-4", display: "Ferritin [Mass/volume] in Serum or Plasma", value: 64, unit: "ng/mL", date: "2026-01-20", source: "primary care"}
+  - {id: o21, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.97, unit: "mg/dL", date: "2026-01-20", source: "primary care"}
+  - {id: o22, loinc: "8480-6", display: "Systolic blood pressure", value: 116, unit: "mm[Hg]", date: "2026-04-08", source: "sports medicine"}
+  - {id: o23, loinc: "8462-4", display: "Diastolic blood pressure", value: 72, unit: "mm[Hg]", date: "2026-04-08", source: "sports medicine"}
+  - {id: o24, loinc: "8867-4", display: "Heart rate", value: 49, unit: "/min", date: "2026-04-08", source: "sports medicine"}
+  - {id: o25, loinc: "29463-7", display: "Body weight", value: 71.2, unit: "kg", date: "2026-04-08", source: "sports medicine"}
+  - {id: o26, loinc: "8302-2", display: "Body height", value: 178, unit: "cm", date: "2026-04-08", source: "sports medicine"}
+  - {id: o27, loinc: "20150-9", display: "FEV1 (office spirometry, pre-bronchodilator)", value: 4.55, unit: "L", date: "2026-10-08", source: "primary care"}
+  - {id: o28, loinc: "8480-6", display: "Systolic blood pressure", value: 118, unit: "mm[Hg]", date: "2026-10-08", source: "primary care"}
+  - {id: o29, loinc: "8462-4", display: "Diastolic blood pressure", value: 74, unit: "mm[Hg]", date: "2026-10-08", source: "primary care"}
+  - {id: o30, loinc: "29463-7", display: "Body weight", value: 70.4, unit: "kg", date: "2026-10-08", source: "primary care"}
+notes: >
+  Maintainers only. Salbutamol strength: Spanish Ventolin is labelled 100 mcg per puff (metered dose), which is
+  0.09 mg per actuation delivered, the RxNorm form used here. Bloods: since the 2019 EIB work-up he asks the GP for a
+  yearly blood test as an endurance athlete (Hb, ferritin, creatinine) and the GP agrees. History: c3 diagnosed at Hospital del Mar pulmonology on 2019-04-10 (exercise challenge,
+  FEV1 fell 17%, o1-o2) on GP referral; pre-exercise salbutamol (albuterol) since 2019, renewed 2022, 2024 and
+  2026-01-20 (m5, m6, m7, m2). c1 (trail race, Montseny) treated with a 7-day ibuprofen course (m3).
+  c4: tired in training, ferritin 19 (o10) on 2024-03-05; 3 months of oral iron (m4), ferritin 52 at recheck
+  2024-06-18 (o13), iron stopped; since stable (58, 64). c2: Dr. Laia Puig (sports medicine), Feb 2025, after a
+  swim-volume increase; physio Feb-May 2025, discharged symptom-free May 2025. c5: 2026-04-08 visit to Dr. Puig
+  for mild right-shoulder discomfort under swim load; exam reassuring, load management, naproxen PRN (m1); no
+  follow-up recorded, so c5 stays active and c2 stays resolved. c6: GP visit 2026-02-17 for work-related
+  anxiety and poor sleep after a reorg; referred to psychology; the patient chose a private psychologist (Elena
+  Vidal, reimbursed by his mutua), whose notes are not in this record.
+  In-world additions: 2026-10-08 GP visit (cough and chest tightness after hard sets since his masters group
+  moved back to the indoor 25 m pool at the end of September): office spirometry normal (o27), salbutamol switched to as-needed and pre-exercise
+  budesonide/formoterol 160/4.5 (m8, WADA-compliant at max 12 inhalations/day). The GP did NOT end m2, which
+  still shows as active.
+  Stale or missing by design: m1 stays active although the physio told him on 2026-10-29 to stop naproxen; m2
+  stays active although he stopped using salbutamol after the switch; c2 stays resolved although the
+  tendinopathy flared in July and October 2026 (diagnosed by the private physio FisioMove, not in the record);
+  the over-the-counter omeprazole (Oct-Nov 2026) and paracetamol are not in the record; the September
+  gastroenteritis and the August food poisoning never reached a clinician.

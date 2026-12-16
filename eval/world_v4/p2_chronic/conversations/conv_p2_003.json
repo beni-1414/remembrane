@@ -1,0 +1,64 @@
+{
+  "id": "conv_p2_003",
+  "persona": "p2_chronic",
+  "date": "2026-06-11",
+  "source_app": "marion_family_pharmacy_bot",
+  "title": "Two refills ready (pharmacy text chat)",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Marion Family Pharmacy: 2 prescriptions are ready for pickup at our Delaware Ave store.\n- DOLORES GRANT: METFORMIN HCL 1000MG TAB (qty 180)\n- RAY GRANT: METFORMIN HCL 500MG TAB (qty 60) - NEW\nReply HOURS for store hours, DT for drive-thru info, or STOP to opt out."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "can I get both at the drive thru. Ray isnt home and its his first one"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Yes. A household member on the family profile can pick up at the drive-thru with photo ID and the patient's date of birth.\nDrive-thru: Mon-Fri 9am-8pm, Sat 9am-5pm, Sun closed.\nA pharmacist consultation is offered for all NEW prescriptions. Reply 1 to request a consult at pickup, or PHARMACIST to message a pharmacist."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "1. and can you put a sticker or something on his, the bottles look the same and we keep all our pills on the same shelf"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Consult at pickup: requested.\nI'm sorry, I can't change labels by text. Your note has been added for the pharmacy team: \"please mark bottles so household members can tell them apart\".\nAnything else? Reply MENU for options."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "no thats it"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Thank you for choosing Marion Family Pharmacy. Reply STOP to unsubscribe from text alerts."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f97"
+      ],
+      "distractor": "other_person",
+      "note": "husband Ray's first (new) metformin prescription; her own refill is only in the bot's notice, she states nothing about herself"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [],
+      "note": "no patient health fact (pill storage logistics)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

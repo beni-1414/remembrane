@@ -1,0 +1,83 @@
+{
+  "id": "conv_p7_032",
+  "persona": "p7_pregnancy",
+  "date": "2026-09-23",
+  "source_app": "nutrition_app_chat",
+  "title": "Postpartum plan",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "update: baby girl was born sept 9! can i switch off the gestational diabetes program"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Congratulations, Natalie! Yes. Before I switch your program, a couple of questions: are you still on insulin, and are you breastfeeding?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "no insulin, they stopped it after delivery. my fasting in the hospital was 84. breastfeeding, she eats every 2-3 hours"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Great news on that fasting number. I've moved you to our Postpartum & Breastfeeding program:\n- About 2,300-2,500 calories a day while breastfeeding (we'll adjust with your activity)\n- Protein at every meal, plus plenty of fluids (keep a big water bottle where you feed)\n- No more carb targets per meal, but we'll keep the balanced-plate approach, since it lowers your long-term diabetes risk\n\nOne reminder: people who had gestational diabetes are usually asked to do a 2-hour glucose test 4-12 weeks after delivery. Your care team will tell you when."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes they mentioned it. can you do freezer meals? my mom is here cooking for now but she leaves oct 10"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Here are freezer meals that reheat well and can be eaten one-handed or with a fork while holding a baby:\n- **Breakfast burritos** (eggs, potatoes, chorizo or beans, cheese), wrapped individually\n- **Turkey and black bean enchiladas** (freeze in a foil pan)\n- **Chicken tortilla soup** (freeze in quart bags, flat)\n- **Lentil and sweet potato curry**\n- **Meatballs** in marinara, with or without pasta\n- **Lactation-friendly oat bites** (oats, peanut butter, flax, honey, chocolate chips)\n\nWant a shopping list for a batch-cooking day with your mom before she leaves?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes for oct 3, she'll love bossing me around in the kitchen"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Shopping list for Oct 3 is in your Groceries tab: makes 12 breakfast burritos, 2 pans of enchiladas, 2 quarts of soup and 24 oat bites. Enjoy the time with your mom!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f69"
+      ],
+      "note": "delivery"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f71",
+        "f72",
+        "f74",
+        "f77"
+      ],
+      "note": "insulin stopped, postpartum fasting 84, breastfeeding"
+    },
+    {
+      "message_id": "m4",
+      "assistant_suggestion": true,
+      "note": "app reminds her about the postpartum glucose test and suggests a calorie range"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

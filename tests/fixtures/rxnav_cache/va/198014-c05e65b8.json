@@ -1,0 +1,34 @@
+{
+ "rxclassDrugInfoList": {
+  "rxclassDrugInfo": [
+   {
+    "minConcept": {
+     "name": "naproxen 500 MG Oral Tablet [Naprosyn]",
+     "rxcui": "105899",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "naproxen 500 MG Oral Tablet",
+     "rxcui": "198014",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   }
+  ]
+ }
+}

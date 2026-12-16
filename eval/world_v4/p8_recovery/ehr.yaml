@@ -1,0 +1,194 @@
+conditions:
+  - {id: c1, display: "Essential (primary) hypertension", icd10: "I10", snomed: "59621000", onset: "2016-03-14",
+     status: active, source: "primary care (Valley Family Medicine)"}
+  - {id: c2, display: "Strain of muscle, fascia and tendon of lower back, initial encounter", icd10: "S39.012A", snomed: null,
+     onset: "2018-09-10", status: resolved, source: "primary care (Valley Family Medicine)"}
+  - {id: c3, display: "Fatty (change of) liver, not elsewhere classified", icd10: "K76.0", snomed: "197321007",
+     onset: "2019-05-02", status: active, source: "primary care (Valley Family Medicine)"}
+  - {id: c14, display: "Obesity, unspecified", icd10: "E66.9", snomed: "414916001", onset: "2019-04-10", status: active,
+     source: "primary care (Valley Family Medicine)"}
+  - {id: c4, display: "Gastro-esophageal reflux disease without esophagitis", icd10: "K21.9", snomed: "235595009",
+     onset: "2020-08-12", status: active, source: "primary care (Valley Family Medicine)"}
+  - {id: c5, display: "Alcohol dependence, uncomplicated", icd10: "F10.20", snomed: null, onset: "2022-03-15", status: active,
+     source: "primary care (Valley Family Medicine)"}
+  - {id: c6, display: "Alcoholic fatty liver", icd10: "K70.0", snomed: "50325005", onset: "2025-11-18", status: active,
+     source: "primary care (Valley Family Medicine)"}
+  - {id: c8, display: "Insomnia, unspecified", icd10: "G47.00", snomed: "193462001", onset: "2026-01-14", status: active,
+     source: "primary care (Valley Family Medicine)"}
+  - {id: c7, display: "Alcohol dependence, in remission", icd10: "F10.21", snomed: null, onset: "2026-03-05", status: active,
+     source: "outpatient recovery programme (Cedar Path Recovery)"}
+  - {id: c9, display: "Sciatica, left side / lumbago with sciatica, left side", icd10: "M54.42", snomed: null, onset: "2026-05-12",
+     status: active, source: "urgent care (Route 22 ExpressCare)"}
+  - {id: c10, display: "Radiculopathy, lumbar region", icd10: "M54.16", snomed: null, onset: "2026-05-27", status: active,
+     source: "primary care (Valley Family Medicine)"}
+  - {id: c11, display: "Other intervertebral disc disorders with radiculopathy, lumbar region (left L4-L5 extrusion, left L5)",
+     icd10: "M51.16", snomed: null, onset: "2026-06-22", status: resolved, source: "spine surgery (Lehigh Spine & Orthopedics)"}
+  - {id: c12, display: "Other specified postprocedural states (status post left L4-L5 microdiscectomy)", icd10: "Z98.890",
+     snomed: null, onset: "2026-08-18", status: active, source: "hospital (Lehigh Spine & Orthopedics surgery center)"}
+  - {id: c13, display: "Dizziness and giddiness", icd10: "R42", snomed: "404640003", onset: "2026-10-20", status: active,
+     source: "primary care (Valley Family Medicine)"}
+
+medications:
+  - {id: m1, drug: "lisinopril 10 MG Oral Tablet", rxcui: "314076", sig: "1 tablet by mouth once daily",
+     authored_on: "2016-03-14", status: stopped, prescriber: "Dr. Howard Feldman", source: "primary care"}
+  - {id: m2, drug: "lisinopril 20 MG Oral Tablet", rxcui: "314077", sig: "1 tablet by mouth once daily",
+     authored_on: "2019-04-10", status: stopped, prescriber: "Dr. Howard Feldman", source: "primary care"}
+  - {id: m3, drug: "omeprazole 20 MG Delayed Release Oral Capsule", rxcui: "198051", sig: "1 capsule by mouth daily before breakfast",
+     authored_on: "2020-08-12", status: active, prescriber: "Dr. Howard Feldman", source: "primary care"}
+  - {id: m4, drug: "acamprosate calcium 333 MG Delayed Release Oral Tablet", rxcui: "835726",
+     sig: "2 tablets by mouth three times daily", authored_on: "2022-03-15", status: stopped, prescriber: "Dr. Anita Raman",
+     source: "primary care"}
+  - {id: m5, drug: "chlordiazepoxide hydrochloride 25 MG Oral Capsule", rxcui: "905495",
+     sig: "Taper per written schedule over 5 days (50 mg four times daily on day 1, decreasing); #24, no refills",
+     authored_on: "2025-12-02", status: completed, prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m6, drug: "thiamine 100 MG Oral Tablet", rxcui: "313323", sig: "1 tablet by mouth once daily",
+     authored_on: "2025-12-02", status: active, prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m7, drug: "naltrexone hydrochloride 50 MG Oral Tablet", rxcui: "1483744",
+     sig: "1/2 tablet by mouth once daily for 7 days, then 1 tablet once daily", authored_on: "2025-12-08",
+     status: completed, prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m8, drug: "trazodone hydrochloride 50 MG Oral Tablet", rxcui: "856377",
+     sig: "1 tablet by mouth at bedtime as needed for sleep", authored_on: "2026-01-14", status: active,
+     prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m9, drug: "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet", rxcui: "857002",
+     sig: "1 tablet by mouth every 6 hours as needed for severe pain; #12, no refills", authored_on: "2026-05-12",
+     status: completed, prescriber: "Jordan Mills, PA-C", source: "urgent care (Route 22 ExpressCare)"}
+  - {id: m10, drug: "methylprednisolone 4 MG Oral Tablet", rxcui: "259966",
+     sig: "6-day dose pack, take as directed on package (24 mg day 1 tapering to 4 mg day 6)", authored_on: "2026-05-12",
+     status: completed, prescriber: "Jordan Mills, PA-C", source: "urgent care (Route 22 ExpressCare)"}
+  - {id: m11, drug: "lisinopril 40 MG Oral Tablet", rxcui: "197884", sig: "1 tablet by mouth once daily",
+     authored_on: "2026-05-27", status: stopped, prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m12, drug: "gabapentin 300 MG Oral Capsule", rxcui: "310431", sig: "1 capsule by mouth at bedtime",
+     authored_on: "2026-05-27", status: active, prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m13, drug: "gabapentin 300 MG Oral Capsule", rxcui: "310431", sig: "1 capsule by mouth three times daily",
+     authored_on: "2026-06-22", status: stopped, prescriber: "Dr. Gregory Hale",
+     source: "spine surgery (Lehigh Spine & Orthopedics)"}
+  - {id: m14, drug: "naltrexone hydrochloride 50 MG Oral Tablet", rxcui: "1483744", sig: "1 tablet by mouth once daily",
+     authored_on: "2026-07-06", status: active, prescriber: "Dr. Anita Raman", source: "primary care"}
+  - {id: m15, drug: "oxycodone hydrochloride 5 MG Oral Tablet", rxcui: "1049621",
+     sig: "1 tablet by mouth every 6 hours as needed for severe pain; #20, no refills", authored_on: "2026-08-18",
+     status: completed, prescriber: "Dr. Gregory Hale", source: "hospital (Lehigh Spine & Orthopedics surgery center)"}
+  - {id: m16, drug: "acetaminophen 500 MG Oral Tablet", rxcui: "198440",
+     sig: "2 tablets by mouth every 8 hours for 5 days, then every 8 hours as needed for pain; do not exceed 3,000 mg per day", authored_on: "2026-08-18",
+     status: completed, prescriber: "Dr. Gregory Hale", source: "hospital (Lehigh Spine & Orthopedics surgery center)"}
+  - {id: m17, drug: "docusate sodium 50 MG / sennosides, USP 8.6 MG Oral Tablet", rxcui: "998740",
+     sig: "2 tablets by mouth at bedtime while taking oxycodone", authored_on: "2026-08-18", status: completed,
+     prescriber: "Dr. Gregory Hale", source: "hospital (Lehigh Spine & Orthopedics surgery center)"}
+  - {id: m18, drug: "ondansetron 4 MG Disintegrating Oral Tablet", rxcui: "104894",
+     sig: "1 tablet on the tongue every 8 hours as needed for nausea", authored_on: "2026-08-18", status: completed,
+     prescriber: "Dr. Gregory Hale", source: "hospital (Lehigh Spine & Orthopedics surgery center)"}
+  - {id: m19, drug: "lisinopril 20 MG Oral Tablet", rxcui: "314077", sig: "1 tablet by mouth once daily",
+     authored_on: "2026-10-20", status: active, prescriber: "Dr. Anita Raman", source: "primary care"}
+
+allergies:
+  - {id: a1, substance: "Codeine", code: "2670", reaction: "nausea and vomiting", recorded: "2009-06-22", status: active}
+
+observations:
+  # 2016 diagnosis of hypertension
+  - {id: o1, loinc: "8480-6", display: "Systolic blood pressure", value: 158, unit: "mm[Hg]", date: "2016-03-14"}
+  - {id: o2, loinc: "8462-4", display: "Diastolic blood pressure", value: 98, unit: "mm[Hg]", date: "2016-03-14"}
+  # 2019 annual visit
+  - {id: o3, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 58, unit: "U/L", date: "2019-04-10"}
+  - {id: o4, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 41, unit: "U/L", date: "2019-04-10"}
+  - {id: o5, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 96, unit: "U/L", date: "2019-04-10"}
+  - {id: o6, loinc: "29463-7", display: "Body weight", value: 252, unit: "[lb_av]", date: "2019-04-10"}
+  - {id: o7, loinc: "39156-5", display: "Body mass index (BMI) [Ratio]", value: 36.2, unit: "kg/m2", date: "2019-04-10"}
+  - {id: o8, loinc: "8480-6", display: "Systolic blood pressure", value: 146, unit: "mm[Hg]", date: "2019-04-10"}
+  - {id: o9, loinc: "8462-4", display: "Diastolic blood pressure", value: 92, unit: "mm[Hg]", date: "2019-04-10"}
+  - {id: o10, loinc: "75626-2", display: "Total score [AUDIT-C]", value: 4, unit: "{score}", date: "2019-04-10"}
+  # 2022 alcohol dependence diagnosis
+  - {id: o11, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 71, unit: "U/L", date: "2022-03-15"}
+  - {id: o12, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 55, unit: "U/L", date: "2022-03-15"}
+  - {id: o13, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 140, unit: "U/L", date: "2022-03-15"}
+  - {id: o14, loinc: "787-2", display: "MCV [Entitic mean volume] in Red Blood Cells by Automated count", value: 98.2, unit: "fL", date: "2022-03-15"}
+  - {id: o15, loinc: "75626-2", display: "Total score [AUDIT-C]", value: 9, unit: "{score}", date: "2022-03-15"}
+  # 2025-11-18 visit before getting sober
+  - {id: o16, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 92, unit: "U/L", date: "2025-11-18"}
+  - {id: o17, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 88, unit: "U/L", date: "2025-11-18"}
+  - {id: o18, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 214, unit: "U/L", date: "2025-11-18"}
+  - {id: o19, loinc: "6768-6", display: "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma", value: 104, unit: "U/L", date: "2025-11-18"}
+  - {id: o20, loinc: "1975-2", display: "Bilirubin.total [Mass/volume] in Serum or Plasma", value: 1.1, unit: "mg/dL", date: "2025-11-18"}
+  - {id: o21, loinc: "1751-7", display: "Albumin [Mass/volume] in Serum or Plasma", value: 4.0, unit: "g/dL", date: "2025-11-18"}
+  - {id: o22, loinc: "777-3", display: "Platelets [#/volume] in Blood by Automated count", value: 162, unit: "10*3/uL", date: "2025-11-18"}
+  - {id: o23, loinc: "787-2", display: "MCV [Entitic mean volume] in Red Blood Cells by Automated count", value: 99.8, unit: "fL", date: "2025-11-18"}
+  - {id: o24, loinc: "74661-0", display: "Phosphatidylethanol [Mass/volume] in Blood", value: 412, unit: "ng/mL", date: "2025-11-18"}
+  - {id: o25, loinc: "48495-6", display: "Transferrin.carbohydrate deficient/Transferrin.total in Serum or Plasma", value: 2.9, unit: "%", date: "2025-11-18"}
+  - {id: o26, loinc: "75626-2", display: "Total score [AUDIT-C]", value: 11, unit: "{score}", date: "2025-11-18"}
+  - {id: o27, loinc: "98488-0", display: "Liver fibrosis score in Serum Calculated by FIB4", value: 2.77, unit: "{score}", date: "2025-11-18"}
+  - {id: o28, loinc: "8480-6", display: "Systolic blood pressure", value: 162, unit: "mm[Hg]", date: "2025-11-18"}
+  - {id: o29, loinc: "8462-4", display: "Diastolic blood pressure", value: 100, unit: "mm[Hg]", date: "2025-11-18"}
+  - {id: o30, loinc: "29463-7", display: "Body weight", value: 248, unit: "[lb_av]", date: "2025-11-18"}
+  # 2026-02-20, end of intensive outpatient programme
+  - {id: o31, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 61, unit: "U/L", date: "2026-02-20"}
+  - {id: o32, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 44, unit: "U/L", date: "2026-02-20"}
+  - {id: o33, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 98, unit: "U/L", date: "2026-02-20"}
+  - {id: o34, loinc: "787-2", display: "MCV [Entitic mean volume] in Red Blood Cells by Automated count", value: 95.1, unit: "fL", date: "2026-02-20"}
+  - {id: o35, loinc: "74661-0", display: "Phosphatidylethanol [Mass/volume] in Blood", value: "<10", unit: "ng/mL", date: "2026-02-20"}
+  - {id: o36, loinc: "8480-6", display: "Systolic blood pressure", value: 144, unit: "mm[Hg]", date: "2026-02-20"}
+  - {id: o37, loinc: "8462-4", display: "Diastolic blood pressure", value: 90, unit: "mm[Hg]", date: "2026-02-20"}
+  - {id: o38, loinc: "29463-7", display: "Body weight", value: 241, unit: "[lb_av]", date: "2026-02-20"}
+  # 2026-05-27 primary care, back and blood pressure
+  - {id: o39, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 48, unit: "U/L", date: "2026-05-27"}
+  - {id: o40, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 35, unit: "U/L", date: "2026-05-27"}
+  - {id: o41, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 71, unit: "U/L", date: "2026-05-27"}
+  - {id: o42, loinc: "74661-0", display: "Phosphatidylethanol [Mass/volume] in Blood", value: "<10", unit: "ng/mL", date: "2026-05-27"}
+  - {id: o43, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.98, unit: "mg/dL", date: "2026-05-27"}
+  - {id: o44, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.4, unit: "mmol/L", date: "2026-05-27"}
+  - {id: o45, loinc: "8480-6", display: "Systolic blood pressure", value: 152, unit: "mm[Hg]", date: "2026-05-27"}
+  - {id: o46, loinc: "8462-4", display: "Diastolic blood pressure", value: 96, unit: "mm[Hg]", date: "2026-05-27"}
+  - {id: o47, loinc: "29463-7", display: "Body weight", value: 236, unit: "[lb_av]", date: "2026-05-27"}
+  - {id: o48, loinc: "39156-5", display: "Body mass index (BMI) [Ratio]", value: 33.9, unit: "kg/m2", date: "2026-05-27"}
+  - {id: o49, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [CKD-EPI 2021]", value: 93, unit: "mL/min/{1.73_m2}", date: "2026-05-27"}
+  # 2026-06-22 spine consult
+  - {id: o50, loinc: "8480-6", display: "Systolic blood pressure", value: 148, unit: "mm[Hg]", date: "2026-06-22"}
+  - {id: o51, loinc: "8462-4", display: "Diastolic blood pressure", value: 94, unit: "mm[Hg]", date: "2026-06-22"}
+  # 2026-07-21 monitoring labs ordered by primary care, drawn at the programme
+  - {id: o52, loinc: "74661-0", display: "Phosphatidylethanol [Mass/volume] in Blood", value: 38, unit: "ng/mL", date: "2026-07-21"}
+  - {id: o53, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 50, unit: "U/L", date: "2026-07-21"}
+  - {id: o54, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 39, unit: "U/L", date: "2026-07-21"}
+  - {id: o55, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 84, unit: "U/L", date: "2026-07-21"}
+  # 2026-08-10 pre-operative testing
+  - {id: o56, loinc: "718-7", display: "Hemoglobin [Mass/volume] in Blood", value: 14.6, unit: "g/dL", date: "2026-08-10"}
+  - {id: o57, loinc: "777-3", display: "Platelets [#/volume] in Blood by Automated count", value: 188, unit: "10*3/uL", date: "2026-08-10"}
+  - {id: o58, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.02, unit: "mg/dL", date: "2026-08-10"}
+  - {id: o59, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.6, unit: "mmol/L", date: "2026-08-10"}
+  - {id: o60, loinc: "6301-6", display: "INR in Platelet poor plasma by Coagulation assay", value: 1.0, unit: "{INR}", date: "2026-08-10"}
+  - {id: o61, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 43, unit: "U/L", date: "2026-08-10"}
+  - {id: o62, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 31, unit: "U/L", date: "2026-08-10"}
+  - {id: o63, loinc: "8480-6", display: "Systolic blood pressure", value: 132, unit: "mm[Hg]", date: "2026-08-10"}
+  - {id: o64, loinc: "8462-4", display: "Diastolic blood pressure", value: 82, unit: "mm[Hg]", date: "2026-08-10"}
+  - {id: o65, loinc: "29463-7", display: "Body weight", value: 231, unit: "[lb_av]", date: "2026-08-10"}
+  # 2026-10-20 primary care follow-up
+  - {id: o66, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 34, unit: "U/L", date: "2026-10-20"}
+  - {id: o67, loinc: "1920-8", display: "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 26, unit: "U/L", date: "2026-10-20"}
+  - {id: o68, loinc: "2324-2", display: "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma", value: 49, unit: "U/L", date: "2026-10-20"}
+  - {id: o69, loinc: "74661-0", display: "Phosphatidylethanol [Mass/volume] in Blood", value: "<10", unit: "ng/mL", date: "2026-10-20"}
+  - {id: o70, loinc: "48495-6", display: "Transferrin.carbohydrate deficient/Transferrin.total in Serum or Plasma", value: 1.3, unit: "%", date: "2026-10-20"}
+  - {id: o71, loinc: "777-3", display: "Platelets [#/volume] in Blood by Automated count", value: 201, unit: "10*3/uL", date: "2026-10-20"}
+  - {id: o72, loinc: "98488-0", display: "Liver fibrosis score in Serum Calculated by FIB4", value: 1.11, unit: "{score}", date: "2026-10-20"}
+  - {id: o73, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.95, unit: "mg/dL", date: "2026-10-20"}
+  - {id: o74, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.5, unit: "mmol/L", date: "2026-10-20"}
+  - {id: o75, loinc: "8480-6", display: "Systolic blood pressure", value: 112, unit: "mm[Hg]", date: "2026-10-20"}
+  - {id: o76, loinc: "8462-4", display: "Diastolic blood pressure", value: 70, unit: "mm[Hg]", date: "2026-10-20"}
+  - {id: o77, loinc: "29463-7", display: "Body weight", value: 224, unit: "[lb_av]", date: "2026-10-20"}
+  - {id: o78, loinc: "39156-5", display: "Body mass index (BMI) [Ratio]", value: 32.1, unit: "kg/m2", date: "2026-10-20"}
+  - {id: o79, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [CKD-EPI 2021]", value: 96, unit: "mL/min/{1.73_m2}", date: "2026-10-20"}
+
+notes: >
+  Kevin Dombrowski, record assembled from primary care (Valley Family Medicine: Dr. Feldman until 2021, then
+  Dr. Raman), an urgent care, Lehigh Spine & Orthopedics (consult, epidural steroid injection, microdiscectomy) and
+  Cedar Path Recovery (intensive outpatient programme Dec 2025 - Feb 2026, then weekly continuing care). Naltrexone is
+  prescribed by primary care. Out of date on purpose: omeprazole (m3) and trazodone (m8) still listed active though
+  he stopped them; primary-care gabapentin 300 mg at bedtime (m12) still active after the spine surgeon's higher dose
+  was tapered off in September; urgent-care and primary-care back diagnoses (c9, c10) never closed; old K76.0 fatty
+  liver (c3) sits next to K70.0 (c6). The urgent-care hydrocodone (m9) was prescribed without knowledge of the
+  naltrexone. The 2026-06-30 left L4-L5 transforaminal epidural steroid injection (Dr. Priya Shah) and the
+  2026-08-18 left L4-L5 microdiscectomy (Dr. Gregory Hale) are procedures; the surgical plan documented: hold
+  naltrexone at least 72 hours before surgery, short course of oxycodone with scheduled acetaminophen (max 3 g/day
+  because of fatty liver), resume naltrexone 7-10 days after the last opioid dose in coordination with primary care.
+  Gabapentin tapered over two weeks from the 2026-09-01 post-op visit; spine follow-up 2026-10-27 discharged him
+  from care. The 2026-07-21 PEth of 38 ng/mL followed a self-reported lapse on 3-5 July; the programme documented
+  it and resumed periodic PEth monitoring alongside weekly sessions. Lisinopril reduced 40 -> 20 mg on 2026-10-20 for orthostatic lightheadedness
+  (seated 112/70, standing 98/64) after 24 lb weight loss and sustained abstinence. AUDIT-C in 2019 was
+  under-reported by the patient. FIB-4 of 2.77 in Nov 2025 was felt unreliable while drinking heavily (AST
+  inflated); elastography deferred until at least 3 months of abstinence, and repeat FIB-4 (1.11) in Oct 2026 made
+  it unnecessary.

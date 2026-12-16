@@ -1,0 +1,291 @@
+{
+ "Any allergies or kidney or liver problems that affect dispensing?": {
+  "body_sites": [
+   "abdomen",
+   "upper_abdomen",
+   "lower_back",
+   "whole_body"
+  ],
+  "categories": [
+   "allergy",
+   "cond_kidney_urinary",
+   "cond_digestive_liver",
+   "lab_kidney",
+   "lab_liver"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "allergy",
+   "diagnosis",
+   "finding",
+   "measurement"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Any allergies?": {
+  "body_sites": [],
+  "categories": [
+   "allergy"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "allergy"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Any conditions or medicines that affect diet?": {
+  "body_sites": [],
+  "categories": [
+   "life_food",
+   "allergy",
+   "cond_digestive_liver",
+   "cond_diabetes_glucose",
+   "cond_kidney_urinary",
+   "cond_endocrine_metabolic",
+   "cond_circulatory",
+   "med_gi",
+   "med_diabetes"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "diagnosis",
+   "medication",
+   "lifestyle",
+   "allergy"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Any food allergies, intolerances or reactions?": {
+  "body_sites": [],
+  "categories": [
+   "allergy",
+   "life_food"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "allergy",
+   "finding"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Any medicines that affect exercise?": {
+  "body_sites": [
+   "whole_body"
+  ],
+  "categories": [
+   "med_cardiovascular",
+   "med_antithrombotic",
+   "med_diabetes",
+   "med_respiratory",
+   "med_pain_nsaid",
+   "med_musculoskeletal_other",
+   "med_corticosteroid",
+   "med_psychiatric",
+   "med_neuro_other",
+   "med_thyroid",
+   "med_other",
+   "life_exercise"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "medication",
+   "lifestyle"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Any recent changes, stops or side effects of medicines?": {
+  "body_sites": [],
+  "categories": [
+   "med_cardiovascular",
+   "med_antithrombotic",
+   "med_diabetes",
+   "med_respiratory",
+   "med_pain_nsaid",
+   "med_musculoskeletal_other",
+   "med_corticosteroid",
+   "med_thyroid",
+   "med_gi",
+   "med_antiinfective",
+   "med_hiv",
+   "med_psychiatric",
+   "med_substance_use",
+   "med_sex_hormones",
+   "med_neuro_other",
+   "med_supplement",
+   "med_other",
+   "allergy"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "medication",
+   "allergy",
+   "finding"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "How has sleep been lately?": {
+  "body_sites": [],
+  "categories": [
+   "cond_sleep",
+   "life_sleep",
+   "vitals"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "finding",
+   "measurement",
+   "lifestyle",
+   "diagnosis"
+  ],
+  "names": [
+   "sleep"
+  ],
+  "window_days": 30
+ },
+ "How have mood, stress and sleep been lately?": {
+  "body_sites": [
+   "whole_body",
+   "head"
+  ],
+  "categories": [
+   "cond_mental_health",
+   "cond_sleep",
+   "cond_symptom_general",
+   "life_mood",
+   "life_sleep",
+   "lab_mental_health",
+   "med_psychiatric",
+   "med_neuro_other"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "finding",
+   "diagnosis",
+   "medication",
+   "measurement",
+   "lifestyle",
+   "care_event"
+  ],
+  "names": [
+   "mood",
+   "stress",
+   "sleep"
+  ],
+  "window_days": 30
+ },
+ "What conditions, injuries or symptoms are current or recent?": {
+  "body_sites": [],
+  "categories": [
+   "cond_infection",
+   "cond_cancer",
+   "cond_blood_immune",
+   "cond_diabetes_glucose",
+   "cond_thyroid",
+   "cond_endocrine_metabolic",
+   "cond_mental_health",
+   "cond_substance_use",
+   "cond_neuro",
+   "cond_sleep",
+   "cond_eye_ear",
+   "cond_circulatory",
+   "cond_respiratory",
+   "cond_digestive_liver",
+   "cond_skin",
+   "cond_musculoskeletal",
+   "cond_kidney_urinary",
+   "cond_reproductive",
+   "cond_hiv_sti",
+   "cond_injury",
+   "cond_symptom_general",
+   "cond_other"
+  ],
+  "current_only": false,
+  "full_history": false,
+  "kinds": [
+   "diagnosis",
+   "finding"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "What injuries or conditions should I plan training around?": {
+  "body_sites": [],
+  "categories": [
+   "cond_injury",
+   "cond_musculoskeletal",
+   "cond_neuro",
+   "cond_circulatory",
+   "cond_respiratory",
+   "cond_symptom_general",
+   "cond_other"
+  ],
+  "current_only": true,
+  "full_history": false,
+  "kinds": [
+   "finding",
+   "diagnosis",
+   "care_event"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "What is going on with my health right now?": {
+  "body_sites": [],
+  "categories": [],
+  "current_only": true,
+  "full_history": false,
+  "kinds": [],
+  "names": [],
+  "window_days": null
+ },
+ "Which medicines am I taking, and at what dose?": {
+  "body_sites": [],
+  "categories": [],
+  "current_only": true,
+  "full_history": false,
+  "kinds": [
+   "medication"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Which medicines are currently taken, and at what dose?": {
+  "body_sites": [],
+  "categories": [],
+  "current_only": true,
+  "full_history": false,
+  "kinds": [
+   "medication"
+  ],
+  "names": [],
+  "window_days": null
+ },
+ "Which psychiatric medicines are currently taken?": {
+  "body_sites": [],
+  "categories": [
+   "med_psychiatric",
+   "cond_mental_health"
+  ],
+  "current_only": true,
+  "full_history": false,
+  "kinds": [
+   "medication"
+  ],
+  "names": [],
+  "window_days": null
+ }
+}

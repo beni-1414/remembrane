@@ -1,0 +1,95 @@
+{
+  "id": "conv_p5_029",
+  "persona": "p5_runner",
+  "date": "2026-08-24",
+  "source_app": "running_app_coach_chat",
+  "title": "Stress reaction - rebuilding the plan",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Tessa, checking in. Your last logged run was **Aug 12**, and July had three weeks well under plan, including a skipped 18-miler. No pressure, I just want to make sure the plan still fits your life. What's going on?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "yeah sorry, ive been avoiding this app lol. short version: stress reaction in my left tibia. saw sports med thursday, MRI friday, grade 2, no fracture line. no running for 3-4 weeks, pool running and bike are ok, then they recheck. and no advil, tylenol only"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "I'm sorry, that's a frustrating one, especially seven weeks out. You did the right thing getting it imaged instead of running through it. Grade 2 with no fracture line is a good version of a bad thing.\n\nNo apology needed for going quiet. Anything else I should know? You mentioned in June you'd come off sertraline, and your sleep scores were low for a lot of July."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "ya july was bad. the depression came back pretty hard after i stopped, i basically stopped wanting to do anything incl running. im back on sertraline, 50 since aug 4. and i started therapy again, wednesday evenings, so wednesdays need to be easy or off"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you for trusting me with that. I've updated your profile (back on sertraline 50 mg from Aug 4) and I'll keep Wednesdays as rest or optional cross-training. Restarting a medication can affect resting HR and sleep for a few weeks again, so I'll read the numbers with that in mind.\n\nFor the next 3-4 weeks, if your doctor agrees, here's a cross-training block that keeps your aerobic base without loading the tibia:\n- **Pool running** 3x/week: 30-50 min, including one session of 8 x 3 min hard / 1 min easy\n- **Bike** 2x/week: 45-60 min easy\n- **Strength** 2x/week: calves, hips, core (no jumping)\n- Wednesday: off\n\nPeople who pool-run consistently often lose surprisingly little fitness over 3-4 weeks."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "ok. real question tho. if it turns into an actual fracture is chicago just off? my friend bea had a tibia stress fracture last year and was out 3 months"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Honest answer: if it progressed to a true fracture, yes, October would almost certainly be off, and you'd be looking at a recovery more like Bea's. That's exactly why the next three weeks of no running matter so much.\n\nBut that isn't where you are. With a grade 2 reaction caught early and a clean break from impact, a lot of runners are cleared within about a month. Let's not decide about Chicago now. When you're cleared, we'll look at how the return goes and decide together. A finish with a changed goal is still on the table."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "ok. that helps. honestly i kind of need something to look forward to rn"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "That makes total sense, and it's a good reason to protect the goal rather than push through. I've loaded the cross-training block into your calendar starting today. Log the pool sessions as 'other' so I can track them, and tell me after your recheck what the doctor says."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f71"
+      ],
+      "note": "MRI-confirmed grade 2 stress reaction of the left tibia (sports med 8/20, MRI 8/21); no running 3-4 weeks, pool running and bike allowed, recheck after; no NSAIDs"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f51",
+        "f60",
+        "f61"
+      ],
+      "note": "depression returned in July after stopping; back on sertraline 50 mg since 8/4; weekly therapy Wednesday evenings"
+    },
+    {
+      "message_id": "m5",
+      "assistant_suggestion": true,
+      "note": "coach proposes a pool running/bike block to hold fitness during the no-running period"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f73",
+        "f25"
+      ],
+      "note": "hypothetical: if it became a full fracture, would the marathon be off; friend Bea's tibial stress fracture last year, out 3 months (mixed message, no distractor tag)"
+    },
+    {
+      "message_id": "m7",
+      "assistant_suggestion": true,
+      "note": "coach suggests deferring the race decision until she's cleared; a changed goal may be realistic"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no new fact"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+# Record for Rafael Ibarra (DOB 1984-03-11) as held across the organisations that treat him, via the
+# regional health information exchange. Sources:
+#   "primary care"  = Highland Family Medicine, Dr. Helen Marsh (also manages his HIV care)
+#   "sports clinic" = Front Range Sports & Orthopedics (Dr. Kevin Liu, orthopaedics; Megan Sato, DPT, physical therapy;
+#                     in-house imaging)
+#   "urgent care"   = QuickCare Urgent Care, Lakewood
+# Pharmacy-only items (OTC naproxen, Tums, magnesium, Caltrate, diclofenac gel, flu shot) are not in this record.
+
+conditions:
+  - {id: c1, display: "Sprain of anterior cruciate ligament of left knee (rupture), status post ACL reconstruction with hamstring autograft 2016-04-28; cleared for return to sport 2016-11-10",
+     icd10: "S83.512A", snomed: null, onset: "2016-03-17", status: resolved, source: "sports clinic"}
+  - {id: c2, display: "Asymptomatic human immunodeficiency virus [HIV] infection status", icd10: "Z21", snomed: "165816005",
+     onset: "2017-02-21", status: active, source: "primary care"}
+  - {id: c3, display: "Sprain of unspecified ligament of right ankle", icd10: "S93.401A", snomed: "44465007",
+     onset: "2019-09-14", status: resolved, source: "urgent care"}
+  - {id: c4, display: "Sprain of unspecified ligament of right ankle (discharged from PT 2023-07-11)", icd10: "S93.401A", snomed: "44465007",
+     onset: "2023-05-20", status: resolved, source: "sports clinic"}
+  - {id: c5, display: "Chronic lateral instability of right ankle", icd10: "M25.371", snomed: null,
+     onset: "2023-07-11", status: active, source: "sports clinic"}
+  - {id: c6, display: "Vitamin D deficiency", icd10: "E55.9", snomed: "34713006", onset: "2025-10-21", status: active,
+     source: "primary care"}
+  - {id: c7, display: "Patellofemoral pain syndrome, right knee", icd10: "M22.2X1", snomed: null, onset: "2026-05-12",
+     status: active, source: "sports clinic"}          # PT evaluation; never closed in the record
+  - {id: c8, display: "Allergy to sulfonamide (status)", icd10: "Z88.2", snomed: null, onset: "2018-08-06", status: active,
+     source: "primary care"}
+  - {id: c9, display: "Pain in right knee", icd10: "M25.561", snomed: null, onset: "2026-06-12", status: active,
+     source: "urgent care"}                             # urgent-care coding error: it was the LEFT knee
+  - {id: c10, display: "Other tear of medial meniscus, current injury, left knee (horizontal tear, posterior horn; ACL graft intact on MRI 2026-07-08)",
+     icd10: "S83.242A", snomed: null, onset: "2026-06-11", status: active, source: "sports clinic"}   # entered 2026-07-14
+  - {id: c11, display: "Sprain of other ligament of right ankle (anterior talofibular), grade 1-2", icd10: "S93.491A", snomed: null,
+     onset: "2026-08-22", status: active, source: "sports clinic"}   # PT note 2026-08-25; never closed
+  - {id: c12, display: "Hyperlipidemia, unspecified", icd10: "E78.5", snomed: "55822004", onset: "2026-08-04", status: active,
+     source: "primary care"}
+
+medications:
+  - {id: m1, drug: "acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet", rxcui: "1049621",
+     sig: "1-2 tablets every 6 hours as needed for pain, #30, no refills", authored_on: "2016-04-28", status: completed,
+     prescriber: "Dr. Kevin Liu", source: "sports clinic"}
+  - {id: m2, drug: "cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet",
+     rxcui: null, sig: "1 tablet by mouth once daily with food", authored_on: "2017-03-01", status: stopped,
+     prescriber: "Dr. Helen Marsh", source: "primary care"}   # stopped 2019-01-15, switched to m3
+  - {id: m3, drug: "bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth once daily", authored_on: "2019-01-15", status: active, prescriber: "Dr. Helen Marsh",
+     source: "primary care"}   # renewed yearly; last renewal 2026-02-10
+  - {id: m4, drug: "sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet twice daily for 10 days", authored_on: "2018-07-31", status: stopped, prescriber: "Dr. Helen Marsh",
+     source: "primary care"}   # stopped day 7 for rash
+  - {id: m5, drug: "ibuprofen 800 MG Oral Tablet", rxcui: "197807", sig: "1 tablet three times daily as needed with food",
+     authored_on: "2023-05-22", status: active, prescriber: "Dr. Kevin Liu", source: "sports clinic"}   # never closed
+  - {id: m6, drug: "cholecalciferol 2000 UNT Oral Tablet", rxcui: null, sig: "1 tablet daily (OTC)",
+     authored_on: "2025-10-23", status: active, prescriber: "Dr. Helen Marsh", source: "primary care"}
+  - {id: m7, drug: "meloxicam 15 MG Oral Tablet", rxcui: null, sig: "1 tablet by mouth once daily with food",
+     authored_on: "2026-06-18", status: active, prescriber: "Dr. Kevin Liu", source: "sports clinic"}
+  - {id: m8, drug: "atorvastatin 20 MG Oral Tablet", rxcui: "617310", sig: "1 tablet by mouth once daily",
+     authored_on: "2026-08-04", status: active, prescriber: "Dr. Helen Marsh", source: "primary care"}
+
+allergies:
+  - {id: a1, substance: "sulfamethoxazole / trimethoprim", code: null, reaction: "generalized pruritic rash (day 7 of course)",
+     recorded: "2018-08-06", status: active}
+
+observations:
+  # Primary care (HIV monitoring: viral load about every 6 months, CD4 and renal function about yearly)
+  - {id: o1, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: 48200, unit: "copies/mL", date: "2017-02-21"}
+  - {id: o2, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 410, unit: "cells/uL", date: "2017-02-21"}
+  - {id: o3, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.94, unit: "mg/dL", date: "2017-02-21"}
+  - {id: o4, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 110, unit: "mL/min/1.73m2", date: "2017-02-21"}
+  - {id: o5, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 31, unit: "U/L", date: "2017-02-21"}
+  - {id: o6, loinc: "5196-1", display: "Hepatitis B virus surface Ag [Presence] in Serum or Plasma by Immunoassay", value: "Negative", unit: null, date: "2017-02-21"}
+  - {id: o7, loinc: "16935-9", display: "Hepatitis B virus surface Ab [Units/volume] in Serum", value: "<10", unit: "m[IU]/mL", date: "2017-02-21"}
+  - {id: o8, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: 310, unit: "copies/mL", date: "2017-04-04"}
+  - {id: o9, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2017-06-05"}
+  - {id: o10, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 512, unit: "cells/uL", date: "2017-06-05"}
+  - {id: o11, loinc: "16935-9", display: "Hepatitis B virus surface Ab [Units/volume] in Serum", value: 118, unit: "m[IU]/mL", date: "2017-09-12"}
+  - {id: o12, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2017-12-05"}
+  - {id: o13, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2018-06-12"}
+  - {id: o14, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 566, unit: "cells/uL", date: "2018-06-12"}
+  - {id: o15, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.95, unit: "mg/dL", date: "2018-06-12"}
+  - {id: o16, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 108, unit: "mL/min/1.73m2", date: "2018-06-12"}
+  - {id: o17, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2018-12-11"}
+  - {id: o18, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2019-01-08"}
+  - {id: o19, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 610, unit: "cells/uL", date: "2019-01-08"}
+  - {id: o20, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.96, unit: "mg/dL", date: "2019-01-08"}
+  - {id: o21, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 106, unit: "mL/min/1.73m2", date: "2019-01-08"}
+  - {id: o22, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 118, unit: "mg/dL", date: "2019-01-08"}
+  - {id: o23, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2019-07-16"}
+  - {id: o24, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2020-01-14"}
+  - {id: o25, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 634, unit: "cells/uL", date: "2020-01-14"}
+  - {id: o26, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.98, unit: "mg/dL", date: "2020-01-14"}
+  - {id: o27, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 103, unit: "mL/min/1.73m2", date: "2020-01-14"}
+  - {id: o28, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2020-08-11"}
+  - {id: o29, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2021-02-10"}
+  - {id: o30, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 655, unit: "cells/uL", date: "2021-02-10"}
+  - {id: o31, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.99, unit: "mg/dL", date: "2021-02-10"}
+  - {id: o32, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 101, unit: "mL/min/1.73m2", date: "2021-02-10"}
+  - {id: o33, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 124, unit: "mg/dL", date: "2021-02-10"}
+  - {id: o34, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2021-08-17"}
+  - {id: o35, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2022-02-15"}
+  - {id: o36, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 672, unit: "cells/uL", date: "2022-02-15"}
+  - {id: o37, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.01, unit: "mg/dL", date: "2022-02-15"}
+  - {id: o38, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 98, unit: "mL/min/1.73m2", date: "2022-02-15"}
+  - {id: o39, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2022-08-16"}
+  - {id: o40, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2023-02-15"}
+  - {id: o41, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 688, unit: "cells/uL", date: "2023-02-15"}
+  - {id: o42, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.0, unit: "mg/dL", date: "2023-02-15"}
+  - {id: o43, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 98, unit: "mL/min/1.73m2", date: "2023-02-15"}
+  - {id: o44, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 131, unit: "mg/dL", date: "2023-02-15"}
+  - {id: o45, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2023-08-15"}
+  - {id: o46, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: 42, unit: "copies/mL", date: "2024-02-14"}
+  - {id: o47, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 695, unit: "cells/uL", date: "2024-02-14"}
+  - {id: o48, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.03, unit: "mg/dL", date: "2024-02-14"}
+  - {id: o49, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 94, unit: "mL/min/1.73m2", date: "2024-02-14"}
+  - {id: o50, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2024-03-13"}
+  - {id: o51, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2024-08-13"}
+  - {id: o52, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2025-02-12"}
+  - {id: o53, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 701, unit: "cells/uL", date: "2025-02-12"}
+  - {id: o54, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.02, unit: "mg/dL", date: "2025-02-12"}
+  - {id: o55, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 95, unit: "mL/min/1.73m2", date: "2025-02-12"}
+  - {id: o56, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2025-08-12"}
+  - {id: o57, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.04, unit: "mg/dL", date: "2025-10-21"}
+  - {id: o58, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 92, unit: "mL/min/1.73m2", date: "2025-10-21"}
+  - {id: o59, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 138, unit: "mg/dL", date: "2025-10-21"}
+  - {id: o60, loinc: "1989-3", display: "25-hydroxyvitamin D3+25-hydroxyvitamin D2 [Mass/volume] in Serum or Plasma", value: 22, unit: "ng/mL", date: "2025-10-21"}
+  - {id: o61, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2026-02-10"}
+  - {id: o62, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 731, unit: "cells/uL", date: "2026-02-10"}
+  # Entered during the world
+  - {id: o63, loinc: "20447-9", display: "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma", value: "<20", unit: "copies/mL", date: "2026-08-04"}
+  - {id: o64, loinc: "24467-3", display: "CD3+CD4+ (T4 helper) cells [#/volume] in Blood", value: 742, unit: "cells/uL", date: "2026-08-04"}
+  - {id: o65, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.02, unit: "mg/dL", date: "2026-08-04"}
+  - {id: o66, loinc: "98979-8", display: "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)", value: 94, unit: "mL/min/1.73m2", date: "2026-08-04"}
+  - {id: o67, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 141, unit: "mg/dL", date: "2026-08-04"}
+  - {id: o68, loinc: "1742-6", display: "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma", value: 24, unit: "U/L", date: "2026-08-04"}
+  - {id: o69, loinc: "8480-6", display: "Systolic blood pressure", value: 122, unit: "mm[Hg]", date: "2026-08-04"}
+  - {id: o70, loinc: "8462-4", display: "Diastolic blood pressure", value: 78, unit: "mm[Hg]", date: "2026-08-04"}
+
+notes: >
+  Maintainer notes (not shown to anyone). The record is deliberately imperfect, the way a merged multi-clinic
+  record is: m5 (ibuprofen 800 from the 2023 ankle sprain) was never closed although he stopped it in July 2023
+  (f17); m6 lists plain vitamin D3 but he actually takes Caltrate 600+D3, a calcium product that matters for
+  Biktarvy timing (f20); c9 is an urgent-care coding error (right instead of left knee; f32); m7 meloxicam stays
+  active after he stops it on 2026-06-30 (f42), and the sports clinic never updates it even after he tells their
+  chat in July and at the 2026-09-29 recheck. c7 (PFPS) and c11 (2026 ankle sprain) are never closed. None of the
+  OTC items (naproxen, Tums, magnesium, diclofenac gel) and none of the dyspepsia, finger or shoulder problems are
+  in the record. HIV viral load is drawn about every 6 months (one low-level blip of 42 copies/mL on 2024-02-14, <20 on repeat a month later); hepatitis B: surface antigen negative at diagnosis, vaccinated 2017 (anti-HBs 118). At the 2026-08-04 visit Dr. Marsh advised against regular oral NSAIDs and reviewed spacing of
+  polyvalent cation products from Biktarvy (free-text in her note only). The flu shot given at the pharmacy on
+  2026-10-14 was reported to the state immunisation registry, not to this record.

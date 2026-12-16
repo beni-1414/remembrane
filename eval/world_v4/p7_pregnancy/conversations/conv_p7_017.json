@@ -1,0 +1,66 @@
+{
+  "id": "conv_p7_017",
+  "persona": "p7_pregnancy",
+  "date": "2026-07-03",
+  "source_app": "general_assistant",
+  "title": "Fourth of July at the Mehtas'",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "neighbors (the mehtas) are doing a 4th of july cookout tomorrow, i said i'd bring a side. something that travels well and isn't potato salad because 3 people are bringing potato salad"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Fun! Some sides that travel well and don't need to stay piping hot:\n- **Mexican street corn salad (esquites)**: charred corn, lime, cotija, chili, cilantro. Great at room temp.\n- **Watermelon, feta and mint salad**\n- **Black bean and mango salad** with lime and red onion\n- **Grilled veggie platter** with a herby yogurt dip\n- **Caprese pasta salad** (if no one else is doing pasta)"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "esquites. for like 15 people"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Esquites for 15:\n- 10 ears of corn (or 4 bags, 16 oz each, of frozen roasted corn)\n- 1/2 cup mayo + 1/2 cup Mexican crema (or sour cream)\n- 1 1/2 cups crumbled cotija\n- 3 limes (juice), 1 bunch cilantro, 4 scallions\n- 2 jalapeños, finely diced\n- Chili powder or Tajín, salt\n\nChar the corn on a grill or in a cast iron, cut it off the cob, toss everything while the corn is still warm, and finish with more cotija and chili on top. It can be made up to 4 hours ahead and kept cool."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. also their dog biscuit freaks out at fireworks, priya asked if anyone knows tricks. anything i can pass on?"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "A few things that often help dogs with fireworks:\n- A walk and dinner before dark, so he's tired and has peed before the noise starts\n- A \"den\": a crate or interior room with blankets, curtains closed, TV or white noise on\n- A snug wrap like a ThunderShirt\n- Long-lasting chews or a frozen stuffed Kong to keep him busy\n- Staying calm and normal yourself; comforting is fine, panicking isn't\n- For severe cases, their vet can prescribe something for the night, but that needs to be arranged ahead of time"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ill send her that. thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

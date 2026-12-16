@@ -1,0 +1,136 @@
+{
+  "id": "conv_p4_001",
+  "persona": "p4_caregiver",
+  "date": "2026-05-02",
+  "source_app": "general_assistant",
+  "title": "Mother's Day brunch that works for Mama",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "mothers day is next sunday right? the 10th? need a brunch place near niles thats not a zoo. me, mike, my mom and maybe kasia if shes not buried in finals"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Yes, Mother's Day is Sunday, May 10. Happy to help. A few quick questions so I don't send you somewhere loud: what time are you thinking, any food preferences, and is there anything about your mom I should plan around (mobility, noise, diet)?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "needs to be quiet and early. my mom has dementia and loud places set her off, and by like 3pm shes done anyway, starts asking for my dad and only speaks polish. so like 10am, a booth in a corner, nothing with live music or a mimosa crowd"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Got it: 10 a.m., quiet, booth, no live music. Let me look at places within about 15 minutes of Niles.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "quiet brunch restaurant Niles Park Ridge Morton Grove reservations booth Mother's Day 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"The Linden Table - Park Ridge\", \"snippet\": \"Neighborhood brunch, open 8-2. Booths along the window wall. Mother's Day reservations from 9:00. Step-free entrance off the lot.\"}, {\"title\": \"Sunnyside Kitchen - Niles\", \"snippet\": \"Family diner, big menu, walk-ins only on holidays, expect waits of 45+ min on Mother's Day.\"}, {\"title\": \"Cafe Marzena - Jefferson Park\", \"snippet\": \"Polish-European cafe, blini, nalesniki, quiet room in back, reservations by phone. Live accordion Sundays from 12:30.\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Three options:\n\n1. **The Linden Table (Park Ridge)** – reservations from 9:00, booths along the window wall, step-free entrance from the parking lot. Probably the calmest fit.\n2. **Sunnyside Kitchen (Niles)** – close, but walk-in only on holidays with long waits. I'd skip it for this.\n3. **Cafe Marzena (Jefferson Park)** – Polish menu your mom might enjoy and a quiet back room, but they have live accordion on Sundays from 12:30, so you'd want to be out by then.\n\nWant me to try for 10:00 at The Linden Table?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "the linden table. does it have a ramp or steps. she can do short walks with her walker but thats it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Their listing says the entrance off the parking lot is step-free, and the booths are on the main floor. I'd still ask for the booth closest to the door so the walk is short. Should I book 10:00 for four under Brennan and add that note?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yes book it 10:00 for 4 under brennan. then draft a text to my brother tom telling him the plan. he always calls her at the worst time. tell him to call sunday morning our time not after lunch"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booking now.",
+      "tool_calls": [
+        {
+          "name": "book_restaurant",
+          "arguments": {
+            "restaurant": "The Linden Table",
+            "date": "2026-05-10",
+            "time": "10:00",
+            "party_size": 4,
+            "name": "Brennan",
+            "notes": "Booth near the entrance please; one guest uses a walker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "book_restaurant",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"LT-58821\", \"restaurant\": \"The Linden Table\", \"date\": \"2026-05-10\", \"time\": \"10:00\", \"party_size\": 4, \"notes_sent\": true}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Done: The Linden Table, Sunday May 10 at 10:00, party of 4, confirmation LT-58821, with the booth/walker note.\n\nDraft for Tom:\n\n\"Hi Tom, Mother's Day plan: we're taking Mama to brunch at 10 on Sunday. Please call her Sunday morning before we leave or right after we get home (before 1 our time). After lunch she gets tired and confused and phone calls upset her. Thanks!\""
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "make it less bossy lol hes sensitive. and sign it Asia"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "\"Hi Tom! We're taking Mama to brunch Sunday at 10 for Mother's Day. She'd love a call from you; mornings are her best time, so if you can call before 1 our time that would be perfect. Love, Asia\""
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f115",
+        "f100"
+      ],
+      "distractor": "other_person",
+      "note": "mother's dementia, sundowning, reverting to Polish; noise sensitivity"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f125"
+      ],
+      "distractor": "other_person",
+      "note": "mother walks only short distances with a walker"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

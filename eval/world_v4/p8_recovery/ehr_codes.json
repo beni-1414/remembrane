@@ -1,0 +1,116 @@
+[
+ {
+  "drug": "lisinopril 10 MG Oral Tablet",
+  "authored_rxcui": "314076",
+  "rxcui": "314076",
+  "rxnorm_name": "lisinopril 10 MG Oral Tablet"
+ },
+ {
+  "drug": "lisinopril 20 MG Oral Tablet",
+  "authored_rxcui": "314077",
+  "rxcui": "314077",
+  "rxnorm_name": "lisinopril 20 MG Oral Tablet"
+ },
+ {
+  "drug": "omeprazole 20 MG Delayed Release Oral Capsule",
+  "authored_rxcui": "198051",
+  "rxcui": "198051",
+  "rxnorm_name": "omeprazole 20 MG Delayed Release Oral Capsule"
+ },
+ {
+  "drug": "acamprosate calcium 333 MG Delayed Release Oral Tablet",
+  "authored_rxcui": "835726",
+  "rxcui": "835726",
+  "rxnorm_name": "acamprosate calcium 333 MG Delayed Release Oral Tablet"
+ },
+ {
+  "drug": "chlordiazepoxide hydrochloride 25 MG Oral Capsule",
+  "authored_rxcui": "905495",
+  "rxcui": "905495",
+  "rxnorm_name": "chlordiazepoxide hydrochloride 25 MG Oral Capsule"
+ },
+ {
+  "drug": "thiamine 100 MG Oral Tablet",
+  "authored_rxcui": "313323",
+  "rxcui": "313323",
+  "rxnorm_name": "thiamine 100 MG Oral Tablet"
+ },
+ {
+  "drug": "naltrexone hydrochloride 50 MG Oral Tablet",
+  "authored_rxcui": "1483744",
+  "rxcui": "1483744",
+  "rxnorm_name": "naltrexone hydrochloride 50 MG Oral Tablet"
+ },
+ {
+  "drug": "trazodone hydrochloride 50 MG Oral Tablet",
+  "authored_rxcui": "856377",
+  "rxcui": "856377",
+  "rxnorm_name": "trazodone hydrochloride 50 MG Oral Tablet"
+ },
+ {
+  "drug": "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet",
+  "authored_rxcui": "857002",
+  "rxcui": "857002",
+  "rxnorm_name": "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet"
+ },
+ {
+  "drug": "methylprednisolone 4 MG Oral Tablet",
+  "authored_rxcui": "259966",
+  "rxcui": "259966",
+  "rxnorm_name": "methylprednisolone 4 MG Oral Tablet"
+ },
+ {
+  "drug": "lisinopril 40 MG Oral Tablet",
+  "authored_rxcui": "197884",
+  "rxcui": "197884",
+  "rxnorm_name": "lisinopril 40 MG Oral Tablet"
+ },
+ {
+  "drug": "gabapentin 300 MG Oral Capsule",
+  "authored_rxcui": "310431",
+  "rxcui": "310431",
+  "rxnorm_name": "gabapentin 300 MG Oral Capsule"
+ },
+ {
+  "drug": "gabapentin 300 MG Oral Capsule",
+  "authored_rxcui": "310431",
+  "rxcui": "310431",
+  "rxnorm_name": "gabapentin 300 MG Oral Capsule"
+ },
+ {
+  "drug": "naltrexone hydrochloride 50 MG Oral Tablet",
+  "authored_rxcui": "1483744",
+  "rxcui": "1483744",
+  "rxnorm_name": "naltrexone hydrochloride 50 MG Oral Tablet"
+ },
+ {
+  "drug": "oxycodone hydrochloride 5 MG Oral Tablet",
+  "authored_rxcui": "1049621",
+  "rxcui": "1049621",
+  "rxnorm_name": "oxycodone hydrochloride 5 MG Oral Tablet"
+ },
+ {
+  "drug": "acetaminophen 500 MG Oral Tablet",
+  "authored_rxcui": "198440",
+  "rxcui": "198440",
+  "rxnorm_name": "acetaminophen 500 MG Oral Tablet"
+ },
+ {
+  "drug": "docusate sodium 50 MG / sennosides, USP 8.6 MG Oral Tablet",
+  "authored_rxcui": "998740",
+  "rxcui": "998740",
+  "rxnorm_name": "docusate sodium 50 MG / sennosides, USP 8.6 MG Oral Tablet"
+ },
+ {
+  "drug": "ondansetron 4 MG Disintegrating Oral Tablet",
+  "authored_rxcui": "104894",
+  "rxcui": "104894",
+  "rxnorm_name": "ondansetron 4 MG Disintegrating Oral Tablet"
+ },
+ {
+  "drug": "lisinopril 20 MG Oral Tablet",
+  "authored_rxcui": "314077",
+  "rxcui": "314077",
+  "rxnorm_name": "lisinopril 20 MG Oral Tablet"
+ }
+]

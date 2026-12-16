@@ -1,0 +1,241 @@
+{
+  "id": "conv_p7_023",
+  "persona": "p7_pregnancy",
+  "date": "2026-07-28",
+  "source_app": "work_agent",
+  "title": "Leave runbooks",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "5 weeks till my leave. want runbooks for the 3 things that break most: promo flash, monday exec pdf, and the forecast refit. use the incident history so they're real, not generic"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Good idea. Pulling incident history for those three from the last 12 months, plus the current configs.",
+      "tool_calls": [
+        {
+          "name": "incidents_search",
+          "arguments": {
+            "services": [
+              "promo_flash",
+              "exec_pdf",
+              "forecast_weekly_refit"
+            ],
+            "since": "2025-07-01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "incidents_search",
+      "content": "{\"total\": 14, \"incidents\": [{\"id\": \"INC-2207\", \"service\": \"promo_flash\", \"date\": \"2025-11-29\", \"summary\": \"Black Friday flash delayed 3h: promo code table not refreshed before job\", \"fix\": \"manually refreshed raw.shop.promo_codes, reran\"}, {\"id\": \"INC-2231\", \"service\": \"promo_flash\", \"date\": \"2025-12-26\", \"summary\": \"Flash showed 0 orders: timezone filter used UTC midnight\", \"fix\": \"patched filter to America/New_York\"}, {\"id\": \"INC-2380\", \"service\": \"exec_pdf\", \"date\": \"2026-02-02\", \"summary\": \"PDF blank: BI render timeout > 120s\", \"fix\": \"re-triggered after warehouse resize\"}, {\"id\": \"INC-2411\", \"service\": \"exec_pdf\", \"date\": \"2026-03-16\", \"summary\": \"Wrong recipients after Greg's EA change\", \"fix\": \"updated distribution list\"}, {\"id\": \"INC-2502\", \"service\": \"forecast_weekly_refit\", \"date\": \"2026-04-12\", \"summary\": \"Refit failed: holiday calendar missing Easter 2026\", \"fix\": \"added row to calendar seed\"}, {\"id\": \"INC-2577\", \"service\": \"exec_pdf\", \"date\": \"2026-07-06\", \"summary\": \"Stale numbers (upstream dbt failure fct_order_lines)\", \"fix\": \"PR #2291\"}, \"... 8 more\"]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "14 incidents in the last year. The patterns:\n\n**Promo flash (5 incidents):** promo code table not refreshed before the job (3 of 5), timezone filter (1), sale start time changed by merch without telling us (1).\n**Monday exec PDF (6):** render timeouts on Monday-morning warehouse load (3), distribution list (1), upstream dbt failures (2).\n**Forecast refit (3):** missing holiday calendar rows (2), a segment with zero sales breaking the fit (1).\n\nGetting the current configs so the runbooks reference real job names and settings.",
+      "tool_calls": [
+        {
+          "name": "scheduler_get_job",
+          "arguments": {
+            "jobs": [
+              "promo_flash",
+              "exec_pdf_monday",
+              "forecast_weekly_refit"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "scheduler_get_job",
+      "content": "{\"jobs\": [{\"name\": \"promo_flash\", \"trigger\": \"event: merch.sale_started + 24h\", \"depends_on\": [\"raw.shop.promo_codes (refresh hourly)\", \"fct_order_lines\"], \"warehouse\": \"ANALYTICS_M\", \"timeout_min\": 30, \"on_failure\": \"slack #analytics-alerts\"}, {\"name\": \"exec_pdf_monday\", \"trigger\": \"cron 0 7 * * 1\", \"render\": \"bi_render(dashboard='Exec Weekly', format='pdf', timeout_s=120)\", \"distribution_list\": \"dl-exec-weekly (12)\", \"warehouse\": \"ANALYTICS_M\", \"retries\": 0}, {\"name\": \"forecast_weekly_refit\", \"trigger\": \"cron 0 22 * * 0\", \"seed_dependencies\": [\"seeds/holiday_calendar.csv (last row 2026-12-31)\"], \"min_history_weeks\": 52, \"warehouse\": \"ANALYTICS_L\", \"on_failure\": \"slack #analytics-alerts + email natalie.reyes\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Useful details:\n- `exec_pdf_monday` has **0 retries** and a 120s render timeout on the medium warehouse, which explains the Monday-morning blank PDFs.\n- `forecast_weekly_refit` failure emails go to **you** only; that needs to change to Marcus while you're out.\n- The holiday calendar runs through Dec 31, 2026, so it's fine for your leave.\n\nWant me to fix the two config issues (add a retry to the PDF job, route the refit failure email to Marcus) as well as writing the runbooks?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes both. route refit to marcus + hana. and sorry heads up i need to stop by 3:30 today, PT for my pelvis at 4 (it's been killing me)"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "No problem, I'll have drafts ready well before 3:30. Making the config changes first.",
+      "tool_calls": [
+        {
+          "name": "scheduler_update_job",
+          "arguments": {
+            "job": "exec_pdf_monday",
+            "changes": {
+              "retries": 2,
+              "retry_delay_min": 10,
+              "render_timeout_s": 240
+            }
+          }
+        },
+        {
+          "name": "scheduler_update_job",
+          "arguments": {
+            "job": "forecast_weekly_refit",
+            "changes": {
+              "on_failure": "slack #analytics-alerts + email marcus.tran, hana.sato"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "scheduler_update_job",
+      "content": "{\"job\": \"exec_pdf_monday\", \"status\": \"updated\", \"diff\": {\"retries\": \"0 -> 2\", \"retry_delay_min\": \"null -> 10\", \"render_timeout_s\": \"120 -> 240\"}, \"requires_approval\": false}"
+    },
+    {
+      "id": "m10",
+      "role": "tool",
+      "name": "scheduler_update_job",
+      "content": "{\"job\": \"forecast_weekly_refit\", \"status\": \"updated\", \"diff\": {\"on_failure\": \"slack #analytics-alerts + email natalie.reyes -> slack #analytics-alerts + email marcus.tran, hana.sato\"}, \"requires_approval\": false}"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Both updated:\n- Exec PDF: 2 retries 10 minutes apart, render timeout raised to 240s.\n- Forecast refit failures now email Marcus and Hana (plus Slack, as before).\n\nNow the runbooks. Here's the promo flash one; tell me if the format works before I do the other two.\n\n**Runbook: Promo flash (day+1)**\n*Trigger:* 24h after merch fires `sale_started`. Output goes to 7 people in merch and marketing.\n*Before every sale (owner: Hana):* confirm the sale start time with merch in #merch-ops; check `raw.shop.promo_codes` has the new codes (`select * from raw.shop.promo_codes where created_at > current_date - 2`).\n*If it fails or shows 0 orders:*\n1. Check #analytics-alerts for the error.\n2. If the promo codes are missing, ask #data-platform to refresh `raw.shop.promo_codes`, then rerun `promo_flash`.\n3. If orders = 0, check the timezone filter (INC-2231) and the sale start time.\n4. If upstream dbt failed, see the dbt runbook; post a delay note to the merch distribution list.\n*Past incidents:* INC-2207, INC-2231, INC-2298, INC-2340, INC-2466."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "format is good. keep the \"past incidents\" line, people like that. sorry typing is slow today my fingers keep going numb lately, it's annoying"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "No rush on your end. Drafting the other two in the same format.",
+      "tool_calls": [
+        {
+          "name": "docs_create",
+          "arguments": {
+            "title": "Runbook - Monday Exec PDF",
+            "folder": "Analytics/Runbooks"
+          }
+        },
+        {
+          "name": "docs_create",
+          "arguments": {
+            "title": "Runbook - Forecast weekly refit",
+            "folder": "Analytics/Runbooks"
+          }
+        },
+        {
+          "name": "docs_create",
+          "arguments": {
+            "title": "Runbook - Promo flash",
+            "folder": "Analytics/Runbooks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m14",
+      "role": "tool",
+      "name": "docs_create",
+      "content": "{\"status\": \"created\", \"doc_id\": \"d_8120\", \"title\": \"Runbook - Monday Exec PDF\", \"url\": \"https://docs.bramblewood.internal/d/8120\", \"content_preview\": \"Trigger: Mon 07:00 ET. Owner during leave: Hana (backup Marcus). If PDF is blank or late: 1) check #analytics-alerts; 2) job now retries twice (10 min apart) - wait for the 07:20 retry; 3) if still failing, resize ANALYTICS_M to L for 30 min and re-trigger; 4) if numbers are stale, check dbt_nightly (see INC-2577 / PR #2291). Distribution list: dl-exec-weekly - changes go through Greg's EA (INC-2411). Past incidents: INC-2380, INC-2399, INC-2411, INC-2455, INC-2520, INC-2577.\"}"
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "docs_create",
+      "content": "{\"status\": \"created\", \"doc_id\": \"d_8121\", \"title\": \"Runbook - Forecast weekly refit\", \"url\": \"https://docs.bramblewood.internal/d/8121\", \"content_preview\": \"Trigger: Sun 22:00 ET. Owner during leave: Marcus (backup Hana). Failure emails: Marcus + Hana. Common failures: 1) missing holiday calendar row -> add to seeds/holiday_calendar.csv, dbt seed, rerun (INC-2502, INC-2318); 2) segment with zero sales breaks fit -> add to segment_exclusions.yml (INC-2444). Before Thanksgiving/Black Friday: confirm the promo calendar with merch by Nov 15. Past incidents: INC-2318, INC-2444, INC-2502.\"}"
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "docs_create",
+      "content": "{\"status\": \"created\", \"doc_id\": \"d_8122\", \"title\": \"Runbook - Promo flash\", \"url\": \"https://docs.bramblewood.internal/d/8122\"}"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "All three runbooks are in Analytics/Runbooks:\n- Promo flash (the version above)\n- Monday Exec PDF: retries, warehouse resize, stale-data check, the distribution list going through Greg's EA\n- Forecast refit: holiday calendar and zero-sales segment fixes, plus a reminder to confirm the Black Friday promo calendar with merch by Nov 15, which lands in the middle of your leave\n\nI'd link all three from \"NR coverage Aug 31-Nov 30\"."
+    },
+    {
+      "id": "m18",
+      "role": "user",
+      "content": "yes link them. and add \"black friday promo calendar - marcus confirm w/ dana by nov 15\" to the open projects section"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Updating the coverage doc.",
+      "tool_calls": [
+        {
+          "name": "docs_update",
+          "arguments": {
+            "doc_id": "d_7741",
+            "append_to_section": {
+              "Open projects": "- Black Friday promo calendar: Marcus to confirm with Dana by Nov 15",
+              "Ownership": "Runbooks: d_8120 (Exec PDF), d_8121 (Forecast refit), d_8122 (Promo flash)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "role": "tool",
+      "name": "docs_update",
+      "content": "{\"status\": \"updated\", \"doc_id\": \"d_7741\", \"sections_changed\": [\"Open projects\", \"Ownership\"], \"version\": 6}"
+    },
+    {
+      "id": "m21",
+      "role": "assistant",
+      "content": "Done. The coverage doc now links all three runbooks and has the Black Friday item under Open projects. It's 2:55, so you have time before your 3:30 stop."
+    },
+    {
+      "id": "m22",
+      "role": "user",
+      "content": "thanks!!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f59",
+        "f54"
+      ],
+      "note": "buried: physical therapy for pelvic pain this afternoon"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f55"
+      ],
+      "note": "buried: numb fingers"
+    },
+    {
+      "message_id": "m18",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m22",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

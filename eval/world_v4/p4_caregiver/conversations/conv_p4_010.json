@@ -1,0 +1,87 @@
+{
+  "id": "conv_p4_010",
+  "persona": "p4_caregiver",
+  "date": "2026-06-02",
+  "source_app": "work_agent",
+  "title": "Escalation email: late liner shipments",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "back. greatlakes liner has been late again. pull the late delivery log for them since march and draft an escalation to their ops director. firm. we almost shut line 3 down last week"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling their receiving records against promised dates.",
+      "tool_calls": [
+        {
+          "name": "erp_query",
+          "arguments": {
+            "sql": "SELECT po_number, promised_date, received_date, received_date - promised_date AS days_late, qty_tons FROM receipts WHERE supplier = 'GREATLAKES LINER & BOARD' AND promised_date >= '2026-03-01' AND received_date > promised_date ORDER BY promised_date"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "erp_query",
+      "content": "{\"columns\": [\"po_number\", \"promised_date\", \"received_date\", \"days_late\", \"qty_tons\"], \"rows\": [[\"4500118842\", \"2026-03-09\", \"2026-03-11\", 2, 42.0], [\"4500119310\", \"2026-03-23\", \"2026-03-27\", 4, 41.5], [\"4500120077\", \"2026-04-13\", \"2026-04-15\", 2, 42.0], [\"4500120561\", \"2026-04-27\", \"2026-05-01\", 4, 40.8], [\"4500121190\", \"2026-05-11\", \"2026-05-14\", 3, 42.0], [\"4500121702\", \"2026-05-25\", \"2026-05-29\", 4, 41.9]], \"row_count\": 6, \"on_time_total_shipments\": 7, \"late_total_shipments\": 6}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "6 of 13 shipments since March were late (46%), from 2 to 4 days, and the last four in a row were late. Draft:\n\n**Subject:** Escalation: Greatlakes delivery performance, Mar-May 2026\n\n\"Dear Ms. Kaminski,\n\nI'm writing to escalate on-time delivery performance on our linerboard orders. Since March 1, 6 of 13 shipments arrived late, by 2-4 days, including each of the last four. On May 29 the late arrival of PO 4500121702 brought our Line 3 within hours of a shutdown.\n\nWe need: (1) a root-cause explanation by June 9; (2) a recovery plan that brings on-time delivery back above 95% by July; and (3) confirmation of the June 8 and June 22 deliveries.\n\nIf performance doesn't improve, we'll have to move volume to our secondary supplier under section 7.2 of our agreement.\n\nRegards,\nJo Brennan\"\n\nI referenced section 7.2 assuming it's the dual-sourcing clause. Can you confirm?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "its 7.3 not 7.2. otherwise good, send it and cc greg and the plant manager (dave ruiz)"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Fixed to 7.3 and sent.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "a.kaminski@greatlakesliner.example"
+            ],
+            "cc": [
+              "greg.lindqvist@halvorsenpkg.example",
+              "dave.ruiz@halvorsenpkg.example"
+            ],
+            "subject": "Escalation: Greatlakes delivery performance, Mar-May 2026",
+            "body_ref": "draft with section 7.3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"message_id\": \"<20260602.1017.jb@halvorsenpkg.example>\", \"recipients\": 3}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Sent to Ms. Kaminski with Greg and Dave on cc. I'll flag it if there's no reply by June 9."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

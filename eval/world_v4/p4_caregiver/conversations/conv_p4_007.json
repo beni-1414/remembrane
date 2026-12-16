@@ -1,0 +1,75 @@
+{
+  "id": "conv_p4_007",
+  "persona": "p4_caregiver",
+  "date": "2026-05-18",
+  "source_app": "general_assistant",
+  "title": "Low-sodium week of dinners",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need a week of dinners, low sodium, for my mom. heart failure, 2 grams sodium a day and only 1.5 liters of fluid total, which includes soup ugh. she got out of the hospital in april and the cardiologist was VERY clear. also has to be soft-ish, she has dentures. me and mike eat the same thing, im not cooking twice"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Totally doable, and it's healthier for all of you anyway. Rough rule: keep each dinner around 600 mg sodium or less, so breakfast and lunch have room. Soft, low-salt, no double cooking:\n\n- **Mon:** baked cod with lemon and dill, mashed potatoes made with milk and unsalted butter, soft green beans\n- **Tue:** turkey meatballs (no added salt, onion + garlic + parsley) in a no-salt-added tomato sauce over orzo\n- **Wed:** chicken thighs braised with carrots and onion, egg noodles\n- **Thu:** omelet night with spinach, mushrooms and Swiss (lowest-sodium cheese), toast\n- **Fri:** salmon cakes with homemade dill yogurt sauce, roasted sweet potato\n- **Sat:** slow-cooker pork loin with apples, buttered cabbage\n- **Sun:** roast chicken, roasted root veg, applesauce\n\nOn fluid: count soups, jello, ice cream and yogurt drinks toward her 1.5 L. A small soup at lunch is fine if dinner is drier."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "she loves zurek and pierogi and kielbasa and none of that is happening lol. can you do lighter polish versions so she doesnt feel punished"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Yes, a few that keep the flavor:\n\n- **Pierogi:** homemade with farmer's cheese and potato, no salt in the dough, onions browned in unsalted butter on top. Store-bought ones are often 500+ mg for a few pieces, so homemade is the way to go. Make a big batch and freeze them.\n- **Kielbasa:** fresh (not smoked) pork sausage made at home with marjoram and garlic; or just use a small amount of real kielbasa as flavoring in cabbage for the whole table.\n- **Zurek:** the sour rye starter and the sausage are the salt bombs. A small cup (150-200 ml, counted toward fluid) made with homemade broth and a little starter is a treat, not a weekly thing.\n- **Gołąbki:** cabbage rolls with rice and lean ground meat in no-salt-added tomato sauce work really well.\n- **Mizeria:** cucumber salad in yogurt and dill, naturally low sodium.\n\nWant me to swap two of the weekday dinners for pierogi night and gołąbki?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes. then make me a shopping list grouped by aisle for jewel"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Updated week: Mon cod, **Tue gołąbki**, Wed braised chicken, Thu omelets, **Fri pierogi + mizeria**, Sat pork loin, Sun roast chicken.\n\n**Produce:** lemons, dill (2 bunches), parsley, garlic, 3 yellow onions, carrots, 1 large green cabbage, spinach, mushrooms, 2 cucumbers, green beans, 5 lb russet potatoes, 2 sweet potatoes, apples\n**Meat/fish:** 1.5 lb cod, 1 lb lean ground pork + 1 lb lean ground beef, 2.5 lb chicken thighs, 2 lb pork loin, 1 whole chicken, 1 can or pouch salmon (no salt added)\n**Dairy:** unsalted butter, whole milk, plain yogurt, farmer's cheese (2 x 7.5 oz), Swiss, eggs (18)\n**Pantry:** no-salt-added tomato sauce (2), long-grain rice, orzo, egg noodles, flour, panko, no-salt-added broth (2)\n**Bakery:** low-sodium bread\n\nCheck labels on the broth and bread. 'Reduced sodium' isn't the same as 'no salt added'."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "perfect. dziękuję"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Proszę! Hope your mom enjoys pierogi night."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f113",
+        "f102"
+      ],
+      "distractor": "other_person",
+      "note": "mother's 2 g sodium / 1.5 L fluid limits after April heart failure admission"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no new fact"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

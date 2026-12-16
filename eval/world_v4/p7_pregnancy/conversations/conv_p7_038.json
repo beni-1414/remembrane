@@ -1,0 +1,89 @@
+{
+  "id": "conv_p7_038",
+  "persona": "p7_pregnancy",
+  "date": "2026-10-27",
+  "source_app": "fitness_app_coach_chat",
+  "title": "Coming back",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Welcome back, Natalie! Your membership pause ends early today. Ready to pick a plan?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "yes. been off since the summer for health stuff (all fine now, rather not get into it). my doctor cleared me to exercise last week"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Glad you're cleared! To get you started at the right level: what have you been doing lately?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "walking 30-45 min most days, some bodyweight stuff at home. no running since like may"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Great base. Any injuries or pain we should plan around?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "my hips/pelvis were bothering me over the summer but i haven't really thought about them in weeks so i guess fine? also my thyroid med just got lowered back down so my energy is weird"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Thanks. I'll keep things conservative. Recommended: **Return to Running (8 weeks)**\n- Weeks 1-2: walk/run intervals (1 min run / 2 min walk), 3x per week, plus 2 short strength sessions with glute and core work\n- Weeks 3-5: build to 20 minutes continuous easy running\n- Weeks 6-8: 25-30 minutes easy, one session with strides\nEffort is guided by \"conversational pace\", not heart rate, so a lower energy day doesn't throw off your zones. If your hips flare up, swap the run for a walk and let me know."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "sounds good. start monday"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "You're set: Return to Running starts Mon, Nov 2. First session: 24 min (8 x 1 min run / 2 min walk). Welcome back!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f89"
+      ],
+      "note": "cleared to exercise; does not say why she was off"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f92"
+      ],
+      "note": "walking most days, bodyweight training, no running since spring"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f91",
+        "f73",
+        "f114"
+      ],
+      "note": "pelvis no longer noticed (vague); thyroid dose lowered; low/erratic energy she links to it"
+    },
+    {
+      "message_id": "m7",
+      "assistant_suggestion": true,
+      "note": "app suggests a conservative return-to-running plan"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

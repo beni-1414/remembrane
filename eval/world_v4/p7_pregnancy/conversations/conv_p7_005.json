@@ -1,0 +1,135 @@
+{
+  "id": "conv_p7_005",
+  "persona": "p7_pregnancy",
+  "date": "2026-05-18",
+  "source_app": "general_assistant",
+  "title": "June weekend in Beaufort",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "dan and i want a weekend away june 19-21, somewhere within 3 hrs of raleigh, beachy but not crazy. last real trip before things get busy. thinking beaufort nc?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Beaufort is a great pick for that: about 2.5-3 hours from Raleigh, a walkable historic waterfront, good seafood, and calm compared with the bigger beach towns. Other options in range: Wrightsville Beach (busier), Ocracoke (longer drive plus ferry), or Southport (quiet, similar vibe).\n\nIn Beaufort itself you could stay on Front Street and do the ferry to Cape Lookout or the wild horses on Carrot Island. Budget for the night?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "like 250-300/night. something with a porch. dan wants a fishing charter, i will absolutely not be on a boat at 5am"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Let me look at options with porches in that range.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Beaufort NC inn porch Front Street June 19 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Cedar Shoals Inn - Beaufort, NC\", \"snippet\": \"Restored 1850s home, wraparound porch facing Taylor's Creek, 7 rooms, breakfast included. From $269/night.\"}, {\"title\": \"Inlet Inn Beaufort\", \"snippet\": \"Waterfront rooms on Front St, rooftop deck. From $239.\"}, {\"title\": \"Beaufort Hotel\", \"snippet\": \"Modern hotel on the Gallants Channel, pool, marina views. From $289.\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Good options:\n- **Cedar Shoals Inn**: restored 1850s house with a wraparound porch on Taylor's Creek, breakfast included, from $269\n- **Inlet Inn**: right on Front Street with a rooftop deck, from $239\n- **Beaufort Hotel**: newer, pool, marina views, from $289\n\nFor Dan, half-day inshore charters leave around 7am and are back by noon, so you could have a slow morning and meet him for lunch. Want me to check availability for June 19-21?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "cedar shoals inn looks so cute. yes check it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Checking.",
+      "tool_calls": [
+        {
+          "name": "hotel_availability",
+          "arguments": {
+            "property": "Cedar Shoals Inn",
+            "checkin": "2026-06-19",
+            "checkout": "2026-06-21",
+            "guests": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "hotel_availability",
+      "content": "{\"property\": \"Cedar Shoals Inn\", \"available\": true, \"rooms\": [{\"name\": \"Creek View Queen\", \"rate\": 289, \"porch\": \"shared wraparound\"}, {\"name\": \"Captain's Room (King, private porch)\", \"rate\": 329}], \"taxes_fees_pct\": 12.75, \"cancellation\": \"free until 7 days before\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Available for June 19-21:\n- Creek View Queen, $289/night (shared wraparound porch)\n- Captain's Room, king bed with a private porch, $329/night\n\nWith 12.75% tax, two nights is about $652 for the Creek View or $742 for the Captain's Room. Free cancellation until 7 days before."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "creek view. dan can splurge on the charter instead. book it, use the visa ending 4471"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Booking it now.",
+      "tool_calls": [
+        {
+          "name": "hotel_book",
+          "arguments": {
+            "property": "Cedar Shoals Inn",
+            "room": "Creek View Queen",
+            "checkin": "2026-06-19",
+            "checkout": "2026-06-21",
+            "payment": "visa_4471"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "hotel_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"CSI-20619-882\", \"total\": 651.69, \"card\": \"visa ending 4471\"}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Booked: Cedar Shoals Inn, Creek View Queen, Fri June 19 to Sun June 21, $651.69 total on the Visa ending 4471. Confirmation CSI-20619-882. Free cancellation until June 12."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

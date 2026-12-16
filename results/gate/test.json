@@ -1,0 +1,21 @@
+{
+ "W": 4,
+ "O": 1,
+ "T": 0.2,
+ "conversations": 285,
+ "positives": 145,
+ "negatives": 140,
+ "conv_recall": 1.0,
+ "turn_recall": 1.0,
+ "precision": 0.8011,
+ "negatives_passed": {
+  "world": 8,
+  "distractor": 12,
+  "wildchat": 16
+ },
+ "negatives_passed_share": 0.2571,
+ "text_kept_share": 0.5623,
+ "gate_calls": 927,
+ "misses": [],
+ "gate_cost_usd": 0.0184
+}

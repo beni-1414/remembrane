@@ -1,0 +1,115 @@
+# Joanna Brennan (DOB 1974-02-17) as her clinics hold her record at the end of the world (2026-10-31).
+# Sources: "primary care" = Northwest Family Medicine, Park Ridge IL (Dr. Anita Raghunathan; PA Mark Feeney);
+# "OB/GYN" = Lakeside Women's Health (Dr. Laura Chen); "orthopedics" = urgent care / ortho follow-up 2017
+# imported into the primary-care chart.
+
+conditions:
+  - {id: c1, display: "Migraine without aura, not intractable, without status migrainosus", icd10: "G43.009",
+     snomed: "56097005", onset: "2018-03-05", status: active, source: "primary care"}
+  - {id: c2, display: "Hashimoto's thyroiditis", icd10: "E06.3", snomed: "21983002", onset: "2019-03-18",
+     status: active, source: "primary care"}
+  - {id: c3, display: "Hypothyroidism, unspecified", icd10: "E03.9", snomed: "40930008", onset: "2019-03-18",
+     status: active, source: "primary care"}
+  - {id: c4, display: "Nondisplaced fracture of lateral malleolus of left fibula, initial encounter for closed fracture",
+     icd10: "S82.65XA", snomed: null, onset: "2017-01-14", status: resolved, source: "orthopedics"}
+  - {id: c5, display: "Adjustment disorder with anxiety", icd10: "F43.22", snomed: "192611004", onset: "2020-12-07",
+     status: resolved, source: "primary care"}
+  - {id: c6, display: "Vitamin D deficiency, unspecified", icd10: "E55.9", snomed: "34713006", onset: "2024-09-23",
+     status: active, source: "primary care"}
+  - {id: c7, display: "Hyperlipidemia, unspecified", icd10: "E78.5", snomed: "55822004", onset: "2023-11-06",
+     status: active, source: "primary care"}
+  - {id: c8, display: "Menopausal and female climacteric states (perimenopausal vasomotor symptoms)", icd10: "N95.1",
+     snomed: null, onset: "2025-10-20", status: active, source: "primary care"}
+  - {id: c9, display: "Strain of muscle, fascia and tendon of lower back, initial encounter", icd10: "S39.012A",
+     snomed: null, onset: "2026-07-08", status: active, source: "primary care"}
+  - {id: c10, display: "Palpitations", icd10: "R00.2", snomed: "80313002", onset: "2026-08-11", status: active,
+     source: "primary care"}
+  - {id: c11, display: "Migraine with aura, not intractable, without status migrainosus", icd10: "G43.109",
+     snomed: "4473006", onset: "2026-06-09", status: active, source: "OB/GYN"}
+
+medications:
+  - {id: m1, drug: "sumatriptan 50 MG Oral Tablet", rxcui: null, sig: "1 tablet at migraine onset, may repeat in 2 hours, max 200 mg/day",
+     authored_on: "2018-03-05", status: stopped, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m2, drug: "sumatriptan 100 MG Oral Tablet", rxcui: null, sig: "1 tablet at migraine onset, may repeat in 2 hours, max 200 mg/day",
+     authored_on: "2022-04-11", status: active, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m3, drug: "levothyroxine sodium 0.05 MG Oral Tablet", rxcui: null, sig: "1 tablet by mouth daily on an empty stomach",
+     authored_on: "2019-03-18", status: stopped, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m4, drug: "levothyroxine sodium 0.075 MG Oral Tablet", rxcui: null, sig: "1 tablet by mouth daily on an empty stomach",
+     authored_on: "2019-05-21", status: stopped, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m5, drug: "levothyroxine sodium 0.088 MG Oral Tablet", rxcui: null, sig: "1 tablet by mouth daily, 30-60 min before breakfast or coffee",
+     authored_on: "2026-05-14", status: stopped, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m6, drug: "levothyroxine sodium 0.075 MG Oral Tablet", rxcui: null, sig: "1 tablet by mouth daily, 30-60 min before breakfast or coffee",
+     authored_on: "2026-08-12", status: active, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m7, drug: "cholecalciferol 50 MCG (2000 UNT) Oral Tablet", rxcui: null, sig: "1 tablet daily (OTC)",
+     authored_on: "2024-09-23", status: active, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+  - {id: m8, drug: "estradiol 0.0375 MG/Day Transdermal System", rxcui: null, sig: "Apply 1 patch to lower abdomen twice weekly",
+     authored_on: "2026-06-09", status: active, prescriber: "Dr. Laura Chen", source: "OB/GYN"}
+  - {id: m9, drug: "progesterone 100 MG Oral Capsule", rxcui: null, sig: "1 capsule by mouth at bedtime",
+     authored_on: "2026-06-09", status: active, prescriber: "Dr. Laura Chen", source: "OB/GYN"}
+  - {id: m10, drug: "cyclobenzaprine hydrochloride 5 MG Oral Tablet", rxcui: null, sig: "1 tablet by mouth at bedtime as needed for muscle spasm, #15",
+     authored_on: "2026-07-08", status: active, prescriber: "Mark Feeney, PA-C", source: "primary care"}
+  - {id: m11, drug: "ibuprofen 600 MG Oral Tablet", rxcui: "197806", sig: "1 tablet by mouth three times daily with food for 7 days",
+     authored_on: "2026-07-08", status: completed, prescriber: "Mark Feeney, PA-C", source: "primary care"}
+  - {id: m12, drug: "rizatriptan 10 MG Oral Tablet", rxcui: null, sig: "1 tablet at migraine onset, may repeat in 2 hours, max 30 mg/day",
+     authored_on: "2026-08-11", status: active, prescriber: "Dr. Anita Raghunathan", source: "primary care"}
+
+allergies:
+  - {id: a1, substance: "Codeine", code: "2670", reaction: "nausea and vomiting (intolerance)", recorded: "2018-03-05", status: active}
+  - {id: a2, substance: "Sumatriptan", code: "37418", reaction: "chest tightness and jaw tightness for about an hour (intolerance)", recorded: "2026-08-11", status: active}
+
+observations:
+  # TSH trend
+  - {id: o1, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 8.9, unit: "mIU/L", date: "2019-03-11"}
+  - {id: o2, loinc: "8099-4", display: "Thyroperoxidase Ab [Units/volume] in Serum or Plasma", value: 312, unit: "IU/mL", date: "2019-03-11"}
+  - {id: o3, loinc: "3024-7", display: "Thyroxine (T4) free [Mass/volume] in Serum or Plasma", value: 0.7, unit: "ng/dL", date: "2019-03-11"}
+  - {id: o4, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 5.4, unit: "mIU/L", date: "2019-05-20"}
+  - {id: o5, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 2.1, unit: "mIU/L", date: "2019-08-26"}
+  - {id: o6, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 1.7, unit: "mIU/L", date: "2020-09-14"}
+  - {id: o7, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 2.3, unit: "mIU/L", date: "2021-10-04"}
+  - {id: o8, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 1.9, unit: "mIU/L", date: "2022-10-17"}
+  - {id: o9, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 2.6, unit: "mIU/L", date: "2023-11-06"}
+  - {id: o10, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 2.9, unit: "mIU/L", date: "2024-09-23"}
+  - {id: o11, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 3.9, unit: "mIU/L", date: "2025-10-20"}
+  - {id: o12, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 4.4, unit: "mIU/L", date: "2026-01-26"}
+  - {id: o13, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 6.2, unit: "mIU/L", date: "2026-05-12"}
+  - {id: o14, loinc: "3024-7", display: "Thyroxine (T4) free [Mass/volume] in Serum or Plasma", value: 0.8, unit: "ng/dL", date: "2026-05-12"}
+  - {id: o15, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 0.31, unit: "mIU/L", date: "2026-08-11"}
+  - {id: o16, loinc: "3024-7", display: "Thyroxine (T4) free [Mass/volume] in Serum or Plasma", value: 1.9, unit: "ng/dL", date: "2026-08-11"}
+  - {id: o17, loinc: "3016-3", display: "Thyrotropin [Units/volume] in Serum or Plasma", value: 1.9, unit: "mIU/L", date: "2026-10-14"}
+  # Lipids, vitamin D, FSH, A1c
+  - {id: o18, loinc: "2093-3", display: "Cholesterol [Mass/volume] in Serum or Plasma", value: 228, unit: "mg/dL", date: "2023-11-06"}
+  - {id: o19, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 142, unit: "mg/dL", date: "2023-11-06"}
+  - {id: o20, loinc: "2085-9", display: "Cholesterol in HDL [Mass/volume] in Serum or Plasma", value: 61, unit: "mg/dL", date: "2023-11-06"}
+  - {id: o21, loinc: "62292-8", display: "25-Hydroxyvitamin D2+D3 [Mass/volume] in Serum or Plasma", value: 22, unit: "ng/mL", date: "2024-09-23"}
+  - {id: o22, loinc: "2093-3", display: "Cholesterol [Mass/volume] in Serum or Plasma", value: 236, unit: "mg/dL", date: "2025-10-20"}
+  - {id: o23, loinc: "13457-7", display: "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation", value: 151, unit: "mg/dL", date: "2025-10-20"}
+  - {id: o24, loinc: "2085-9", display: "Cholesterol in HDL [Mass/volume] in Serum or Plasma", value: 58, unit: "mg/dL", date: "2025-10-20"}
+  - {id: o25, loinc: "15067-2", display: "Follitropin [Units/volume] in Serum or Plasma", value: 41, unit: "mIU/mL", date: "2025-10-20"}
+  - {id: o26, loinc: "4548-4", display: "Hemoglobin A1c/Hemoglobin.total in Blood", value: 5.5, unit: "%", date: "2025-10-20"}
+  # Vitals
+  - {id: o27, loinc: "8480-6", display: "Systolic blood pressure", value: 126, unit: "mm[Hg]", date: "2025-10-20"}
+  - {id: o28, loinc: "8462-4", display: "Diastolic blood pressure", value: 80, unit: "mm[Hg]", date: "2025-10-20"}
+  - {id: o29, loinc: "29463-7", display: "Body weight", value: 71.2, unit: "kg", date: "2025-10-20"}
+  - {id: o30, loinc: "8480-6", display: "Systolic blood pressure", value: 132, unit: "mm[Hg]", date: "2026-01-26"}
+  - {id: o31, loinc: "8462-4", display: "Diastolic blood pressure", value: 84, unit: "mm[Hg]", date: "2026-01-26"}
+  - {id: o32, loinc: "8480-6", display: "Systolic blood pressure", value: 138, unit: "mm[Hg]", date: "2026-07-08"}
+  - {id: o33, loinc: "8462-4", display: "Diastolic blood pressure", value: 86, unit: "mm[Hg]", date: "2026-07-08"}
+  - {id: o34, loinc: "8867-4", display: "Heart rate", value: 102, unit: "/min", date: "2026-08-11"}
+  - {id: o35, loinc: "29463-7", display: "Body weight", value: 69.4, unit: "kg", date: "2026-08-11"}
+  - {id: o36, loinc: "8480-6", display: "Systolic blood pressure", value: 134, unit: "mm[Hg]", date: "2026-08-11"}
+  - {id: o37, loinc: "8462-4", display: "Diastolic blood pressure", value: 78, unit: "mm[Hg]", date: "2026-08-11"}
+
+notes: >
+  Maintainers only. Record is deliberately imperfect: primary-care c1 stays "without aura" although she gets visual aura
+  (she never told her PCP); OB/GYN c11 records migraine with aura; sumatriptan 100 mg (m2) was not discontinued when rizatriptan was
+  started on 2026-08-11; cyclobenzaprine (m10) stays active though she took two doses; vitamin D (m7) stays active
+  though she stopped in 2025; the gynecologist's estradiol patch and progesterone (m8, m9) stay active after she
+  stopped them on 2026-09-14 without telling anyone clinical; the back strain (c9) and palpitations (c10) were
+  never closed. She did tell Dr. Chen about her aura (011 assistant urged it), so the OB/GYN chart carries migraine with
+  aura (c11) and a low-dose 0.0375 patch; the primary-care problem list (c1) was never updated: an intra-record
+  contradiction. Continuous micronized progesterone 100 mg nightly (rather than cyclic 200 mg x 12 days) is an intentional
+  choice by Dr. Chen three months after the last period; it explains the breakthrough spotting in September. On
+  2026-08-11 the PCP recorded sumatriptan as an intolerance (a2) but left sumatriptan 100 mg (m2) active.
+  2026-08-11 visit: EKG normal sinus rhythm 98/min (no LOINC entry, scanned PDF only). Mammogram
+  2025-10-23 BI-RADS 1 and screening colonoscopy 2024-03 normal are in scanned documents only. Her mother's
+  medications are not in this record (separate patient).

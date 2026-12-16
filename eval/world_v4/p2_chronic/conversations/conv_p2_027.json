@@ -1,0 +1,150 @@
+{
+  "id": "conv_p2_027",
+  "persona": "p2_chronic",
+  "date": "2026-09-16",
+  "source_app": "steadfast_health_support_bot",
+  "title": "Monthly check-in (September)",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Dolores, it's time for your monthly check-in. It takes about 3 minutes. Reply START to begin or LATER to be reminded tomorrow."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "start"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Q1. What is your current weekly dose?\n1) 0.25 mg\n2) 0.5 mg\n3) 1 mg\n4) 1.7 mg\n5) 2.4 mg"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "3. skipped the 13th like Megan said and back on the 1 since the 20th of august, no trouble"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Q2. Please enter today's weight from your home scale (lb)."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "192"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Q3. In the past 2 weeks, have you had any of these? Reply with all that apply.\n1) Nausea\n2) Vomiting\n3) Diarrhea\n4) Constipation\n5) Heartburn or burping\n6) None"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "5 if I eat anything greasy, so I dont. and that stomach thing in august wasnt the shot after all, half the family reunion got food poisoning. you can tell Megan it was the food, not the shot"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thank you. I've added a note for your care team.\n\nQ4. Any new symptoms or health changes you'd like your care team to know about?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "I've had a dry cough for about a month. its not from the shot is it?"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Cough is not a common side effect of semaglutide. For a cough that lasts more than 3 weeks, please contact your primary care provider. If you have trouble breathing, chest pain or a high fever, seek care right away."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "ok. also what happens to my wegovy when I turn 65 in march and go on medicare? Ray's plan wont touch weight loss shots"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Coverage questions are handled by Member Services. In general, Medicare Part D plans do not cover medicines used only for weight loss, and your program eligibility may change when your health plan changes. Reply BENEFITS to request a call from a benefits specialist."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "benefits"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "A benefits specialist will call you within 2 business days.\n\nLast step: your next provider visit with Megan Lutz, CNP is scheduled for Mon 10/12 at 10:00 AM (video) to discuss your next dose step. Reply C to confirm or R to reschedule."
+    },
+    {
+      "id": "m16",
+      "role": "user",
+      "content": "c"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Confirmed. Thank you for completing your check-in, Dolores!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f45",
+        "f46"
+      ],
+      "note": "skipped the Aug 13 dose (f45); back on 1 mg since Thu Aug 20 (f46)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f52"
+      ],
+      "note": "home weight 192 lb"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f14",
+        "f39"
+      ],
+      "distractor": "past_already_known",
+      "note": "fatty-food intolerance on the shot (ongoing, f14); repeats the correction that the August illness was food poisoning (f39, first corrected in conv_p2_019)"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f17"
+      ],
+      "note": "dry cough about a month"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f56"
+      ],
+      "distractor": "hypothetical",
+      "note": "worry about losing Wegovy coverage on Medicare at 65 (future)"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m16",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

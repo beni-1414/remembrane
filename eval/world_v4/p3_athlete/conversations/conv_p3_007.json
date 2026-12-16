@@ -1,0 +1,189 @@
+{
+  "id": "conv_p3_007",
+  "persona": "p3_athlete",
+  "date": "2026-05-28",
+  "source_app": "work_agent",
+  "title": "Fill-rate email to Rocky Mountain Creamery",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need to send rocky mountain creamery a note about fill rates. pull their last 8 wks fill rate by week vs the 95% contract target"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling RMC's weekly fill rate.",
+      "tool_calls": [
+        {
+          "name": "snowflake_query",
+          "arguments": {
+            "sql": "SELECT week_start, SUM(received_cases) AS rcv, SUM(ordered_cases) AS ord, ROUND(100.0*SUM(received_cases)/SUM(ordered_cases),1) AS fill_pct FROM purchasing.po_receipts_weekly WHERE vendor_id='V0142' AND week_start >= '2026-03-30' GROUP BY 1 ORDER BY 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "snowflake_query",
+      "content": "{\"columns\": [\"week_start\", \"rcv\", \"ord\", \"fill_pct\"], \"rows\": [[\"2026-03-30\", 4120, 4410, 93.4], [\"2026-04-06\", 4380, 4850, 90.3], [\"2026-04-13\", 4010, 4790, 83.7], [\"2026-04-20\", 4290, 4700, 91.3], [\"2026-04-27\", 3960, 4520, 87.6], [\"2026-05-04\", 4150, 4600, 90.2], [\"2026-05-11\", 3720, 4480, 83.0], [\"2026-05-18\", 4060, 4540, 89.4]], \"row_count\": 8}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Rocky Mountain Creamery, last 8 weeks: **88.6% average** vs the 95% target, and they haven't hit 95% in any week. Worst weeks were Apr 13 (83.7%) and May 11 (83.0%). Shortfall is ~4,200 cases over the period."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "draft the email to their account manager. check the vendor contact list for who that is now, they changed ppl"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Looking up the current contact.",
+      "tool_calls": [
+        {
+          "name": "vendor_lookup",
+          "arguments": {
+            "vendor_id": "V0142",
+            "fields": [
+              "contacts",
+              "contract"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "vendor_lookup",
+      "content": "{\"vendor\": \"Rocky Mountain Creamery\", \"contacts\": [{\"role\": \"Account Manager\", \"name\": \"Dana Whitfield\", \"email\": \"dwhitfield@rmcreamery.example\", \"since\": \"2026-04-01\"}, {\"role\": \"Logistics\", \"name\": \"Paul Ochoa\", \"email\": \"pochoa@rmcreamery.example\"}], \"contract\": {\"fill_rate_target\": 0.95, \"chargeback_clause\": \"7.2\", \"chargeback\": \"2% of invoice value for each week below 92%\"}}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "The new account manager is **Dana Whitfield** (since April). Draft:\n\n> Hi Dana,\n>\n> Welcome aboard, and I hope the transition's going well. I wanted to flag our fill rates from RMC over the last 8 weeks: 88.6% on average against the 95% in our agreement, with two weeks around 83%. This is causing outs on butter and shredded cheese at our Commerce City DC.\n>\n> Could we set up a call next week to understand what's driving it and what recovery looks like?\n>\n> Thanks,\n> Rafa Ibarra, Demand Planning, High Plains Provisions"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "firmer. mention clause 7.2 (chargebacks). cc gail"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Revised:\n\n> Hi Dana,\n>\n> RMC's fill rate to High Plains has averaged 88.6% over the last 8 weeks against the 95% in our agreement, and it hasn't reached 95% in any of those weeks. Seven of the eight weeks were below 92%, which under clause 7.2 triggers chargebacks. We'd prefer to fix the root cause rather than process those.\n>\n> Please send a recovery plan by June 5, and let's get 30 minutes on the calendar next week.\n>\n> Rafa\n\nCC: Gail Hammond."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "ugh and gail wants to cut dairy safety stock to 5 days at the same time. with this vendor at 88%?? this safety stock fight is going to give me an ulcer"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Ha, understandable. Want a quick, quantified argument? I can estimate the stockout risk on RMC items at 5 vs 7 days of safety stock given their actual fill-rate variability."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes quick and dirty, one paragraph i can paste in slack"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Running a quick simulation on the RMC SKUs.",
+      "tool_calls": [
+        {
+          "name": "snowflake_query",
+          "arguments": {
+            "sql": "CALL planning.sim_service_level(vendor_id=>'V0142', ss_days=>ARRAY_CONSTRUCT(5,7), weeks=>8)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "snowflake_query",
+      "content": "{\"columns\": [\"ss_days\", \"proj_service_level\", \"proj_stockout_days_per_qtr\", \"avg_inventory_value\"], \"rows\": [[5, 0.912, 7.9, 184200], [7, 0.968, 2.6, 241300]]}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Paste-able:\n\n> Quick sim on Rocky Mountain Creamery SKUs using their actual last-8-week fill rates (88.6% avg): at 5 days of safety stock we'd project ~91% service level and ~8 stockout days per quarter; at 7 days, ~97% and ~3 days. Going to 5 days frees ~$57K of inventory but roughly triples stockout days while this vendor is under contract. Suggest we hold at 7 until RMC is back above 92% for 4 straight weeks, then revisit."
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "perfect. send the email to dana, i'll handle slack"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "dwhitfield@rmcreamery.example"
+            ],
+            "cc": [
+              "gail.hammond@hpp.example"
+            ],
+            "subject": "RMC fill rate - recovery plan needed",
+            "body": "(firm version above)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"sent_at\": \"2026-05-28T10:12:40-06:00\"}"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "Sent to Dana, Gail cc'd. Good luck in Slack."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "figure of speech ('give me an ulcer'); no actual health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

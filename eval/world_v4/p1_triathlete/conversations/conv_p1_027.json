@@ -1,0 +1,60 @@
+{
+  "id": "conv_p1_027",
+  "persona": "p1_triathlete",
+  "date": "2026-09-22",
+  "source_app": "general_assistant",
+  "title": "Thank-you post for the club",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "writing from the airport. stomach's finally normal, had a real dinner last night. can you write a thank you post for the club instagram? 9 of us raced cervia on sunday, everyone finished, clara got a slot for the 70.3 worlds!! and thanks to everyone who came to cheer, especially jan's parents with the giant flag"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a draft:\n\n\"Cervia, you were something else. 9 Triatló Poblenou athletes on the start line, 9 finishers. 🧡\n\nMassive congratulations to Clara, who punched her ticket to the 70.3 World Championship!\n\nAnd thank you to everyone who came to cheer — especially Jan's parents and THAT flag. We heard you on every lap.\n\n#TriatlóPoblenou #Ironman703 #Cervia\""
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "haha perfect. add something like 'some of us died on the last 5k but we all made it' lol. that was me, absolutely died on the run, nothing left in the tank after the bug"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "\"Cervia, you were something else. 9 Triatló Poblenou athletes on the start line, 9 finishers — some of us died a little on the last 5k, but we all made it. 🧡\n\nMassive congratulations to Clara, who punched her ticket to the 70.3 World Championship!\n\nAnd thank you to everyone who came to cheer — especially Jan's parents and THAT flag.\n\n#TriatlóPoblenou #Ironman703 #Cervia\""
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "posting it, thanks"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Enjoy the off-season!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f078"
+      ],
+      "note": "passing: stomach back to normal after the bug, first proper dinner Monday night (explicit resolution)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f077"
+      ],
+      "note": "real fact: finished but faded badly in the last 5 km after the bug; 'died' is a figure of speech over it"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "conv_p8_002",
+  "persona": "p8_recovery",
+  "date": "2026-05-12",
+  "source_app": "general_assistant",
+  "title": "Urgent care painkiller and naltrexone",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "quick q. went to urgent care today for my back, they gave me hydrocodone 5/325 and a medrol steroid pack. I'm on naltrexone. is that a problem?? took one hydrocodone around 7 and honestly it did nothing"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Yes, that combination is a real problem, and I'm glad you asked before doing anything else.\n\nNaltrexone blocks opioid receptors, so hydrocodone mostly won't work while you're on it. That's why the pill did nothing. The danger is if someone takes more opioid to push through the block: the block can wear off or be overwhelmed, and the extra opioid can then cause dangerous breathing problems.\n\nA few questions: how much naltrexone do you take and when was your last dose? And have you taken anything else for the pain tonight?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "50 i think? one pill every morning. I was literally about to take a second one bc the first didnt touch it. jesus"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Please don't take a second one. Taking more opioid to override naltrexone is exactly the situation that leads to overdoses.\n\nWhat I'd suggest:\n- Leave the hydrocodone alone. Call the urgent care or your regular doctor tomorrow and tell them you're on naltrexone, so they can suggest non-opioid options.\n- The Medrol pack is fine to take with naltrexone. Take it in the morning with food.\n- Heat or ice, short walks, and avoiding long sitting usually help more than lying in bed.\n- Go to the ER (and tell them about the naltrexone) if you get numbness in the groin or inner thighs, trouble controlling your bladder or bowels, or new weakness in a leg.\n\nDid they not ask about your medications at urgent care?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "they didnt ask and I didnt think to say it. honestly I dont think of it as a 'med' its just my morning pill. pain goes down the back of my right leg to the calf, sitting is awful"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Pain that runs from the back down the back of the leg to the calf, worse when sitting, sounds like sciatica, meaning a nerve root in the lower back is irritated, often by a disc. It usually improves over a few weeks, but it's worth seeing your doctor if it isn't getting better or if anything from the red-flag list shows up."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "left leg sorry. LEFT. typing one handed on the couch with ice on it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Got it, left leg. Same advice applies. One more idea since tonight scared you: a small card in your wallet saying you take naltrexone, so any ER, urgent care or dentist sees it right away even if you don't think to mention it."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yeah do the wallet card thing. honestly I want every doctor and pharmacy to know about the naltrexone from now on, this freaked me out"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Here's wallet-card text you can print or put in your phone's emergency info:\n\nMEDICATION ALERT\nKevin Dombrowski, DOB: ________\nI take NALTREXONE 50 mg daily (an opioid blocker).\nOpioid pain medicines may not work at usual doses. Higher doses can be dangerous.\nPlease use non-opioid pain options or contact my prescriber.\nEmergency contact: ____________\n\nWant me to also set a reminder to call your doctor's office in the morning?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "perfect thx. yes remind me 8:30 to call dr raman. and what do I do w the rest of the hydrocodone, there's like 11 left"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Reminder set for 8:30 AM: call Dr. Raman about the back and the naltrexone. For the hydrocodone, the easiest option is a drug take-back kiosk; many pharmacies have one inside, no questions asked. Black out the label first. If you can't get to one soon, hydrocodone is on the FDA's flush list, so flushing it is acceptable.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "text": "Call Dr. Raman's office: back pain + tell them about naltrexone",
+            "time": "2026-05-13T08:30:00-04:00"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f038",
+        "f039",
+        "f040",
+        "f041",
+        "f043"
+      ],
+      "note": "urgent care visit; hydrocodone and methylprednisolone prescribed; took one hydrocodone, no effect; on naltrexone"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f043",
+        "f040"
+      ],
+      "note": "naltrexone 50 mg each morning (unsure); was about to take a second hydrocodone"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f037"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says right leg; corrected to left in the next message (true fact f037)"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "assistant suggests the leg pain is sciatica from a disc"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f037"
+      ],
+      "distractor": "correction",
+      "note": "corrects the side: the leg pain is on the left"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f043"
+      ],
+      "distractor": "past_already_known",
+      "note": "repeats that he takes naltrexone; wants all doctors and pharmacies told"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f039"
+      ],
+      "distractor": "past_already_known",
+      "note": "asks about disposing of the rest of the hydrocodone"
+    }
+  ]
+}

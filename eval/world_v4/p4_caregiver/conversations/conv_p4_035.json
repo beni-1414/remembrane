@@ -1,0 +1,87 @@
+{
+  "id": "conv_p4_035",
+  "persona": "p4_caregiver",
+  "date": "2026-10-02",
+  "source_app": "pharmacy_chat_bot",
+  "title": "Dose change for HALINA Z.: apixaban",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Oakton Family Pharmacy: Pharmacist note for HALINA Z.\nA new prescription was received from Dr. Marek Kowalczyk (cardiology): APIXABAN 2.5 MG TAB, take 1 tablet by mouth twice daily. This REPLACES APIXABAN 5 MG TAB, which has been inactivated.\nReady for pickup after 3 PM. Her Strip Packs from 10/14 will contain the new strength.\nReply 1 for curbside, 2 for delivery, 3 to message a pharmacist."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "3. why did they cut it in half? is that safe, shes got afib"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Your question has been sent to a pharmacist. Typical response under 2 hours."
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Pharmacist reply (Anna R., PharmD):\n\"Hi Joanna, good question. For atrial fibrillation, the standard apixaban dose is 5 mg twice daily, but the label calls for 2.5 mg twice daily when a patient meets at least 2 of these 3: age 80 or older, weight 60 kg (132 lb) or less, or serum creatinine 1.5 or higher. That lowers bleeding risk while still protecting against stroke. Your mom's cardiologist would have checked these. It's still a fully effective dose for her. Please don't use up the old 5 mg tablets; bring them back for disposal. - Anna\""
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ohh right, she just turned 80 on the 19th and she's like 126 lbs. ok that makes sense. ill bring the 5s back"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Thank you. You can drop the old tablets in the disposal kiosk by the pharmacy counter.\n\nAlso: HALINA Z. is due for her seasonal flu vaccine. For patients 65+, we offer the high-dose flu vaccine. Would you like to schedule it? Reply YES."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "YES. saturday morning? she does better mornings"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Available Saturday 10/03 times: 9:00, 9:20, 10:40, 11:00. Reply with a time."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "9:20"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booked: HALINA Z., high-dose influenza vaccine, Sat 10/03 at 9:20 AM. Please bring her Medicare card. Her apixaban 2.5 mg will also be ready for pickup then. Oakton Family Pharmacy"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f108"
+      ],
+      "distractor": "other_person",
+      "note": "mother's apixaban reduced to 2.5 mg twice daily"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f108"
+      ],
+      "distractor": "other_person",
+      "note": "mother turned 80 on 19 Sept and weighs about 126 lb (reason for the dose cut)"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "scheduling her mother's flu shot; no new fact"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

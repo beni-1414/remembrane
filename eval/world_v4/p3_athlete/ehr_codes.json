@@ -1,0 +1,50 @@
+[
+ {
+  "drug": "acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet",
+  "authored_rxcui": "1049621",
+  "rxcui": "1049221",
+  "rxnorm_name": "acetaminophen 325 MG / oxycodone hydrochloride 5 MG Oral Tablet"
+ },
+ {
+  "drug": "cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "1721613",
+  "rxnorm_name": "cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet"
+ },
+ {
+  "drug": "bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "1999667",
+  "rxnorm_name": "bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet"
+ },
+ {
+  "drug": "sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198335",
+  "rxnorm_name": "sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet"
+ },
+ {
+  "drug": "ibuprofen 800 MG Oral Tablet",
+  "authored_rxcui": "197807",
+  "rxcui": "197807",
+  "rxnorm_name": "ibuprofen 800 MG Oral Tablet"
+ },
+ {
+  "drug": "cholecalciferol 2000 UNT Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "801662",
+  "rxnorm_name": "cholecalciferol 2000 UNT"
+ },
+ {
+  "drug": "meloxicam 15 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "152695",
+  "rxnorm_name": "meloxicam 15 MG Oral Tablet"
+ },
+ {
+  "drug": "atorvastatin 20 MG Oral Tablet",
+  "authored_rxcui": "617310",
+  "rxcui": "617310",
+  "rxnorm_name": "atorvastatin 20 MG Oral Tablet"
+ }
+]

@@ -1,0 +1,80 @@
+{
+  "id": "conv_p8_024",
+  "persona": "p8_recovery",
+  "date": "2026-08-11",
+  "source_app": "general_assistant",
+  "title": "Car insurance for Kayla in Philly",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "kayla's civic is on our policy w state farm. now she lives in philly. do we have to move her to her own policy"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Generally, yes, or at least you need to tell State Farm. Insurers price on where the car is \"garaged.\" Once the Civic lives in Philadelphia, keeping it rated at your Allentown address could be treated as misrepresentation, and a claim could be denied.\n\nOptions:\n1. Keep her on your policy with the Civic re-garaged to her Philly address. Often possible if the car is still titled to you, and you keep multi-car discounts.\n2. Move her to her own policy. Usually needed if the title is in her name.\n\nEither way, Philly rates will be noticeably higher than Allentown."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "title's in my name. how much higher are we talking"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Roughly, a young driver in Philadelphia often pays 40-80% more than in Allentown for the same car and coverage. On a 2019 Civic, if she's around $1,400/yr now, that might become $2,000-2,500. A State Farm agent can quote the re-garaged rate in a few minutes."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ugh. ok. who pays is a whole other conversation lol. set a reminder to call the agent thursday"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Reminder set for Thursday Aug 13 at 10 AM: 'Call State Farm agent: re-garage Kayla's Civic to Girard Ave.' Want a short list of questions to ask them?",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "text": "Call State Farm agent: re-garage Kayla's Civic to Girard Ave",
+            "time": "2026-08-13T10:00:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "sure"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Questions: (1) Re-garaged premium for the Civic at her address, same coverage? (2) Does she keep the good-student or multi-car discount? (3) Any telematics program (Drive Safe & Save) discount? (4) Does she need her own renter's policy, and is there a bundle discount? (5) Effective date, since she moved Aug 8."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

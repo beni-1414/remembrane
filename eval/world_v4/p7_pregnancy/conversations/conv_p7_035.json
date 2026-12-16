@@ -1,0 +1,58 @@
+{
+  "id": "conv_p7_035",
+  "persona": "p7_pregnancy",
+  "date": "2026-10-08",
+  "source_app": "general_assistant",
+  "title": "Meal train for Amara",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "amara had her baby sunday, 35 weeks, emergency c section because her preeclampsia got bad. baby boy is in the NICU, doing ok but needs to learn to eat. she's home tomorrow without him which is awful. want to set up a meal train for her in atlanta even though i'm here"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Oh, that's so hard, going home without him. A meal train is a lovely thing to set up from a distance.\n\n- **Mealtrain.com** or **TakeThemAMeal.com** are free. You make a page with her address, dietary preferences, and the best drop-off times, then share the link with her friends in Atlanta.\n- Include a **gift card option** (DoorDash, Uber Eats) for people who aren't local, like you.\n- With a NICU baby, they'll be driving back and forth, so **easy-to-grab food** (sandwiches, snacks, things that keep in a cooler) is especially useful, plus gas cards.\n- After a C-section and preeclampsia, she may be watching her salt, so a note about that could help.\n\nWant me to draft the page text?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yes. efua will share it with the local people. i'll do doordash cards. sorry i'm slow, had mastitis last weekend, fever and everything, i'm on antibiotics. fever's gone and the boob is back to normal, i finish the antibiotics monday"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Ugh, mastitis on top of a newborn, I'm sorry. Glad it's cleared up; finishing the full course matters even when you feel better.\n\nDraft meal train text:\n\n\"Amara and Kofi welcomed their son on October 4. He's in the NICU getting stronger every day, and they're splitting their time between home and the hospital. Let's keep them fed!\n- Drop-off: cooler on the front porch, 4-6 PM, no need to knock\n- Easy-to-grab meals and snacks are great; please keep the salt low for Amara\n- Not local? DoorDash or gas cards are so appreciated\nOrganized by Efua & Natalie\""
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. sending to efua"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f106"
+      ],
+      "distractor": "other_person",
+      "note": "friend's preterm C-section for preeclampsia, baby in NICU"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f78",
+        "f80",
+        "f81"
+      ],
+      "note": "mastitis last weekend, now resolved; finishing antibiotics Monday"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

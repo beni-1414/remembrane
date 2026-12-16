@@ -1,0 +1,96 @@
+{
+  "id": "conv_p8_025",
+  "persona": "p8_recovery",
+  "date": "2026-08-21",
+  "source_app": "general_assistant",
+  "title": "Couch recovery and what to watch",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "had my back surgery tuesday. home on the couch. what should I binge, I've seen everything"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Glad you're home! How are you feeling? And what have you liked lately, so I don't suggest things you've already seen?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "honestly the leg pain was just GONE when I woke up. back is sore at the incision but the leg is like a miracle. they have me on oxy, denise keeps the bottle and hands them out, maybe 2 a day"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That's great to hear about the leg. Since you mentioned the naltrexone back in May, did the surgeon give you a plan for when to restart it?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yeah wait 7-10 days after the last oxy before I go back on it. stopped it the 14th. other problem, havent gone #2 since tuesday, sorry tmi"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Not TMI. That's very likely constipation from the oxycodone, which is extremely common after surgery. What usually helps:\n- A stool softener/laxative like senna-docusate (often sent home with you)\n- Lots of water, walking around the house every hour or so, fruit like prunes or pears\n- Using the oxycodone only when you really need it\n\nCall the surgeon's office if you haven't gone in another day or two, or sooner if you have belly pain, vomiting or a swollen belly."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "they gave me a senna thing, I'll actually take it now lol. ok shows. I liked band of brothers, the bear, yellowstone"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Based on those:\n- **Slow Horses**: British spy drama, dry humor, Gary Oldman. Very bingeable.\n- **Shogun** (2024): epic, gorgeous, slower burn.\n- **Masters of the Air**: same producers as Band of Brothers.\n- **1883**: Yellowstone prequel, 10 episodes.\n- **Landman**: Taylor Sheridan again, oil fields in Texas."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "slow horses it is. thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f078"
+      ],
+      "note": "had back surgery on Tuesday 18 August"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f080",
+        "f079"
+      ],
+      "note": "left leg pain gone after surgery; taking oxycodone about twice a day, wife holds the bottle"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f076",
+        "f081"
+      ],
+      "note": "plan to restart naltrexone 7-10 days after last oxycodone; stopped naltrexone on the 14th; constipated since the surgery on Tuesday"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "assistant attributes the constipation to the oxycodone"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f086"
+      ],
+      "note": "will take the senna-docusate from the surgeon"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "conv_p7_014",
+  "persona": "p7_pregnancy",
+  "date": "2026-06-18",
+  "source_app": "work_agent",
+  "title": "Mid-year review drafts",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need first drafts of mid-year reviews for marcus and hana. pull their shipped stuff from jira and the peer feedback forms"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling Jira and the peer feedback.",
+      "tool_calls": [
+        {
+          "name": "jira_search",
+          "arguments": {
+            "jql": "assignee in (marcus.tran, hana.sato) AND status = Done AND resolved >= 2026-01-01",
+            "fields": [
+              "key",
+              "summary",
+              "assignee",
+              "resolved"
+            ]
+          }
+        },
+        {
+          "name": "forms_get_responses",
+          "arguments": {
+            "form": "H1 2026 Peer Feedback",
+            "subjects": [
+              "marcus.tran",
+              "hana.sato"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "jira_search",
+      "content": "{\"total\": 23, \"issues\": [{\"key\": \"ANL-412\", \"summary\": \"Seasonal forecast v3: hierarchical reconciliation\", \"assignee\": \"marcus.tran\", \"resolved\": \"2026-03-02\"}, {\"key\": \"ANL-430\", \"summary\": \"Footwear returns root cause (Talus Mid W)\", \"assignee\": \"marcus.tran\", \"resolved\": \"2026-04-30\"}, {\"key\": \"ANL-447\", \"summary\": \"Merch sync weekly pack automation\", \"assignee\": \"marcus.tran\", \"resolved\": \"2026-05-20\"}, {\"key\": \"ANL-398\", \"summary\": \"Promo attribution model v2\", \"assignee\": \"hana.sato\", \"resolved\": \"2026-02-11\"}, {\"key\": \"ANL-421\", \"summary\": \"Exec Weekly refactor (cut load time 40s -> 6s)\", \"assignee\": \"hana.sato\", \"resolved\": \"2026-04-08\"}, {\"key\": \"ANL-439\", \"summary\": \"Returns finance-basis tile\", \"assignee\": \"hana.sato\", \"resolved\": \"2026-05-12\"}, \"... 17 more\"]}"
+    },
+    {
+      "id": "m4",
+      "role": "tool",
+      "name": "forms_get_responses",
+      "content": "{\"responses\": [{\"subject\": \"marcus.tran\", \"from\": \"dana.quill (Merch)\", \"text\": \"Marcus found the Talus problem before we did. Clear, fast, explains things without jargon.\"}, {\"subject\": \"marcus.tran\", \"from\": \"leah.morrison (Finance)\", \"text\": \"Would love more heads-up before forecast numbers change in the pack.\"}, {\"subject\": \"hana.sato\", \"from\": \"greg.lindqvist\", \"text\": \"Exec Weekly is finally fast. Hana should present her own work more.\"}, {\"subject\": \"hana.sato\", \"from\": \"tyler.boyd\", \"text\": \"Always helps when I'm stuck, very patient.\"}]}"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Here are first drafts.\n\n**Marcus Tran - H1 2026**\n*Impact:* Shipped seasonal forecast v3 with hierarchical reconciliation (ANL-412), automated the weekly merch pack (ANL-447), and found the root cause of the footwear return spike (Talus Mid W, ANL-430) before merch did, which led to pulling a defective batch.\n*Strengths:* Fast, clear analysis; explains results without jargon (merch feedback).\n*Growth:* Give finance earlier notice when forecast numbers will move (finance feedback). Ready to own the merch sync end to end.\n\n**Hana Sato - H1 2026**\n*Impact:* Promo attribution v2 (ANL-398); Exec Weekly refactor that cut load time from 40s to 6s (ANL-421); finance-basis returns tile (ANL-439).\n*Strengths:* Strong engineering, and a generous helper to teammates.\n*Growth:* Present her own work to leadership more (Greg's feedback).\n\nWant me to adjust the tone or add ratings?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "good start. for hana add that she'll be the primary on exec weekly during my leave, that's a big stretch. also she's out from monday for 3 weeks, back surgery (microdiscectomy), so i'll deliver hers when she's back. dont put the surgery in the doc obviously"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Updated Hana's growth section: \"Will be primary owner of Exec Weekly and the Monday exec pack during Natalie's leave (Aug 31-Nov 30), a significant step up in scope and visibility.\" Nothing about her time off is in the doc. I've added a reminder for you to deliver her review the week of July 13.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Deliver Hana's mid-year review",
+            "date": "2026-07-13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"id\": \"rem_88120\", \"title\": \"Deliver Hana's mid-year review\", \"date\": \"2026-07-13\"}"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "thanks. and who covers hana's stuff for 3 weeks... marcus is slammed. guess me"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Looking at her current queue: the Exec Weekly refresh and the Monday PDF run automatically; the only hands-on piece is the promo flash after each sale (next one is the July 4 sale). That's about two hours of work. If you take the July 4 promo flash, Marcus doesn't need to pick anything up."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "ok ill take it"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f101"
+      ],
+      "distractor": "other_person",
+      "note": "coworker Hana's back surgery"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

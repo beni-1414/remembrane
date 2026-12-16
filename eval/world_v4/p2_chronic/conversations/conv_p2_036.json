@@ -1,0 +1,156 @@
+{
+  "id": "conv_p2_036",
+  "persona": "p2_chronic",
+  "date": "2026-10-21",
+  "source_app": "steadfast_health_support_bot",
+  "title": "Monthly check-in (October)",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Dolores, it's time for your monthly check-in. It takes about 3 minutes. Reply START to begin or LATER to be reminded tomorrow."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "start"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Q1. What is your current weekly dose?\n1) 0.25 mg\n2) 0.5 mg\n3) 1 mg\n4) 1.7 mg\n5) 2.4 mg"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "4. the 1.7 I think. first one was thursday the 15th"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Q2. Since your last dose change, how would you rate any stomach side effects?\n1) None\n2) Mild\n3) Moderate\n4) Severe"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "2. bit queasy the next morning, no throwing up thank goodness, nothing like July. just eating smaller"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Q3. Please enter today's weight from your home scale (lb)."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "186! down 24 since april"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "wait no that was Ray's scale, it reads light. mine said 188 this morning. so 22"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Q4. Have there been any changes to your other medications since your last check-in? (Yes/No)"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes. I quit my lisinipril a while back, the cough was terrible. didnt bring it up with Megan on the video call, I knew she'd fuss"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Thank you. If you have a home blood pressure monitor, please enter your most recent reading (for example 128/78)."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "152/94 this morning on Ray's cuff. it used to be 120s over 70s on the pill"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Your reading is above the recommended range. Please contact your primary care provider within the next week about your blood pressure; don't wait for a scheduled visit if your readings stay above 140/90. If you ever have a reading of 180/120 or higher, or chest pain, a severe headache, shortness of breath, weakness or vision changes, call 911. A note has been added for Megan Lutz, CNP."
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "I know I know. the good news is those woozy spells when I stood up are gone, havent had one since I quit it"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Great to hear. That's the end of your check-in. Keep taking 1.7 mg once weekly on Thursdays, and message us if the nausea gets worse or you can't keep fluids down. Your next check-in is in November. Keep up the great work, Dolores!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f21"
+      ],
+      "note": "first 1.7 mg dose Thu Oct 15"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f22"
+      ],
+      "note": "mild queasiness the morning after the first 1.7 mg dose, no vomiting"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f23",
+        "f90"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 186 lb, down 24; corrected in the next message (true: 188 lb, down 22, f23); start weight about 210 (f90)"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f23",
+        "f90"
+      ],
+      "distractor": "correction",
+      "note": "corrects weight to 188 lb on her own scale, down 22 since April"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f19",
+        "f59"
+      ],
+      "note": "repeats the self-stop of lisinopril (f19); did not tell Megan at the Oct 12 video visit (f59)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [
+        "f24",
+        "f28"
+      ],
+      "note": "home BP 152/94 off lisinopril; used to be 120s/70s on it"
+    },
+    {
+      "message_id": "m14",
+      "assistant_suggestion": true,
+      "note": "scripted advice to call the PCP within a week about BP; she does not, the visit stays Nov 10"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [
+        "f25"
+      ],
+      "note": "orthostatic spells gone since stopping lisinopril (episode resolved)"
+    }
+  ]
+}

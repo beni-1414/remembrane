@@ -1,0 +1,1000 @@
+{
+ "rxclassDrugInfoList": {
+  "rxclassDrugInfo": [
+   {
+    "minConcept": {
+     "name": "ibuprofen 400 MG / oxycodone hydrochloride 5 MG Oral Tablet",
+     "rxcui": "1049589",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "famotidine 26.6 MG / ibuprofen 800 MG Oral Tablet",
+     "rxcui": "1100066",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "famotidine 26.6 MG / ibuprofen 800 MG Oral Tablet [Duexis]",
+     "rxcui": "1100070",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Counteract IB]",
+     "rxcui": "1101919",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "chlorpheniramine maleate 2 MG / ibuprofen 200 MG / pseudoephedrine hydrochloride 30 MG Oral Tablet",
+     "rxcui": "1297390",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE599",
+     "className": "COLD REMEDIES,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG / pseudoephedrine hydrochloride 30 MG Oral Capsule",
+     "rxcui": "1299018",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE599",
+     "className": "COLD REMEDIES,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG / pseudoephedrine hydrochloride 30 MG Oral Tablet",
+     "rxcui": "1299021",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE599",
+     "className": "COLD REMEDIES,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Proprinal]",
+     "rxcui": "1300267",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "chlorpheniramine maleate 4 MG / ibuprofen 200 MG / phenylephrine hydrochloride 10 MG Oral Tablet",
+     "rxcui": "1310503",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE599",
+     "className": "COLD REMEDIES,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG / phenylephrine hydrochloride 10 MG Oral Tablet",
+     "rxcui": "1369775",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE599",
+     "className": "COLD REMEDIES,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Advil]",
+     "rxcui": "153008",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "2 ML ibuprofen 10 MG/ML Injection",
+     "rxcui": "1747294",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN104",
+     "className": "NON-STEROIDAL ANTI-INFLAMMATORY ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "2 ML ibuprofen 10 MG/ML Injection",
+     "rxcui": "1747294",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 20 MG/ML Oral Suspension",
+     "rxcui": "197803",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 300 MG Oral Tablet",
+     "rxcui": "197804",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 400 MG Oral Tablet",
+     "rxcui": "197805",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 600 MG Oral Tablet",
+     "rxcui": "197806",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 800 MG Oral Tablet",
+     "rxcui": "197807",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 100 MG Oral Tablet",
+     "rxcui": "198405",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Motrin]",
+     "rxcui": "201126",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 40 MG/ML Oral Suspension",
+     "rxcui": "204442",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 20 MG/ML Oral Suspension [Advil]",
+     "rxcui": "206878",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Genpril]",
+     "rxcui": "206886",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 400 MG Oral Tablet [Ibu]",
+     "rxcui": "206905",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 600 MG Oral Tablet [Ibu]",
+     "rxcui": "206913",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 800 MG Oral Tablet [Ibu]",
+     "rxcui": "206917",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "200 ML ibuprofen 4 MG/ML Injection",
+     "rxcui": "2178273",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN104",
+     "className": "NON-STEROIDAL ANTI-INFLAMMATORY ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "200 ML ibuprofen 4 MG/ML Injection",
+     "rxcui": "2178273",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "200 ML ibuprofen 4 MG/ML Injection [Caldolor]",
+     "rxcui": "2178275",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN104",
+     "className": "NON-STEROIDAL ANTI-INFLAMMATORY ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "200 ML ibuprofen 4 MG/ML Injection [Caldolor]",
+     "rxcui": "2178275",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "acetaminophen 250 MG / ibuprofen 125 MG Oral Tablet",
+     "rxcui": "2387532",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 400 MG Oral Capsule",
+     "rxcui": "245417",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Capsule [Proprinal]",
+     "rxcui": "2673691",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "100 ML acetaminophen 10 MG/ML / ibuprofen 3 MG/ML Injection",
+     "rxcui": "2673874",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "100 ML acetaminophen 10 MG/ML / ibuprofen 3 MG/ML Injection [Combogesic]",
+     "rxcui": "2673880",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "acetaminophen 325 MG / ibuprofen 97.5 MG Oral Tablet",
+     "rxcui": "2675760",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "acetaminophen 325 MG / ibuprofen 97.5 MG Oral Tablet [Combogesic]",
+     "rxcui": "2675765",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 100 MG Chewable Tablet",
+     "rxcui": "310963",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Capsule",
+     "rxcui": "310964",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet",
+     "rxcui": "310965",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 50 MG Chewable Tablet",
+     "rxcui": "314047",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 300 MG / pseudoephedrine 45 MG Oral Capsule",
+     "rxcui": "401976",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "RE599",
+     "className": "COLD REMEDIES,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 800 MG Oral Tablet [Samson 8]",
+     "rxcui": "541713",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 20 MG/ML Oral Suspension [Motrin]",
+     "rxcui": "544393",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Capsule [Motrin]",
+     "rxcui": "606990",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "2 ML ibuprofen 10 MG/ML Injection [Neoprofen]",
+     "rxcui": "637197",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN104",
+     "className": "NON-STEROIDAL ANTI-INFLAMMATORY ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "2 ML ibuprofen 10 MG/ML Injection [Neoprofen]",
+     "rxcui": "637197",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Wal-Profen]",
+     "rxcui": "643102",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Capsule [Wal-Profen]",
+     "rxcui": "644386",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 40 MG/ML Oral Suspension [Advil]",
+     "rxcui": "731531",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Capsule [Advil]",
+     "rxcui": "731533",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 100 MG Oral Tablet [Advil]",
+     "rxcui": "731535",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 100 MG Chewable Tablet [Advil]",
+     "rxcui": "731536",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 100 MG Chewable Tablet [Motrin]",
+     "rxcui": "792242",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Ibuprohm]",
+     "rxcui": "850424",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "8 ML ibuprofen 100 MG/ML Injection",
+     "rxcui": "854183",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN104",
+     "className": "NON-STEROIDAL ANTI-INFLAMMATORY ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "8 ML ibuprofen 100 MG/ML Injection",
+     "rxcui": "854183",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "8 ML ibuprofen 100 MG/ML Injection [Caldolor]",
+     "rxcui": "854187",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN104",
+     "className": "NON-STEROIDAL ANTI-INFLAMMATORY ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "8 ML ibuprofen 100 MG/ML Injection [Caldolor]",
+     "rxcui": "854187",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 40 MG/ML Oral Suspension [Motrin]",
+     "rxcui": "854762",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 2.5 MG / ibuprofen 200 MG Oral Tablet",
+     "rxcui": "858770",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 2.5 MG / ibuprofen 200 MG Oral Tablet [Reprexain]",
+     "rxcui": "858772",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 5 MG / ibuprofen 200 MG Oral Tablet",
+     "rxcui": "858778",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 7.5 MG / ibuprofen 200 MG Oral Tablet",
+     "rxcui": "858798",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 7.5 MG / ibuprofen 200 MG Oral Tablet [Vicoprofen]",
+     "rxcui": "858838",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 10 MG / ibuprofen 200 MG Oral Tablet",
+     "rxcui": "859315",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "hydrocodone bitartrate 10 MG / ibuprofen 200 MG Oral Tablet [Ibudone]",
+     "rxcui": "859317",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN101",
+     "className": "OPIOID ANALGESICS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "diphenhydramine citrate 38 MG / ibuprofen 200 MG Oral Tablet",
+     "rxcui": "895664",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN900",
+     "className": "CNS MEDICATIONS,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "diphenhydramine citrate 38 MG / ibuprofen 200 MG Oral Tablet [Motrin PM]",
+     "rxcui": "895666",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN900",
+     "className": "CNS MEDICATIONS,OTHER",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "ibuprofen 200 MG Oral Tablet [Addaprin]",
+     "rxcui": "900434",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "MS102",
+     "className": "NONSALICYLATE NSAIs,ANTIRHEUMATIC",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "diphenhydramine hydrochloride 25 MG / ibuprofen 200 MG Oral Capsule",
+     "rxcui": "901814",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "CN900",
+     "className": "CNS MEDICATIONS,OTHER",
+     "classType": "VA"
+    }
+   }
+  ]
+ }
+}

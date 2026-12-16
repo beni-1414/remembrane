@@ -1,0 +1,2299 @@
+{
+ "grid": [
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9876,
+   "gate_calls": 878,
+   "misses": []
+  },
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6549,
+   "negatives_passed": {
+    "world": 23,
+    "distractor": 20,
+    "wildchat": 35
+   },
+   "negatives_passed_share": 0.5693,
+   "text_kept_share": 0.7441,
+   "gate_calls": 878,
+   "misses": []
+  },
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.735,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 18,
+    "wildchat": 19
+   },
+   "negatives_passed_share": 0.3869,
+   "text_kept_share": 0.6237,
+   "gate_calls": 878,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7903,
+   "negatives_passed": {
+    "world": 13,
+    "distractor": 13,
+    "wildchat": 13
+   },
+   "negatives_passed_share": 0.2847,
+   "text_kept_share": 0.5545,
+   "gate_calls": 878,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9865,
+   "turn_recall": 0.9932,
+   "precision": 0.8488,
+   "negatives_passed": {
+    "world": 8,
+    "distractor": 11,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1898,
+   "text_kept_share": 0.5207,
+   "gate_calls": 878,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8841,
+   "negatives_passed": {
+    "world": 5,
+    "distractor": 9,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1387,
+   "text_kept_share": 0.4866,
+   "gate_calls": 878,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 1,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9595,
+   "turn_recall": 0.9797,
+   "precision": 0.9161,
+   "negatives_passed": {
+    "distractor": 7,
+    "world": 3,
+    "wildchat": 3
+   },
+   "negatives_passed_share": 0.0949,
+   "text_kept_share": 0.4587,
+   "gate_calls": 878,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_08_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_09_1",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9909,
+   "gate_calls": 1089,
+   "misses": []
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.652,
+   "negatives_passed": {
+    "world": 24,
+    "distractor": 20,
+    "wildchat": 35
+   },
+   "negatives_passed_share": 0.5766,
+   "text_kept_share": 0.7599,
+   "gate_calls": 1089,
+   "misses": []
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7387,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 17,
+    "wildchat": 19
+   },
+   "negatives_passed_share": 0.3796,
+   "text_kept_share": 0.6389,
+   "gate_calls": 1089,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7989,
+   "negatives_passed": {
+    "world": 12,
+    "distractor": 13,
+    "wildchat": 12
+   },
+   "negatives_passed_share": 0.2701,
+   "text_kept_share": 0.5655,
+   "gate_calls": 1089,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.843,
+   "negatives_passed": {
+    "world": 8,
+    "distractor": 12,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1971,
+   "text_kept_share": 0.5378,
+   "gate_calls": 1089,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8788,
+   "negatives_passed": {
+    "world": 5,
+    "distractor": 10,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.146,
+   "text_kept_share": 0.5063,
+   "gate_calls": 1089,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 2,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9595,
+   "turn_recall": 0.9797,
+   "precision": 0.9045,
+   "negatives_passed": {
+    "world": 4,
+    "distractor": 8,
+    "wildchat": 3
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.4785,
+   "gate_calls": 1089,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_08_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9919,
+   "gate_calls": 1831,
+   "misses": []
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6491,
+   "negatives_passed": {
+    "world": 24,
+    "distractor": 20,
+    "wildchat": 36
+   },
+   "negatives_passed_share": 0.5839,
+   "text_kept_share": 0.7868,
+   "gate_calls": 1831,
+   "misses": []
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7277,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 19,
+    "wildchat": 20
+   },
+   "negatives_passed_share": 0.4015,
+   "text_kept_share": 0.6638,
+   "gate_calls": 1831,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7861,
+   "negatives_passed": {
+    "world": 14,
+    "distractor": 13,
+    "wildchat": 13
+   },
+   "negatives_passed_share": 0.292,
+   "text_kept_share": 0.5908,
+   "gate_calls": 1831,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.84,
+   "negatives_passed": {
+    "world": 9,
+    "distractor": 12,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.2044,
+   "text_kept_share": 0.5597,
+   "gate_calls": 1831,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8788,
+   "negatives_passed": {
+    "world": 5,
+    "distractor": 10,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.146,
+   "text_kept_share": 0.5271,
+   "gate_calls": 1831,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 4,
+   "O": 3,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9662,
+   "turn_recall": 0.9831,
+   "precision": 0.9051,
+   "negatives_passed": {
+    "world": 4,
+    "distractor": 8,
+    "wildchat": 3
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.4985,
+   "gate_calls": 1831,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_08_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9907,
+   "gate_calls": 591,
+   "misses": []
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6578,
+   "negatives_passed": {
+    "world": 24,
+    "distractor": 20,
+    "wildchat": 33
+   },
+   "negatives_passed_share": 0.562,
+   "text_kept_share": 0.7677,
+   "gate_calls": 591,
+   "misses": []
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7462,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 16,
+    "wildchat": 18
+   },
+   "negatives_passed_share": 0.365,
+   "text_kept_share": 0.6429,
+   "gate_calls": 591,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7989,
+   "negatives_passed": {
+    "world": 13,
+    "distractor": 13,
+    "wildchat": 11
+   },
+   "negatives_passed_share": 0.2701,
+   "text_kept_share": 0.5825,
+   "gate_calls": 591,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8529,
+   "negatives_passed": {
+    "world": 6,
+    "distractor": 12,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1825,
+   "text_kept_share": 0.5517,
+   "gate_calls": 591,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.973,
+   "turn_recall": 0.9864,
+   "precision": 0.9057,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 8,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.5166,
+   "gate_calls": 591,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 1,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9527,
+   "turn_recall": 0.9695,
+   "precision": 0.9338,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 6,
+    "wildchat": 2
+   },
+   "negatives_passed_share": 0.073,
+   "text_kept_share": 0.4856,
+   "gate_calls": 591,
+   "misses": [
+    {
+     "id": "conv_p2_038",
+     "missed": [
+      "m6"
+     ],
+     "passed": true
+    },
+    {
+     "id": "conv_p3_033",
+     "missed": [
+      "m5"
+     ],
+     "passed": true
+    },
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_ae534bea1aaa418b",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_08_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9911,
+   "gate_calls": 631,
+   "misses": []
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6578,
+   "negatives_passed": {
+    "world": 24,
+    "distractor": 20,
+    "wildchat": 33
+   },
+   "negatives_passed_share": 0.562,
+   "text_kept_share": 0.7691,
+   "gate_calls": 631,
+   "misses": []
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7462,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 16,
+    "wildchat": 18
+   },
+   "negatives_passed_share": 0.365,
+   "text_kept_share": 0.6582,
+   "gate_calls": 631,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7989,
+   "negatives_passed": {
+    "world": 13,
+    "distractor": 13,
+    "wildchat": 11
+   },
+   "negatives_passed_share": 0.2701,
+   "text_kept_share": 0.5994,
+   "gate_calls": 631,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.858,
+   "negatives_passed": {
+    "world": 6,
+    "distractor": 11,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1752,
+   "text_kept_share": 0.5663,
+   "gate_calls": 631,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.973,
+   "turn_recall": 0.9864,
+   "precision": 0.9,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 9,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1168,
+   "text_kept_share": 0.5364,
+   "gate_calls": 631,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 2,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9459,
+   "turn_recall": 0.9627,
+   "precision": 0.9272,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 7,
+    "wildchat": 2
+   },
+   "negatives_passed_share": 0.0803,
+   "text_kept_share": 0.4999,
+   "gate_calls": 631,
+   "misses": [
+    {
+     "id": "conv_p2_038",
+     "missed": [
+      "m11",
+      "m17",
+      "m6"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_ae534bea1aaa418b",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_04_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": true
+    },
+    {
+     "id": "seed_pos_08_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9912,
+   "gate_calls": 716,
+   "misses": []
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6578,
+   "negatives_passed": {
+    "world": 24,
+    "distractor": 20,
+    "wildchat": 33
+   },
+   "negatives_passed_share": 0.562,
+   "text_kept_share": 0.7836,
+   "gate_calls": 716,
+   "misses": []
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7462,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 16,
+    "wildchat": 18
+   },
+   "negatives_passed_share": 0.365,
+   "text_kept_share": 0.6689,
+   "gate_calls": 716,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.7989,
+   "negatives_passed": {
+    "world": 13,
+    "distractor": 13,
+    "wildchat": 11
+   },
+   "negatives_passed_share": 0.2701,
+   "text_kept_share": 0.6082,
+   "gate_calls": 716,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.848,
+   "negatives_passed": {
+    "world": 7,
+    "distractor": 12,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1898,
+   "text_kept_share": 0.5792,
+   "gate_calls": 716,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.973,
+   "turn_recall": 0.9864,
+   "precision": 0.9057,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 8,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.5414,
+   "gate_calls": 716,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 6,
+   "O": 3,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9459,
+   "turn_recall": 0.9729,
+   "precision": 0.9272,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 6,
+    "wildchat": 3
+   },
+   "negatives_passed_share": 0.0803,
+   "text_kept_share": 0.5115,
+   "gate_calls": 716,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_ae534bea1aaa418b",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_08_2",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_09_1",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9913,
+   "gate_calls": 464,
+   "misses": []
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6667,
+   "negatives_passed": {
+    "world": 22,
+    "distractor": 19,
+    "wildchat": 33
+   },
+   "negatives_passed_share": 0.5401,
+   "text_kept_share": 0.7769,
+   "gate_calls": 464,
+   "misses": []
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.75,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 15,
+    "wildchat": 18
+   },
+   "negatives_passed_share": 0.3577,
+   "text_kept_share": 0.6708,
+   "gate_calls": 464,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.8077,
+   "negatives_passed": {
+    "world": 11,
+    "distractor": 13,
+    "wildchat": 11
+   },
+   "negatives_passed_share": 0.2555,
+   "text_kept_share": 0.6157,
+   "gate_calls": 464,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8631,
+   "negatives_passed": {
+    "world": 7,
+    "distractor": 9,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1679,
+   "text_kept_share": 0.5812,
+   "gate_calls": 464,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.973,
+   "turn_recall": 0.9864,
+   "precision": 0.9057,
+   "negatives_passed": {
+    "world": 3,
+    "distractor": 7,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.5511,
+   "gate_calls": 464,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 1,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9595,
+   "turn_recall": 0.9797,
+   "precision": 0.9404,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 5,
+    "wildchat": 2
+   },
+   "negatives_passed_share": 0.0657,
+   "text_kept_share": 0.5182,
+   "gate_calls": 464,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_ae534bea1aaa418b",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9913,
+   "gate_calls": 473,
+   "misses": []
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6667,
+   "negatives_passed": {
+    "world": 22,
+    "distractor": 19,
+    "wildchat": 33
+   },
+   "negatives_passed_share": 0.5401,
+   "text_kept_share": 0.7867,
+   "gate_calls": 473,
+   "misses": []
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.75,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 15,
+    "wildchat": 18
+   },
+   "negatives_passed_share": 0.3577,
+   "text_kept_share": 0.6832,
+   "gate_calls": 473,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.8077,
+   "negatives_passed": {
+    "world": 11,
+    "distractor": 13,
+    "wildchat": 11
+   },
+   "negatives_passed_share": 0.2555,
+   "text_kept_share": 0.6295,
+   "gate_calls": 473,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8631,
+   "negatives_passed": {
+    "world": 7,
+    "distractor": 9,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1679,
+   "text_kept_share": 0.5949,
+   "gate_calls": 473,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.973,
+   "turn_recall": 0.9864,
+   "precision": 0.9057,
+   "negatives_passed": {
+    "world": 3,
+    "distractor": 7,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.5627,
+   "gate_calls": 473,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 2,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9595,
+   "turn_recall": 0.9797,
+   "precision": 0.9404,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 5,
+    "wildchat": 2
+   },
+   "negatives_passed_share": 0.0657,
+   "text_kept_share": 0.5305,
+   "gate_calls": 473,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_ae534bea1aaa418b",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.02,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.5248,
+   "negatives_passed": {
+    "world": 30,
+    "distractor": 21,
+    "wildchat": 83
+   },
+   "negatives_passed_share": 0.9781,
+   "text_kept_share": 0.9914,
+   "gate_calls": 495,
+   "misses": []
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.05,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 1.0,
+   "turn_recall": 1.0,
+   "precision": 0.6667,
+   "negatives_passed": {
+    "world": 22,
+    "distractor": 19,
+    "wildchat": 33
+   },
+   "negatives_passed_share": 0.5401,
+   "text_kept_share": 0.7934,
+   "gate_calls": 495,
+   "misses": []
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.1,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.75,
+   "negatives_passed": {
+    "world": 16,
+    "distractor": 15,
+    "wildchat": 18
+   },
+   "negatives_passed_share": 0.3577,
+   "text_kept_share": 0.6894,
+   "gate_calls": 495,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.2,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9932,
+   "turn_recall": 0.9966,
+   "precision": 0.8077,
+   "negatives_passed": {
+    "world": 11,
+    "distractor": 13,
+    "wildchat": 11
+   },
+   "negatives_passed_share": 0.2555,
+   "text_kept_share": 0.6346,
+   "gate_calls": 495,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.3,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9797,
+   "turn_recall": 0.9898,
+   "precision": 0.8631,
+   "negatives_passed": {
+    "world": 7,
+    "distractor": 9,
+    "wildchat": 7
+   },
+   "negatives_passed_share": 0.1679,
+   "text_kept_share": 0.5986,
+   "gate_calls": 495,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.5,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.973,
+   "turn_recall": 0.9864,
+   "precision": 0.9057,
+   "negatives_passed": {
+    "world": 3,
+    "distractor": 7,
+    "wildchat": 5
+   },
+   "negatives_passed_share": 0.1095,
+   "text_kept_share": 0.5677,
+   "gate_calls": 495,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  },
+  {
+   "W": 8,
+   "O": 3,
+   "T": 0.7,
+   "conversations": 285,
+   "positives": 148,
+   "negatives": 137,
+   "conv_recall": 0.9595,
+   "turn_recall": 0.9797,
+   "precision": 0.9404,
+   "negatives_passed": {
+    "world": 2,
+    "distractor": 5,
+    "wildchat": 2
+   },
+   "negatives_passed_share": 0.0657,
+   "text_kept_share": 0.5367,
+   "gate_calls": 495,
+   "misses": [
+    {
+     "id": "wc_19621700371f3947",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "wc_ae534bea1aaa418b",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_1",
+     "missed": [
+      "m9"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_01_3",
+     "missed": [
+      "m11"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_03_3",
+     "missed": [
+      "m7"
+     ],
+     "passed": false
+    },
+    {
+     "id": "seed_pos_12_2",
+     "missed": [
+      "m3"
+     ],
+     "passed": false
+    }
+   ]
+  }
+ ],
+ "chosen": {
+  "W": 4,
+  "O": 1,
+  "T": 0.3,
+  "conversations": 285,
+  "positives": 148,
+  "negatives": 137,
+  "conv_recall": 0.9865,
+  "turn_recall": 0.9932,
+  "precision": 0.8488,
+  "negatives_passed": {
+   "world": 8,
+   "distractor": 11,
+   "wildchat": 7
+  },
+  "negatives_passed_share": 0.1898,
+  "text_kept_share": 0.5207,
+  "gate_calls": 878,
+  "misses": [
+   {
+    "id": "wc_19621700371f3947",
+    "missed": [
+     "m7"
+    ],
+    "passed": false
+   },
+   {
+    "id": "seed_pos_01_3",
+    "missed": [
+     "m11"
+    ],
+    "passed": false
+   }
+  ]
+ },
+ "gate_cost_usd": 0.07
+}

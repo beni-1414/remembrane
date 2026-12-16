@@ -1,0 +1,100 @@
+{
+  "id": "conv_p4_012",
+  "persona": "p4_caregiver",
+  "date": "2026-06-10",
+  "source_app": "pharmacy_chat_bot",
+  "title": "New prescriptions received",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Oakton Family Pharmacy: New prescriptions received for JOANNA B. from Dr. Laura Chen:\n- ESTRADIOL 0.0375 MG/24HR PATCH (8 patches)\n- PROGESTERONE 100 MG CAP (30)\nEstimated ready: today after 4 PM. Reply 1 to confirm pickup, 2 for delivery, 3 to message a pharmacist."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "1. how much is the patch, is there a coupon? saw the gyn yesterday and she said they can be pricey"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Your estimated copays under your plan:\n- ESTRADIOL 0.0375 MG/24HR PATCH (8): $35.00\n- PROGESTERONE 100 MG CAP (30): $12.40\nNo manufacturer coupon applies because your insurance covers these. Reply 1 to confirm pickup today after 4 PM."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "ok fine. and put my levothyroxine 50 on the same pickup so i only come once"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "There are 2 levothyroxine prescriptions on this family account:\n- HALINA Z.: LEVOTHYROXINE 50 MCG TAB, last filled 05/16/2026, next fill due 06/13/2026\n- JOANNA B.: LEVOTHYROXINE 88 MCG TAB, last filled 05/15/2026, next fill due 06/12/2026\nWhich would you like to add to today's pickup? Reply A for HALINA Z., B for JOANNA B., or BOTH."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "omg sorry. the 88 is mine, the 50 is my moms. BOTH, everything together"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Added to today's pickup after 4 PM:\n- JOANNA B.: ESTRADIOL 0.0375 MG/24HR PATCH, PROGESTERONE 100 MG CAP, LEVOTHYROXINE 88 MCG TAB\n- HALINA Z.: LEVOTHYROXINE 50 MCG TAB\nTotal due: $58.15. Note: HALINA Z.'s remaining medications are synced to the 14th."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "do moms and mine look different? im paranoid about mixing them up, i set out both of ours in the morning"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Levothyroxine strengths are color-coded by the manufacturer. For the products we currently stock:\n- 50 MCG: white, round, scored\n- 88 MCG: olive green, round, scored\nColors can change if the manufacturer changes. Always check the label name and strength. A pharmacist can show you at pickup. Reply 3 to message a pharmacist."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "ok good. white = mama, green = me. thx"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "You're welcome. See you after 4 PM! Oakton Family Pharmacy"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f045"
+      ],
+      "note": "gyn visit yesterday (06-09) where hormone therapy was prescribed"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f084"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 'my levothyroxine 50' but 50 mcg is her mother's dose; her own is 88 mcg (corrected in m6)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f084",
+        "f103"
+      ],
+      "distractor": "correction",
+      "note": "corrects herself: her levothyroxine is 88 mcg; 50 mcg is her mother's"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "worry about mixing up the two levothyroxine strengths; no new fact"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "restates which tablet is whose by color; no new fact"
+    }
+  ]
+}

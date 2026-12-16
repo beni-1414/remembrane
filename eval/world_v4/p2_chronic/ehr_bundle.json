@@ -1,0 +1,2842 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e",
+   "resource": {
+    "birthDate": "1962-03-08",
+    "gender": "female",
+    "id": "ad276ff5-a10a-51ee-8f3e-5dc03f5b514e",
+    "name": [
+     {
+      "family": "Grant",
+      "given": [
+       "Dolores"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E11.9",
+       "display": "Type 2 diabetes mellitus without complications",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "44054006",
+       "display": "Type 2 diabetes mellitus without complications",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Type 2 diabetes mellitus without complications"
+    },
+    "id": "a786ab84-0f5f-5c32-aac8-7eeb52d08bb2",
+    "onsetDateTime": "2014-09-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "I10",
+       "display": "Essential (primary) hypertension",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "59621000",
+       "display": "Essential (primary) hypertension",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Essential (primary) hypertension"
+    },
+    "id": "d980454b-a631-53dc-b7d4-28799325bca8",
+    "onsetDateTime": "2011-03-02",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E78.5",
+       "display": "Hyperlipidemia, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "55822004",
+       "display": "Hyperlipidemia, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hyperlipidemia, unspecified"
+    },
+    "id": "5dcfa1de-c302-5d88-a3c9-24d56bc35e36",
+    "onsetDateTime": "2015-01-15",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M17.0",
+       "display": "Primary osteoarthritis of both knees (left worse than right)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "239873007",
+       "display": "Primary osteoarthritis of both knees (left worse than right)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Primary osteoarthritis of both knees (left worse than right)"
+    },
+    "id": "eca7af30-1921-5f2c-8ad8-612b7b9cfe74",
+    "onsetDateTime": "2019-03-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E66.811; Z68.34",
+       "display": "Obesity, class 1; BMI 34.0-34.9, adult",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "414916001",
+       "display": "Obesity, class 1; BMI 34.0-34.9, adult",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Obesity, class 1; BMI 34.0-34.9, adult"
+    },
+    "id": "f97cc555-1dc2-5917-a2b3-8dc79d9a3a4f",
+    "onsetDateTime": "2018-06-01",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M72.2",
+       "display": "Plantar fasciitis, right foot",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "202882003",
+       "display": "Plantar fasciitis, right foot",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Plantar fasciitis, right foot"
+    },
+    "id": "ef513baa-d7f5-55c1-a087-d094f979d99f",
+    "onsetDateTime": "2022-04-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "K80.10",
+       "display": "Calculus of gallbladder with chronic cholecystitis (laparoscopic cholecystectomy 2009-08-12)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Calculus of gallbladder with chronic cholecystitis (laparoscopic cholecystectomy 2009-08-12)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Calculus of gallbladder with chronic cholecystitis (laparoscopic cholecystectomy 2009-08-12)"
+    },
+    "id": "c9552e6a-9993-5b1a-af56-65a37a5177e9",
+    "onsetDateTime": "2009-07-02",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E87.1",
+       "display": "Hyponatremia (on hydrochlorothiazide)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "89627008",
+       "display": "Hyponatremia (on hydrochlorothiazide)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hyponatremia (on hydrochlorothiazide)"
+    },
+    "id": "748dcdd6-2f95-507f-baa2-eb9a8d9398bf",
+    "onsetDateTime": "2024-01-23",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "R60.0",
+       "display": "Bilateral ankle edema (attributed to amlodipine)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Bilateral ankle edema (attributed to amlodipine)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Bilateral ankle edema (attributed to amlodipine)"
+    },
+    "id": "af2ba08a-ba37-5c75-a0de-c03036286859",
+    "onsetDateTime": "2026-03-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "Z63.4",
+       "display": "Bereavement (mother died 2024-09); low mood, PHQ-9 9; referred to hospice bereavement group",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Bereavement (mother died 2024-09); low mood, PHQ-9 9; referred to hospice bereavement group",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Bereavement (mother died 2024-09); low mood, PHQ-9 9; referred to hospice bereavement group"
+    },
+    "id": "73788468-0f8e-5ff5-88f6-cc7fc4ebb59a",
+    "onsetDateTime": "2026-02-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2016-03-15",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth twice daily with meals"
+     }
+    ],
+    "id": "68597e10-5f45-5b2f-9408-83d31d60d970",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "861004",
+       "display": "metformin hydrochloride 1000 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "metformin hydrochloride 1000 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "last renewed 2025-11-03 (90-day supply, 3 refills)"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-14",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "51521973-983b-5058-946e-85ae3e8aed90",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "314077",
+       "display": "lisinopril 20 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "lisinopril 20 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-01-20",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth at bedtime"
+     }
+    ],
+    "id": "01331509-a4b4-59d1-953e-2d3852dd7a45",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "617311",
+       "display": "atorvastatin 40 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "atorvastatin 40 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-07-02",
+    "dosageInstruction": [
+     {
+      "text": "inject 1 mg subcutaneously once weekly"
+     }
+    ],
+    "id": "a374fdea-0ae8-592d-a983-50a15ca85de8",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "2553803",
+       "display": "0.5 ML semaglutide 2 MG/ML Auto-Injector [Wegovy]",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "0.5 ML semaglutide 2 MG/ML Auto-Injector [Wegovy]"
+    },
+    "requester": {
+     "display": "Megan Lutz, CNP"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-09-22",
+    "dosageInstruction": [
+     {
+      "text": "apply 4 g to affected knee up to 4 times daily as needed"
+     }
+    ],
+    "id": "9d069338-1501-5629-b727-886eb83088a1",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "855633",
+       "display": "diclofenac sodium 0.01 MG/MG Topical Gel",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "diclofenac sodium 10 MG/G Topical Gel"
+    },
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2024-02-06",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "5a154f96-0432-568c-9569-ac32ec50f68a",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "197361",
+       "display": "amlodipine 5 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "amlodipine 5 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "stopped 2026-04-14: ankle edema"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-06-10",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily before breakfast"
+     }
+    ],
+    "id": "3e7ab84a-ca93-50fd-8c9c-dcc9f72e5472",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310490",
+       "display": "glipizide 5 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "glipizide 5 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "added for A1c 8.3 (2025-05); stopped 2026-04-06 when semaglutide started (hypoglycemia risk)"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-04-03",
+    "dosageInstruction": [
+     {
+      "text": "inject 0.25 mg subcutaneously once weekly (weeks 1-4)"
+     }
+    ],
+    "id": "fcad56d6-b343-5af1-96c0-b4239bc5687c",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "2553506",
+       "display": "0.5 ML semaglutide 0.5 MG/ML Auto-Injector [Wegovy]",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "0.5 ML semaglutide 0.5 MG/ML Auto-Injector [Wegovy]"
+    },
+    "requester": {
+     "display": "Megan Lutz, CNP"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-01",
+    "dosageInstruction": [
+     {
+      "text": "inject 0.5 mg subcutaneously once weekly"
+     }
+    ],
+    "id": "5941cce8-e8bb-5aeb-910b-7225c907caea",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "2553603",
+       "display": "0.5 ML semaglutide 1 MG/ML Auto-Injector [Wegovy]",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "0.5 ML semaglutide 1 MG/ML Auto-Injector [Wegovy]"
+    },
+    "requester": {
+     "display": "Megan Lutz, CNP"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-04-14",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "733c6b62-c85b-5a66-9d01-3886dcd6cfe1",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "314076",
+       "display": "lisinopril 10 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "lisinopril 10 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "replaced amlodipine; increased to 20 mg 2026-05-14 (office BP 134/82)"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2011-03-02",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "c241040d-1ba9-54a9-8ec8-7a30af2b5b08",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310798",
+       "display": "hydrochlorothiazide 25 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "hydrochlorothiazide 25 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "stopped 2024-02-06: sodium 131"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2014-09-10",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth twice daily with meals"
+     }
+    ],
+    "id": "110f2057-0112-5479-aefa-02f01449b1c8",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "860975",
+       "display": "24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "metformin hydrochloride 500 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "increased to 1000 mg twice daily 2016-03-15"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2015-01-20",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth at bedtime"
+     }
+    ],
+    "id": "511b2f20-9ef0-5fe4-a0b2-39b57ef8df8b",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "617310",
+       "display": "atorvastatin 20 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "atorvastatin 20 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "increased to 40 mg 2026-01-20 (LDL 121)"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2022-04-20",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth twice daily with food as needed, up to 14 days"
+     }
+    ],
+    "id": "5a320155-9dc8-5992-a882-94b1d031d847",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "198014",
+       "display": "naproxen 500 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "naproxen 500 MG Oral Tablet"
+    },
+    "note": [
+     {
+      "text": "for right plantar fasciitis"
+     }
+    ],
+    "requester": {
+     "display": "Dr. Linda Okafor"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "10180",
+       "display": "Sulfamethoxazole",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Sulfamethoxazole"
+    },
+    "criticality": "low",
+    "id": "89e96ee6-e96d-5ddd-9bc5-c0ec714cc662",
+    "patient": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "hives and generalized rash"
+         }
+        ],
+        "text": "hives and generalized rash"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "1998-06-15",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2014-09-10",
+    "id": "a51cb558-2fc0-5015-be4c-d8f0a84f84df",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 8.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2015-03-11",
+    "id": "4d6da3e9-79e6-5541-8402-e75f0611be59",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 6.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2016-03-15",
+    "id": "c6b87b8a-2d59-50ad-bfb8-51442256b23b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2018-06-01",
+    "id": "502fcb1c-b30e-570c-8519-3327308801d6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "b323591f-6969-5a82-a89f-72ba385637c5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2022-04-20",
+    "id": "5b775c69-a8f2-5d5c-8416-e7fd7f697293",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2024-01-23",
+    "id": "d113effc-1ed6-56c5-84bd-723d4a56febe",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2025-05-28",
+    "id": "00062a26-8771-5f31-b78c-bf8692c49a00",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 8.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2025-11-03",
+    "id": "49c35585-9962-5b72-ac85-9a7261340c84",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "85ca1359-f5de-5042-a8a1-b66f1f67f144",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "8ab95770-93e5-5ea7-9092-db3aba56c8cf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 7.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "4f2a20ef-3212-5dbf-b52e-6d8cd52a68c3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 6.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2093-3",
+       "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2015-01-15",
+    "id": "a5aba573-9074-507b-9b39-9014d7f726ca",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 248.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "LDL cholesterol (calculated)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "LDL cholesterol (calculated)"
+    },
+    "effectiveDateTime": "2015-01-15",
+    "id": "c13a9af5-3d03-590e-8334-2e8e2d46bd76",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 162.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2085-9",
+       "display": "HDL cholesterol",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HDL cholesterol"
+    },
+    "effectiveDateTime": "2015-01-15",
+    "id": "121608bc-2f27-5982-a422-4be50b8edf48",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 44.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2571-8",
+       "display": "Triglycerides",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Triglycerides"
+    },
+    "effectiveDateTime": "2015-01-15",
+    "id": "db1caacc-6dd1-5db6-b511-dca63f442833",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 210.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "LDL cholesterol (calculated)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "LDL cholesterol (calculated)"
+    },
+    "effectiveDateTime": "2016-03-15",
+    "id": "4b219703-5b26-5e65-86e6-b4aaf36eabc2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 94.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "LDL cholesterol (calculated)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "LDL cholesterol (calculated)"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "36a5af0d-9b7d-5c3f-9a9d-1955ff441372",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 98.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "LDL cholesterol (calculated)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "LDL cholesterol (calculated)"
+    },
+    "effectiveDateTime": "2024-01-23",
+    "id": "c4e38ced-f86c-595e-b8c2-e122f605e759",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 108.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2093-3",
+       "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-01-13",
+    "id": "bd2659a1-0243-5fce-a570-d848d0885546",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 205.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "LDL cholesterol (calculated)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "LDL cholesterol (calculated)"
+    },
+    "effectiveDateTime": "2026-01-13",
+    "id": "307440e9-2214-53de-8b94-d4faf29b405d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 121.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2085-9",
+       "display": "HDL cholesterol",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HDL cholesterol"
+    },
+    "effectiveDateTime": "2026-01-13",
+    "id": "7a35044d-211e-5e41-af11-65d1c7b7eb8f",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 43.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2571-8",
+       "display": "Triglycerides",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Triglycerides"
+    },
+    "effectiveDateTime": "2026-01-13",
+    "id": "e55b2806-4058-54c9-bfec-0d9090a7ede7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 205.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2093-3",
+       "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Cholesterol [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "dbf49719-ab5f-5e2c-803c-c85d416e4267",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 172.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "13457-7",
+       "display": "LDL cholesterol (calculated)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "LDL cholesterol (calculated)"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "dbf7157a-aeb3-5476-99e9-bc506fa138ca",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 88.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2085-9",
+       "display": "HDL cholesterol",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HDL cholesterol"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "c9a45dde-7727-519d-8cfc-1c2238762d5c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 46.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2571-8",
+       "display": "Triglycerides",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Triglycerides"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "766d046e-10e1-5644-a356-998c221d9136",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 190.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2016-03-15",
+    "id": "b20d44cb-c1a3-5c52-8a17-5fb9bab2b9ad",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.74
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "62238-1",
+       "display": "eGFR (CKD-EPI 2009)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "eGFR (CKD-EPI 2009)"
+    },
+    "effectiveDateTime": "2016-03-15",
+    "id": "6a1a35ec-07e5-5adc-8724-ea2ecdb9a314",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 92.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "d89f463c-a775-5ac0-8c1b-edbfc31f1a89",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.78
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "62238-1",
+       "display": "eGFR (CKD-EPI 2009)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "eGFR (CKD-EPI 2009)"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "b7483ccb-8ffd-55ed-85cf-1484f84332cc",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 84.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-01-23",
+    "id": "338cf862-ce95-59f9-8a71-24a4d7313d3d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "eGFR (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "eGFR (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2024-01-23",
+    "id": "9fe334c6-309a-5c74-bcd4-1044348e7f27",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 84.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2951-2",
+       "display": "Sodium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Sodium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-01-23",
+    "id": "62cfa1b9-6ce8-5ee8-b3e5-ec508183318c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 131.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2951-2",
+       "display": "Sodium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Sodium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2024-03-05",
+    "id": "7aca248e-b9bb-536f-9508-9b3bbd45512c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 138.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1558-6",
+       "display": "Fasting glucose [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Fasting glucose [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "984dc515-ca69-56d5-900a-09f9981fab24",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 138.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "a46c6430-5493-5162-8c94-7eab0d990e91",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.82
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "eGFR (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "eGFR (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "4c906def-0f09-5e41-9575-7f9c636b07bf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 80.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "6ea392cb-4e5b-51a0-a684-898fd74bf877",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 4.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "9689a31f-225d-59d6-9c62-6056af442681",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.98
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "eGFR (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "eGFR (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "3afbd44b-637d-5849-8632-02d6cd8dea21",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 64.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "66cb415e-e90a-544e-849f-54639e3b7820",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 4.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2951-2",
+       "display": "Sodium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Sodium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "a1b5d30b-04b4-5e7c-8eb8-b24909b743b7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 138.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3094-0",
+       "display": "Urea nitrogen [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Urea nitrogen [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "dfeffc59-5083-5dc0-95cd-9367bde1d925",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 26.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2075-0",
+       "display": "Chloride [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Chloride [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "ea279f0a-9815-5cb0-a273-93656561b016",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 97.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2028-9",
+       "display": "Carbon dioxide, total [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Carbon dioxide, total [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "98f04c0c-38ba-549a-b46c-4b2c82efa361",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 28.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2345-7",
+       "display": "Glucose [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glucose [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "3d93629d-fceb-574a-a361-bd428eeda730",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 94.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "17861-6",
+       "display": "Calcium [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Calcium [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-09",
+    "id": "2666eae2-9fa4-58ec-9d79-80b661902d39",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 9.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "2f27ca7d-1855-5ecc-8abe-f4c51f9e2245",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.84
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "eGFR (CKD-EPI 2021)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "eGFR (CKD-EPI 2021)"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "b2b2217d-905b-5897-93af-9c399962e844",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/1.73m2",
+     "value": 78.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3094-0",
+       "display": "Urea nitrogen [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Urea nitrogen [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "b09b90a1-64ec-5695-8f89-2f28c72c39ae",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 16.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "06a1a949-c428-5ae3-b627-3ed37b0fc81b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 4.5
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2951-2",
+       "display": "Sodium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Sodium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "cd2d05e5-a45d-5497-97ff-04b0f0ced3ec",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 140.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1558-6",
+       "display": "Fasting glucose [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Fasting glucose [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "dc43ed11-8651-5e4c-a503-109d636bbd6e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 121.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "9318-7",
+       "display": "Albumin/Creatinine [Mass Ratio] in Urine",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Albumin/Creatinine [Mass Ratio] in Urine"
+    },
+    "effectiveDateTime": "2016-03-15",
+    "id": "aef8cb59-7571-56fe-afb1-e19a2d87668a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/g",
+     "value": 12.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "9318-7",
+       "display": "Albumin/Creatinine [Mass Ratio] in Urine",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Albumin/Creatinine [Mass Ratio] in Urine"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "9e9872f8-2869-5dcb-aa00-55668c1e535c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/g",
+     "value": 15.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "9318-7",
+       "display": "Albumin/Creatinine [Mass Ratio] in Urine",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Albumin/Creatinine [Mass Ratio] in Urine"
+    },
+    "effectiveDateTime": "2024-01-23",
+    "id": "8d6b086c-8867-58a0-b22d-87615063b93b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/g",
+     "value": 22.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "9318-7",
+       "display": "Albumin/Creatinine [Mass Ratio] in Urine",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Albumin/Creatinine [Mass Ratio] in Urine"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "6dad20c8-f7a6-5ff2-93fa-756e43d1799d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mg/g",
+     "value": 18.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2011-03-02",
+    "id": "73c91ccc-35f1-58de-92b8-24983e6fbf88",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 156.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2011-03-02",
+    "id": "97bfd44a-979e-5b9d-b209-0136bb94cbe1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 96.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "545cb953-5252-565b-a3d1-1a2dba58f137",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 132.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2020-08-18",
+    "id": "0e784ea4-9ded-587f-ab8e-1bf6bf711b77",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 80.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2024-02-06",
+    "id": "1856cdc6-a3ff-57d5-941c-2bfdcf13356d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 136.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2024-02-06",
+    "id": "7df26ba7-4ecc-5019-98f7-de1d7920f466",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 84.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-04-14",
+    "id": "519eae4b-2005-5dbe-b39d-11a6c1a9ed28",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 144.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-04-14",
+    "id": "f89d88af-8ca0-55fb-ad8c-cf137febb9eb",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 90.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "663ee539-c449-5221-b972-3173d4c98fb2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 134.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "efc790b0-be65-5328-a9c6-a152b3922171",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 82.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2014-09-10",
+    "id": "a618a897-f0d5-553f-b50d-d1cb67761eb9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 88.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2018-06-01",
+    "id": "38547fd8-9677-5409-90af-d5ec5df9ef7a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 94.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index"
+    },
+    "effectiveDateTime": "2018-06-01",
+    "id": "9eccbd1d-aa93-55c7-8f97-e623d75098e6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 34.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2022-04-20",
+    "id": "7112c8ff-99ad-5b99-bfb2-ecad838f24d9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 97.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2024-02-06",
+    "id": "eb950fe6-80f1-591e-b6b3-dd3336e60819",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 98.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "6939c048-11be-58fb-9dca-3ddca4fa8952",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 96.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "48125c1c-ac39-5904-8c70-8d39f0546b77",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 35.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "feaa0855-f930-56ce-b131-4a5f02b27a2c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg",
+     "value": 93.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index"
+    },
+    "effectiveDateTime": "2026-05-14",
+    "id": "939b781f-5e88-5ac0-9583-dc3d626a1e7d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 34.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "44261-6",
+       "display": "PHQ-9 total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "PHQ-9 total score"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "5efc4540-4f95-5b7a-9887-f20dcf091678",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 9.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "",
+       "display": "Diabetic retinal exam: no diabetic retinopathy either eye",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diabetic retinal exam: no diabetic retinopathy either eye"
+    },
+    "effectiveDateTime": "2025-10-07",
+    "id": "91cd4980-a558-59cf-a109-4b8cd5228dbb",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueString": "None"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "",
+       "display": "Diabetic foot exam: monofilament sensation intact both feet, pulses normal",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diabetic foot exam: monofilament sensation intact both feet, pulses normal"
+    },
+    "effectiveDateTime": "2026-02-10",
+    "id": "f6cd1b6b-215c-516e-837a-7d15599fdd1c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:ad276ff5-a10a-51ee-8f3e-5dc03f5b514e"
+    },
+    "valueString": "None"
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

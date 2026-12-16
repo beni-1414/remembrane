@@ -1,0 +1,196 @@
+{
+  "id": "conv_p2_017",
+  "persona": "p2_chronic",
+  "date": "2026-08-10",
+  "source_app": "steadfast_health_support_bot",
+  "title": "Support chat: sick after the weekend",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "hi I need to talk to somebody. been sick since saturday night"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Hi Dolores! You've reached Steadfast Health Member Support. I'm the Steadfast virtual assistant. I can help with:\n1) Side effects\n2) Shipments & refills\n3) Scheduling\n4) Billing\nReply with a number or type your question."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "1"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "I'm sorry you're not feeling well. Please describe your symptoms and when they started."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "felt off friday like I always do after my shot. then saturday afternoon those awful sulfur burps again, and about 10 saturday night it hit. throwing up and the runs, cramps, chills. up half the night and most of sunday in the bathroom"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "its the shot again, I know it. same as july"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "and I'm only on the little pens. supposed to go back up to the 1 on thursday and now this"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Nausea, vomiting, diarrhea and stomach pain are among the most common side effects of semaglutide, especially around a dose change.\n\nQ1. Do you have severe stomach pain that does not go away, or pain that spreads to your back? (Yes/No)"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "no. sore from heaving but not like that"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Q2. Are you able to keep fluids down now? (Yes/No)"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "since this morning yes. kept down toast and some soup at lunch, feel halfway human. took my metformin with lunch. I skipped all my pills yesterday, couldnt keep anything down. I'll start the blood pressure one back tomorrow morning"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Thank you. Your answers have been sent to your care team. A care team member will reply within 1 business day.\n\nIf you cannot keep fluids down for 8 hours, feel faint, or have severe stomach pain, go to urgent care or call 911."
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "(Mon 8/10, 4:41 PM) Hi Dolores, Megan here. Sorry about the weekend. It could be the Wegovy, or it could be a stomach bug or something you ate; it's hard to tell from here. Did anyone you ate with get sick?\n\nEither way, let's skip this Thursday's dose and start 1 mg on Thursday 8/20 if you've been eating normally for several days. I've also sent your recheck labs to Quest (kidney panel plus an A1c), fasting, any morning next week. - Megan"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "we were at the family reunion saturday at the park. I had the potato salad and Aunt Joans deviled eggs and a brat"
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "Ray was in the bathroom sunday morning too but his metformin does that to him half the time"
+    },
+    {
+      "id": "m16",
+      "role": "user",
+      "content": "I dont know Megan it felt just like July, I really think its the shot"
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "ok skip thursday and the 1 on the 20th. I'll go to Quest next tuesday"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Sounds good. If it happens again after you go back to 1 mg, we'll rethink the plan. Feel better. - ML"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f39"
+      ],
+      "note": "sick since Saturday night (Aug 8); cause not stated yet"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f37",
+        "f39"
+      ],
+      "note": "usual day-after-dose queasiness Friday (f37); sulfur burps Saturday afternoon, then vomiting, diarrhea, cramps, chills from about 10 pm Sat Aug 8 (f39): symptoms overlap with her GLP-1 pattern"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f39"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "blames semaglutide; true cause food poisoning (f39), corrected in conv_p2_019"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f35"
+      ],
+      "note": "on 0.5 mg, 1 mg due Thursday (f35)"
+    },
+    {
+      "message_id": "m8",
+      "assistant_suggestion": true,
+      "note": "canned bot text implying the symptoms are a semaglutide side effect; not a diagnosis"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f39"
+      ],
+      "note": "no severe or radiating pain"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f44",
+        "f40",
+        "f41",
+        "f42",
+        "f43"
+      ],
+      "note": "better Monday Aug 10 (episode resolved); skipped metformin and lisinopril Sunday; metformin back at lunch Monday; lisinopril to restart Tuesday morning (did, f43)"
+    },
+    {
+      "message_id": "m13",
+      "assistant_suggestion": true,
+      "note": "clinician leaves the cause open (drug vs bug); a question, not a diagnosis"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [
+        "f38"
+      ],
+      "note": "what she ate at the reunion"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [
+        "f104",
+        "f98"
+      ],
+      "distractor": "other_person",
+      "note": "Ray's Sunday diarrhea (f104), which she puts down to his metformin (f98)"
+    },
+    {
+      "message_id": "m16",
+      "fact_ids": [
+        "f39"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "still blames the shot (true: food poisoning, f39, corrected in conv_p2_019)"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [
+        "f45",
+        "f46"
+      ],
+      "note": "will skip the Aug 13 dose and restart 1 mg on Aug 20 (both happened)"
+    }
+  ]
+}

@@ -1,0 +1,2127 @@
+# Ground truth for p4_caregiver (Joanna Brennan). World window 2026-05-01 .. 2026-10-31.
+# Old record history goes back to 2017. Facts about her mother and others are about: other.
+# said_in lists every conversation:message labelled with the fact (computed from conversation labels), including
+# the wrong_then_corrected message, which carries the true fact's id (SPEC 3.5).
+
+episodes:
+  - {id: e_ankle_2017, description: "Nondisplaced fracture of the left lateral malleolus after slipping on ice; walking boot",
+     body_site: "left ankle", onset: "2017-01-14", status_at_end: resolved}
+  - {id: e_migraine, description: "Migraine since her teens (onset approximate), treated with a triptan; visual aura before some attacks since her 30s (primary-care record says without aura)",
+     body_site: "head", onset: "1989-01-01", status_at_end: open}
+  - {id: e_hypothyroid, description: "Hashimoto's hypothyroidism on levothyroxine; dose 50 -> 75 mcg (2019), 75 -> 88 (May 2026), 88 -> 75 (Aug 2026)",
+     body_site: "thyroid", onset: "2019-03-11", status_at_end: open}
+  - {id: e_adjustment_2020, description: "Adjustment disorder with anxiety after her father's death; eight counselling sessions",
+     body_site: null, onset: "2020-12-07", status_at_end: resolved}
+  - {id: e_vitd_2024, description: "Vitamin D deficiency (22 ng/mL); OTC D3 started, stopped when the bottle ran out in 2025, never rechecked",
+     body_site: null, onset: "2024-09-23", status_at_end: quiet}
+  - {id: e_sleep_stress, description: "Chronic short, broken sleep and caregiver stress since her mother moved in",
+     body_site: null, onset: "2025-03-15", status_at_end: open}
+  - {id: e_perimenopause, description: "Perimenopause with hot flashes, night sweats and irregular periods; transdermal HRT June-September 2026, stopped on her own; symptoms back",
+     body_site: null, onset: "2025-09-15", status_at_end: open}
+  - {id: e_heel_2026, description: "Left heel pain on first steps in the morning after starting a daily walking routine (likely plantar fasciitis); never resolved, stops being mentioned",
+     body_site: "left heel", onset: "2026-04-25", status_at_end: quiet}
+  - {id: e_back_2026, description: "Low back (lumbar) strain from lifting her mother off the bathroom floor",
+     body_site: "lower back", onset: "2026-07-05", status_at_end: resolved}
+  - {id: e_jaw_2026, description: "Night-time jaw clenching/grinding with a cracked filling; dentist recommends a night guard; never followed up in conversation",
+     body_site: "jaw", onset: "2026-07-24", status_at_end: quiet}
+  - {id: e_overrep_2026, description: "Palpitations, insomnia, heat intolerance and weight loss from levothyroxine over-replacement on 88 mcg (TSH 0.31)",
+     body_site: "heart", onset: "2026-08-01", status_at_end: resolved}
+  - {id: e_cold_2026, description: "Upper respiratory infection with laryngitis and a lingering cough, caught from her mother (adult day program)",
+     body_site: "throat", onset: "2026-09-25", status_at_end: vaguely_resolved}
+
+facts:
+  # ---------------------------------------------------------------- old record history (patient)
+  - id: f001
+    date: "2017-01-14"
+    about: patient
+    who: null
+    kind: injury
+    description: "Slipped on ice in the driveway; nondisplaced fracture of the left lateral malleolus, walking boot for six weeks"
+    body_site: "left ankle"
+    drug: null
+    dose: null
+    icd10: "S82.65XA"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2017
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m8]
+    only_in_ehr: false
+  - id: f002
+    date: "2018-03-05"
+    about: patient
+    who: null
+    kind: condition
+    description: "Migraine since her teens; recorded by her current primary care practice in 2018 as migraine without aura and treated with sumatriptan as needed"
+    body_site: "head"
+    drug: null
+    dose: null
+    icd10: "G43.009"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m4, conv_p4_011:m3]
+    only_in_ehr: false
+  - id: f003
+    date: "2018-03-05"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Sumatriptan 50 mg as needed for migraine"
+    body_site: null
+    drug: "sumatriptan"
+    dose: "50 mg as needed, may repeat once after 2 h"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f004
+    date: "2010-06-01"
+    about: patient
+    who: null
+    kind: allergy
+    description: "Codeine intolerance: vomiting after Tylenol #3 following a dental extraction (date approximate)"
+    body_site: null
+    drug: "codeine"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_017:m5]
+    only_in_ehr: false
+  - id: f005
+    date: "2019-03-11"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 8.9 (high) at work-up for fatigue"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 8.9
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f006
+    date: "2019-03-11"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Thyroid peroxidase antibodies 312 IU/mL (positive)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "8099-4"
+    value: 312
+    unit: "IU/mL"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f007
+    date: "2019-03-18"
+    about: patient
+    who: null
+    kind: condition
+    description: "Hashimoto's thyroiditis with hypothyroidism diagnosed"
+    body_site: "thyroid"
+    drug: null
+    dose: null
+    icd10: "E06.3"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m4, conv_p4_011:m3]
+    only_in_ehr: false
+  - id: f008
+    date: "2019-03-18"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started levothyroxine 50 mcg daily (her own starting dose in 2019; the same strength her mother takes now)"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "50 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f009
+    date: "2019-05-20"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 5.4 on levothyroxine 50 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 5.4
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f010
+    date: "2019-05-21"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Levothyroxine increased from 50 to 75 mcg daily"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "75 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f011
+    date: "2019-08-26"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 2.1 on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 2.1
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f012
+    date: "2020-09-14"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 1.7 on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 1.7
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f013
+    date: "2020-12-07"
+    about: patient
+    who: null
+    kind: condition
+    description: "Adjustment disorder with anxiety after her father's death (November 2020); referred for counselling"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F43.22"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_adjustment_2020
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f014
+    date: "2021-06-14"
+    about: patient
+    who: null
+    kind: condition
+    description: "Counselling completed after eight sessions; adjustment disorder marked resolved"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F43.22"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_adjustment_2020
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f015
+    date: "2021-10-04"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 2.3 on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 2.3
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f016
+    date: "2022-04-11"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Sumatriptan increased from 50 to 100 mg as needed (50 mg not aborting attacks)"
+    body_site: null
+    drug: "sumatriptan"
+    dose: "100 mg as needed, max 200 mg/day"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f017
+    date: "2022-10-17"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 1.9 on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 1.9
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f018
+    date: "2023-11-06"
+    about: patient
+    who: null
+    kind: measurement
+    description: "LDL cholesterol 142 mg/dL (calculated); lifestyle advice"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "E78.5"
+    loinc: "13457-7"
+    value: 142
+    unit: "mg/dL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f019
+    date: "2023-11-06"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 2.6 on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 2.6
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f020
+    date: "2024-09-23"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 2.9 on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 2.9
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f021
+    date: "2024-09-23"
+    about: patient
+    who: null
+    kind: measurement
+    description: "25-hydroxyvitamin D 22 ng/mL (low)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "E55.9"
+    loinc: "62292-8"
+    value: 22
+    unit: "ng/mL"
+    episode: e_vitd_2024
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f022
+    date: "2024-09-23"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Vitamin D3 (cholecalciferol) 2000 IU daily, over the counter, recommended by PCP"
+    body_site: null
+    drug: "cholecalciferol"
+    dose: "2000 IU daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_vitd_2024
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f023
+    date: "2025-04-01"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped vitamin D3 when the bottle ran out around the time her mother moved in; never restarted (record still lists it)"
+    body_site: null
+    drug: "cholecalciferol"
+    dose: "2000 IU daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_vitd_2024
+    resolves_episode: false
+    contradicts_ehr: [m7]
+    said_in: [conv_p4_040:m9]
+    only_in_ehr: false
+  - id: f024
+    date: "2025-10-20"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 3.9 on levothyroxine 75 mcg (upper normal)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 3.9
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f025
+    date: "2025-10-20"
+    about: patient
+    who: null
+    kind: measurement
+    description: "FSH 41 mIU/mL (perimenopausal range) at annual physical"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "15067-2"
+    value: 41
+    unit: "mIU/mL"
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f026
+    date: "2025-09-15"
+    about: patient
+    who: null
+    kind: condition
+    description: "Perimenopause: hot flashes and night sweats starting around September 2025 (recorded by PCP October 2025)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "N95.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m4]
+    only_in_ehr: false
+  - id: f027
+    date: "2025-10-20"
+    about: patient
+    who: null
+    kind: measurement
+    description: "LDL cholesterol 151 mg/dL (calculated)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "E78.5"
+    loinc: "13457-7"
+    value: 151
+    unit: "mg/dL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f028
+    date: "2026-01-26"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 4.4 on levothyroxine 75 mcg; borderline, dose unchanged, recheck in about four months"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 4.4
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_006:m2]
+    only_in_ehr: false
+
+  # ---------------------------------------------------------------- world era (patient)
+  - id: f030
+    date: "2025-06-01"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Since her mother moved in, has been taking her levothyroxine with her morning coffee while setting out her mother's pills (date approximate)"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "75 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m10, conv_p4_006:m6]
+    only_in_ehr: false
+  - id: f031
+    date: "2026-04-10"
+    about: patient
+    who: null
+    kind: missed_dose
+    description: "Missed several levothyroxine doses in April while her mother was in hospital (8-13 April)"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "75 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_006:m6]
+    only_in_ehr: false
+  - id: f032
+    date: "2026-05-04"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Taking levothyroxine 75 mcg daily (her dose at the start of the world)"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "75 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m4, conv_p4_025:m12]
+    only_in_ehr: false
+  - id: f033
+    date: "2026-04-25"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Left heel pain on the first steps in the morning since she started walking every day in April"
+    body_site: "left heel"
+    drug: null
+    dose: null
+    icd10: "M79.672"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_heel_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m8, conv_p4_019:m11]
+    only_in_ehr: false
+  - id: f034
+    date: "2026-05-04"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Hot flashes several times a day and night sweats that wake her"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "N95.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m4, conv_p4_011:m1]
+    only_in_ehr: false
+  - id: f035
+    date: "2026-05-04"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Broken sleep: up two or three times a night (her mother and night sweats), about five hours a night"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_sleep_stress
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m6]
+    only_in_ehr: false
+  - id: f036
+    date: "2026-05-04"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Walks about 30 minutes most mornings since April; starts an app-coached home dumbbell strength program three times a week"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_002:m6]
+    only_in_ehr: false
+  - id: f037
+    date: "2026-05-07"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Fatigue, brain fog and feeling cold all the time; she suspects her thyroid; blood test scheduled"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "R53.83"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_004:m11]
+    only_in_ehr: false
+  - id: f038
+    date: "2026-05-12"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 6.2 (high) on levothyroxine 75 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 6.2
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_006:m2]
+    only_in_ehr: false
+  - id: f039
+    date: "2026-05-12"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Free T4 0.8 ng/dL (low normal)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3024-7"
+    value: 0.8
+    unit: "ng/dL"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f040
+    date: "2026-05-14"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Levothyroxine increased from 75 to 88 mcg daily after TSH 6.2"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "88 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_006:m2, conv_p4_006:m6, conv_p4_025:m6, conv_p4_025:m10, conv_p4_025:m11, conv_p4_032:m4]
+    only_in_ehr: false
+  - id: f041
+    date: "2026-05-15"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Takes levothyroxine on waking (about 5:30) with water, at least 45 minutes before coffee and before setting out her mother's pills"
+    body_site: null
+    drug: "levothyroxine"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_025:m11]
+    only_in_ehr: false
+  - id: f042
+    date: "2026-06-05"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Irregular periods; last period in March 2026"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "N92.6"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_011:m1]
+    only_in_ehr: false
+  - id: f043
+    date: "2006-01-01"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Visual aura (shimmering zigzag in her vision for 20-30 minutes) before some migraines, since her thirties (date approximate; first told to anyone on 2026-06-05); the primary-care record lists migraine without aura"
+    body_site: "head"
+    drug: null
+    dose: null
+    icd10: "G43.109"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: [c1]
+    said_in: [conv_p4_011:m5]
+    only_in_ehr: false
+  - id: f044
+    date: "2026-06-05"
+    about: patient
+    who: null
+    kind: mood
+    description: "Irritable, short-fused, snapping at her husband and kids"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_011:m1]
+    only_in_ehr: false
+  - id: f045
+    date: "2026-06-09"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "OB/GYN visit (Dr. Laura Chen): perimenopausal vasomotor symptoms; transdermal estradiol and oral progesterone prescribed"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "N95.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_012:m2]
+    only_in_ehr: false
+  - id: f046
+    date: "2026-06-12"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started estradiol 0.0375 mg/24 h transdermal patch, changed twice a week (low dose chosen because of migraine with aura)"
+    body_site: null
+    drug: "estradiol transdermal"
+    dose: "0.0375 mg/24 h patch twice weekly"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_017:m5, conv_p4_019:m9, conv_p4_020:m7]
+    only_in_ehr: false
+  - id: f047
+    date: "2026-06-12"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started micronized progesterone 100 mg at bedtime nightly"
+    body_site: null
+    drug: "progesterone"
+    dose: "100 mg nightly"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_019:m9]
+    only_in_ehr: false
+  - id: f048
+    date: "2026-06-26"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Sleeping better with far fewer night sweats and hot flashes about two weeks into HRT"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_019:m9]
+    only_in_ehr: false
+  - id: f049
+    date: "2026-07-05"
+    about: patient
+    who: null
+    kind: injury
+    description: "Strained her lower back lifting her mother off the bathroom floor after her mother's fall"
+    body_site: "lower back"
+    drug: null
+    dose: null
+    icd10: "S39.012A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_017:m3, conv_p4_019:m1, conv_p4_020:m7]
+    only_in_ehr: false
+  - id: f050
+    date: "2026-07-08"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Primary care visit (PA Mark Feeney) for the back strain"
+    body_site: "lower back"
+    drug: null
+    dose: null
+    icd10: "S39.012A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_018:m11, conv_p4_019:m3]
+    only_in_ehr: false
+  - id: f051
+    date: "2026-07-08"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Cyclobenzaprine 5 mg at bedtime as needed for back spasm"
+    body_site: "lower back"
+    drug: "cyclobenzaprine"
+    dose: "5 mg at bedtime as needed"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_018:m11, conv_p4_019:m3]
+    only_in_ehr: false
+  - id: f052
+    date: "2026-07-09"
+    about: patient
+    who: null
+    kind: side_effect
+    description: "Heavy grogginess the next morning from cyclobenzaprine"
+    body_site: null
+    drug: "cyclobenzaprine"
+    dose: "5 mg"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_018:m11, conv_p4_019:m7]
+    only_in_ehr: false
+  - id: f053
+    date: "2026-07-10"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped cyclobenzaprine after two nights because it knocked her out and she could not hear her mother at night (record still lists it as active)"
+    body_site: null
+    drug: "cyclobenzaprine"
+    dose: "5 mg at bedtime"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: false
+    contradicts_ehr: [m10]
+    said_in: [conv_p4_019:m5, conv_p4_019:m7]
+    only_in_ehr: false
+  - id: f054
+    date: "2026-07-08"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Ibuprofen 600 mg three times a day with food for about a week for the back strain"
+    body_site: "lower back"
+    drug: "ibuprofen"
+    dose: "600 mg three times daily with food"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_019:m3]
+    only_in_ehr: false
+  - id: f055
+    date: "2026-07-15"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Migraines more frequent in July: three in about two weeks"
+    body_site: "head"
+    drug: null
+    dose: null
+    icd10: "G43.909"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_020:m5]
+    only_in_ehr: false
+  - id: f056
+    date: "2026-07-15"
+    about: patient
+    who: null
+    kind: side_effect
+    description: "Chest tightness/heaviness and a tight jaw for about an hour after taking sumatriptan 100 mg"
+    body_site: "chest"
+    drug: "sumatriptan"
+    dose: "100 mg"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_020:m5, conv_p4_028:m8]
+    only_in_ehr: false
+  - id: f057
+    date: "2026-07-24"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Dentist found a cracked filling and signs of night-time clenching/grinding; recommends a night guard (about $600)"
+    body_site: "jaw"
+    drug: null
+    dose: null
+    icd10: "G47.63"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_jaw_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_022:m5]
+    only_in_ehr: false
+  - id: f058
+    date: "2026-08-01"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Palpitations / racing heart, on and off for about a week (she first blames coffee)"
+    body_site: "heart"
+    drug: null
+    dose: null
+    icd10: "R00.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_overrep_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_024:m10, conv_p4_025:m2]
+    only_in_ehr: false
+  - id: f059
+    date: "2026-08-01"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Insomnia: wide awake and wired at 3 a.m."
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "G47.00"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_overrep_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_024:m10, conv_p4_025:m2]
+    only_in_ehr: false
+  - id: f060
+    date: "2026-08-07"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Heat intolerance, jitteriness and about 4 lb weight loss without trying"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "R63.4"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_overrep_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_025:m6]
+    only_in_ehr: false
+  - id: f061
+    date: "2026-08-11"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Primary care visit (Dr. Raghunathan) for palpitations: EKG normal sinus rhythm, thyroid labs drawn"
+    body_site: "heart"
+    drug: null
+    dose: null
+    icd10: "R00.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_overrep_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_032:m4]
+    only_in_ehr: false
+  - id: f062
+    date: "2026-08-11"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 0.31 (low) on levothyroxine 88 mcg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 0.31
+    unit: "mIU/L"
+    episode: e_overrep_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_028:m6, conv_p4_032:m5, conv_p4_040:m5]
+    only_in_ehr: false
+  - id: f063
+    date: "2026-08-11"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Free T4 1.9 ng/dL (slightly high)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3024-7"
+    value: 1.9
+    unit: "ng/dL"
+    episode: e_overrep_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f064
+    date: "2026-08-12"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Levothyroxine decreased from 88 back to 75 mcg daily (now absorbed properly, 88 was too much)"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "75 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_028:m2, conv_p4_028:m4, conv_p4_028:m6, conv_p4_032:m6, conv_p4_040:m4]
+    only_in_ehr: false
+  - id: f065
+    date: "2026-08-11"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Rizatriptan 10 mg as needed for migraine, replacing sumatriptan because of the chest tightness"
+    body_site: null
+    drug: "rizatriptan"
+    dose: "10 mg as needed, may repeat once after 2 h"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_028:m8, conv_p4_032:m8]
+    only_in_ehr: false
+  - id: f066
+    date: "2026-08-11"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "No longer uses sumatriptan (replaced by rizatriptan); asks the pharmacy to drop it from auto-refill. The primary-care list still shows sumatriptan 100 mg as active"
+    body_site: null
+    drug: "sumatriptan"
+    dose: "100 mg as needed"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: [m2]
+    said_in: [conv_p4_028:m8]
+    only_in_ehr: false
+  - id: f067
+    date: "2026-08-24"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Palpitations and 3 a.m. wakings settled about ten days after going back to 75 mcg"
+    body_site: "heart"
+    drug: null
+    dose: null
+    icd10: "R00.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_overrep_2026
+    resolves_episode: true
+    contradicts_ehr: [c10]
+    said_in: [conv_p4_032:m6]
+    only_in_ehr: false
+  - id: f068
+    date: "2026-09-14"
+    about: hypothetical
+    who: null
+    kind: other
+    description: "Worries whether being on hormone therapy raises her own breast cancer risk, after her friend's diagnosis (a worry, not a finding)"
+    body_site: "breast"
+    drug: "estradiol transdermal"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_032:m10]
+    only_in_ehr: false
+  - id: f069
+    date: "2026-09-06"
+    about: patient
+    who: null
+    kind: side_effect
+    description: "Breast tenderness on hormone therapy"
+    body_site: "breast"
+    drug: "estradiol transdermal"
+    dose: "0.0375 mg/24 h"
+    icd10: "N64.4"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_032:m9]
+    only_in_ehr: false
+  - id: f070
+    date: "2026-09-08"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Spotting / breakthrough bleeding on hormone therapy (no period since March)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "N93.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_032:m9]
+    only_in_ehr: false
+  - id: f071
+    date: "2026-09-14"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped the estradiol patch on her own (tenderness, spotting, fear after her friend's breast cancer); has not told her gynecologist"
+    body_site: null
+    drug: "estradiol transdermal"
+    dose: "0.0375 mg/24 h patch twice weekly"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: [m8]
+    said_in: [conv_p4_032:m9, conv_p4_040:m7]
+    only_in_ehr: false
+  - id: f072
+    date: "2026-09-14"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped nightly progesterone at the same time as the patch"
+    body_site: null
+    drug: "progesterone"
+    dose: "100 mg nightly"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: [m9]
+    said_in: [conv_p4_032:m9]
+    only_in_ehr: false
+  - id: f073
+    date: "2026-09-01"
+    about: patient
+    who: null
+    kind: injury
+    description: "Back strain fully better; back to her full workouts (record still lists the strain as active)"
+    body_site: "lower back"
+    drug: null
+    dose: null
+    icd10: "S39.012D"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_back_2026
+    resolves_episode: true
+    contradicts_ehr: [c9]
+    said_in: [conv_p4_032:m2, conv_p4_040:m2]
+    only_in_ehr: false
+  - id: f074
+    date: "2026-09-19"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Hot flashes and night sweats back in force within about a week of stopping the patch"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "N95.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_033:m10, conv_p4_040:m7]
+    only_in_ehr: false
+  - id: f075
+    date: "2026-09-25"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Cold with sore throat, lost voice and cough, caught from her mother"
+    body_site: "throat"
+    drug: null
+    dose: null
+    icd10: "J06.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cold_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_033:m10]
+    only_in_ehr: false
+  - id: f076
+    date: "2026-10-20"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Cough apparently gone ('haven't coughed in a while, I guess'); never explicitly resolved"
+    body_site: "throat"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cold_2026
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: [conv_p4_040:m11]
+    only_in_ehr: false
+  - id: f077
+    date: "2026-10-14"
+    about: patient
+    who: null
+    kind: measurement
+    description: "TSH 1.9 on levothyroxine 75 mcg (normal)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "3016-3"
+    value: 1.9
+    unit: "mIU/L"
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_040:m4]
+    only_in_ehr: false
+  - id: f078
+    date: "2026-10-10"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started magnesium glycinate at bedtime for sleep (over the counter)"
+    body_site: null
+    drug: "magnesium glycinate"
+    dose: "200 mg at bedtime"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_sleep_stress
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_040:m9]
+    only_in_ehr: false
+  - id: f079
+    date: "2026-10-29"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Still sleeping badly: five to six broken hours, night sweats and her mother up at night"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_sleep_stress
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_040:m7]
+    only_in_ehr: false
+  - id: f080
+    date: "2026-09-01"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Rizatriptan works better than sumatriptan for her and without the chest tightness"
+    body_site: null
+    drug: "rizatriptan"
+    dose: "10 mg as needed"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_migraine
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_032:m8, conv_p4_040:m13]
+    only_in_ehr: false
+  - id: f081
+    date: "2026-10-29"
+    about: patient
+    who: null
+    kind: mood
+    description: "Stressed and close to burnt out from caregiving plus work"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_sleep_stress
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_040:m11]
+    only_in_ehr: false
+  - id: f082
+    date: "2026-10-29"
+    about: hypothetical
+    who: null
+    kind: other
+    description: "Thinking about asking her gynecologist to restart hormone therapy at a lower dose (e.g. 0.025 mg patch), or about a non-hormonal hot-flash drug (fezolinetant); undecided"
+    body_site: null
+    drug: "estradiol transdermal"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_perimenopause
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_040:m14]
+    only_in_ehr: false
+
+  - id: f083
+    date: "2026-07-06"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Sleep broken again after her mother's fall (up checking on her at night, back pain)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_sleep_stress
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_019:m9, conv_p4_020:m7]
+    only_in_ehr: false
+
+  - id: f084
+    date: "2026-05-15"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Taking levothyroxine 88 mcg daily (mid-May to 12 August 2026); the olive-green tablet, vs her mother's white 50 mcg"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "88 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_hypothyroid
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_011:m3, conv_p4_012:m4, conv_p4_012:m6, conv_p4_017:m5]
+    only_in_ehr: false
+
+  # ---------------------------------------------------------------- other people
+  - id: f100
+    date: "2023-02-15"
+    about: other
+    who: "mother (Halina)"
+    kind: condition
+    description: "Mother has Alzheimer's dementia, diagnosed 2023, now moderate; on donepezil"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "G30.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_001:m3, conv_p4_014:m7, conv_p4_016:m1, conv_p4_020:m3, conv_p4_021:m2, conv_p4_027:m5, conv_p4_031:m5]
+    only_in_ehr: false
+  - id: f101
+    date: "2025-03-15"
+    about: other
+    who: "mother (Halina)"
+    kind: other
+    description: "Mother moved in with Joanna's family in March 2025 after a fall and getting lost at her own condo"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_005:m3]
+    only_in_ehr: false
+  - id: f102
+    date: "2026-04-08"
+    about: other
+    who: "mother (Halina)"
+    kind: condition
+    description: "Mother hospitalized 8-13 April 2026 for a heart failure exacerbation (fluid overload)"
+    body_site: "heart"
+    drug: null
+    dose: null
+    icd10: "I50.23"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_005:m3, conv_p4_007:m1, conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f103
+    date: "2026-05-01"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_taking
+    description: "Mother takes levothyroxine 50 mcg daily"
+    body_site: null
+    drug: "levothyroxine"
+    dose: "50 mcg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_012:m6, conv_p4_023:m9, conv_p4_025:m12, conv_p4_027:m5, conv_p4_028:m4]
+    only_in_ehr: false
+  - id: f104
+    date: "2026-05-01"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_taking
+    description: "Mother takes furosemide 20 mg every morning"
+    body_site: null
+    drug: "furosemide"
+    dose: "20 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_003:m8, conv_p4_020:m1]
+    only_in_ehr: false
+  - id: f105
+    date: "2026-08-14"
+    about: other
+    who: "mother (Halina)"
+    kind: dose_change
+    description: "Mother's furosemide increased to 40 mg daily for ankle swelling and a 3 lb weight gain"
+    body_site: null
+    drug: "furosemide"
+    dose: "40 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_027:m5, conv_p4_028:m10, conv_p4_033:m14]
+    only_in_ehr: false
+  - id: f106
+    date: "2026-09-10"
+    about: other
+    who: "mother (Halina)"
+    kind: dose_change
+    description: "Mother's furosemide back to 20 mg daily after dizziness and a creatinine rise"
+    body_site: null
+    drug: "furosemide"
+    dose: "20 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_033:m14]
+    only_in_ehr: false
+  - id: f107
+    date: "2026-05-01"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_taking
+    description: "Mother takes apixaban (Eliquis) 5 mg twice daily for atrial fibrillation"
+    body_site: null
+    drug: "apixaban"
+    dose: "5 mg twice daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_003:m6, conv_p4_017:m1, conv_p4_023:m3, conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f108
+    date: "2026-10-01"
+    about: other
+    who: "mother (Halina)"
+    kind: dose_change
+    description: "Mother's apixaban reduced to 2.5 mg twice daily (now 80, weight about 57 kg)"
+    body_site: null
+    drug: "apixaban"
+    dose: "2.5 mg twice daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_035:m2, conv_p4_035:m5]
+    only_in_ehr: false
+  - id: f109
+    date: "2026-07-05"
+    about: other
+    who: "mother (Halina)"
+    kind: injury
+    description: "Mother fell in the bathroom at night; bruised left hip, no fracture"
+    body_site: "left hip"
+    drug: null
+    dose: null
+    icd10: "S70.02XA"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_017:m1]
+    only_in_ehr: false
+  - id: f110
+    date: "2026-07-29"
+    about: other
+    who: "mother (Halina)"
+    kind: condition
+    description: "Mother had a urinary tract infection with delirium; ER visit, discharged on cephalexin"
+    body_site: null
+    drug: "cephalexin"
+    dose: null
+    icd10: "N39.0"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_023:m1, conv_p4_023:m3]
+    only_in_ehr: false
+  - id: f111
+    date: "2026-07-20"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_start
+    description: "Mother's neurologist added memantine (5 mg titration pack, up to 10 mg twice daily) to donepezil; pack picked up 22-23 July"
+    body_site: null
+    drug: "memantine"
+    dose: "5 mg daily, titrating"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_021:m2, conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f112
+    date: "2024-02-10"
+    about: other
+    who: "mother (Halina)"
+    kind: injury
+    description: "Mother had an L1 compression fracture in 2024 (osteoporosis); takes alendronate weekly; her back is fragile"
+    body_site: "lower back"
+    drug: "alendronate"
+    dose: "70 mg weekly"
+    icd10: "M80.08XA"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_017:m7, conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f113
+    date: "2026-04-13"
+    about: other
+    who: "mother (Halina)"
+    kind: food
+    description: "Mother is on a 2 g sodium diet and a 1.5 L daily fluid limit since her April discharge"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_007:m1, conv_p4_014:m5, conv_p4_031:m3]
+    only_in_ehr: false
+  - id: f114
+    date: "2026-06-22"
+    about: other
+    who: "mother (Halina)"
+    kind: other
+    description: "Mother got out the front door at 5 a.m. and was walked home by a neighbour (wandering)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "Z91.83"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_016:m1]
+    only_in_ehr: false
+  - id: f115
+    date: "2026-05-02"
+    about: other
+    who: "mother (Halina)"
+    kind: symptom
+    description: "Mother speaks mostly Polish now and gets agitated and confused in the late afternoon (sundowning) and in noisy crowded places"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_001:m3, conv_p4_016:m5]
+    only_in_ehr: false
+  - id: f116
+    date: "2022-06-01"
+    about: other
+    who: "mother (Halina)"
+    kind: condition
+    description: "Mother went into atrial fibrillation in 2022 when her levothyroxine dose was too high (she was on 75 then); dose lowered to 50 and started on a blood thinner"
+    body_site: "heart"
+    drug: "levothyroxine"
+    dose: "75 mcg daily (then)"
+    icd10: "I48.91"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_025:m12]
+    only_in_ehr: false
+  - id: f117
+    date: "2026-06-20"
+    about: other
+    who: "husband Mike"
+    kind: medication_taking
+    description: "Husband Mike's right knee is bad; he takes Advil (ibuprofen) most days and refuses to see anyone about it"
+    body_site: "right knee"
+    drug: "ibuprofen"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_014:m3]
+    only_in_ehr: false
+  - id: f118
+    date: "2026-06-05"
+    about: other
+    who: "coworker Deb"
+    kind: medication_taking
+    description: "Coworker Deb uses an estradiol gel for menopause and swears by it"
+    body_site: null
+    drug: "estradiol transdermal gel"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_011:m7]
+    only_in_ehr: false
+  - id: f119
+    date: "2026-08-25"
+    about: other
+    who: "neighbour and friend Bożena"
+    kind: condition
+    description: "Friend Bożena diagnosed with breast cancer; lumpectomy scheduled"
+    body_site: "breast"
+    drug: null
+    dose: null
+    icd10: "C50.919"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_029:m1, conv_p4_032:m10]
+    only_in_ehr: false
+  - id: f120
+    date: "2026-05-11"
+    about: other
+    who: "brother Tom"
+    kind: condition
+    description: "Brother Tom has type 2 diabetes on metformin and needs to eat at regular times"
+    body_site: null
+    drug: "metformin"
+    dose: null
+    icd10: "E11.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_005:m1]
+    only_in_ehr: false
+  - id: f121
+    date: "2026-10-12"
+    about: other
+    who: "manager Greg's wife"
+    kind: other
+    description: "Her manager Greg's wife is having chemotherapy; Greg is out on Fridays"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_037:m1]
+    only_in_ehr: false
+  - id: f122
+    date: "2026-10-03"
+    about: other
+    who: "son Danny"
+    kind: injury
+    description: "Son Danny sprained his right ankle playing intramural soccer at school"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.401A"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_036:m1]
+    only_in_ehr: false
+  - id: f123
+    date: "2026-05-01"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_taking
+    description: "Mother takes donepezil 10 mg at bedtime"
+    body_site: null
+    drug: "donepezil"
+    dose: "10 mg at bedtime"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_021:m4, conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f124
+    date: "2026-05-01"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_taking
+    description: "Mother takes carvedilol 6.25 mg twice daily"
+    body_site: null
+    drug: "carvedilol"
+    dose: "6.25 mg twice daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_003:m8, conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f125
+    date: "2026-05-02"
+    about: other
+    who: "mother (Halina)"
+    kind: other
+    description: "Mother uses a wheelchair for anything longer than a short walk"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_001:m7, conv_p4_009:m5]
+    only_in_ehr: false
+  - id: f126
+    date: "2026-07-21"
+    about: other
+    who: "mother (Halina)"
+    kind: care_contact
+    description: "Mother's cardiology follow-up on 21 July (ejection fraction about 35% on her April echo)"
+    body_site: "heart"
+    drug: null
+    dose: null
+    icd10: "I50.22"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_020:m1]
+    only_in_ehr: false
+  - id: f127
+    date: "2026-07-15"
+    about: other
+    who: "mother (Halina)"
+    kind: symptom
+    description: "Mother's ankles swell by evening"
+    body_site: "both ankles"
+    drug: null
+    dose: null
+    icd10: "R60.0"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_020:m1]
+    only_in_ehr: false
+  - id: f128
+    date: "2026-09-28"
+    about: other
+    who: "mother (Halina)"
+    kind: other
+    description: "Mother up most nights and more agitated; family starts looking at memory care"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_033:m1]
+    only_in_ehr: false
+  - id: f129
+    date: "2026-09-23"
+    about: other
+    who: "mother (Halina)"
+    kind: symptom
+    description: "Mother brought a cold home from the adult day program"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "J06.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_033:m10]
+    only_in_ehr: false
+  - id: f130
+    date: "2026-05-01"
+    about: other
+    who: "mother (Halina)"
+    kind: medication_taking
+    description: "Mother also takes spironolactone 12.5 mg, losartan 25 mg, atorvastatin 20 mg and sertraline 25 mg daily"
+    body_site: null
+    drug: "spironolactone; losartan; atorvastatin; sertraline"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_027:m5]
+    only_in_ehr: false
+  - id: f131
+    date: "2020-11-20"
+    about: other
+    who: "father (Stanisław), deceased"
+    kind: condition
+    description: "Her father died of pancreatic cancer in November 2020"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "C25.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_011:m3, conv_p4_014:m7]
+    only_in_ehr: false
+  - id: f132
+    date: "2026-07-22"
+    about: other
+    who: "mother (Halina)"
+    kind: side_effect
+    description: "Mother has vivid dreams on bedtime donepezil (shouting in her sleep in Polish); pharmacist agrees to move it to the morning"
+    body_site: null
+    drug: "donepezil"
+    dose: "10 mg at bedtime"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p4_021:m4]
+    only_in_ehr: false

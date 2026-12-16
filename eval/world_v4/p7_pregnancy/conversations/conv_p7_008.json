@@ -1,0 +1,104 @@
+{
+  "id": "conv_p7_008",
+  "persona": "p7_pregnancy",
+  "date": "2026-05-27",
+  "source_app": "general_assistant",
+  "title": "Dan's birthday dinner",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "dans birthday is saturday (30th), want to cook at home instead of going out. he loves shrimp and grits. menu ideas? 6 people"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Shrimp and grits makes a great centerpiece for six. A menu around it:\n\n- **Starter:** pimento cheese with crackers and pickled okra, or a tomato and peach salad\n- **Main:** shrimp and grits with andouille and a tasso cream sauce (about 2 lb shrimp for 6)\n- **Side:** charred green beans with lemon, or a simple arugula salad\n- **Dessert:** banana pudding (very make-ahead) or a strawberry shortcake\n\nWant a shopping list and a timeline for Saturday?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yes. banana pudding. his parents might drive down from asheville but it depends on his dad, he's getting his knee replaced july 14th (left one) and is kind of miserable right now, stairs are hard for him. our place has a ton of stairs"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That's a lot of stairs to ask of someone waiting on a knee replacement. If they come, it might help to set up dinner so he doesn't need to go up and down: eat on the main floor, and keep a chair with arms handy.\n\nShopping list for 6:\n- 2 lb large shrimp (16/20), peeled and deveined\n- 1 lb andouille\n- 2 cups stone-ground grits, 1 qt chicken stock, 2 cups milk, butter, sharp cheddar\n- Heavy cream, scallions, garlic, lemon, hot sauce\n- Green beans (1.5 lb)\n- Banana pudding: 4-5 bananas, Nilla wafers, 2 boxes vanilla pudding mix (or from scratch: eggs, sugar, cornstarch, milk), heavy cream\n\nTimeline for Saturday:\n- Morning: banana pudding (needs 4+ hours chilling)\n- 4:00 pm: start grits (low and slow, 45 min)\n- 5:30 pm: green beans, sauce base\n- 6:15 pm: shrimp (5 minutes)\n- 6:30 pm: dinner"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. linda says they'll decide thursday. can you remind me thursday at 7 to ask her"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Setting it.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Ask Linda if they're coming Saturday",
+            "datetime": "2026-05-28T19:00:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"id\": \"rem_55340\", \"title\": \"Ask Linda if they're coming Saturday\", \"datetime\": \"2026-05-28T19:00:00-04:00\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Reminder set for Thursday May 28, 7:00 PM: \"Ask Linda if they're coming Saturday\"."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "and gift idea: he wants a new cast iron but he has 3. something for his classroom maybe? he teaches chem"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Some ideas for a chemistry teacher:\n- A good periodic table poster or a giant element-tile set for his room\n- A molecular model kit for demos (the large classroom ones)\n- A nice lab coat embroidered with his name\n- \"Chemistry of cooking\" books, since he loves cast iron: *The Food Lab* by J. Kenji López-Alt is a classic\n- A donation to his classroom wish list on DonorsChoose, if he has one"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "the food lab!! he doesnt have it. done"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f98"
+      ],
+      "distractor": "other_person",
+      "note": "father-in-law's upcoming left knee replacement"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

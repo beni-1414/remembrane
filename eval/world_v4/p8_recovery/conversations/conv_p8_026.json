@@ -1,0 +1,100 @@
+{
+  "id": "conv_p8_026",
+  "persona": "p8_recovery",
+  "date": "2026-08-25",
+  "source_app": "recovery_app_coach_chat",
+  "title": "Check-in after surgery",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Kevin, it's been a little over a week since your last check-in. How are things? (1-10)"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "6. back surgery went good last tuesday. but I'm off the naltrexone for it and I can feel it. cravings are weird, like a whisper in the back of my head. last oxy was saturday, cant restart the naltrexone till the 31st"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thanks for being straight about the cravings. That makes sense with the naltrexone paused, and it's good you can name it. What's been helping you get through those moments?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "zoom meetings, cant drive yet. lou calls every day. terry from saturday mornings told me he's on the vivitrol shot, once a month, no pills to forget. thinking about asking my doc about it"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "That's a reasonable question for your doctor. Vivitrol is the monthly injectable form of naltrexone, the same medicine you take daily. Some people like not having to remember a pill. Given the July gap when your refill ran out, it might be worth raising with your doctor, especially since you'd need a plan for any future surgeries either way."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "also denise dumped the rest of the oxy at the police station drop box yesterday. I didnt want it in the house. and my guts are finally working again lol"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Both are good news. Getting the leftover pills out of the house was a strong call. How's your mood overall this week?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "ok. bored. one year is december 2nd if you dont count july. which I guess I have to"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Your current streak is Day 51, since July 6. Many people in recovery count it differently: some keep the original date, some reset. What matters most is the trend, and yours is strong: 213 days, a short lapse you handled fast, and 51 days and counting. Both numbers are real."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "thanks. needed that"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f078",
+        "f076",
+        "f084",
+        "f082"
+      ],
+      "note": "surgery last Tuesday; off naltrexone and noticing cravings; last oxycodone Saturday (restart of naltrexone on the 31st is still a plan)"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f084",
+        "f126"
+      ],
+      "note": "Zoom meetings while he can't drive; friend Terry from meetings is on the monthly Vivitrol shot (other person)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f082",
+        "f083"
+      ],
+      "note": "wife disposed of the leftover oxycodone; constipation has resolved"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f022",
+        "f065"
+      ],
+      "note": "would be one year on 2 December if not for the July lapse"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

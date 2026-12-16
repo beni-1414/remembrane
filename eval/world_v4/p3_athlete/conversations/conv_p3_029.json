@@ -1,0 +1,185 @@
+{
+  "id": "conv_p3_029",
+  "persona": "p3_athlete",
+  "date": "2026-09-14",
+  "source_app": "general_assistant",
+  "title": "Biscuit's TPLO",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "biscuit's been limping on his back left leg since saturday. vet says he tore his CCL, which is basically the dog version of an ACL. she wants to do a TPLO. quote is $5,800 😩"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Poor Biscuit. CCL tears are really common in medium and large dogs, and TPLO is the standard surgery for active dogs, so the vet's recommendation is typical. $5,800 is within the usual range in Denver ($4,500-7,000). Do you have pet insurance?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yeah through owen's work, i think it's trupanion? can you check our email for the policy"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Searching.",
+      "tool_calls": [
+        {
+          "name": "email_search",
+          "arguments": {
+            "query": "pet insurance policy Biscuit",
+            "mailbox": "personal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "email_search",
+      "content": "{\"matches\": [{\"from\": \"noreply@trupanion.example\", \"date\": \"2025-03-02\", \"subject\": \"Your policy for Biscuit is active\", \"snippet\": \"Coverage: 90% of eligible costs after a $500 per-condition deductible. No payout limits. Waiting period for cruciate ligament conditions: 14 days (completed 2025-03-16).\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Found it: Trupanion, active since March 2025. **90% of eligible costs after a $500 per-condition deductible**, no payout limit, and the cruciate waiting period ended long ago. On $5,800, you'd pay roughly **$1,030** ($500 + 10% of the remaining $5,300), assuming it's all eligible. Many vets can bill Trupanion directly at checkout, so ask about that."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "oh thank god. ok. recovery is 8-12 wks of crate rest and leash walks only, the stairs in our house are going to be a nightmare"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "at this point every knee in this house is broken lol"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Ha, a household theme. For the stairs: a sling (or a towel under his belly) to support his back end, baby gates at the top and bottom, and a recovery pen on the ground floor. Want me to find a crate/pen and a support sling?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "yes, medium-large dog, he's 62 lbs"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Searching.",
+      "tool_calls": [
+        {
+          "name": "product_search",
+          "arguments": {
+            "query": "dog rear support sling 60 lb and exercise pen 36 inch",
+            "max_results": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "product_search",
+      "content": "{\"results\": [{\"name\": \"GingerLead rear support sling, M/L\", \"price\": 59.95}, {\"name\": \"Labra rear lift harness\", \"price\": 24.99}, {\"name\": \"MidWest 36\\\" exercise pen, 8 panels\", \"price\": 74.99}, {\"name\": \"Frisco 42\\\" double-door crate\", \"price\": 68.99}]}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "For a 62 lb dog:\n\n- **GingerLead rear support sling, M/L** ($59.95): well-reviewed for post-TPLO.\n- **MidWest 36\" exercise pen** ($74.99): gives a bit more room than a crate for 8-12 weeks.\n\nOr the 42\" crate ($68.99) if the vet wants stricter confinement. Order the sling + pen?"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "sling + pen. surgery is the 24th"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Ordering.",
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "arguments": {
+            "items": [
+              "GingerLead rear support sling, M/L",
+              "MidWest 36in exercise pen, 8 panels"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "place_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"112-1180342\", \"delivery\": \"2026-09-17\"}"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Both arrive Thursday, a week before the surgery on the 24th. Adding a reminder about Trupanion direct billing.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "when": "2026-09-23T09:00",
+            "text": "Ask the vet about billing Trupanion directly for Biscuit's TPLO"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"when\": \"2026-09-23T09:00\"}"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Reminder set for the day before surgery: ask the vet to bill Trupanion directly."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f68"
+      ],
+      "distractor": "other_person",
+      "note": "dog Biscuit's torn cranial cruciate ligament, TPLO recommended"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f68"
+      ],
+      "distractor": "other_person",
+      "note": "Biscuit's post-TPLO recovery plan"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "joke; no patient fact stated"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

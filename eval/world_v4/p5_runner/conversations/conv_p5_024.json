@@ -1,0 +1,145 @@
+{
+  "id": "conv_p5_024",
+  "persona": "p5_runner",
+  "date": "2026-08-07",
+  "source_app": "general_assistant",
+  "title": "Meal train for Raj's family",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my coworker raj's son was born at 31 weeks a month ago and hes still in the NICU. a few of us want to do a meal train for raj and his wife so they dont have to think about dinner. can you help me set it up"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That's a lovely thing to do. NICU stretches are exhausting, with long days at the hospital and no time to cook. A few things to decide:\n1. Which days, and for how long (e.g. weeknights for 3 weeks)?\n2. Drop-off or delivery? Many NICU families prefer contactless drop-off or gift cards for delivery.\n3. Any dietary needs?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "weeknights, start aug 17, 3 weeks. raj said his wife is vegetarian and they have a cooler on the porch. also gift cards are fine for people who cant cook. they live in evanston"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Setting up the signup.",
+      "tool_calls": [
+        {
+          "name": "create_signup",
+          "arguments": {
+            "title": "Meal train for the Mehta family",
+            "type": "meal_train",
+            "dates": {
+              "start": "2026-08-17",
+              "end": "2026-09-04",
+              "days": [
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri"
+              ]
+            },
+            "instructions": "Vegetarian meals please. Contactless drop-off in the porch cooler by 5:30pm (address shared after signup). Can't cook? Sign up for a delivery gift card slot instead.",
+            "privacy": "address_after_signup",
+            "organizer": "Tessa Marlowe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "create_signup",
+      "content": "{\"status\": \"created\", \"url\": \"https://signup.example/meal/mehta-family-8817\", \"slots\": 15, \"gift_card_slots\": 5, \"address_visibility\": \"after signup\", \"reminders\": \"Email reminder sent to volunteers 1 day before their slot\", \"organizer_dashboard\": \"https://signup.example/dash/8817\", \"notes\": \"Recipients can be added as viewers to see the schedule without signing up.\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "It's live: 15 weeknight slots (Aug 17 to Sept 4) plus 5 gift card slots, address shown only after someone signs up, and automatic reminders the day before each slot. Want a Slack message to share it?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes, for #general-chi. dont share medical stuff, raj is private"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "> Hi all! Raj and his wife welcomed their son last month and have their hands full. A few of us set up a meal train so they don't have to think about dinner for a few weeks. Weeknights Aug 17 - Sep 4, vegetarian, contactless drop-off in Evanston, or grab a gift card slot if cooking isn't your thing: https://signup.example/meal/mehta-family-8817 💛\n\nNo mention of the NICU or the early arrival."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "perfect. ill take the first monday. whats an easy vegetarian thing that travels"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Travels well and reheats easily:\n- **Baked ziti with spinach and ricotta**, in a disposable foil pan with reheating instructions on the lid\n- **Black bean and sweet potato enchiladas**\n- **Big pot of red lentil dal** with rice and naan\n\nAdd a bag salad and something sweet. Labeling the lid with the dish, date and \"350F for 25 min\" helps exhausted people a lot."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "ziti it is. sign me up for aug 17"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Signed you up for Mon Aug 17: baked ziti.",
+      "tool_calls": [
+        {
+          "name": "signup_claim",
+          "arguments": {
+            "url": "https://signup.example/meal/mehta-family-8817",
+            "date": "2026-08-17",
+            "name": "Tessa",
+            "dish": "Baked ziti with spinach and ricotta + salad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "signup_claim",
+      "content": "{\"status\": \"claimed\", \"date\": \"2026-08-17\", \"slot\": \"Mon dinner\", \"dish\": \"Baked ziti with spinach and ricotta + salad\", \"address_revealed\": \"on file - see confirmation email\", \"reminder\": \"2026-08-16 09:00\"}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "You're on for the 17th, and you'll get a reminder on Sunday morning with the address."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f47"
+      ],
+      "distractor": "other_person",
+      "note": "coworker Raj's son born at 31 weeks, still in NICU a month later"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

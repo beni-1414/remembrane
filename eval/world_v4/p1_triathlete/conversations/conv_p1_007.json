@@ -1,0 +1,56 @@
+{
+  "id": "conv_p1_007",
+  "persona": "p1_triathlete",
+  "date": "2026-06-24",
+  "source_app": "general_assistant",
+  "title": "Paella for 12 – club dinner",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "I'm making paella for the club dinner on saturday, 12 people, one is vegetarian (Sergi). I have a 60cm paella pan and a gas ring burner. mixed seafood + chicken for the main one. quantities?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "For 12 in a 60 cm pan (a 60 cm pan comfortably does 12–14 servings):\n\n**Main pan (11 people)**\n- Bomba rice: 1.1 kg (≈100 g/person)\n- Stock: 3.3–3.6 L (bomba takes ~3x its volume; have extra hot stock ready)\n- Chicken thighs, bone-in, chopped: 1.2 kg\n- Prawns (gambas): 600 g, plus 8–10 big carabineros for the top\n- Squid rings: 500 g\n- Clams (almejas): 1 kg (open them separately, add at the end)\n- Green beans (ferraura): 300 g · Tomato, grated: 3 large · Garlic: 6 cloves · Sweet pimentón: 2 tsp · Saffron: a good pinch (or 2 sachets of colorante if you must)\n- Olive oil: 150 ml\n\n**Sergi**: easiest is a small separate pan (30–34 cm) with vegetable stock, artichokes, red pepper, green beans and garbanzos, ~120 g rice.\n\nTiming: ~20 min sofrito, ~18–20 min rice, 5 min rest under a cloth."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "should I use fish stock or chicken stock for the mixed one? and how do I get socarrat on a ring burner without burning the middle"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "**Stock**: for mixed paella, a 50/50 fish + chicken stock works really well — the fish stock gives depth, the chicken gives body. If you only use one, go fish stock and let the chicken brown hard first.\n\n**Socarrat on a ring burner**:\n1. Make sure the pan is level — that matters more than anything.\n2. For the last 2–3 minutes, turn the heat up to high and rotate the pan a quarter turn every 30 s so the outer ring doesn't scorch.\n3. Listen: you want a crackle, not a hiss. When it smells toasty (not burnt), kill the heat.\n4. Test with a spoon at the edge — it should stick slightly and come up crunchy."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. can you make me a shopping list grouped by shop? Mercat de Sant Martí for fish/meat, the bodega for wine, condis for the rest"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "**Mercat de Sant Martí**\n- Chicken thighs 1.2 kg (ask them to chop)\n- Gambas 600 g + 10 carabineros\n- Squid rings 500 g\n- Clams 1 kg\n- Fish heads/bones for stock (ask, often free)\n\n**Bodega**\n- 4 bottles white (a Penedès xarel·lo works great)\n- 2 bottles cava for the start\n\n**Condis**\n- Bomba rice 1.5 kg (1.1 main + Sergi's + spare)\n- Tomatoes 4 large · Garlic 1 head · Green beans 400 g · Red pepper 1 · Artichokes (jar) 1 · Garbanzos (jar) 1\n- Sweet pimentón · Saffron · Olive oil 1 L · Lemons 4 · Vegetable stock 1 L · Chicken stock 2 L"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

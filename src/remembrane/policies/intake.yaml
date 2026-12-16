@@ -1,0 +1,14 @@
+id: intake
+version: 1
+name: Clinic intake (physio, primary care, online consult)
+class: clinical
+categories: [cond_*, med_*, lab_*, allergy, vitals, care_contact, family_history, life_*]
+windows: {life_sleep: 30, life_exercise: 30, life_food: 30, life_mood: 30, life_alcohol_tobacco: 30, life_other: 30}
+card:
+  - {kinds: [allergy]}
+  - {kinds: [medication], status: [active, contested]}
+  - {kinds: [diagnosis, finding], status: [active, contested], timescale: chronic}
+questions:
+  - "What conditions, injuries or symptoms are current or recent?"
+  - "Which medicines are currently taken, and at what dose?"
+  - "Any allergies?"

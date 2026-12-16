@@ -1,0 +1,73 @@
+{
+  "id": "conv_p7_034",
+  "persona": "p7_pregnancy",
+  "date": "2026-10-03",
+  "source_app": "ob_clinic_portal_bot",
+  "title": "After-hours triage",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Cedar Fork OB/GYN. Our office is closed. If this is an emergency, call 911. For urgent symptoms, I can help you reach the on-call provider. What is your concern?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "i'm 3.5 weeks postpartum, breastfeeding. since last night fever 101.8, chills, body aches and a red hot painful wedge on the outer side of my right breast"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thank you. A few questions:\n1. Do you have any drug allergies?\n2. Do you have any of the following: fever above 103 F, a red streak spreading quickly, pus or a firm lump that is not changing, or feeling confused or faint?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "1. sulfa, i get hives. 2. no"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you. Your symptoms have been sent to the on-call provider, Rachel Dunn, CNM. She will call you within 30 minutes. Keep your phone nearby."
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Update from Rachel Dunn, CNM: \"Hi Natalie, thanks for talking with me. As discussed, this looks like mastitis. I've sent cephalexin 500 mg, one capsule 4 times a day for 10 days, to Oakline Pharmacy - Glenwood Ave (open until 9 PM). Keep breastfeeding or pumping on that side, use ibuprofen for pain and fever, and ice after feeds. Call us if you're not improving in 48 hours or if the fever goes above 103.\""
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok picking up the keflex now. thank you"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "You're welcome. Your next scheduled visit is your 6-week postpartum visit on Wed Oct 21 at 10:30 AM with Dr. Kessler. Feel better!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f78",
+        "f77"
+      ],
+      "note": "mastitis symptoms; breastfeeding"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f01"
+      ],
+      "note": "sulfa allergy with hives"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f79"
+      ],
+      "note": "starting cephalexin"
+    }
+  ]
+}

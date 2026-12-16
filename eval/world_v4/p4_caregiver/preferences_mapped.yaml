@@ -1,0 +1,5 @@
+# Maintainers' mapping of the patient's plain-word additions/exclusions to POLICY.md categories (POLICY.md §4).
+# "fitness coach: my thyroid condition and its medication"
+additions:
+  - {purpose: fitness, categories: [cond_thyroid, med_thyroid, lab_thyroid]}
+exclusions: []

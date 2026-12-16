@@ -1,0 +1,65 @@
+{
+  "id": "conv_p2_014",
+  "persona": "p2_chronic",
+  "date": "2026-07-26",
+  "source_app": "general_assistant",
+  "title": "Lighter dishes for the Grant family reunion",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "Grant family reunion is Aug 8 at the shelter house in Lincoln Park, I'm bringing two dishes. something lighter please, not the usual fried chicken and mac and cheese. about 40 people"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here are some lighter crowd-pleasers that travel well:\n\n1. **Cucumber, tomato and red onion salad** with a vinegar dressing - holds up in the heat, no mayo.\n2. **Grilled chicken skewers** with a lemon-garlic marinade - can be served at room temperature.\n3. **Black bean and corn salsa** with tortilla chips.\n4. **Fruit salad** with a honey-lime dressing.\n5. **Orzo salad** with spinach, feta and cherry tomatoes."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "the cucumber tomato salad and the chicken skewers. and I'm off greasy food for good after friday, the fish fry at St Marks did me in"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Good choices, both hold up well outside. Sorry Friday was rough!\n\n**Cucumber tomato salad (serves about 20; make 2 batches for 40)**\n- 4 English cucumbers, sliced\n- 3 lbs tomatoes, chopped\n- 1 large red onion, thinly sliced\n- 1/2 cup red wine vinegar, 1/4 cup olive oil, 1 tbsp sugar, salt, pepper, dill\n\n**Lemon-garlic chicken skewers (serves about 20; make 2 batches)**\n- 5 lbs boneless skinless chicken thighs or breasts, cubed\n- Juice of 4 lemons, 6 cloves garlic, 1/4 cup olive oil, 2 tsp oregano, salt, pepper\n- Marinate 4-12 hours, thread on skewers, grill 10-12 minutes, turning."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "can you give me a shopping list for both for 40. and yes it was awful, I had the perch and hush puppies and was up half the night with cramps and those sulfur burps. it just sat there like a brick. nothing greasy has agreed with me since I started the shot in april"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "That sounds miserable. If the shot is one of the GLP-1 medicines (Ozempic, Wegovy, Mounjaro and the like), many people on them find fried and very rich foods sit heavily, because the medicine slows how fast the stomach empties; smaller portions and less fat usually help, and it's worth mentioning to whoever prescribes it if it keeps happening.\n\n**Shopping list (40 servings)**\n\nProduce:\n- 8 English cucumbers\n- 6 lbs tomatoes\n- 2 large red onions\n- 1 bunch fresh dill\n- 8 lemons\n- 2 heads garlic\n\nMeat:\n- 10 lbs boneless skinless chicken\n\nPantry:\n- Red wine vinegar (1 cup)\n- Olive oil (1 cup total)\n- Sugar, dried oregano, salt, pepper\n- ~80 wooden skewers (soak 30 min before grilling)"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f14"
+      ],
+      "note": "first, vague mention of the fish fry reaction (Fri Jul 24)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f14"
+      ],
+      "note": "details: fried perch and hush puppies, cramps, sulfur burps, up half the night; greasy food hasn't agreed with her since starting the weekly shot"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "attributes her fatty-food reaction to the GLP-1 slowing stomach emptying; general advice"
+    }
+  ]
+}

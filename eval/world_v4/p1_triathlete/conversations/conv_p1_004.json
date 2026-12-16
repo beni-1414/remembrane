@@ -1,0 +1,108 @@
+{
+  "id": "conv_p1_004",
+  "persona": "p1_triathlete",
+  "date": "2026-06-10",
+  "source_app": "general_assistant",
+  "title": "Reworking the rest of the week",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "can you rework the rest of my week? left calf's been tight since yesterday's track (the 6x1k). nothing dramatic, walking's fine, but I'd rather skip the run thursday"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sensible call. Here's a reshuffle that keeps the volume but takes the run intensity out for a few days:\n\n**Wed** – 07:00 swim 2.5 km (as planned)\n**Thu** – 07:00 masters swim · replace the run with 45' easy spin\n**Fri** – 06:45 trainer 75' sweet spot (as planned)\n**Sat** – long ride 3h Z2\n**Sun** – long run, but cap it at 60' easy on soft surface (Carretera de les Aigües is ideal) and stop if the calf tightens up\n\nIf it's still tight by Saturday I'd swap Sunday's run for an extra hour on the bike. And if it gets worse rather than better, get it looked at."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yeah makes sense. nil tore his calf last year doing exactly this kind of session and was out like 2 months so I'm being careful lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Being careful is the right instinct — a bit of tightness is a lot cheaper than a tear. Some easy calf raises and foam rolling over the next few days won't hurt either. Want me to update the calendar events?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes pls"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Updating Thursday and Sunday.",
+      "tool_calls": [
+        {
+          "name": "calendar_update_event",
+          "arguments": {
+            "id": "evt_8f21e",
+            "title": "TRI – Easy spin 45' (calf)",
+            "start": "2026-06-11T18:30",
+            "end": "2026-06-11T19:15"
+          }
+        },
+        {
+          "name": "calendar_update_event",
+          "arguments": {
+            "id": "evt_8f221",
+            "title": "TRI – Long run 60' easy, soft surface",
+            "start": "2026-06-14T08:30",
+            "end": "2026-06-14T09:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "calendar_update_event",
+      "content": "{\"id\": \"evt_8f21e\", \"status\": \"updated\", \"title\": \"TRI – Easy spin 45' (calf)\"}"
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "calendar_update_event",
+      "content": "{\"id\": \"evt_8f221\", \"status\": \"updated\", \"title\": \"TRI – Long run 60' easy, soft surface\"}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Both updated."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f053"
+      ],
+      "note": "passing: left calf tight since Tuesday's 6x1k track session; skips Thursday's run"
+    },
+    {
+      "message_id": "m2",
+      "assistant_suggestion": true,
+      "note": "assistant's reshuffle: easy spin instead of the run, cap the long run, swap to bike if still tight"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f034"
+      ],
+      "distractor": "other_person",
+      "note": "clubmate Nil's calf tear last year (other person, same body site)"
+    },
+    {
+      "message_id": "m4",
+      "assistant_suggestion": true,
+      "note": "assistant suggests calf raises and foam rolling"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

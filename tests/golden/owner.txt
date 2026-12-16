@@ -1,0 +1,48 @@
+Back strain · active · last news 19 Nov 2026
+  19 Nov 2026 · no date given · patient (running app): a bit better — "back's a bit better"
+  14 Nov 2026 · patient (running app): still sore on stairs — "still sore on stairs"
+  1 Sep 2026 · patient (running app), reporting physiotherapist: lifting a box — "physio says I strained my back lifting a box"
+  ibuprofen — taken for — Back strain · note: "helped a bit; needed more"
+
+Family history: Breast cancer in mother, from age 52
+  1 Mar 2026 · patient (running app): present — "my mum had breast cancer at 52"
+
+Chest pain on exertion · absent · last news 2 Oct 2026
+  2 Oct 2026 · patient (running app): not present — "No."
+
+Depression · active · last news 1 Mar 2024
+  1 Mar 2024 · clinical record: present
+  sertraline — taken for — Depression
+
+HbA1c · latest 5.7 % on 10 Jan 2026
+  10 Jan 2026 · clinical record: 5.7 %
+  10 Jan 2025 · clinical record: 5.8 %
+  10 Jan 2024 · clinical record: 6.0 %
+  10 Jan 2023 · clinical record: 6.1 %
+  +2 earlier mentions since 2021
+
+ibuprofen · status unknown · last news 12 Sep 2026
+  12 Sep 2026 · patient (running app): taking; 800 mg — "upped it to 800"
+  1 Sep 2026 · patient (running app): taking; 400 mg — "taking 400 of ibuprofen"
+  Stomach burning — due to — ibuprofen · note: "pretty sure"
+  ibuprofen — taken for — Back strain · note: "helped a bit; needed more"
+
+Knee MRI · planned, not confirmed · last news 3 Nov 2026
+  3 Nov 2026 · patient (running app): planned — "MRI booked for the 3rd"
+
+Running · active · last news 16 Nov 2026
+  16 Nov 2026 · patient (running app): 5 km, easy — "did an easy 5k"
+
+sertraline · contested · last news 1 Jun 2026
+  1 Jun 2026 · patient (running app): stopped — "I stopped the sertraline in June"
+  1 Mar 2024 · clinical record: taking; 50 mg daily
+  Short sleep — associated with — sertraline
+  sertraline — taken for — Depression
+
+Short sleep · active · last news 10 Nov 2026
+  10 Nov 2026 · patient (running app): about 5 hours a night — "…"
+  Short sleep — associated with — sertraline
+
+Stomach burning · active · last news 15 Nov 2026
+  17 Nov 2026 · said "since the weekend" · patient (running app): present — "my stomach has been burning since the weekend"
+  Stomach burning — due to — ibuprofen · note: "pretty sure"

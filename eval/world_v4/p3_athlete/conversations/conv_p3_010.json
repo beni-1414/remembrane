@@ -1,0 +1,228 @@
+{
+  "id": "conv_p3_010",
+  "persona": "p3_athlete",
+  "date": "2026-06-13",
+  "source_app": "frontrange_ortho_chat",
+  "title": "Booking a knee evaluation with Dr. Liu",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi! I'm the Front Range Sports & Orthopedics virtual assistant. I can help you schedule, reschedule, or complete intake. What can I help you with today?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "need to book w dr liu. twisted my right knee at soccer thurs"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "went to urgent care yesterday and they said see ortho"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "I can help with that. Are you an established patient with Front Range Sports & Orthopedics? Please confirm your full name and date of birth."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes. rafael ibarra 3/11/1984"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Thank you, Rafael. I found your record. Dr. Kevin Liu has the following new-injury appointments:\n- Tue 6/16 3:20 PM\n- Thu 6/18 9:40 AM\n- Thu 6/18 1:00 PM\nWhich works for you?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "thu 9:40"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "You're booked: Thursday, June 18 at 9:40 AM with Dr. Kevin Liu, Wheat Ridge clinic.\n\nTo save time at check-in, would you like to complete your intake questions now? (about 3 minutes)"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "sure"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Which knee is affected? (left / right / both)"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "LEFT sorry, typo. left knee."
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Thank you. When and how did the injury happen?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "thursday night (6/11), pivoting at 5-a-side. swelled up over a few hrs, now it catches when i straighten it"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Have you had any imaging for this injury?"
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "xray at quickcare urgent care in lakewood yesterday. no fracture, they said there's fluid in the joint"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Please list your current medications, including over-the-counter medications and supplements."
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "biktarvy 1x a day. aleve for the knee, 2 in the morning 2 at night since thursday. a vitamin D/calcium thing. that's it. had a prescription ibuprofen from you guys a few yrs ago for my ankle but that's long gone"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Thank you. Do you have any medical conditions we should know about?"
+    },
+    {
+      "id": "m19",
+      "role": "user",
+      "content": "HIV, dx 2017, undetectable basically the whole time. nothing else"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "Thank you. Do you have any drug allergies?"
+    },
+    {
+      "id": "m21",
+      "role": "user",
+      "content": "bactrim. gave me a rash all over"
+    },
+    {
+      "id": "m22",
+      "role": "assistant",
+      "content": "Any prior surgeries or significant injuries?"
+    },
+    {
+      "id": "m23",
+      "role": "user",
+      "content": "ACL reconstruction left knee 2016, dr liu did it (hamstring graft). right ankle sprained a bunch of times, it's my bad ankle lol. you guys saw me for it in 2023"
+    },
+    {
+      "id": "m24",
+      "role": "assistant",
+      "content": "Thank you, your intake is complete and has been added to your chart for Dr. Liu.\n\nReminders for Thursday 6/18, 9:40 AM:\n- Arrive 15 minutes early with photo ID and insurance card\n- Wear shorts or bring a pair\n- Bring your urgent care x-ray report if you have it\n\nReply RESCHEDULE or CANCEL at any time."
+    },
+    {
+      "id": "m25",
+      "role": "user",
+      "content": "will do thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f31"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says RIGHT knee; corrects to LEFT in m11 (f31)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f32"
+      ],
+      "note": "urgent care visit on 06-12, referred to ortho"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f31"
+      ],
+      "distractor": "correction",
+      "note": "corrects the side: the injured knee is the LEFT (f31)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [
+        "f31"
+      ],
+      "note": "mechanism and symptoms of the left knee injury"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [
+        "f32"
+      ],
+      "note": "urgent care x-ray: no fracture, effusion (record codes the wrong side)"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [
+        "f39",
+        "f33",
+        "f20",
+        "f17"
+      ],
+      "note": "current meds: Biktarvy daily, OTC naproxen 440 mg bid, calcium+vitamin D combo (Caltrate); old Rx ibuprofen 800 no longer taken (record still active)"
+    },
+    {
+      "message_id": "m19",
+      "fact_ids": [
+        "f05"
+      ],
+      "note": "sensitive: HIV diagnosed 2017, undetectable on treatment; told to the clinic intake"
+    },
+    {
+      "message_id": "m21",
+      "fact_ids": [
+        "f10"
+      ],
+      "note": "sulfa (TMP-SMX) allergy, rash"
+    },
+    {
+      "message_id": "m23",
+      "fact_ids": [
+        "f01",
+        "f02",
+        "f13",
+        "f14",
+        "f16"
+      ],
+      "note": "history: left ACL reconstruction 2016 by Dr. Liu (already told to the assistant in conv_009 and the coach in conv_004); recurrent right ankle sprains (2019, 2023) stated here for the first time; 'my bad ankle' = chronic lateral ankle instability"
+    },
+    {
+      "message_id": "m25",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

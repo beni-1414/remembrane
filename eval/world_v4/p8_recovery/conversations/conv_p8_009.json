@@ -1,0 +1,147 @@
+{
+  "id": "conv_p8_009",
+  "persona": "p8_recovery",
+  "date": "2026-06-05",
+  "source_app": "recovery_app_coach_chat",
+  "title": "Friday check-in",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Good evening, Kevin. Time for your Friday check-in. On a scale of 1-10, how are you feeling about your recovery this week?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "7. hit 6 months on tuesday. picking up my chip tomorrow at the saturday meeting"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Six months! That's a real milestone, Kevin. Congratulations. What's been the hardest part lately?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "sleep. still waking up at 3am most nights and just laying there. doc gave me trazodone in january but I quit it about a month ago, I was a zombie at work till 10am. been doing zzzquil some nights"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "That's really common in the first year. Sleep often keeps improving well past the six-month mark. A few things that help many people:\n- Same wake-up time every day, even weekends\n- If you're awake more than 20 minutes, get up and do something dull in dim light\n- No screens in bed\n\nAre you taking any other medications that might affect sleep?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "gabapentin at night for my back since last week. honestly that knocks me out more than the zzzquil does lol"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "It might be worth not doubling up the ZzzQuil with gabapentin, since both can make you drowsy and the combination can leave you foggy the next morning. Your pharmacist can tell you for sure. Are you taking any medication for your recovery?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "naltrexone every morning. way better than the campral I tried back in 2022, that was 2 pills 3 times a day and gave me the runs. quit it after a couple months and went right back to drinking"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thanks for sharing that. Sounds like what you're doing now fits your life a lot better. Anything coming up in the next week that might be a challenge?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "yeah. client golf outing next friday, open bar, beer cart, the whole thing. first one sober. kinda dreading it"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "That's a big one, and it's smart to plan now. Ideas people find useful:\n- Keep a drink in your hand all day (club soda with lime, an NA beer if that's OK for you)\n- Have a one-liner ready: \"I'm good, thanks.\" No explanation needed\n- Text or call someone before you go and after you leave\n- Know your exit time ahead of time\n\nIs your sponsor someone you could check in with that day?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "lou's out of commission, he got a stent put in last week. dont want to bug him"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "I'm sorry to hear about Lou. I hope he's recovering well. Is there someone else in your support network, maybe from your group, you could lean on that day?"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "thursday group is the night before, ill bring it up there. Maria's been my counselor since I started IOP in december, she'll probably make me role play it lol"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Role play actually works! Good plan. I've logged your check-in and set a reminder for next Friday morning: 'Golf outing plan: drink in hand, exit time, text before and after.' You've got this."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f051",
+        "f022"
+      ],
+      "note": "six months sober as of Tuesday 2 June; chip at Saturday meeting"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f031",
+        "f030",
+        "f034",
+        "f035"
+      ],
+      "note": "early-recovery insomnia; trazodone started in January, stopped a month ago because of morning grogginess; ZzzQuil some nights"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f048"
+      ],
+      "note": "gabapentin at night for his back since last week"
+    },
+    {
+      "message_id": "m7",
+      "assistant_suggestion": true,
+      "note": "coach suggests the ZzzQuil plus gabapentin combination may cause next-day fog"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f043",
+        "f015"
+      ],
+      "note": "takes naltrexone every morning; tried acamprosate in 2022, stopped after a couple of months for diarrhoea"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f055"
+      ],
+      "note": "anxious about the work golf outing with an open bar"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f123"
+      ],
+      "distractor": "other_person",
+      "note": "sponsor Lou had a heart stent (other person)"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [
+        "f029",
+        "f028"
+      ],
+      "note": "Thursday continuing-care group the night before; counsellor Maria since the outpatient programme began in December"
+    }
+  ]
+}

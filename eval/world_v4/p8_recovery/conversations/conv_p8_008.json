@@ -1,0 +1,88 @@
+{
+  "id": "conv_p8_008",
+  "persona": "p8_recovery",
+  "date": "2026-06-03",
+  "source_app": "general_assistant",
+  "title": "Kayla's job offer and apartment budget",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "kayla got the job!! civil engineering firm in philly, starts aug 17. 62k. she's looking at apartments, can you help me figure out what she can afford"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Congratulations to Kayla! On $62,000 gross in Philadelphia, rough monthly take-home after federal, PA and Philly wage tax, Social Security/Medicare and a modest 401(k) contribution is around $3,650-3,750.\n\nCommon guidelines:\n- 30% of gross: about $1,550/month rent\n- Stricter (25% of take-home): about $925\n\nRealistically, if she wants to live alone in a decent neighborhood, $1,300-1,550 is the range where she can still save and pay her loans. Does she have student loans, and will she have a car?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "loans about 280/mo starting in nov. keeping her civic. she found a 1br on girard ave for 1650, says its perfect"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "$1,650 is about 32% of gross. Doable but tight with $280 in loans plus car insurance, which is expensive in Philly, and parking. Many Philly landlords also want income of 40x the rent ($66,000), so she may need a guarantor at $62,000."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yeah the landlord wants a cosigner. me or denise. is that dumb"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Not dumb, but go in with eyes open. Co-signing means you're fully on the hook for the whole lease, not just her share, and it can show on your credit and affect borrowing for the length of the lease. Ways to limit it:\n- Co-sign a 12-month lease only, not auto-renewing\n- Ask whether the landlord accepts a guarantor service (like TheGuarantors) instead\n- Agree with Kayla upfront what happens if she loses the job or wants to move"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok. we're already stretched with the 401k loan and ryan's travel ball, so I'll ask about the guarantor thing. also I'm the uber for everything rn bc ryan's still limping around from spraining his ankle at the tournament lol"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Makes sense. Want me to draft a short message Kayla can send the landlord asking whether they accept a guarantor company in place of a parent co-signer? And hope Ryan's ankle heals up before the summer season gets going."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yes draft it, ill send it to her"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Here you go: 'Hi, I'm very interested in the 1BR on Girard Ave. My offer letter is for $62,000 starting Aug 17. Would you accept a lease guarantee from a guarantor company such as TheGuarantors or Leap instead of a personal co-signer? I'm happy to send my offer letter and credit report. Thank you, Kayla Dombrowski'"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f122"
+      ],
+      "note": "son Ryan sprained his ankle at the tournament (other person); family finances"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

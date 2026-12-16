@@ -1,0 +1,2121 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221",
+   "resource": {
+    "birthDate": "1994-02-17",
+    "gender": "female",
+    "id": "e00b1038-35af-5f20-b977-2533ec810221",
+    "name": [
+     {
+      "family": "Reyes",
+      "given": [
+       "Natalie"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "K35.80",
+       "display": "Acute appendicitis (laparoscopic appendectomy)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "85189001",
+       "display": "Acute appendicitis (laparoscopic appendectomy)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Acute appendicitis (laparoscopic appendectomy)"
+    },
+    "id": "d947add0-3c5f-50bd-9174-15cb3b282f25",
+    "onsetDateTime": "2017-08-21",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S93.401A",
+       "display": "Sprain of right ankle",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "44465007",
+       "display": "Sprain of right ankle",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sprain of right ankle"
+    },
+    "id": "682c4a81-fe13-576b-acd9-96e55d3fdd77",
+    "onsetDateTime": "2019-04-13",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E61.1",
+       "display": "Iron deficiency without anemia",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "234340006",
+       "display": "Iron deficiency without anemia",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Iron deficiency without anemia"
+    },
+    "id": "4de9c609-5e8f-5b31-84ff-7d1268b80849",
+    "onsetDateTime": "2020-02-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E06.3",
+       "display": "Hypothyroidism due to Hashimoto's thyroiditis",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "21983002",
+       "display": "Hypothyroidism due to Hashimoto's thyroiditis",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hypothyroidism due to Hashimoto's thyroiditis"
+    },
+    "id": "80265f14-be17-5efd-b8ce-4684b4cc8e5b",
+    "onsetDateTime": "2021-03-09",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O03.9",
+       "display": "Complete spontaneous abortion, early pregnancy loss at about 7 weeks",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "156073000",
+       "display": "Complete spontaneous abortion, early pregnancy loss at about 7 weeks",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Complete spontaneous abortion, early pregnancy loss at about 7 weeks"
+    },
+    "id": "ce8d3056-6518-5fe4-8603-fb6b80fe8577",
+    "onsetDateTime": "2024-11-04",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "Z33.1",
+       "display": "Pregnant state (G2P0, LMP 2025-12-08, EDD 2026-09-14)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "77386006",
+       "display": "Pregnant state (G2P0, LMP 2025-12-08, EDD 2026-09-14)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Pregnant state (G2P0, LMP 2025-12-08, EDD 2026-09-14)"
+    },
+    "id": "2d9e347b-1378-57c1-a18b-7957009db3da",
+    "onsetDateTime": "2026-01-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O21.9",
+       "display": "Nausea and vomiting of pregnancy",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "1296685008",
+       "display": "Nausea and vomiting of pregnancy",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Nausea and vomiting of pregnancy"
+    },
+    "id": "9b27f82d-5e37-5fa5-9f16-a88f5eeecc5c",
+    "onsetDateTime": "2026-02-03",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O99.281",
+       "display": "Hypothyroidism complicating pregnancy",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "428165003",
+       "display": "Hypothyroidism complicating pregnancy",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Hypothyroidism complicating pregnancy"
+    },
+    "id": "1d965a4f-d3e4-56ab-a6e7-0c7d57d3fa20",
+    "onsetDateTime": "2026-01-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O24.414",
+       "display": "Gestational diabetes mellitus in pregnancy, insulin controlled",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "11687002",
+       "display": "Gestational diabetes mellitus in pregnancy, insulin controlled",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Gestational diabetes mellitus in pregnancy, insulin controlled"
+    },
+    "id": "f2218dd9-fd85-5cb9-9dee-f70ffc809ce0",
+    "onsetDateTime": "2026-06-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O99.013",
+       "display": "Anemia complicating pregnancy, third trimester (iron deficiency)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "199248002",
+       "display": "Anemia complicating pregnancy, third trimester (iron deficiency)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Anemia complicating pregnancy, third trimester (iron deficiency)"
+    },
+    "id": "97f485f5-c355-56e5-95f8-c014d8b85a1b",
+    "onsetDateTime": "2026-06-30",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "G56.03",
+       "display": "Carpal tunnel syndrome, bilateral upper limbs",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "57406009",
+       "display": "Carpal tunnel syndrome, bilateral upper limbs",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Carpal tunnel syndrome, bilateral upper limbs"
+    },
+    "id": "077b62a0-b78e-56de-82fd-095f75b5dab5",
+    "onsetDateTime": "2026-07-27",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O26.893",
+       "display": "Pregnancy-related pelvic girdle pain, third trimester",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "703619001",
+       "display": "Pregnancy-related pelvic girdle pain, third trimester",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Pregnancy-related pelvic girdle pain, third trimester"
+    },
+    "id": "36af57ed-0f87-5d08-9dcf-01db58b06aee",
+    "onsetDateTime": "2026-07-27",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "Z37.0",
+       "display": "Single live birth; vaginal delivery after induction of labor at 39w2d",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "169826009",
+       "display": "Single live birth; vaginal delivery after induction of labor at 39w2d",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Single live birth; vaginal delivery after induction of labor at 39w2d"
+    },
+    "id": "b59ee8b1-058b-50a2-b2e3-2aee306ec6bb",
+    "onsetDateTime": "2026-09-09",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O70.1",
+       "display": "Second degree perineal laceration during delivery",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "6234006",
+       "display": "Second degree perineal laceration during delivery",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Second degree perineal laceration during delivery"
+    },
+    "id": "71650851-f3a4-5917-9647-66504bafbd13",
+    "onsetDateTime": "2026-09-09",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "O91.22",
+       "display": "Nonpurulent mastitis associated with lactation, right breast",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "86216003",
+       "display": "Nonpurulent mastitis associated with lactation, right breast",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Nonpurulent mastitis associated with lactation, right breast"
+    },
+    "id": "2393f801-06aa-5ba1-87bc-5bae44f7003a",
+    "onsetDateTime": "2026-10-03",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2020-02-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "cc069306-6467-5c0f-8946-55c1a820a717",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310325",
+       "display": "ferrous sulfate 325 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ferrous sulfate 325 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Megan Albright"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2021-04-01",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every morning on an empty stomach"
+     }
+    ],
+    "id": "3a04c71e-9010-5c4a-bb09-0a0b46029a56",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966221",
+       "display": "levothyroxine sodium 0.05 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.05 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Megan Albright"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2021-06-17",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every morning on an empty stomach"
+     }
+    ],
+    "id": "383087e8-8c43-5f2f-aab6-dadab6dbe915",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966222",
+       "display": "levothyroxine sodium 0.075 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.075 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Megan Albright"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-06-10",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "c1385f53-d1f6-5ebb-ae33-a1dcd1e7df4e",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1100262",
+       "display": "ascorbic acid 120 MG / calcium citrate 125 MG / cholecalciferol 400 UNT / folic acid 1 MG / iron carbonyl 20 MG / pyridoxine hydrochloride 25 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ascorbic acid 120 MG / calcium citrate 125 MG / cholecalciferol 400 UNT / folic acid 1 MG / iron carbonyl 20 MG / pyridoxine hydrochloride 25 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Megan Albright"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-02-03",
+    "dosageInstruction": [
+     {
+      "text": "2 tablets by mouth at bedtime; may add 1 tablet in the morning"
+     }
+    ],
+    "id": "e1062192-c5dd-57b4-ae56-46e6f95e6d6d",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1375948",
+       "display": "doxylamine succinate 10 MG / pyridoxine hydrochloride 10 MG Delayed Release Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "doxylamine succinate 10 MG / pyridoxine hydrochloride 10 MG Delayed Release Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-01-22",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every morning on an empty stomach"
+     }
+    ],
+    "id": "6a9852a0-d5cd-5b25-b132-e934faf678ce",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966253",
+       "display": "levothyroxine sodium 0.088 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.088 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-21",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every morning on an empty stomach"
+     }
+    ],
+    "id": "4f85d2a9-180d-577e-8626-80c4d6d0ecdb",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "892246",
+       "display": "levothyroxine sodium 0.1 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.1 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-06-30",
+    "dosageInstruction": [
+     {
+      "text": "Inject 8 units under the skin at bedtime; adjust per OB instructions"
+     }
+    ],
+    "id": "aa9a5439-290c-514c-ac2e-8beab5527ae2",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "847199",
+       "display": "3 ML insulin isophane, human 100 UNT/ML Pen Injector [Humulin N]",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "3 ML insulin isophane, human 100 UNT/ML Pen Injector [Humulin N]"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-06-30",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily"
+     }
+    ],
+    "id": "dd398201-72e1-5284-b63b-6a1ecc155fc0",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310325",
+       "display": "ferrous sulfate 325 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ferrous sulfate 325 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-04",
+    "dosageInstruction": [
+     {
+      "text": "Inject 4 units under the skin 15 minutes before breakfast; adjust per OB instructions"
+     }
+    ],
+    "id": "d22dbe28-ebda-566c-9877-02c65a5b0c5b",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1652640",
+       "display": "3 ML insulin lispro 100 UNT/ML Pen Injector [Humalog]",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "3 ML insulin lispro 100 UNT/ML Pen Injector [Humalog]"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-09-11",
+    "dosageInstruction": [
+     {
+      "text": "Resume pre-pregnancy dose: 1 tablet by mouth every morning"
+     }
+    ],
+    "id": "238d0a62-efc0-5a4a-b1fe-90ae0090d117",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "966222",
+       "display": "levothyroxine sodium 0.075 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "levothyroxine sodium 0.075 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Priya Raman (hospitalist OB)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-09-11",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every 6 hours as needed for pain"
+     }
+    ],
+    "id": "e7840233-9b29-56d0-b64f-913d11e171ca",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "197806",
+       "display": "ibuprofen 600 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ibuprofen 600 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Priya Raman (hospitalist OB)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-09-11",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule by mouth twice daily as needed"
+     }
+    ],
+    "id": "73180e35-1a7b-5ef4-98e0-1f37d1f279d0",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1115005",
+       "display": "docusate sodium 100 MG Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "docusate sodium 100 MG Oral Capsule"
+    },
+    "requester": {
+     "display": "Dr. Priya Raman (hospitalist OB)"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-10-03",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule by mouth 4 times daily for 10 days"
+     }
+    ],
+    "id": "07dc0af9-8ae3-53c9-95b1-fbc1fe9deae8",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "309114",
+       "display": "cephalexin 500 MG Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "cephalexin 500 MG Oral Capsule"
+    },
+    "requester": {
+     "display": "Rachel Dunn, CNM"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-10-21",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth daily at the same time"
+     }
+    ],
+    "id": "e5e02913-71df-5778-90c9-8db5d7e923be",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "198042",
+       "display": "norethindrone 0.35 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "norethindrone 0.35 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Lauren Kessler"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "10180",
+       "display": "Sulfamethoxazole",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Sulfamethoxazole"
+    },
+    "criticality": "low",
+    "id": "6d9aa58c-564f-5753-be74-e6a8b132f187",
+    "patient": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "hives, diffuse rash (trimethoprim-sulfamethoxazole for UTI)"
+         }
+        ],
+        "text": "hives, diffuse rash (trimethoprim-sulfamethoxazole for UTI)"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2014-09-20",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2021-03-09",
+    "id": "5717bd9a-afb6-523b-91d6-b248ece2fc12",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 8.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Free T4",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Free T4"
+    },
+    "effectiveDateTime": "2021-03-09",
+    "id": "6ec992a5-9c1e-5394-b374-0e94e87964ef",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 0.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8099-4",
+       "display": "Thyroid peroxidase antibody",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Thyroid peroxidase antibody"
+    },
+    "effectiveDateTime": "2021-03-09",
+    "id": "ded203d2-4159-57bf-bcf1-0b513b1f0a0d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "IU/mL",
+     "value": 312.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2021-06-15",
+    "id": "36d55564-adfd-5d3f-b143-5de82535a0a0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 4.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2022-01-11",
+    "id": "3a6ef788-0ec0-505f-807c-8622cc4e40d1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2023-11-14",
+    "id": "9e7304c3-a5e9-51f6-b9e0-deb02a88ec1c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 1.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2025-06-10",
+    "id": "c11f6e00-58c5-54c4-9874-d61f74a11089",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 1.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "de8cbed6-d2c6-578a-a678-ad7dcb355073",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 3.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Free T4",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Free T4"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "8468197c-5d2a-5d34-b5c4-2403dae86eb9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 1.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2026-03-05",
+    "id": "f75cb6ae-fa5f-5533-8605-3a87021e430b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2026-05-19",
+    "id": "0987e049-a499-55a5-a6a4-fd92dc0cdf39",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 3.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Free T4",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Free T4"
+    },
+    "effectiveDateTime": "2026-05-19",
+    "id": "4ebb1372-decb-59a7-a3d5-4b9677f7b0c2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 0.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2026-07-14",
+    "id": "aebe22c8-c4d0-5423-96fc-bffafda4da68",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 1.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3024-7",
+       "display": "Free T4",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Free T4"
+    },
+    "effectiveDateTime": "2026-07-14",
+    "id": "23156fbe-c83c-5ab7-a0ec-fb88d5325536",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/dL",
+     "value": 1.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "3016-3",
+       "display": "TSH",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "TSH"
+    },
+    "effectiveDateTime": "2026-10-21",
+    "id": "1a3a829f-033a-5f02-8f27-13df966f211f",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mIU/L",
+     "value": 2.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin"
+    },
+    "effectiveDateTime": "2020-02-10",
+    "id": "8a047a72-2883-5c1b-98d8-2d6836899ef1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 18.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "effectiveDateTime": "2020-02-10",
+    "id": "84d5c6ea-bc64-535b-bb25-2f0bb436ac7c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 12.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin"
+    },
+    "effectiveDateTime": "2020-06-15",
+    "id": "df6eb9d1-fc9d-5077-9930-c9b62e0202f6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 41.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "106cf760-d9a2-5ec5-bf2d-1685779d01fe",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 12.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "88050e85-81e0-5c98-a2da-b9e5d3fa38bf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 31.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "effectiveDateTime": "2026-06-02",
+    "id": "8d4fa9ea-2ac7-52cd-9a5d-a80999a275a4",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 11.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "effectiveDateTime": "2026-06-30",
+    "id": "785ebb0f-db17-528f-abe5-2617ddbd8535",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 10.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin"
+    },
+    "effectiveDateTime": "2026-06-30",
+    "id": "c381928c-070b-555b-b595-bcdfbe279541",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 12.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "effectiveDateTime": "2026-09-10",
+    "id": "5b860409-94de-5e62-9da4-80c12b9b37ec",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 9.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin"
+    },
+    "effectiveDateTime": "2026-10-21",
+    "id": "4f99cd53-bb10-52b8-b1ad-af8b0ff13f0c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 11.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2276-4",
+       "display": "Ferritin",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Ferritin"
+    },
+    "effectiveDateTime": "2026-10-21",
+    "id": "b4d5eac4-9c94-5241-a5b6-c43c24260492",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 22.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2025-06-10",
+    "id": "4292f0d4-7b55-5070-ab05-6ccb9b1425d1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 5.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "4548-4",
+       "display": "Hemoglobin A1c",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin A1c"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "298d28c6-e90c-5799-8e79-194760bbf0c0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 5.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1504-0",
+       "display": "Glucose 1 hour post 50 g glucose challenge",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glucose 1 hour post 50 g glucose challenge"
+    },
+    "effectiveDateTime": "2026-06-02",
+    "id": "8ace8a77-1040-516d-b9c1-d889d47563f3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 156.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1558-6",
+       "display": "Fasting glucose (100 g OGTT, fasting)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Fasting glucose (100 g OGTT, fasting)"
+    },
+    "effectiveDateTime": "2026-06-09",
+    "id": "f4064732-d4d7-52b9-9a12-ae5c43150671",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 98.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1501-6",
+       "display": "Glucose 1 hour post 100 g glucose PO",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glucose 1 hour post 100 g glucose PO"
+    },
+    "effectiveDateTime": "2026-06-09",
+    "id": "dd2ad08c-c562-5e6d-acf5-a89c2a29ff84",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 192.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1514-9",
+       "display": "Glucose 2 hours post 100 g glucose PO",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glucose 2 hours post 100 g glucose PO"
+    },
+    "effectiveDateTime": "2026-06-09",
+    "id": "6661dfa2-b79b-5423-a087-eaf87be4ff5d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 171.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1530-5",
+       "display": "Glucose 3 hours post 100 g glucose PO",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glucose 3 hours post 100 g glucose PO"
+    },
+    "effectiveDateTime": "2026-06-09",
+    "id": "699eeea3-25ee-58b8-a6dd-19c2ff57e247",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 128.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1558-6",
+       "display": "Fasting glucose (postpartum day 1)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Fasting glucose (postpartum day 1)"
+    },
+    "effectiveDateTime": "2026-09-10",
+    "id": "6b73cb0f-28bb-53a0-833b-b9dcd8e10376",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 84.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "882-1",
+       "display": "ABO and Rh group",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "ABO and Rh group"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "4fe6b3ab-a54e-5897-a34d-6f3a2156d856",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "O Rh positive"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "890-4",
+       "display": "Blood group antibody screen",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Blood group antibody screen"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "98db0804-8098-54e3-b35e-30e0032e67ef",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "negative"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "25514-1",
+       "display": "Rubella virus IgG Ab",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Rubella virus IgG Ab"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "5dcbf604-084e-55bd-a8dc-ee8e6885103a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "immune"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "5196-1",
+       "display": "Hepatitis B virus surface Ag",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hepatitis B virus surface Ag"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "1b3ec6bb-9de2-54c4-aa2b-44284519c351",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "nonreactive"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "56888-1",
+       "display": "HIV 1+2 Ab + HIV1 p24 Ag",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "HIV 1+2 Ab + HIV1 p24 Ag"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "95cc3854-7c51-54c9-ac63-3243c3688c05",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "nonreactive"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "20507-0",
+       "display": "Reagin Ab (RPR)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Reagin Ab (RPR)"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "5ea5eba0-265a-5d0e-9547-47e562e9be5c",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "nonreactive"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "630-4",
+       "display": "Bacteria identified in Urine by Culture",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Bacteria identified in Urine by Culture"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "b6868140-2967-5cba-96c7-af112c2d970e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "no growth"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "11727-5",
+       "display": "Fetal body weight estimated by US (36w1d)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Fetal body weight estimated by US (36w1d)"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "e374b2db-230a-5184-a0f4-e0e1eb492f34",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "g",
+     "value": 2980.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "80415-3",
+       "display": "Fetal body weight growth percentile (Hadlock)",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Fetal body weight growth percentile (Hadlock)"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "52c19b36-eba9-5380-8ae6-023642f1fcf6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 58.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "72607-5",
+       "display": "Group B Streptococcus (S. agalactiae) culture, vaginal-rectal",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Group B Streptococcus (S. agalactiae) culture, vaginal-rectal"
+    },
+    "effectiveDateTime": "2026-08-18",
+    "id": "9197d501-5344-5643-8b9a-32b6701ed6ef",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "negative"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2106-3",
+       "display": "Choriogonadotropin (pregnancy test) [Presence] in Urine",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Choriogonadotropin (pregnancy test) [Presence] in Urine"
+    },
+    "effectiveDateTime": "2026-01-20",
+    "id": "4d48cbc3-dd35-531b-845f-d7bfa03abe6b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueString": "positive"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "71354-5",
+       "display": "Edinburgh Postnatal Depression Scale total score",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Edinburgh Postnatal Depression Scale total score"
+    },
+    "effectiveDateTime": "2026-10-21",
+    "id": "607638b4-f654-530a-9366-66afa2e92e3e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:e00b1038-35af-5f20-b977-2533ec810221"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 6.0
+    }
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

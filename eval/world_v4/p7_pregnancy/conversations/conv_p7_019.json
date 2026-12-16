@@ -1,0 +1,99 @@
+{
+  "id": "conv_p7_019",
+  "persona": "p7_pregnancy",
+  "date": "2026-07-13",
+  "source_app": "general_assistant",
+  "title": "Dan's trip to Asheville",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "dan is driving to asheville tomorrow early for his dad's knee replacement, back friday. i'm staying here (appts + work). help me not starve: easy meals for 4 nights, just me"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Four nights solo, sticking with your plan from last month (protein plus a measured portion of carbs), with as little cooking as possible:\n\n- **Mon:** sheet-pan chicken thighs, peppers and onions; 2 corn tortillas. Make double.\n- **Tue:** leftover chicken as a salad bowl with black beans, avocado, salsa\n- **Wed:** salmon (10 min in the air fryer), roasted broccoli, 1/2 cup brown rice\n- **Thu:** eggs and veggie scramble with a tortilla, or takeout fajitas (skip the rice, double the veg)\n\nGrocery list: 2 lb chicken thighs, 2 salmon fillets, peppers, onions, broccoli, avocados, black beans, eggs, salsa, corn tortillas, brown rice, cheese sticks and apples for snacks."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "great. and set a reminder at 9:45pm every night for my bedtime snack + insulin, dan usually nags me. it's 10 units now since last week"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Setting a nightly reminder.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Bedtime snack + insulin (10 units)",
+            "time": "21:45",
+            "repeat": "daily",
+            "start": "2026-07-13",
+            "end": "2026-07-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"id\": \"rem_90215\", \"title\": \"Bedtime snack + insulin (10 units)\", \"time\": \"21:45\", \"repeat\": \"daily\", \"start\": \"2026-07-13\", \"end\": \"2026-07-17\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Done: \"Bedtime snack + insulin (10 units)\" at 9:45 PM every night through Friday. Since you'll be alone, it's worth keeping glucose tabs or juice on your nightstand, just in case of a low overnight."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "good call. also linda is freaking out about being his only caregiver after, she can't lift him. any ideas for help at home after a knee replacement"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Some things that help a lot in the first two weeks after a knee replacement:\n- **Home health PT**: often ordered by the surgeon for the first week or two; worth asking the hospital's discharge planner tomorrow.\n- **Equipment**: a walker, raised toilet seat, shower chair and a grabber. Many hospitals send people home with a list; medical supply stores rent them.\n- **First floor setup**: if their bedroom is upstairs, a recliner downstairs for a week or two.\n- **Ice machine**: a cold-therapy unit makes a real difference with swelling.\n- **Dan staying through the first few days**, which he's already doing, is the biggest help.\n\nLinda shouldn't be lifting him; he should be getting up with the walker himself, which the PT will teach before discharge."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "ill send her that. dan's mom is a lot but she means well lol"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f98"
+      ],
+      "distractor": "other_person",
+      "note": "father-in-law's knee replacement tomorrow"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f47"
+      ],
+      "note": "NPH now 10 units at bedtime"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "assistant's advice to keep fast sugar nearby"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "conv_p3_019",
+  "persona": "p3_athlete",
+  "date": "2026-07-24",
+  "source_app": "work_agent",
+  "title": "Covering Brandon's frozen categories",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "brandon's out on medical leave til early sept (back surgery, he had the microdiscectomy on the 13th). gail wants me + aisha to split his frozen categories. pull his category list + their weekly volume"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling the subcategories assigned to Brandon.",
+      "tool_calls": [
+        {
+          "name": "snowflake_query",
+          "arguments": {
+            "sql": "SELECT subcategory, ROUND(AVG(weekly_units)) AS avg_weekly_units, COUNT(DISTINCT sku) AS skus FROM planning.planner_assignments a JOIN planning.weekly_volume v USING(subcategory) WHERE a.planner='bnoonan' AND v.week_start >= DATEADD(week,-13,CURRENT_DATE) GROUP BY 1 ORDER BY 2 DESC"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "snowflake_query",
+      "content": "{\"columns\": [\"subcategory\", \"avg_weekly_units\", \"skus\"], \"rows\": [[\"FROZEN MEALS\", 41200, 186], [\"FROZEN PIZZA\", 28900, 74], [\"ICE CREAM\", 26400, 112], [\"FROZEN VEG\", 19800, 95], [\"FROZEN BREAKFAST\", 11300, 48], [\"NOVELTIES\", 9700, 61]], \"row_count\": 6}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Brandon's frozen portfolio (13-week averages):\n\n| Subcategory | Avg weekly units | SKUs |\n|---|---|---|\n| Frozen meals | 41,200 | 186 |\n| Frozen pizza | 28,900 | 74 |\n| Ice cream | 26,400 | 112 |\n| Frozen veg | 19,800 | 95 |\n| Frozen breakfast | 11,300 | 48 |\n| Novelties | 9,700 | 61 |\n\nTotal ~137K units/week, 576 SKUs."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "split it so aisha gets ice cream + frozen veg + novelties, i take meals, pizza, breakfast. what's the split"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "That gives:\n\n- **Aisha**: ice cream + frozen veg + novelties = 55,900 units/week (41%), 268 SKUs\n- **You**: meals + pizza + breakfast = 81,400 units/week (59%), 308 SKUs\n\nYou'd carry more volume, but Aisha gets ice cream, which is the most volatile in summer (and the source of the DOH spike). Roughly balanced on effort."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "fine. draft a note to the team. keep brandon's medical stuff out of it, just 'on leave'"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Draft:\n\n> Hi team,\n>\n> While Brandon is on leave through early September, Aisha and I are covering his frozen categories:\n> - **Aisha**: ice cream, frozen veg, novelties\n> - **Rafa**: frozen meals, pizza, breakfast\n>\n> Please send questions on those categories to us directly. Brandon's weekly review moves to Thursdays at 2 pm, which Aisha and I will run.\n>\n> Thanks,\n> Rafa"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "also gail cc'd everyone saying 'coverage won't impact deliverables'. it will. add a line that the promo-lift model slips 2 weeks. diplomatically"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Added before the sign-off:\n\n> To make room for the extra categories, the promo-lift model will move from Aug 7 to Aug 21. I'll keep the S&OP inputs on schedule.\n\nFactual, no pushback on Gail's note, but the slip is on the record. Send to #demand-planning and Gail?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "send to the team list, cc gail"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "demand-planning@hpp.example"
+            ],
+            "cc": [
+              "gail.hammond@hpp.example"
+            ],
+            "subject": "Frozen coverage while Brandon is on leave",
+            "body": "(draft above with promo-lift line)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"sent_at\": \"2026-07-24T11:05:12-06:00\", \"recipients\": 9}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Sent to the demand planning list (9 people) with Gail cc'd."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f51"
+      ],
+      "distractor": "other_person",
+      "note": "coworker Brandon on medical leave after a lumbar microdiscectomy"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

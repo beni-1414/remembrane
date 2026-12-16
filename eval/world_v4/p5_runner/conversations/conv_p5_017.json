@@ -1,0 +1,152 @@
+{
+  "id": "conv_p5_017",
+  "persona": "p5_runner",
+  "date": "2026-07-08",
+  "source_app": "work_agent",
+  "title": "Catch-up summary after PTO",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "back from the long weekend + 2 days pto. catch me up: anything in #analytics, #data-eng, or DMs that needs me, and my open tickets"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling Slack and Jira since Thursday afternoon.",
+      "tool_calls": [
+        {
+          "name": "search_slack",
+          "arguments": {
+            "channels": [
+              "#analytics",
+              "#data-eng",
+              "dm"
+            ],
+            "after": "2026-07-02T17:00",
+            "mentions_or_keywords": [
+              "tessa",
+              "@analytics",
+              "QBR",
+              "EXP-218",
+              "churn"
+            ]
+          }
+        },
+        {
+          "name": "list_tickets",
+          "arguments": {
+            "assignee": "tessa.marlowe",
+            "status": [
+              "To Do",
+              "In Progress",
+              "In Review"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "search_slack",
+      "content": "{\"matches\": [{\"channel\": \"#data-eng\", \"user\": \"felipe.arroyo\", \"ts\": \"2026-07-06 09:12\", \"text\": \"Raj's son arrived early this morning!! Only 31 weeks so he's in the NICU but Raj says he's a fighter. Raj is out on leave starting today, probably for a while. Let's cover his stuff.\"}, {\"channel\": \"#analytics\", \"user\": \"corinne.vos\", \"ts\": \"2026-07-06 14:30\", \"text\": \"Reminder QBR numbers are due to me 7/22 for a dry run, deck to execs 7/24. @tessa can you confirm you're on track when you're back?\"}, {\"channel\": \"dm\", \"user\": \"nina.cho\", \"ts\": \"2026-07-07 11:02\", \"text\": \"safari polyfill shipped friday, can we start the EXP-218 safari holdout monday 7/13? need you to confirm the exposure event is firing first\"}, {\"channel\": \"#analytics\", \"user\": \"marcus.lee\", \"ts\": \"2026-07-07 16:45\", \"text\": \"corinne gave me loyalty pricing, @tessa thanks for the rec, might bug you for the subscription tables\"}], \"total\": 4}"
+    },
+    {
+      "id": "m4",
+      "role": "tool",
+      "name": "list_tickets",
+      "content": "{\"tickets\": [{\"key\": \"DATA-1203\", \"title\": \"Weekly churn monitor - add paused-subscriber series\", \"status\": \"In Progress\", \"due\": \"2026-07-10\"}, {\"key\": \"DATA-1219\", \"title\": \"QBR Q2: subscriber + retention metrics\", \"status\": \"To Do\", \"due\": \"2026-07-22\"}, {\"key\": \"DATA-1224\", \"title\": \"EXP-218 Safari holdout: validate exposure logging\", \"status\": \"To Do\", \"due\": \"2026-07-13\"}, {\"key\": \"DATA-1198\", \"title\": \"Promo cohort retention (SPRING40/FREESHIP) final\", \"status\": \"In Review\", \"reviewer\": \"raj.mehta\"}], \"total\": 4}"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Here's what you missed:\n\n**Needs you**\n- **Corinne:** QBR numbers due to her **7/22** for a dry run (deck to execs 7/24). She asked you to confirm you're on track.\n- **Nina:** the Safari polyfill shipped Friday; she wants to start the EXP-218 Safari holdout **Mon 7/13** once you confirm `checkout_viewed` fires. (DATA-1224, due 7/13)\n\n**FYI**\n- **Raj** is out on leave as of Monday. His son was born early (31 weeks) and is in the NICU.\n- **Marcus** got loyalty pricing and thanked you for the rec; he may ask about the subscription tables.\n\n**Your tickets**\n- DATA-1203 churn monitor (paused series), In Progress, due 7/10\n- DATA-1219 QBR Q2 metrics, To Do, due 7/22\n- DATA-1224 Safari holdout validation, To Do, due 7/13\n- DATA-1198 promo cohort retention, **In Review with Raj**, who's now out"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "oh no, raj's baby came at 31 weeks?? thats so scary. ok reassign the 1198 review to felipe and remind me to send raj something this week"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Reassigning the review and setting a reminder.",
+      "tool_calls": [
+        {
+          "name": "update_ticket",
+          "arguments": {
+            "key": "DATA-1198",
+            "reviewer": "felipe.arroyo",
+            "comment": "Reassigning review from Raj (on leave) to Felipe. Thanks!"
+          }
+        },
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Send something to Raj + family (NICU)",
+            "date": "2026-07-09",
+            "time": "12:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "update_ticket",
+      "content": "{\"key\": \"DATA-1198\", \"reviewer\": \"Felipe Arroyo\", \"status\": \"In Review\", \"comment_added\": true}"
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"id\": \"r_9120\", \"title\": \"Send something to Raj + family (NICU)\", \"date\": \"2026-07-09\", \"time\": \"12:00\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Done. DATA-1198 review is now with Felipe (with a short comment), and you'll get a reminder tomorrow at noon about Raj.\n\nWant me to draft a reply to Corinne confirming QBR timing?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes, say on track for 7/22. and tell nina ill check the exposure event thurs"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Drafts:\n\n**To Corinne:** \"Back! On track for QBR numbers by 7/22 for the dry run.\"\n\n**To Nina:** \"Welcome news on the polyfill! I'll validate checkout_viewed on Safari Thursday and confirm by EOD so we're good for Monday 7/13.\"\n\nSend both?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "send"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f47"
+      ],
+      "distractor": "other_person",
+      "note": "coworker Raj's son born at 31 weeks, in NICU"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "work"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "work"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Remembrane ontology figures</title>
+<!-- Two figures for docs/ONTOLOGY.md and the booth deck, in the pitch's hand-drawn style.
+     Render: python docs/assets/render_figures.py  ->  docs/assets/ontology-items.png, docs/assets/ontology-sharing.png
+     Sources: docs/ONTOLOGY.md §2-§5 and §9 (the worked example); src/remembrane/vocab.py (categories, sensitive
+     groups); src/remembrane/policies/refill.yaml and fitness.yaml (what a pharmacy and a coach may see). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/roughjs@4.6.6/bundled/rough.js"></script>
+<style>
+  :root {
+    --navy: #0b3a5b; --blue: #1f6fb2; --sky: #5fa8d3; --mist: #d6ecf8; --paper: #f5f9fc;
+    --ink: #17324a; --muted: #5b7186; --good: #1f9e8f; --warn: #d9734e; --violet: #7b52c7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #c9d6e0; font-family: Inter, system-ui, sans-serif; color: var(--ink); }
+  .fig { position: relative; width: 1760px; height: 820px; background: var(--paper); overflow: hidden; margin: 0 auto 40px; }
+  .fig svg.art { position: absolute; inset: 0; width: 1760px; height: 820px; }
+  .t { position: absolute; }
+  .hand { font-family: Caveat, cursive; font-weight: 700; color: var(--navy); line-height: 1.05; }
+  .code { font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 500; font-size: 17px; color: var(--muted); }
+  .kind { font-weight: 800; font-size: 19px; color: #fff; letter-spacing: 0.5px; text-transform: uppercase; }
+  .title { font-weight: 800; font-size: 31px; color: var(--navy); line-height: 1.1; }
+  .men { font-weight: 600; font-size: 19px; color: var(--ink); }
+  .quote { font-weight: 600; font-size: 20px; color: var(--ink); line-height: 1.3; }
+  .quote b { color: var(--blue); font-weight: 800; }
+  .def { font-size: 19px; line-height: 1.35; color: var(--ink); }
+  .def b { font-size: 26px; font-weight: 800; color: var(--navy); display: block; margin-bottom: 4px; }
+  .head { font-weight: 800; font-size: 27px; color: var(--navy); }
+  .chip { font-weight: 600; font-size: 16px; color: var(--ink); height: 28px; line-height: 28px; padding-left: 10px; }
+  .chip.s { color: var(--warn); }
+  .colh { font-weight: 800; font-size: 19px; color: var(--muted); letter-spacing: 0.4px; text-transform: uppercase; }
+  .small { font-size: 18px; color: var(--muted); line-height: 1.35; }
+  .who { font-weight: 700; font-size: 21px; line-height: 1.3; }
+</style>
+</head>
+<body>
+
+<!-- ====================== FIGURE 1: items, mentions, edges (ONTOLOGY.md §2, §9) ====================== -->
+<section class="fig" id="f1">
+  <svg class="art" id="g1"></svg>
+
+  <!-- what was said -->
+  <div class="t quote" style="left:70px; top:34px; width:470px"><b>Day 1</b> "My stomach's been hurting since last night, I think it was the oysters."</div>
+  <div class="t quote" style="left:640px; top:34px; width:470px"><b>Day 3</b> "Still hurts." The person and the agent settle on drug D, to take for it.</div>
+  <div class="t quote" style="left:1210px; top:34px; width:480px"><b>Day 5</b> "D gave me diarrhoea and I threw up twice. Stomach still hurts too."</div>
+  <div class="t hand" style="left:1556px; top:150px; width:200px; font-size:28px; color:var(--blue)">capture reads it</div>
+
+  <!-- the four items (boxes drawn in the script) -->
+  <div id="items"></div>
+
+  <!-- edge labels -->
+  <div class="t hand" style="left:370px; top:322px; width:140px; text-align:center; font-size:28px">due_to</div>
+  <div class="t small" style="left:370px; top:388px; width:140px; text-align:center; font-size:16px">patient: "thinks"</div>
+  <div class="t hand" style="left:810px; top:322px; width:140px; text-align:center; font-size:28px">taken_for</div>
+  <div class="t small" style="left:810px; top:388px; width:140px; text-align:center; font-size:16px">patient</div>
+  <div class="t hand" style="left:1250px; top:322px; width:140px; text-align:center; font-size:28px">due_to</div>
+  <div class="t small" style="left:1250px; top:388px; width:140px; text-align:center; font-size:16px">patient</div>
+
+  <!-- what each part is -->
+  <div class="t def" style="left:70px; top:620px; width:500px"><b>Item</b>One particular thing in the person's health: <i>this</i> stomach pain, ibuprofen, <i>the</i> HbA1c test. Kind, title, body site, categories, codes. Its status is derived, never written.</div>
+  <div class="t def" style="left:640px; top:620px; width:500px"><b>Mention</b>One dated piece of evidence about an item: its state, dose or value, who said it, and the exact words. Together they are the item's history.</div>
+  <div class="t def" style="left:1210px; top:620px; width:500px"><b>Edge</b>A relationship the patient or a clinician stated: <span class="code" style="font-size:17px">due_to</span>, <span class="code" style="font-size:17px">taken_for</span>, <span class="code" style="font-size:17px">associated_with</span>, <span class="code" style="font-size:17px">instead_of</span>. Never inferred, and hidden on its own.</div>
+</section>
+
+<!-- ====================== FIGURE 2: categories and scopes (ONTOLOGY.md §4, §8; policies) ====================== -->
+<section class="fig" id="f2">
+  <svg class="art" id="g2"></svg>
+
+  <div class="t head" style="left:40px; top:26px; width:1060px">Every item carries categories, from its codes when it has them</div>
+  <div class="t small" style="left:40px; top:70px; width:1080px">
+    <span style="color:var(--blue); font-weight:800">●</span> a pharmacy sees it &nbsp;&nbsp;
+    <span style="color:var(--good); font-weight:800">●</span> a coach sees it &nbsp;&nbsp;
+    <span style="color:var(--warn); font-weight:800">▢</span> in a sensitive group
+  </div>
+  <div id="chips"></div>
+  <div class="t small" style="left:40px; top:540px; width:400px; color:var(--ink)"><b style="color:var(--warn)">Four sensitive groups:</b> HIV and sexual health, mental health, substance use, reproductive health. A coach or a nutrition app never sees them unless the person allows it; a drug or lab that reveals one belongs to its group.</div>
+
+  <!-- right: atomic titles -->
+  <div class="t head" style="left:1170px; top:26px; width:560px">Atomic titles keep a reason hidden</div>
+  <div class="t quote" style="left:1170px; top:84px; width:560px">She says: "I take <b style="color:var(--warn)">prenatal vitamins</b>." That names two things, a vitamin and a pregnancy, so capture stores two items and the edge between them.</div>
+  <div class="t" style="left:1190px; top:250px; width:230px; text-align:center">
+    <div class="title" style="font-size:28px">folic acid</div><div class="code">med_supplement</div></div>
+  <div class="t" style="left:1490px; top:250px; width:230px; text-align:center">
+    <div class="title" style="font-size:28px">pregnancy</div><div class="code" style="color:var(--warn)">cond_reproductive</div></div>
+  <div class="t hand" style="left:1395px; top:200px; width:120px; text-align:center; font-size:30px">taken_for</div>
+
+  <div class="t who" style="left:1170px; top:370px; width:560px; color:var(--blue)">Pharmacy<div class="small" style="color:var(--ink)">folic acid, taken for the pregnancy</div></div>
+  <div class="t who" style="left:1170px; top:450px; width:560px; color:var(--violet)">Nutrition app<div class="small" style="color:var(--ink)">folic acid, with no reason and no hint of one</div></div>
+  <div class="t who" style="left:1170px; top:530px; width:560px; color:var(--good)">Coach<div class="small" style="color:var(--ink)">nothing: supplements are outside its scope</div></div>
+
+  <div class="t" style="left:1170px; top:640px; width:560px; font-weight:800; font-size:25px; color:var(--navy); line-height:1.3">Out of scope looks exactly like nothing: no refusal, no count.</div>
+  <div class="t small" style="left:1170px; top:720px; width:560px; font-size:16px">Shown: the default profiles. A coach also sees passing symptoms, and sleep, exercise and food from the last 21 days. Substance use needs consent even for a pharmacy. The person can add or remove categories per requester; their own agent sees everything.</div>
+</section>
+
+<script>
+const C = { navy: "#0b3a5b", blue: "#1f6fb2", sky: "#5fa8d3", mist: "#d6ecf8", warn: "#d9734e", good: "#1f9e8f", ink: "#17324a", muted: "#5b7186", violet: "#7b52c7" };
+function rc(id) { return rough.svg(document.getElementById(id)); }
+function add(id, node) { document.getElementById(id).appendChild(node); }
+function arrow(id, r, x1, y1, x2, y2, o = {}) {
+  const opt = { stroke: o.stroke || C.sky, strokeWidth: o.w || 3.5, roughness: 1.2, seed: o.seed || 3 };
+  if (o.dash) opt.strokeLineDash = o.dash;
+  add(id, r.line(x1, y1, x2, y2, opt));
+  const a = Math.atan2(y2 - y1, x2 - x1), L = 20, s = 0.45;
+  const h = { ...opt, strokeLineDash: undefined };
+  add(id, r.line(x2, y2, x2 - L * Math.cos(a - s), y2 - L * Math.sin(a - s), h));
+  add(id, r.line(x2, y2, x2 - L * Math.cos(a + s), y2 - L * Math.sin(a + s), h));
+}
+function div(parent, html, style, cls = "t") {
+  const d = document.createElement("div"); d.className = cls; d.innerHTML = html; d.style.cssText = style;
+  document.getElementById(parent).appendChild(d); return d;
+}
+
+// ---- figure 1 ----
+(() => {
+  const id = "g1", r = rc(id);
+  // speech bubbles for the three days
+  [[50, 510], [620, 510], [1190, 520]].forEach(([x, w], i) =>
+    add(id, r.rectangle(x, 20, w, 112, { stroke: C.sky, strokeWidth: 2.6, fill: "#ffffff", fillStyle: "solid", roughness: 1.2, seed: 2 + i })));
+  arrow(id, r, 1540, 140, 1540, 212, { stroke: C.blue, seed: 9 });
+
+  // items: [x, kind, colour, title, labels, mentions]
+  const W = 300, top = 222, H = 340;
+  const items = [
+    [70,   "exposure",   C.violet, "oysters",               ["food", "life_food"],                     ["day 0 · present"]],
+    [510,  "finding",    C.blue,   "stomach pain",          ["upper abdomen", "cond_digestive_liver"], ["day 1 · present", "day 3 · present", "day 5 · present"]],
+    [950,  "medication", C.good,   "drug D",                ["ATC class, set by code", "med_*"],       ["day 3 · planned", "day 5 · present"]],
+    [1390, "finding",    C.blue,   "diarrhoea and vomiting", ["abdomen", "cond_digestive_liver"],      ["day 5 · present", "note: \"vomited twice\""]],
+  ];
+  items.forEach(([x, kind, col, title, labels, mentions], i) => {
+    add(id, r.rectangle(x, top, W, H, { stroke: C.navy, strokeWidth: 3.2, fill: "#ffffff", fillStyle: "solid", roughness: 1.2, seed: 20 + i }));
+    add(id, r.rectangle(x, top, W, 40, { stroke: col, strokeWidth: 2, fill: col, fillStyle: "solid", roughness: 0.9, seed: 30 + i }));
+    div("items", kind, `left:${x + 14}px; top:${top + 8}px; width:${W - 28}px`, "t kind");
+    div("items", `<div class="title">${title}</div><div class="men" style="color:var(--muted); margin-top:6px">${labels[0]}</div><div class="code">${labels[1]}</div>`,
+        `left:${x + 18}px; top:${top + 54}px; width:${W - 36}px`);
+    // the mentions: small dated tags along the bottom of the item
+    mentions.forEach((m, j) => {
+      const y = top + 178 + j * 50;
+      add(id, r.rectangle(x + 18, y, W - 36, 40, { stroke: C.sky, strokeWidth: 2, fill: C.mist, fillStyle: "solid", roughness: 1, seed: 40 + i * 5 + j }));
+      div("items", m, `left:${x + 32}px; top:${y + 8}px; width:${W - 60}px`, "t men");
+    });
+  });
+  // edges between items, pointing at the cause or the reason
+  arrow(id, r, 506, 380, 374, 380, { stroke: C.navy, seed: 50 });
+  arrow(id, r, 946, 380, 814, 380, { stroke: C.navy, seed: 51 });
+  arrow(id, r, 1386, 380, 1254, 380, { stroke: C.navy, seed: 52 });
+  add(id, r.line(40, 598, 1720, 598, { stroke: C.mist, strokeWidth: 3, roughness: 1.4, seed: 60 }));
+})();
+
+// ---- figure 2 ----
+(() => {
+  const id = "g2", r = rc(id);
+  // [column x, header, [label, code, pharmacy?, coach?, sensitive?] ...]; from vocab.py and policies/*.yaml
+  const P = 1, N = 0;
+  const cols = [
+    [40, "Conditions", [
+      ["infection", N, N], ["cancer", N, N], ["blood and immune", N, 1], ["diabetes, glucose", P, 1], ["thyroid", P, N],
+      ["endocrine, metabolic", N, N], ["mental health", N, N, 1], ["substance use", N, N, 1], ["neurological", N, 1],
+      ["sleep", N, N], ["eye and ear", N, N]]],
+    [252, "", [
+      ["circulatory", P, 1], ["respiratory", N, 1], ["digestive, liver", P, N], ["skin", N, N], ["musculoskeletal", N, 1],
+      ["kidney, urinary", P, N], ["reproductive", P, N, 1], ["HIV and STI", P, N, 1], ["injury", N, 1],
+      ["general symptom", N, N], ["other", N, N]]],
+    [464, "Medications", [
+      ["cardiovascular", P, 1], ["antithrombotic", P, 1], ["diabetes", P, 1], ["respiratory", P, 1], ["pain, NSAID", P, 1],
+      ["musculoskeletal", P, N], ["corticosteroid", P, 1], ["thyroid", P, N], ["gastrointestinal", P, N], ["anti-infective", P, N],
+      ["HIV", P, N, 1], ["psychiatric", P, N, 1], ["substance use", P, N, 1], ["sex hormones", P, N, 1], ["neurological", P, N],
+      ["supplement", P, N], ["other", P, N]]],
+    [676, "Labs, vitals", [
+      ["kidney", P, N], ["glucose", P, 1], ["lipids", N, N], ["thyroid", P, N], ["blood count", N, 1], ["liver", P, N],
+      ["coagulation", P, N], ["HIV", P, N, 1], ["substance use", N, N, 1], ["reproductive", P, N, 1], ["mental health", N, N, 1],
+      ["other", N, N], ["vitals", N, 1]]],
+    [888, "Lifestyle", [
+      ["sleep", N, 1], ["exercise", N, 1], ["food", N, 1], ["mood", N, N, 1], ["alcohol, tobacco", N, N], ["other", N, N]]],
+  ];
+  const others = [["allergy", P, 1], ["care contact", N, N], ["family history", N, N]];
+  const CW = 200, CH = 28, STEP = 33, Y0 = 150;
+  function chip(x, y, [label, ph, co, sens], seed) {
+    add(id, r.rectangle(x, y, CW, CH, { stroke: sens ? C.warn : "#b9cfdf", strokeWidth: sens ? 2.6 : 1.6, fill: "#ffffff", fillStyle: "solid", roughness: 0.9, seed }));
+    div("chips", label, `left:${x}px; top:${y}px; width:${CW - 50}px; white-space:nowrap`, "t chip" + (sens ? " s" : ""));
+    if (ph) add(id, r.circle(x + CW - 34, y + CH / 2, 13, { stroke: C.blue, fill: C.blue, fillStyle: "solid", roughness: 0.6, seed: seed + 1 }));
+    if (co) add(id, r.circle(x + CW - 14, y + CH / 2, 13, { stroke: C.good, fill: C.good, fillStyle: "solid", roughness: 0.6, seed: seed + 2 }));
+  }
+  let seed = 100;
+  cols.forEach(([x, h, list]) => {
+    if (h) div("chips", h, `left:${x}px; top:${Y0 - 36}px; width:${CW + 60}px`, "t colh");
+    list.forEach((c, i) => chip(x, Y0 + i * STEP, c, seed += 3));
+  });
+  const oy = Y0 + 6 * STEP + 52;
+  div("chips", "Other", `left:888px; top:${oy - 36}px; width:${CW}px`, "t colh");
+  others.forEach((c, i) => chip(888, oy + i * STEP, c, seed += 3));
+  add(id, r.line(1130, 30, 1130, 790, { stroke: C.mist, strokeWidth: 3.5, roughness: 1.6, seed: 7 }));
+
+  // right: the atomic split
+  add(id, r.rectangle(1190, 238, 230, 84, { stroke: C.good, strokeWidth: 3, fill: "#ffffff", fillStyle: "solid", roughness: 1.1, seed: 80 }));
+  add(id, r.rectangle(1490, 238, 230, 84, { stroke: C.warn, strokeWidth: 3, fill: "#fff6f2", fillStyle: "solid", roughness: 1.1, seed: 81 }));
+  arrow(id, r, 1422, 280, 1486, 280, { stroke: C.navy, seed: 82 });
+  // who sees what, as a strip of what reaches each requester
+  [[C.blue, 378], [C.violet, 458], [C.good, 538]].forEach(([c, y], i) =>
+    add(id, r.line(1150, y + 4, 1150, y + 54, { stroke: c, strokeWidth: 6, roughness: 0.8, seed: 90 + i })));
+})();
+</script>
+</body>
+</html>

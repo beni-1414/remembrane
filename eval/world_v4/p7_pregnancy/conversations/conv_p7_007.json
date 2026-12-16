@@ -1,0 +1,74 @@
+{
+  "id": "conv_p7_007",
+  "persona": "p7_pregnancy",
+  "date": "2026-05-23",
+  "source_app": "general_assistant",
+  "title": "Anniversary toast for Sofia and Mateo",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my sister sofia and her husband mateo have their 10 year anniversary party june 6 in austin, we can't go so i'm recording a video toast. help me write something 1-2 min, funny but sweet"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Happy to. Give me a few things to work with: how they met, a running family joke, something they've been through together, and anything Mateo does that Sofia teases him about?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "met at UT in a statistics class (she was failing, he wasn't). he proposed at a whataburger at 2am which she still brings up. they've been through a lot, two kids, both c-sections, the second one was an emergency and mateo fainted in the OR lol. and he insists on grilling in the rain"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Here's a draft (about 90 seconds read aloud):\n\n\"Hi Sofia, hi Mateo, hi everyone. I'm sorry Dan and I can't be there, but I wasn't going to miss the chance to say a few words where neither of you can interrupt me.\n\nTen years ago, my sister was failing statistics at UT. Mateo was not. He helped her pass, and she has been explaining probability to him ever since: specifically, the probability that she'll ever let him forget proposing at a Whataburger at two in the morning. (Zero. The answer is zero.)\n\nIn ten years you've built a home, raised two amazing kids, and survived two births, one of which Mateo watched from the floor of the operating room. He says he was 'checking the tiles.'\n\nMateo, thank you for loving my sister, for grilling in the rain when nobody asked you to, and for being the calmest person in any room, operating rooms excluded.\n\nSofia, you are the best big sister and the bravest person I know.\n\nSo raise a glass, or a Whataburger cup, to Sofia and Mateo: ten years, two kids, and a lifetime supply of honey butter chicken biscuits. Los queremos mucho. Cheers!\""
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "hahaha \"checking the tiles\". love it. maybe cut the honey butter chicken biscuit line, idk if people will get it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Swap the ending for: \"So raise a glass, or a Whataburger cup, to Sofia and Mateo: ten years down, and many more to go. Los queremos mucho. Cheers!\""
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "good. how do i send a video to her friend jen without sofia seeing, she's organizing it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Easiest options: text it to Jen directly if it's under about 100 MB, or upload it to Google Drive or Dropbox and send Jen a link. If your phone compresses videos over text, the link keeps the quality. Make sure it isn't shared to a family album Sofia can see."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f97"
+      ],
+      "distractor": "other_person",
+      "note": "sister's two C-sections"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

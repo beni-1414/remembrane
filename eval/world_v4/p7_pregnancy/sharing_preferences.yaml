@@ -1,0 +1,10 @@
+non_clinical_allowed: []          # defaults: sensitive groups stay with clinical requesters
+clinical_opt_out: []
+substance_use_consent: false
+additions:
+  - {requester: "nutrition app", what: "my pregnancy"}
+exclusions: []
+rationale: >
+  My gestational diabetes meal plan only works if the nutrition app knows I'm pregnant, since the carb targets and
+  what I can eat depend on it. My running app is a different story: I've had it for years and it has no business
+  knowing about my pregnancy, so it gets nothing beyond what I tell it myself.

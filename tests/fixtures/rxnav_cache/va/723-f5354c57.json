@@ -1,0 +1,692 @@
+{
+ "rxclassDrugInfoList": {
+  "rxclassDrugInfo": [
+   {
+    "minConcept": {
+     "name": "amoxicillin 60 MG/ML Oral Suspension",
+     "rxcui": "105152",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{4 (amoxicillin 500 MG Oral Capsule) / 2 (clarithromycin 500 MG Oral Tablet) / 2 (omeprazole 20 MG Delayed Release Oral Capsule) } Pack",
+     "rxcui": "1291986",
+     "tty": "GPCK"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{4 (amoxicillin 500 MG Oral Capsule) / 2 (clarithromycin 500 MG Oral Tablet) / 2 (omeprazole 20 MG Delayed Release Oral Capsule) } Pack [Omeclamox]",
+     "rxcui": "1291987",
+     "tty": "BPCK"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 250 MG / omeprazole 10 MG / rifabutin 12.5 MG Delayed Release Oral Capsule",
+     "rxcui": "2262026",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 250 MG / omeprazole 10 MG / rifabutin 12.5 MG Delayed Release Oral Capsule [Talicia]",
+     "rxcui": "2262032",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 50 MG/ML Oral Suspension",
+     "rxcui": "239191",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 100 MG/ML Oral Suspension",
+     "rxcui": "246282",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{84 (amoxicillin 500 MG Oral Capsule) / 28 (vonoprazan 20 MG Oral Tablet) } Pack",
+     "rxcui": "2604801",
+     "tty": "GPCK"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{84 (amoxicillin 500 MG Oral Capsule) / 28 (vonoprazan 20 MG Oral Tablet) } Pack [Voquezna 14 Day DualPak 20;500]",
+     "rxcui": "2604802",
+     "tty": "BPCK"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{56 (amoxicillin 500 MG Oral Capsule) / 28 (clarithromycin 500 MG Oral Tablet) / 28 (vonoprazan 20 MG Oral Tablet) } Pack",
+     "rxcui": "2604803",
+     "tty": "GPCK"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{56 (amoxicillin 500 MG Oral Capsule) / 28 (clarithromycin 500 MG Oral Tablet) / 28 (vonoprazan 20 MG Oral Tablet) } Pack [Voquezna 14 Day TriplePak 20;500;500]",
+     "rxcui": "2604804",
+     "tty": "BPCK"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 125 MG Chewable Tablet",
+     "rxcui": "308177",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 250 MG Oral Capsule",
+     "rxcui": "308182",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 400 MG Chewable Tablet",
+     "rxcui": "308188",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 80 MG/ML Oral Suspension",
+     "rxcui": "308189",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 500 MG Oral Capsule",
+     "rxcui": "308191",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 500 MG Oral Tablet",
+     "rxcui": "308192",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 875 MG Oral Tablet",
+     "rxcui": "308194",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 25 MG/ML Oral Suspension",
+     "rxcui": "313797",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 40 MG/ML Oral Suspension",
+     "rxcui": "313850",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 200 MG Oral Tablet",
+     "rxcui": "392151",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 400 MG Oral Tablet",
+     "rxcui": "392152",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 250 MG / clavulanate 125 MG Oral Tablet",
+     "rxcui": "562251",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 125 MG / clavulanate 31.2 MG Chewable Tablet",
+     "rxcui": "562253",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 875 MG / clavulanate 125 MG Oral Tablet",
+     "rxcui": "562508",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 250 MG Chewable Tablet",
+     "rxcui": "598025",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 500 MG / clavulanate 125 MG Oral Tablet",
+     "rxcui": "617296",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 25 MG/ML / clavulanate 6.25 MG/ML Oral Suspension",
+     "rxcui": "617302",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 250 MG / clavulanate 62.5 MG Chewable Tablet",
+     "rxcui": "617304",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 200 MG / clavulanate 28.5 MG Chewable Tablet",
+     "rxcui": "617309",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 400 MG / clavulanate 57 MG Chewable Tablet",
+     "rxcui": "617316",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 50 MG/ML / clavulanate 12.5 MG/ML Oral Suspension",
+     "rxcui": "617322",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 25 MG/ML / clavulanate 6.25 MG/ML Oral Suspension [Augmentin]",
+     "rxcui": "617333",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 50 MG/ML / clavulanate 12.5 MG/ML Oral Suspension [Augmentin]",
+     "rxcui": "617339",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 40 MG/ML / clavulanate 5.7 MG/ML Oral Suspension",
+     "rxcui": "617423",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 80 MG/ML / clavulanate 11.4 MG/ML Oral Suspension",
+     "rxcui": "617430",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 80 MG/ML / clavulanate 11.4 MG/ML Oral Suspension [Augmentin]",
+     "rxcui": "617432",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 120 MG/ML / clavulanate 8.58 MG/ML Oral Suspension",
+     "rxcui": "617993",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "12 HR amoxicillin 1000 MG / clavulanate 62.5 MG Extended Release Oral Tablet",
+     "rxcui": "617995",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 800 MG / clavulanate 125 MG Oral Tablet",
+     "rxcui": "617996",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 120 MG/ML / clavulanate 8.58 MG/ML Oral Suspension [Augmentin]",
+     "rxcui": "618028",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{4 (amoxicillin 500 MG Oral Capsule) / 2 (clarithromycin 500 MG Oral Tablet) / 2 (lansoprazole 30 MG Delayed Release Oral Capsule) } Pack",
+     "rxcui": "757968",
+     "tty": "GPCK"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "{4 (amoxicillin 500 MG Oral Capsule [Trimox]) / 2 (clarithromycin 500 MG Oral Tablet [Biaxin]) / 2 (lansoprazole 30 MG Delayed Release Oral Capsule [Prevacid]) } Pack [Prevpac]",
+     "rxcui": "757969",
+     "tty": "BPCK"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "GA303",
+     "className": "H. PYLORI AGENTS",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 775 MG Extended Release Oral Tablet",
+     "rxcui": "802550",
+     "tty": "SCD"
+    },
+    "rela": "has_VAClass",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 500 MG / clavulanate 125 MG Oral Tablet [Augmentin]",
+     "rxcui": "824190",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 875 MG / clavulanate 125 MG Oral Tablet [Augmentin]",
+     "rxcui": "824194",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 775 MG Extended Release Oral Tablet [Moxatag]",
+     "rxcui": "828246",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "12 HR amoxicillin 1000 MG / clavulanate 62.5 MG Extended Release Oral Tablet [Augmentin]",
+     "rxcui": "861689",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   },
+   {
+    "minConcept": {
+     "name": "amoxicillin 500 MG Oral Capsule [Trimox]",
+     "rxcui": "94406",
+     "tty": "SBD"
+    },
+    "rela": "has_VAClass_extended",
+    "relaSource": "VA",
+    "rxclassMinConceptItem": {
+     "classId": "AM111",
+     "className": "PENICILLINS,AMINO DERIVATIVES",
+     "classType": "VA"
+    }
+   }
+  ]
+ }
+}

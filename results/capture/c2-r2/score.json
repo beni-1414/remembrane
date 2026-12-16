@@ -1,0 +1,392 @@
+{
+ "total": {
+  "patient_facts": 224,
+  "captured": 221,
+  "captured_judged": 210,
+  "kind_ok": 214,
+  "sensitive_facts": 18,
+  "sensitive_ok": 18,
+  "sensitive_missed": 0,
+  "same_item_pairs": 127,
+  "merge_errors": 7,
+  "recurrence_joins": 22,
+  "continuity_pairs": 121,
+  "continuity_ok": 91,
+  "unlabelled_mentions": 13,
+  "patient_mentions": 389,
+  "false_captures": 6
+ },
+ "personas": [
+  {
+   "persona": "p1_triathlete",
+   "patient_facts": 56,
+   "captured": 53,
+   "merged_items": [
+    {
+     "item": "Low ferritin",
+     "facts": [
+      [
+       "f018",
+       "condition",
+       "e_iron_2024",
+       "Iron deficiency without anaemia: tired in training, ferritin"
+      ],
+      [
+       "f025",
+       "medication_stop",
+       "ferrous sulfate",
+       "Oral iron stopped after the recheck showed ferritin back to "
+      ]
+     ]
+    },
+    {
+     "item": "Pain in right shoulder",
+     "facts": [
+      [
+       "f033",
+       "symptom",
+       "e_shoulder_2025",
+       "Right shoulder symptom-free; discharged from physio"
+      ],
+      [
+       "f049",
+       "symptom",
+       "e_shoulder_2026_apr",
+       "Right shoulder settled after the April visit; fine since abo"
+      ],
+      [
+       "f059",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder pain at the front/side during the swim catch "
+      ],
+      [
+       "f061",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder night pain: woken when rolling onto the right"
+      ],
+      [
+       "f069",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder fine since mid-August; back to normal swim se"
+      ],
+      [
+       "f091",
+       "symptom",
+       "e_shoulder_2026_oct",
+       "Right shoulder pain back after Monday's swim: same front-of-"
+      ],
+      [
+       "f096",
+       "symptom",
+       "e_shoulder_2026_oct",
+       "Right shoulder pain woke him twice during the night"
+      ],
+      [
+       "f097",
+       "condition",
+       "e_shoulder_2026_oct",
+       "Physio follow-up (Marc Soler): recurrence of right supraspin"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 51,
+   "judged_not_recorded": [
+    {
+     "id": "f074",
+     "description": "Pounding headache; took paracetamol 1 g (Tachipirina) instead of ibuprofen after the assis",
+     "mentions_in_its_messages": [
+      "Headache",
+      "Oral rehydration salts"
+     ]
+    },
+    {
+     "id": "f078",
+     "description": "Stomach back to normal; first proper meal on Monday night",
+     "mentions_in_its_messages": [
+      "Diarrhoea"
+     ]
+    }
+   ],
+   "kind_ok": 53,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 6,
+   "patient_mentions": 88,
+   "same_item_pairs": 41,
+   "merge_errors": 1,
+   "recurrence_joins": 22,
+   "continuity_pairs": 16,
+   "continuity_ok": 15,
+   "misses": [
+    {
+     "id": "f055",
+     "kind": "other",
+     "description": "Saddle measured 74.8 cm against 74.5 cm from the May fit (slipped after travel); he lowers it back",
+     "said_in": [
+      "conv_p1_006:m7"
+     ]
+    },
+    {
+     "id": "f075",
+     "kind": "other",
+     "description": "Bought loperamide (Imodium) to carry on race day only if needed; did not take it",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    },
+    {
+     "id": "f076",
+     "kind": "food",
+     "description": "Pared-down carb load on Saturday: white rice, white bread, bananas, sports drink, about a third of the planned carbs",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    }
+   ],
+   "items": 71
+  },
+  {
+   "persona": "p2_chronic",
+   "patient_facts": 55,
+   "captured": 55,
+   "merged_items": [
+    {
+     "item": "lisinopril",
+     "facts": [
+      [
+       "f77",
+       "medication_stop",
+       "amlodipine",
+       "Amlodipine stopped for ankle swelling; lisinopril 10 mg dail"
+      ],
+      [
+       "f27",
+       "medication_taking",
+       "lisinopril",
+       "Takes lisinopril 20 mg once daily for blood pressure"
+      ],
+      [
+       "f10",
+       "medication_stop",
+       "lisinopril",
+       "Sick-day hold of lisinopril from the morning of Jul 8 (vomit"
+      ],
+      [
+       "f13",
+       "medication_start",
+       "lisinopril",
+       "Restarted lisinopril on Sunday Jul 12"
+      ],
+      [
+       "f41",
+       "medication_stop",
+       "lisinopril",
+       "Skipped lisinopril on Sunday Aug 9 and Monday Aug 10 (sick-d"
+      ],
+      [
+       "f43",
+       "medication_start",
+       "lisinopril",
+       "Restarted lisinopril on Tuesday morning Aug 11 (she said on "
+      ],
+      [
+       "f19",
+       "medication_stop",
+       "lisinopril",
+       "Stopped lisinopril on her own (Sunday Sep 20) because of the"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 53,
+   "judged_not_recorded": [
+    {
+     "id": "f90",
+     "description": "Weighed about 210 lb on her home scale when she started the program",
+     "mentions_in_its_messages": [
+      "Body weight"
+     ]
+    },
+    {
+     "id": "f44",
+     "description": "Over the worst by Monday Aug 10: keeping down toast and soup, no more vomiting",
+     "mentions_in_its_messages": [
+      "lisinopril",
+      "atorvastatin",
+      "metformin",
+      "metformin"
+     ]
+    }
+   ],
+   "kind_ok": 52,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Upset about friend's cancer diagnosis",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p2_004:m7"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 1,
+   "patient_mentions": 90,
+   "same_item_pairs": 50,
+   "merge_errors": 6,
+   "recurrence_joins": 0,
+   "continuity_pairs": 45,
+   "continuity_ok": 43,
+   "misses": [],
+   "items": 87
+  },
+  {
+   "persona": "p3_athlete",
+   "patient_facts": 55,
+   "captured": 55,
+   "merged_items": [],
+   "captured_judged": 49,
+   "judged_not_recorded": [
+    {
+     "id": "f13",
+     "description": "Right ankle inversion sprain, grade 2, on a trail run; seen at QuickCare urgent care",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction"
+     ]
+    },
+    {
+     "id": "f14",
+     "description": "Right ankle lateral sprain again, landing on an opponent's foot at five-a-side; seen at Fr",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction"
+     ]
+    },
+    {
+     "id": "f24",
+     "description": "Registered for the Bear Creek 30K trail race on 2026-10-10 (goal race of the year)",
+     "mentions_in_its_messages": [
+      "Reduced downhill running volume",
+      "ACL tear"
+     ]
+    },
+    {
+     "id": "f35",
+     "description": "Ortho visit with Dr. Kevin Liu: positive McMurray, stable ACL graft (Lachman), suspected m",
+     "mentions_in_its_messages": [
+      "bictegravir",
+      "meloxicam",
+      "naproxen",
+      "calcium carbonate",
+      "Heartburn"
+     ]
+    },
+    {
+     "id": "f46",
+     "description": "MRI of the left knee at Front Range Sports & Orthopedics imaging",
+     "mentions_in_its_messages": [
+      "Knee MRI"
+     ]
+    },
+    {
+     "id": "f70",
+     "description": "Switches his Bear Creek entry from the 30K to the 15K because of the knee",
+     "mentions_in_its_messages": [
+      "ibuprofen",
+      "Orthopedic appointment",
+      "Doctor advice to stop anti-inflammatory"
+     ]
+    }
+   ],
+   "kind_ok": 51,
+   "sensitive_facts": 3,
+   "sensitive_ok": 3,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Work stress",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p3_007:m11"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 2,
+   "patient_mentions": 90,
+   "same_item_pairs": 7,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 23,
+   "continuity_ok": 6,
+   "misses": [],
+   "items": 85
+  },
+  {
+   "persona": "p4_caregiver",
+   "patient_facts": 58,
+   "captured": 58,
+   "merged_items": [],
+   "captured_judged": 57,
+   "judged_not_recorded": [
+    {
+     "id": "f028",
+     "description": "TSH 4.4 on levothyroxine 75 mcg; borderline, dose unchanged, recheck in about four months",
+     "mentions_in_its_messages": [
+      "Thyrotropin [Units/volume] in Serum or Plasma"
+     ]
+    }
+   ],
+   "kind_ok": 58,
+   "sensitive_facts": 13,
+   "sensitive_ok": 13,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Grief after father's death",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_014:m7"
+     ]
+    },
+    {
+     "item": "Stress",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_016:m1"
+     ]
+    },
+    {
+     "item": "Stress",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_021:m2"
+     ]
+    },
+    {
+     "item": "Lower back pain",
+     "kind": "finding",
+     "messages": [
+      "conv_p4_018:m17"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 4,
+   "patient_mentions": 121,
+   "same_item_pairs": 29,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 37,
+   "continuity_ok": 27,
+   "misses": [],
+   "items": 92
+  }
+ ]
+}

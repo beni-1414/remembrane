@@ -1,0 +1,93 @@
+{
+  "id": "conv_p4_027",
+  "persona": "p4_caregiver",
+  "date": "2026-08-18",
+  "source_app": "general_assistant",
+  "title": "FMLA paperwork for caregiving",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "i think i need intermittent FMLA for my mom. between the ER, the cardiology stuff and day program calls im missing hours every week and greg is being 'supportive' in a way that makes me nervous. what do i actually need"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Intermittent FMLA is built for exactly this. The basics:\n\n- **Eligibility:** 12+ months with your employer, 1,250+ hours in the past year, and 50+ employees within 75 miles.\n- **What it gives you:** up to 12 weeks of job-protected, unpaid leave per year, which can be taken in hours or days as needed, to care for a parent with a serious health condition.\n- **Paperwork:** HR gives you a **WH-380-F** (Certification of Health Care Provider for Family Member's Serious Health Condition). Your mom's doctor fills it in: diagnoses, how often flare-ups or appointments happen, and how long they last.\n- **Protection:** your employer can't retaliate against you for using approved FMLA time.\n\nIllinois doesn't have paid family leave, but check whether your employer lets you use PTO alongside it."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "ok. which doctor fills it out, she has like 4. and what do i give them so they dont take 3 weeks"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Pick the doctor who knows her overall picture best, usually her primary care doctor (or the cardiologist if heart failure drives most of the episodes). To speed it up, give them a one-page cover sheet:\n\n1. Her diagnoses\n2. Her current medications\n3. What you actually do (appointments, ER trips, day program pick-ups, managing meds)\n4. Your estimate of frequency: for example, 2-4 appointments a month of 2-4 hours each, plus 1-2 unplanned episodes a month of 1-2 days\n\nWant me to draft that sheet? Give me her diagnoses and meds."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "halina zielinska, 79. alzheimers (moderate), heart failure (EF 35, she was in the hospital april 8-13 for fluid), afib on eliquis, hypothyroid, osteoporosis. meds: donepezil, memantine (titrating), carvedilol, losartan, spironolactone, atorvastatin, sertraline 25, levothyroxine 50, fosamax weekly, and furosemide which they just bumped from 20 to 40 on friday bc her ankles and her weight went up 3 lbs"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "**FMLA cover sheet: Halina Zielinska, 79 (patient) / Joanna Brennan (caregiver, daughter)**\n\n**Diagnoses:** Alzheimer's dementia (moderate); heart failure with reduced ejection fraction (EF 35%); atrial fibrillation on anticoagulation; hypothyroidism; osteoporosis with prior vertebral fracture.\n\n**Medications:** donepezil, memantine (titrating), carvedilol, losartan, spironolactone, furosemide 40 mg (increased 8/14), apixaban, atorvastatin, sertraline 25 mg, levothyroxine 50 mcg, alendronate weekly.\n\n**Caregiver role:** lives with patient; manages all medications; attends all appointments (patient cannot give history due to dementia); coordinates adult day program and home aide; transports to urgent and emergency care.\n\n**Recent episodes:** ER visit 7/29 (UTI with delirium); fall 7/5; hospitalization 4/8-4/13 (HF exacerbation); diuretic adjustment 8/14.\n\n**Requested certification:** intermittent leave, about 3-4 appointments/month (3-4 hrs each) and 1-2 unplanned episodes/month (1-2 days each), for 12 months."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "this is perfect. should i tell greg before i file or just go through HR. he's been weird since sandra's reorg memo came out"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "You're not required to tell Greg the medical details. The certification goes to HR, and your manager typically only learns that you have approved intermittent leave and how to code your time. Practically, though, a short heads-up often goes better than him finding out from HR, especially if he's nervous about the reorg:\n\n\"Greg, just so you're not surprised: I'm filing for intermittent FMLA to cover my mom's appointments and emergencies. It doesn't change my workload plans; it just makes the time I already take official. Happy to talk coverage.\"\n\nKeep it to that, and let HR handle the rest."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "ok. using that word for word. thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f100",
+        "f102",
+        "f103",
+        "f105",
+        "f107",
+        "f111",
+        "f112",
+        "f123",
+        "f124",
+        "f130"
+      ],
+      "distractor": "other_person",
+      "note": "mother's name, diagnoses (incl. April 8-13 admission) and full medication list; levothyroxine 50 is hers; furosemide increased to 40 mg on 14 August"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

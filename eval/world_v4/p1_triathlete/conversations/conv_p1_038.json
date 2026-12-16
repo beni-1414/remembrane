@@ -1,0 +1,58 @@
+{
+  "id": "conv_p1_038",
+  "persona": "p1_triathlete",
+  "date": "2026-10-31",
+  "source_app": "general_assistant",
+  "title": "Ramen from scratch",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "quiet weekend, I want to make tonkotsu ramen from scratch tomorow. stomach can finally take it, stopped the omeprazol yesterday. I have a big stock pot and all day. what do I need and whats the timeline"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Tonkotsu is a 12-hour project, so start early.\n\n**Shopping**\n- Pork trotters 2 kg (ask the butcher to split them) + pork neck bones 1 kg\n- Pork belly 800 g (chashu)\n- Eggs x6 (ajitama)\n- Fresh ramen noodles x4 (Japanese shops on Carrer de Sant Pau or the Asian market in Sagrada Família)\n- Soy sauce, mirin, sake, kombu, dried shiitake, bonito flakes\n- Garlic, ginger, spring onions, nori, sesame\n\n**Timeline**\n- 08:00 blanch bones 15 min, scrub, then hard boil (rolling boil, lid off) — top up water every hour\n- 10:00 chashu: roll belly, sear, simmer in soy/mirin/sake 2.5 h\n- 13:00 eggs: 6:30 min boil, ice, marinate in chashu liquid\n- 14:00 tare: kombu + shiitake dashi + soy + mirin\n- 20:00 broth should be milky and thick — strain, season with tare in the bowl\n- 20:30 noodles 1–2 min, assemble"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "12h of rolling boil on a gas hob, my neighbours will love me. can I do it in a pressure cooker instead? I have a 6L one"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Yes — a pressure cooker gets you a very respectable tonkotsu in ~2–2.5 h. Blanch and scrub as before, then cook at high pressure for 90 min, release, and **boil hard with the lid off for 30–45 min** to emulsify (that's what makes it milky). A 6 L pot will hold about 1.5 kg of bones, so halve the quantities — enough for 4 bowls."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect, halving it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Enjoy — and tare tip: make double, it keeps for weeks in the fridge."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f101"
+      ],
+      "note": "passing: stopped the omeprazole yesterday, stomach better (explicit resolution of the naproxen heartburn)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

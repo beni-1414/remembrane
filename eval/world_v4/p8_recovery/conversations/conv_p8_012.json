@@ -1,0 +1,72 @@
+{
+  "id": "conv_p8_012",
+  "persona": "p8_recovery",
+  "date": "2026-06-15",
+  "source_app": "general_assistant",
+  "title": "Thank-you email after the golf outing",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need a thank you email to rick hollins at moravia builders for the golf outing friday. and nudge him about the northgate MOB mechanical package, bids due july 10"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Draft:\n\nSubject: Thanks for Friday\n\nHi Rick,\n\nThanks again for having us out at Friday's outing. Great course and great group, and I appreciated the time to catch up.\n\nWhile I have you: we're putting together our number for the Northgate MOB mechanical package due July 10. If there's anything on the HVAC scope or the phasing you'd like us to look at before then, I'm happy to come by.\n\nBest,\nKevin Dombrowski\nOperations Manager, Brennan Mechanical"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "good. maybe mention the 14th hole thing, we were all dying. his PM Gary kept trying to hand me a yuengling every hole lol, I finally told him I'm on antibiotics, easier than the whole speech"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Ha, I'll add a line about the 14th hole without spelling it out. Updated: 'Thanks again for having us out at Friday's outing. I don't think any of us will forget the 14th hole anytime soon.' And sounds like you handled Gary fine. Want me to send it from your work account?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yeah send it. cc pat"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Sent to Rick Hollins with Pat cc'd.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "rhollins@moraviabuilders.com"
+            ],
+            "cc": [
+              "pbrennan@brennanmech.com"
+            ],
+            "subject": "Thanks for Friday"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f054"
+      ],
+      "note": "kept being offered beer at the client golf outing; declined by saying he was on antibiotics"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

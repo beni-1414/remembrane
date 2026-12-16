@@ -1,0 +1,205 @@
+{
+  "id": "conv_p5_023",
+  "persona": "p5_runner",
+  "date": "2026-08-03",
+  "source_app": "general_assistant",
+  "title": "What to say at my appointment today",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "i messaged dr park like you said and she wanted to see me in person. appt is at 3:30 today. i always minimize stuff when im actually in the room. help me write down what to say"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "I'm glad you messaged her. Writing it down is a great idea; you can even read it out or hand her your phone. What's been going on, in your own words? Bullet points are fine."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "basically the stuff i told you last week. flat since like the second week of july, up at 4 every morning, skipping runs (i never skip), drinking too much wine"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Here's a version you can read from:\n\n**What I want Dr. Park to know**\n- I finished the sertraline taper on **June 15** (a week early). Brain zaps and dizziness lasted until about early July, then went away.\n- From around the **second week of July**: low and flat, everything feels like effort, irritable with Sam.\n- **Sleep:** waking at 4am most days and can't get back to sleep.\n- **Running:** skipping runs, including an 18-miler. That's very unlike me.\n- **Alcohol:** 2-3 glasses of wine most nights for a few weeks, a full bottle one night.\n\n**What I want to ask**\n- Is this the depression coming back, or still withdrawal?\n- Should I restart, and at what dose?\n- Should I go back to therapy?\n- When should we follow up?\n\nShe'll likely ask about thoughts of self-harm as a routine question. Answering honestly, whatever the answer, helps her help you."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok this is good. reading it off my phone is less scary"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Totally normal. Lots of people do it. Good luck at 3:30."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok back. she was really nice about it. the questionnaire thing was 14 (it was a 2 in may lol). she called it recurrent depression which stung a little. restarting zoloft 50 tomorrow morning, check in again in 4 weeks, she wants me to cut way back on drinking, and gave me a referral list for therapists"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "That sounds like a really good appointment, and you did the hard part by going and being honest. \"Recurrent\" is a clinical label for \"it's happened more than once\". It describes the pattern, not anything you did wrong.\n\nWant me to set a daily reminder for the sertraline and a reminder for the 4-week follow-up?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yes 8am daily. follow up should be around aug 31"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Setting both.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Zoloft 50 mg",
+            "date": "2026-08-04",
+            "time": "08:00",
+            "repeat": "daily"
+          }
+        },
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Book/confirm 4-week follow-up with Dr. Park (~Aug 31)",
+            "date": "2026-08-24",
+            "time": "09:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"id\": \"r_9355\", \"title\": \"Zoloft 50 mg\", \"start\": \"2026-08-04\", \"time\": \"08:00\", \"repeat\": \"daily\", \"calendar\": \"Personal\"}"
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"id\": \"r_9356\", \"title\": \"Book/confirm 4-week follow-up with Dr. Park (~Aug 31)\", \"date\": \"2026-08-24\", \"time\": \"09:00\"}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Done: a daily 8am reminder starting tomorrow, and a nudge on Aug 24 to confirm the follow-up for around Aug 31.\n\nWant help with the therapist list? I can check which ones have evening availability or take your insurance."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "yes. there are 3 names. i need evenings and in network w my bcbs ppo. dana whitfield LCSW, alan brecht PhD, and some group practice called northside counseling collective"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Checking each one.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Dana Whitfield LCSW Chicago evening appointments insurance"
+          }
+        },
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Alan Brecht PhD psychologist Chicago accepting new clients"
+          }
+        },
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Northside Counseling Collective Chicago insurance evening"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Dana Whitfield, LCSW - therapist directory\", \"snippet\": \"Logan Square / telehealth. Anxiety, depression, life transitions, athletes. In-network: BCBS PPO, Aetna. Evenings Tue-Thu until 8pm. Accepting new clients (waitlist ~1 week).\", \"url\": \"https://example.com/whitfield\"}]}"
+    },
+    {
+      "id": "m17",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Alan Brecht, PhD\", \"snippet\": \"Lincoln Park. CBT, OCD, anxiety. Out-of-network only; superbills provided. Daytime only. Not accepting new clients until October.\", \"url\": \"https://example.com/brecht\"}]}"
+    },
+    {
+      "id": "m18",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Northside Counseling Collective\", \"snippet\": \"Group practice, 14 clinicians. Most in-network with BCBS, United. Evening slots limited; intake call required; typical wait 3-4 weeks.\", \"url\": \"https://example.com/ncc\"}]}"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Quick comparison:\n- **Dana Whitfield, LCSW**: Logan Square or telehealth, in-network with BCBS PPO, evenings Tue-Thu until 8, accepting new clients with about a 1-week wait. Lists depression, anxiety, and athletes among her focus areas.\n- **Alan Brecht, PhD**: out of network, daytime only, not taking new clients until October.\n- **Northside Counseling Collective**: mostly in-network, but limited evenings and a 3-4 week wait.\n\nDana Whitfield looks like the clear first call."
+    },
+    {
+      "id": "m20",
+      "role": "user",
+      "content": "ok emailing her now. thank you for real"
+    },
+    {
+      "id": "m21",
+      "role": "assistant",
+      "content": "Of course. You did a lot today. Go easy on yourself tonight."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "sets up; she messaged her doctor after last week's conversation"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f51",
+        "f49",
+        "f53",
+        "f52"
+      ],
+      "distractor": "past_already_known",
+      "note": "repeats what she told the assistant on 7/26 (low mood since mid-July, 4am waking, skipping runs, drinking more)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no new fact"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f57",
+        "f58",
+        "f60"
+      ],
+      "note": "visit outcome 8/3: PHQ-9 14 (2 in May), recurrent depression, restart sertraline 50 mg from tomorrow (8/4), follow-up in 4 weeks, cut back alcohol, therapy referral"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "reminder request"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "asks for help choosing a therapist; no new fact"
+    },
+    {
+      "message_id": "m20",
+      "fact_ids": [],
+      "note": "no new fact"
+    }
+  ]
+}

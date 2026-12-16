@@ -1,0 +1,152 @@
+{
+ "relatedGroup": {
+  "conceptGroup": [
+   {
+    "conceptProperties": [
+     {
+      "language": "ENG",
+      "name": "amoxicillin",
+      "rxcui": "723",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "IN",
+      "umlscui": ""
+     }
+    ],
+    "tty": "IN"
+   },
+   {
+    "conceptProperties": [
+     {
+      "language": "ENG",
+      "name": "amoxicillin / probenecid",
+      "rxcui": "1007416",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / brovanexine",
+      "rxcui": "1007624",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / bromhexine",
+      "rxcui": "1007813",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / sulfinpyrazone",
+      "rxcui": "1007978",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "ambroxol / amoxicillin",
+      "rxcui": "1008081",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / floxacillin",
+      "rxcui": "1008111",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / sulbactam",
+      "rxcui": "1008323",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / diclofenac",
+      "rxcui": "1008370",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / nystatin",
+      "rxcui": "1008603",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / piroxicam",
+      "rxcui": "1008606",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / carbocysteine",
+      "rxcui": "1008826",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / clonixin",
+      "rxcui": "1009084",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / clavulanate",
+      "rxcui": "19711",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "amoxicillin / omeprazole / rifabutin",
+      "rxcui": "2262025",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     }
+    ],
+    "tty": "MIN"
+   }
+  ],
+  "rxcui": null
+ }
+}

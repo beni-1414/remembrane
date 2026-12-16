@@ -1,0 +1,75 @@
+{
+  "id": "conv_p6_025",
+  "persona": "p6_polypharmacy",
+  "date": "2026-08-21",
+  "source_app": "general_assistant",
+  "title": "Toast for Gus's granddaughter's wedding",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "Gus asked me to say a few words at his granddaughter Sophia's wedding tomorrow, at the reception, its a crab feast at the Polish Falcons. I've known her since she was born. 1 minute, funny but not too funny"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Happy to help. Give me two or three things about Sophia and the groom: a memory from when she was little, how they met, anything about the groom."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "she used to sit on the dock with me and Gus when she was 6 and name every fish we caught, even the ones we threw back. she's a vet tech now. the groom is Marcus, he's a lineman for Penelec, met her when her dog got hit by a car and he stopped to help. good kid"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Here's a draft, about a minute:\n\n\"Good evening. I'm Ray, and I've been fishing with Gus for longer than most of you have been alive. When Sophia was six, she sat on the dock with us and gave every fish a name, even the little perch we threw back. Gus said she'd be a vet someday. He was close.\n\nMarcus, I'm told you met her by stopping on the side of the road to help a hurt dog. That tells me everything I need to know about you. You're a lineman, so you know about keeping the lights on, and that's most of marriage.\n\nSophia, Marcus: may your marriage be long, your nets be full, and may you name every good thing that comes your way. To Sophia and Marcus!\""
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "thats good. should I add something about Lou? he's going to be there, he's got gout in his big toe and swears by cherry juice, he says he's bringing a flask of it to a crab feast"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "I'd leave Lou out of the toast itself; it's Sophia and Marcus's moment, and a gout joke from the podium might embarrass him in front of a big crowd. Save it for your table, where it'll get a bigger laugh anyway."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "fair. Gus says if I go over a minute he'll need one of his nitro pills"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Then we're safe: as written it's about 55 seconds read slowly. Print it in big type and practice it twice out loud tonight, and you'll be fine. Enjoy the crab."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content for the patient"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f212"
+      ],
+      "distractor": "other_person",
+      "note": "friend Lou's gout and cherry juice"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "joke about Gus needing nitro if the toast runs long; no new fact"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "conv_p1_034",
+  "persona": "p1_triathlete",
+  "date": "2026-10-24",
+  "source_app": "general_assistant",
+  "title": "Sunday lunch at Marta's",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "marta's home since thursday!! lucía and I are going for lunch at hers tomorrow. she's on steroids (prednisone, tapering down) and just started azathioprine, she can eat again but has to go easy on fibre and fat for a while. I want to cook something she can actually eat that doesn't feel like hospital food. ideas?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Lovely that she's home. With low fibre and low fat in mind (and worth checking with her what her team actually told her), a few ideas that still feel like a proper Sunday lunch:\n\n1. **Baked cod with mashed potato** (made with olive oil instead of butter) and peeled, well-cooked courgette\n2. **Chicken and white rice** with saffron and a bit of stock, like a mild arròs\n3. **Turkey meatballs in a light carrot sauce** with white pasta\n\nAvoid for now: pulses, raw salad, wholegrains, seeds, fried food, very spicy sauces."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "the cod + mash. she's also all puffy from the steroids and hates it, so no photos lol. dessert?"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Easy wins: **arroz con leche** (rice pudding; use lactose-free milk if dairy bothers her), a **baked apple without the skin**, or a lemon sorbet."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "arroz con leche, she loves it. make a shopping list and put it in a condis order for tomorrow 9am, I'll cook at hers"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Ordering.",
+      "tool_calls": [
+        {
+          "name": "grocery_order",
+          "arguments": {
+            "store": "Condis Llull",
+            "slot": "2026-10-25T09:00/10:00",
+            "items": [
+              "cod loins 600 g",
+              "potatoes 1 kg",
+              "courgettes x2",
+              "extra virgin olive oil 500 ml",
+              "lemons x2",
+              "parsley",
+              "round rice 250 g",
+              "lactose-free milk 1 L",
+              "cinnamon sticks",
+              "lemon x1",
+              "sugar 500 g",
+              "white bread loaf"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "grocery_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"CND-7710455\", \"slot\": \"Sun 25 Oct 09:00-10:00\", \"items\": 12, \"substitutions\": [{\"requested\": \"cod loins 600 g\", \"substitute\": \"cod loins 640 g (frozen, thawed)\"}], \"total_eur\": 31.47}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ordered for tomorrow 9–10 am, €31.47. Only substitution: the cod is previously frozen, which is fine for baking. The rice pudding needs about 45 minutes, so start it first when you get there."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f095"
+      ],
+      "distractor": "other_person",
+      "note": "friend Marta home from hospital on a prednisone taper, starting azathioprine, low-fibre diet (other person)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f095"
+      ],
+      "distractor": "other_person",
+      "note": "Marta puffy from the steroids (other person)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

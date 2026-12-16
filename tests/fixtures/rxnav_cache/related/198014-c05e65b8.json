@@ -1,0 +1,24 @@
+{
+ "relatedGroup": {
+  "conceptGroup": [
+   {
+    "conceptProperties": [
+     {
+      "language": "ENG",
+      "name": "naproxen",
+      "rxcui": "7258",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "IN",
+      "umlscui": ""
+     }
+    ],
+    "tty": "IN"
+   },
+   {
+    "tty": "MIN"
+   }
+  ],
+  "rxcui": null
+ }
+}

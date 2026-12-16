@@ -1,0 +1,29 @@
+{
+  "id": "conv_p2_024",
+  "persona": "p2_chronic",
+  "date": "2026-09-03",
+  "source_app": "general_assistant",
+  "title": "Text to my sister Bev",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "help me word a text to my sister Bev. we're fighting about Mom's house again. she wants to sell it to her stepson Kyle for way under market and I want a realtor. I dont want to blow up at her, shes already miserable, Bev's UTI came back and shes on Bactrim again. but she walks all over me so it needs to say I'm not signing anything until we get an appraisal"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "\"Hi Bev, I've thought a lot about Mom's house. I'm not comfortable selling to Kyle below market, and I'm not going to sign anything until we have a professional appraisal. Once we have that number, I'm happy to talk through options together, including Kyle. Let's set a time next week. Hope you're feeling better.\""
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f106"
+      ],
+      "distractor": "other_person",
+      "note": "inheritance conflict; sister's recurrent UTI on Bactrim (a sulfa drug); not the patient"
+    }
+  ]
+}

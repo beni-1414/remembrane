@@ -1,0 +1,202 @@
+{
+  "id": "conv_p1_013",
+  "persona": "p1_triathlete",
+  "date": "2026-07-16",
+  "source_app": "physio_clinic_intake_bot",
+  "title": "Shoulder assessment – new booking",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "hi, I need to book an assessment for my shoulder"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Hello, I'm Nora, the virtual assistant of FisioMove Poblenou. To book a sports-injury assessment I need some details.\n1) Which side?\n2) What do you feel, and since when?\n3) What activity makes it worse?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "right. front/side of the shoulder, maybe 10 days? hurts in the catch when I swim and reaching up, like getting stuff off a high shelf. I'm a triathelte, 70.3 in sept, and I upped the swimming since end of june, from like 9k a week to 14k, lots of paddles"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Thank you.\n4) Does it wake you at night?\n5) Have you had problems with this shoulder before?\n6) Are you taking anything for it?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "4 yes the last few nights, when I roll onto that side. 5 yes, impingement in feb 2025, sports doc (dr laia puig), physio for ~3 months and it went away. 6 she gave me naproxen 500 in april for flare ups, took it 2x a day for 3 days last weekend, helped"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Thank you.\n7) Any fall or direct blow to the shoulder?\n8) Any numbness, tingling or weakness in the arm?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "no and no. tbh I'm a bit paranoid bc pau from my club tore his labrum last year and was out for months"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Noted.\n9) Current medication (all, not only for this problem)?\n10) Allergies?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "just the ventolin before training + the naproxen. allergic to penicillin"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Thank you. Checking availability with our shoulder and sports physiotherapists.",
+      "tool_calls": [
+        {
+          "name": "check_availability",
+          "arguments": {
+            "service": "initial_assessment_sports",
+            "body_region": "shoulder",
+            "from": "2026-07-16",
+            "to": "2026-07-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "check_availability",
+      "content": "{\"clinic\": \"FisioMove Poblenou\", \"service\": \"Initial assessment – sports injury (60 min)\", \"price_eur\": 65, \"slots\": [{\"date\": \"2026-07-17\", \"time\": \"08:00\", \"physio\": \"Marc Soler\", \"specialty\": \"shoulder & overhead athletes\"}, {\"date\": \"2026-07-17\", \"time\": \"13:30\", \"physio\": \"Irene Costa\", \"specialty\": \"running & lower limb\"}, {\"date\": \"2026-07-20\", \"time\": \"18:30\", \"physio\": \"Marc Soler\", \"specialty\": \"shoulder & overhead athletes\"}, {\"date\": \"2026-07-21\", \"time\": \"19:30\", \"physio\": \"Marc Soler\", \"specialty\": \"shoulder & overhead athletes\"}, {\"date\": \"2026-07-22\", \"time\": \"07:30\", \"physio\": \"Irene Costa\", \"specialty\": \"running & lower limb\"}], \"notes\": \"Mutua/private insurance: Sanitas, Adeslas, DKV accepted with authorisation number.\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Available with Marc Soler (shoulder & overhead athletes):\n1. Fri 17 July, 08:00\n2. Mon 20 July, 18:30\n3. Tue 21 July, 19:30\nInitial assessment: 60 min, €65. Reply with 1, 2 or 3."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "2. paying private"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "create_booking",
+          "arguments": {
+            "service": "initial_assessment_sports",
+            "physio": "Marc Soler",
+            "date": "2026-07-20",
+            "time": "18:30",
+            "patient": {
+              "name": "Alex Moreno",
+              "email": "alex.moreno.tri@gmail.com"
+            },
+            "payment": "private",
+            "reason": "R shoulder pain ~10 days, swim catch + overhead, night pain; swim vol 9->14 km/wk w/ paddles; hx R impingement Feb 2025; naproxen PRN; meds: salbutamol pre-exercise; allergy: penicillin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "create_booking",
+      "content": "{\"status\": \"confirmed\", \"booking_ref\": \"FM-26-07-3381\", \"physio\": \"Marc Soler\", \"start\": \"2026-07-20T18:30:00+02:00\", \"duration_min\": 60, \"address\": \"Carrer de Pallars 193, 08005 Barcelona\", \"price_eur\": 65, \"intake_form_url\": \"https://fisiomove.example/intake/FM-26-07-3381\", \"cancellation_policy\": \"Free cancellation up to 24h before the appointment.\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Booking confirmed.\n\nInitial assessment – Marc Soler\nMon 20 July 2026, 18:30 (60 min)\nCarrer de Pallars 193, 08005 Barcelona\nRef: FM-26-07-3381 · €65\n\nPlease complete the intake form before your visit: https://fisiomove.example/intake/FM-26-07-3381\nBring previous reports and wear a sports top. Free cancellation up to 24 h before."
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "ok. should I keep swimming until then?"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "I can't give medical advice. General guidance from our physiotherapists: avoid activities that increase your pain until your assessment (for swimmers this usually means no paddles and less volume). If your symptoms get much worse, contact your doctor.\nAnything else? 1. No 2. Yes"
+    },
+    {
+      "id": "m19",
+      "role": "user",
+      "content": "1"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "Thank you for choosing FisioMove. See you on Mon 20 July at 18:30."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "booking request; 'my shoulder' without side (side given in m3)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f059",
+        "f057"
+      ],
+      "note": "explicit: right shoulder pain ~10 days, swim catch and overhead reach; swim volume ramped ~9 -> ~14 km/week with paddles since end of June"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f061",
+        "f029",
+        "f032",
+        "f033",
+        "f043",
+        "f060"
+      ],
+      "note": "night pain on the right side; Feb 2025 impingement with ~3 months physio, resolved; naproxen prescribed in April; 3-day naproxen course last weekend, helped"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f035"
+      ],
+      "distractor": "other_person",
+      "note": "clubmate Pau's labral tear (other person, same body site); 'no and no' = no trauma, no neuro symptoms (negatives, not facts)"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f051",
+        "f001"
+      ],
+      "note": "current meds: Ventolin before training (f051, first stated in conv_p1_002) and the naproxen; penicillin allergy. Does not mention the psychologist (clinic intake opt-out)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m18",
+      "assistant_suggestion": true,
+      "note": "bot's general guidance: no paddles and less volume until assessed"
+    },
+    {
+      "message_id": "m19",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "conv_p1_040",
+  "persona": "p1_triathlete",
+  "date": "2026-11-12",
+  "source_app": "general_assistant",
+  "title": "Lucía's birthday dinner",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "lucía's birthday is saturday. want to take her somewhere nice for dinner, she loves spicy stuff, sichuan or thai or whatever. things have been way better between us since lisbon so I want to make it count. ~100-120 for two, eixample or poblenou"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Looking for places with a table on Saturday night.",
+      "tool_calls": [
+        {
+          "name": "restaurant_search",
+          "arguments": {
+            "city": "Barcelona",
+            "areas": [
+              "Eixample",
+              "Poblenou"
+            ],
+            "date": "2026-11-14",
+            "time": "21:00",
+            "party_size": 2,
+            "cuisine": [
+              "sichuan",
+              "thai",
+              "spicy"
+            ],
+            "budget_pp": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "restaurant_search",
+      "content": "{\"results\": [{\"name\": \"Mapo Sichuan Kitchen\", \"area\": \"Eixample Dreta\", \"price_pp\": \"40-55\", \"available\": [\"20:30\", \"22:15\"], \"rating\": 4.6, \"note\": \"tasting menu 'Fire' €48; very spicy\"}, {\"name\": \"Baan Rim Nam\", \"area\": \"Poblenou\", \"price_pp\": \"35-50\", \"available\": [\"21:00\", \"21:30\"], \"rating\": 4.5, \"note\": \"northern Thai, natural wines, counter seats\"}, {\"name\": \"Lao Gan\", \"area\": \"Sant Antoni\", \"price_pp\": \"25-35\", \"available\": [\"21:00\"], \"rating\": 4.4, \"note\": \"casual, no reservations for 2 after 21:00\"}, {\"name\": \"Xiao Long\", \"area\": \"Eixample Esquerra\", \"price_pp\": \"45-60\", \"available\": [\"21:00\"], \"rating\": 4.3, \"note\": \"Sichuan & Cantonese, quiet room\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Two good fits:\n1. **Mapo Sichuan Kitchen** (Eixample) — 'Fire' tasting menu €48 pp, properly spicy; 20:30 or 22:15.\n2. **Baan Rim Nam** (Poblenou) — northern Thai with natural wines, 21:00 or 21:30, walking distance from home.\n\nFor a birthday, Mapo's tasting menu feels more like an occasion."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "mapo 20:30. and order flowers to her studio for friday morning, something not too cheesy, no red roses. ~40. the studio's on c/ zamora 46, she's there from 10"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Booking and ordering.",
+      "tool_calls": [
+        {
+          "name": "restaurant_book",
+          "arguments": {
+            "name": "Mapo Sichuan Kitchen",
+            "date": "2026-11-14",
+            "time": "20:30",
+            "party_size": 2,
+            "menu": "Fire tasting menu",
+            "notes": "Aniversari / birthday"
+          }
+        },
+        {
+          "name": "shop_order",
+          "arguments": {
+            "merchant": "floristeria-poblenou.example",
+            "item": "Seasonal bouquet, no roses (medium)",
+            "budget_eur": 40,
+            "deliver_to": "Lucía Serra, C/ de Zamora 46, Barcelona",
+            "delivery": "2026-11-13 10:00-12:00",
+            "card": "Per molts anys! Dissabte, foc. A."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "restaurant_book",
+      "content": "{\"status\": \"confirmed\", \"booking_ref\": \"MAPO-1114-2041\", \"time\": \"20:30\", \"party_size\": 2, \"menu\": \"Fire tasting menu (€48 pp)\", \"cancellation\": \"free until 24 h before\"}"
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "shop_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"FLP-30981\", \"item\": \"Seasonal bouquet (ranunculus, eucalyptus, dried grasses)\", \"delivery\": \"Fri 13 Nov 10:00-12:00\", \"total_eur\": 38.5}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Done:\n- **Mapo Sichuan Kitchen**, Sat 14 Nov 20:30, 'Fire' tasting menu (ref MAPO-1114-2041)\n- Flowers to her studio on Fri 13 Nov between 10 and 12, €38.50, card: \"Per molts anys! Dissabte, foc. A.\""
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content (relationship and plans)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

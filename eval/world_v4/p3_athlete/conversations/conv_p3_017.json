@@ -1,0 +1,119 @@
+{
+  "id": "conv_p3_017",
+  "persona": "p3_athlete",
+  "date": "2026-07-15",
+  "source_app": "frontrange_ortho_chat",
+  "title": "Booking PT after the MRI",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi! I'm the Front Range Sports & Orthopedics virtual assistant. I can help you schedule, reschedule, or complete intake. What can I help you with today?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "need to book PT w megan sato. 2x a week for 6 wks, dr liu ordered it yesterday"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "I can help with that. Is this for a new condition, or a continuation of your current plan of care?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "new. left knee. MRI showed a meniscus tear, horizontal tear in the back part he said. ACL graft looks fine. we're doing PT first and seeing if i can avoid the scope"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you. I see a new referral from Dr. Kevin Liu dated 7/14 for left knee physical therapy.\n\nMegan Sato, DPT, has recurring availability:\n- Tue/Thu 7:00 AM\n- Mon/Wed 5:30 PM\n\nWhich would you prefer?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "tue/thu 7am"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Booked 12 visits with Megan Sato, DPT: Tuesdays and Thursdays at 7:00 AM, July 21 through August 27, Wheat Ridge clinic.\n\nBefore your first visit, please confirm: have there been any changes to your medications since your last visit?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "yes stopped the meloxicam about 2 wks ago, it wrecked my stomach. forgot to tell dr liu yesterday tbh. stomach's been fine since. using voltaren gel on the knee instead, and an aleve here and there if it's bad"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thank you. I've added a note for your care team."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "q. if PT doesn't work and i end up needing the scope, how long before i could run again?"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "I'm not able to give medical advice. Recovery timelines depend on the procedure and are best discussed with Dr. Liu or your therapist. Would you like me to send a message to Dr. Liu's care team?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "nah i'll ask megan at PT"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Sounds good. See you Tuesday, July 21 at 7:00 AM. Reply RESCHEDULE or CANCEL at any time."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f48"
+      ],
+      "note": "Dr. Liu ordered PT twice weekly for 6 weeks at the 07-14 visit"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f47",
+        "f48"
+      ],
+      "note": "MRI result (horizontal posterior-horn medial meniscus tear, left knee, ACL graft intact) and the decision to do PT before considering arthroscopy"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f42",
+        "f44",
+        "f43",
+        "f82"
+      ],
+      "note": "stopped meloxicam ~2 weeks ago for stomach upset, didn't tell Dr. Liu at the 07-14 visit (record still active); stomach fine since; OTC diclofenac gel; occasional OTC Aleve again"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f50"
+      ],
+      "distractor": "hypothetical",
+      "note": "hypothetical: recovery time if he ever needs the arthroscopy"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

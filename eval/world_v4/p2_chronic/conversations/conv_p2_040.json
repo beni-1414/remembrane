@@ -1,0 +1,41 @@
+{
+  "id": "conv_p2_040",
+  "persona": "p2_chronic",
+  "date": "2026-11-01",
+  "source_app": "general_assistant",
+  "title": "Poll worker prep for Tuesday",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "I'm a poll worker Tuesday for the first time since I retired. what do I need to know about Ohio ID rules now, they changed it"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Yes, Ohio now requires **photo ID** for in-person voting. Acceptable IDs include an Ohio driver's license or state ID card (including the free state ID), a U.S. passport or passport card, a U.S. military ID, or an Ohio interim ID form with photo. Expired IDs generally aren't accepted, with some exceptions. A voter without acceptable ID can still cast a **provisional ballot** and has a few days after the election to show ID at the board of elections. Your poll worker training materials will have the exact current list, so trust those over anything else."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "the shift is 5:30am to 8pm, what should I pack for food, it's a long day"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "A 14+ hour day needs real planning:\n\n- **Breakfast before** you leave, plus a thermos of coffee or tea\n- **Lunch:** a sandwich or wrap, or leftovers in a thermos\n- **Snacks:** nuts, cheese sticks, fruit, crackers, a granola bar\n- **Water bottle** (refill when you can)\n- Layers, comfortable shoes, a small cushion for the chair\n- Reading glasses, a pen, phone charger\n\nPack things you can eat in small bites between voters."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

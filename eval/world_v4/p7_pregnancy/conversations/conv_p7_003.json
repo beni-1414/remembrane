@@ -1,0 +1,91 @@
+{
+  "id": "conv_p7_003",
+  "persona": "p7_pregnancy",
+  "date": "2026-05-12",
+  "source_app": "fitness_app_coach_chat",
+  "title": "Change training plan",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Natalie! Your Fall Half Marathon plan (16 weeks) is scheduled to start Mon, Jun 29, targeting City of Oaks Half on Nov 1. Want to review your goal time?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "hi, actually i need to cancel that plan. not racing this fall"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "No problem. Can you tell us why? This helps us suggest the right plan.\n1. Injury\n2. Schedule / life changes\n3. Lost motivation\n4. Other"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "2"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thanks. Your Fall Half Marathon plan has been removed. Here are plans that fit a busy schedule:\n- Maintain & Move (low impact, 3 days/week, 20-40 min)\n- 5K Anytime (3 days/week)\n- Strength Basics (2 days/week, no equipment)"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "maintain & move. can it be mostly walking and swimming? i dont really want to run right now"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Yes! Maintain & Move can be set to \"No running\". Your sessions will use walking, swimming, and cycling. Effort is guided by perceived exertion (easy to moderate). Start date: Mon, May 18. Confirm?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "confirm. also is there a way to pause my subscription later in the year without losing my history? ive had this account since like 2019"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Yes. Premium members can pause for 1-3 months from Settings > Membership > Pause. Your training history, PRs and badges are kept. Billing resumes automatically after the pause."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "ok good. thanks"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "You're all set! Your first Maintain & Move session is Mon, May 18: 30 min easy walk. Have a great week, Natalie."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

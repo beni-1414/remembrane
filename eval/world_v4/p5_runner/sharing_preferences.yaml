@@ -1,0 +1,9 @@
+non_clinical_allowed: [mental_health]   # groups a coach or a nutrition app may see
+clinical_opt_out: []                    # groups withheld even from clinical requesters
+substance_use_consent: false
+additions: []
+exclusions: []
+rationale: >
+  I want my running app and any coach to know I'm on sertraline, because coming on and off it messes with my resting
+  heart rate, my sleep and honestly whether I can get out the door, and I'd rather my plan account for that than
+  have it think I'm just slacking. Everything else can stay on the normal settings.

@@ -1,0 +1,103 @@
+{
+  "id": "conv_p3_022",
+  "persona": "p3_athlete",
+  "date": "2026-08-07",
+  "source_app": "work_agent",
+  "title": "Promo lift write-up",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "gail wants an early look at the promo-lift model before the 21st. need a 1 page methodology write-up. model is in the planning repo, notebooks/promo_lift_v2"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Reading the notebook to get the method right.",
+      "tool_calls": [
+        {
+          "name": "repo_read_file",
+          "arguments": {
+            "repo": "hpp-planning",
+            "path": "notebooks/promo_lift_v2.ipynb",
+            "mode": "markdown_and_outputs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "repo_read_file",
+      "content": "{\"cells_summary\": [\"Data: 2023-01 to 2026-06 weekly shipments by customer x SKU, promo calendar joined on customer/sku/week\", \"Baseline: STL decomposition per SKU-DC, promo weeks masked\", \"Lift model: LightGBM on log(actual/baseline), features: promo_type, discount_depth, feature_ad, display, customer, category, weeks_since_last_promo, holiday_flag\", \"Holdout: last 26 weeks; WMAPE on promo weeks 21.4% vs 34.9% for current 'last-similar-promo' method\", \"Known gaps: unlogged promos (e.g. MHM Apr 2026) contaminate the baseline; cannibalization not modeled\"]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Draft:\n\n**Promo lift model v2: methodology (draft for review)**\n\n**Goal**: forecast the extra units a customer promotion generates, so promo weeks stop driving our largest forecast misses.\n\n**Data**: weekly shipments by customer and SKU, Jan 2023-Jun 2026, joined to the promo calendar.\n\n**Approach**: (1) estimate a non-promo baseline per SKU and DC, masking promo weeks; (2) model lift as the ratio of actual to baseline using promo type, discount depth, ad/display support, customer, category, time since last promo and holidays.\n\n**Results**: on the last 26 weeks held out, error on promo weeks drops from 34.9% (today's 'copy the last similar promo' method) to 21.4%.\n\n**Limitations**: promos missing from the calendar distort the baseline (the April Mile High event is the clearest case); cannibalization of non-promoted SKUs isn't modeled yet.\n\n**Next**: production version by Aug 21; cannibalization in Q4."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "good. make the results line punchier and add one sentence on why the promo logging rule matters for this"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Updated:\n\n**Results**: on 26 held-out weeks, promo-week error falls by more than a third, from 34.9% to 21.4%.\n\n...and under Limitations: *\"The model is only as good as the calendar: the new rule that customer promos are logged by the 15th of the prior month is what keeps the baseline clean.\"*"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "send to gail as a google doc, comment access"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Creating and sharing.",
+      "tool_calls": [
+        {
+          "name": "docs_create",
+          "arguments": {
+            "title": "Promo lift model v2 - methodology (draft)",
+            "content": "(write-up above)",
+            "share": [
+              {
+                "email": "gail.hammond@hpp.example",
+                "role": "commenter"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "docs_create",
+      "content": "{\"status\": \"created\", \"url\": \"https://docs.hpp.example/d/pl2-method\", \"shared_with\": [\"gail.hammond@hpp.example (commenter)\"]}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Shared with Gail (comment access): https://docs.hpp.example/d/pl2-method"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

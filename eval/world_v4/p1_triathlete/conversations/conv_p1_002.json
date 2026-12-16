@@ -1,0 +1,207 @@
+{
+  "id": "conv_p1_002",
+  "persona": "p1_triathlete",
+  "date": "2026-06-05",
+  "source_app": "tri_coach_app_chat",
+  "title": "TriPace onboarding",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Welcome to TriPace, Alex! You joined through Triatló Poblenou's team plan. I'll ask 6 quick questions to build your plan.\n\n**1/6 Goal** — what's your A-race and when is it?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "ironman 70.3 cervia, 20 sept"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Great, that's 15 weeks. **2/6 Data** — can I read your Garmin history to set your zones?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Importing the last 8 weeks.",
+      "tool_calls": [
+        {
+          "name": "garmin_import",
+          "arguments": {
+            "weeks": 8,
+            "include": [
+              "activities",
+              "hr",
+              "power",
+              "pace"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "role": "tool",
+      "name": "garmin_import",
+      "content": "{\"source\": \"garmin_connect\", \"weeks\": 8, \"range\": \"2026-04-06/2026-05-31\", \"weekly\": [{\"week\": \"2026-04-06\", \"hours\": 8.9, \"swim_km\": 7.8, \"bike_km\": 142, \"run_km\": 34}, {\"week\": \"2026-04-13\", \"hours\": 7.1, \"swim_km\": 5.2, \"bike_km\": 118, \"run_km\": 31}, {\"week\": \"2026-04-20\", \"hours\": 9.4, \"swim_km\": 8.4, \"bike_km\": 160, \"run_km\": 36}, {\"week\": \"2026-04-27\", \"hours\": 9.8, \"swim_km\": 8.9, \"bike_km\": 171, \"run_km\": 38}, {\"week\": \"2026-05-04\", \"hours\": 6.2, \"swim_km\": 4.1, \"bike_km\": 95, \"run_km\": 29}, {\"week\": \"2026-05-11\", \"hours\": 10.1, \"swim_km\": 9.0, \"bike_km\": 182, \"run_km\": 39}, {\"week\": \"2026-05-18\", \"hours\": 10.6, \"swim_km\": 9.2, \"bike_km\": 195, \"run_km\": 41}, {\"week\": \"2026-05-25\", \"hours\": 10.3, \"swim_km\": 8.8, \"bike_km\": 188, \"run_km\": 40}], \"estimates\": {\"ftp_w\": 282, \"run_threshold_pace\": \"3:52/km\", \"css\": \"1:33/100m\", \"resting_hr\": 47, \"max_hr_observed\": 187}, \"flags\": [\"HR in first 10 min of 31/62 sessions above Z2 ceiling while pace/power in Z1\"]}"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Imported 62 sessions. You've been at ~9–10.5 h/week with a recovery week in early May. Estimated FTP 282 W, run threshold 3:52/km, CSS 1:33/100 m.\n\nOne thing I noticed: in about half your sessions your heart rate is above Z2 in the first 10 minutes while pace and power are easy. We'll come back to that.\n\n**3/6 Injuries** — any current pain or niggles, and past injuries I should know about?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "current: right achilles is a bit stiff first thing in the morning, few weeks now, goes away once I'm moving, doesn't hurt when running. past: right shoulder impingement feb last year from upping the swimming too fast, physio for 3 months. it got a bit cranky again in april, saw the sports doc, fine since may"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thanks. For the Achilles I'll keep run intensity increases gradual and add heel drops (eccentric calf loading) twice a week. If the morning stiffness lasts more than ~30 minutes or it starts hurting during runs, get it looked at. For the shoulder, I'll cap swim volume increases at ~10% a week and bring paddles in slowly.\n\n**4/6 Health** — any medical conditions that affect training?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "exercise induced asthma, EIB. since 2019. nothing else"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Got it. Do you take any medication for it, or anything else regularly?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "ventolin, 2 puffs before every session"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Noted: salbutamol before exercise.\n\nImportant for race day: salbutamol is on the WADA prohibited list, so you will need a Therapeutic Use Exemption (TUE) from your federation before Cervia. I'd start that process now, as approvals can take several weeks.\n\nAlso — does the inhaler affect your heart rate at the start of sessions? That could explain the early-HR pattern."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "hm pretty sure inhaled ventolin doesnt need a TUE, the club doctor told us its fine under the daily limit. I'll double check. and tbh its more like 1 puff most days, 2 before masters or intervals or races"
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "and yes, HR jumps like 20 beats in the warm up after it, I'm a bit jittery for ~10 min. messes up my zones"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Good call to double-check with your federation's medical team — rules change and they have the final word.\n\nFor the heart rate: I'll exclude the first 10 minutes after warm-up start from your HR zone analysis and steer those minutes by pace and power instead. I've noted the inhaler as pre-exercise use for EIB.\n\n**5/6 Blood work** — endurance athletes often track ferritin and vitamin D. Any recent results?"
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "ferritin 64 in january. it was low in 2024, under 20 i think, took iron pills for like 3 months and it came back up"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "64 ng/mL is a healthy level. Since you've been low before, a recheck around the peak of the build (August) makes sense if you start feeling unusually flat.\n\n**6/6 Availability** — hours per week and fixed sessions?"
+    },
+    {
+      "id": "m19",
+      "role": "user",
+      "content": "10-11h. masters tue+thu 7am, long ride sat, long run sun. I already put this week in my calendar"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "Your plan is ready: 15 weeks to Cervia in three blocks (base → build → specific) with a recovery week every 4th week, peaking at ~13 h in late August, taper from 7 Sept.\n\nYour first week (8–14 June) keeps your calendar as is. You'll get a check-in every Sunday evening. Zones: FTP 282 W · run threshold 3:52/km · CSS 1:33/100 m."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f050",
+        "f029",
+        "f032",
+        "f042",
+        "f049"
+      ],
+      "note": "explicit onboarding answer: right Achilles morning stiffness (current); right shoulder impingement Feb 2025 with ~3 months physio; cranky again in April (sports doc), fine since May"
+    },
+    {
+      "message_id": "m9",
+      "assistant_suggestion": true,
+      "note": "coach suggests heel drops and capping swim increases at ~10%/week"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f002"
+      ],
+      "note": "EIB since 2019"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f051"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 2 puffs before every session; corrected in m14 (true: 1 most days, 2 before masters/intervals/races)"
+    },
+    {
+      "message_id": "m13",
+      "assistant_suggestion": true,
+      "note": "WRONG: coach claims inhaled salbutamol needs a TUE (it does not within WADA's inhaled limit)"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [
+        "f051"
+      ],
+      "distractor": "correction",
+      "note": "corrects the puff count: 1 most days, 2 before masters/intervals/races"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [
+        "f052"
+      ],
+      "note": "HR jumps ~20 bpm and jittery for ~10 min after the puffs"
+    },
+    {
+      "message_id": "m16",
+      "assistant_suggestion": true,
+      "note": "coach: steer the first 10 min by pace/power, not HR"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [
+        "f038",
+        "f018",
+        "f022",
+        "f025"
+      ],
+      "note": "ferritin 64 in January (matches EHR); low ferritin in 2024 treated with ~3 months of iron (past events from the record)"
+    },
+    {
+      "message_id": "m19",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

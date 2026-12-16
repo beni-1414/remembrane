@@ -1,0 +1,2419 @@
+# Ground truth for p8_recovery. Generated from _authoring/timeline_src.yaml; said_in from labels.
+episodes:
+- id: e_htn
+  description: Essential hypertension
+  body_site: null
+  onset: '2016-03-14'
+  status_at_end: open
+- id: e_back_2018
+  description: Lower-back muscle strain from lifting a condensing unit at a job site
+  body_site: lower back
+  onset: '2018-09-10'
+  status_at_end: resolved
+- id: e_fatty_liver
+  description: Fatty liver, alcohol-related, with raised liver enzymes
+  body_site: liver
+  onset: '2019-05-02'
+  status_at_end: open
+- id: e_gerd_2020
+  description: Gastro-oesophageal reflux treated with omeprazole
+  body_site: null
+  onset: '2020-08-12'
+  status_at_end: resolved
+- id: e_aud
+  description: Alcohol use disorder, in early remission on naltrexone since December 2025
+  body_site: null
+  onset: '2022-03-15'
+  status_at_end: open
+- id: e_insomnia
+  description: Insomnia in early recovery (waking around 3 am)
+  body_site: null
+  onset: '2025-12-15'
+  status_at_end: vaguely_resolved
+- id: e_back_2026
+  description: Left L4-L5 disc extrusion with left L5 radiculopathy (sciatica), ending in microdiscectomy
+  body_site: lower back, left leg
+  onset: '2026-05-09'
+  status_at_end: resolved
+- id: e_reflux_2026
+  description: Night-time heartburn while taking ibuprofen for the back
+  body_site: null
+  onset: '2026-06-10'
+  status_at_end: quiet
+- id: e_lapse_2026
+  description: Return to drinking over the July 4th weekend at his brother's lake camp
+  body_site: null
+  onset: '2026-07-03'
+  status_at_end: resolved
+- id: e_constipation_2026
+  description: Opioid-induced constipation after the back surgery
+  body_site: null
+  onset: '2026-08-19'
+  status_at_end: resolved
+- id: e_elbow_2026
+  description: Pain on the outer side of the right elbow after yard work (likely lateral epicondylitis)
+  body_site: right elbow
+  onset: '2026-09-12'
+  status_at_end: quiet
+- id: e_dizzy_2026
+  description: Lightheadedness on standing from blood pressure overtreatment on lisinopril 40 mg
+  body_site: null
+  onset: '2026-10-10'
+  status_at_end: resolved
+facts:
+- id: f001
+  date: '2009-06-22'
+  about: patient
+  who: null
+  kind: allergy
+  description: Codeine (given after dental work) caused nausea and vomiting; recorded as an allergy
+  body_site: null
+  drug: codeine
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: &id001 []
+  said_in:
+  - conv_p8_013:m16
+  only_in_ehr: false
+  in_ehr:
+  - a1
+- id: f002
+  date: '2014-02-10'
+  about: other
+  who: father (Stan, deceased)
+  kind: condition
+  description: Father died at 63 of alcoholic cirrhosis
+  body_site: liver
+  drug: null
+  dose: null
+  icd10: K70.30
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m7
+  only_in_ehr: false
+  in_ehr: &id002 []
+- id: f003
+  date: '2016-03-14'
+  about: patient
+  who: null
+  kind: condition
+  description: Essential hypertension diagnosed in primary care (BP 158/98)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: I10
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m18
+  only_in_ehr: false
+  in_ehr:
+  - c1
+  - o1
+  - o2
+- id: f004
+  date: '2016-03-14'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Lisinopril 10 mg once daily started for hypertension
+  body_site: null
+  drug: lisinopril
+  dose: 10 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m1
+- id: f005
+  date: '2018-09-10'
+  about: patient
+  who: null
+  kind: injury
+  description: Pulled a muscle in the lower back lifting a condensing unit at a job site; recovered in a few weeks
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: S39.012A
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2018
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_010:m5
+  only_in_ehr: false
+  in_ehr:
+  - c2
+- id: f007
+  date: '2019-04-10'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Lisinopril increased from 10 mg to 20 mg daily
+  body_site: null
+  drug: lisinopril
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m2
+- id: f008
+  date: '2019-04-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: ALT 58 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1742-6
+  value: 58
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o3
+- id: f009
+  date: '2019-05-02'
+  about: patient
+  who: null
+  kind: condition
+  description: Fatty liver seen on abdominal ultrasound; told to cut down on drinking and lose weight
+  body_site: liver
+  drug: null
+  dose: null
+  icd10: K76.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m18
+  - conv_p8_034:m7
+  only_in_ehr: false
+  in_ehr:
+  - c3
+- id: f010
+  date: '2020-08-12'
+  about: patient
+  who: null
+  kind: condition
+  description: Gastro-oesophageal reflux disease diagnosed in primary care
+  body_site: null
+  drug: null
+  dose: null
+  icd10: K21.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gerd_2020
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c4
+- id: f011
+  date: '2020-08-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Omeprazole 20 mg daily started for reflux
+  body_site: null
+  drug: omeprazole
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gerd_2020
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m3
+- id: f012
+  date: '2022-06-01'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped taking omeprazole (Prilosec) around 2022 and never restarted; the primary-care list still shows it
+    as active
+  body_site: null
+  drug: omeprazole
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gerd_2020
+  resolves_episode: true
+  contradicts_ehr:
+  - m3
+  said_in:
+  - conv_p8_013:m18
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f013
+  date: '2022-03-15'
+  about: patient
+  who: null
+  kind: condition
+  description: Alcohol dependence diagnosed in primary care after his wife pushed him to go (AUDIT-C 9)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: F10.20
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c5
+  - o15
+- id: f014
+  date: '2022-03-15'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Acamprosate 666 mg three times daily started
+  body_site: null
+  drug: acamprosate
+  dose: 666 mg three times daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m4
+- id: f015
+  date: '2022-05-10'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped acamprosate after about two months because of diarrhoea and the pill burden; kept drinking
+  body_site: null
+  drug: acamprosate
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m8
+  only_in_ehr: false
+  in_ehr:
+  - m4
+- id: f017
+  date: '2025-11-18'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Primary-care visit after his wife's ultimatum; alcohol use disorder reassessed, labs drawn, referred to an
+    intensive outpatient programme
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c6
+- id: f018
+  date: '2025-11-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: ALT 92 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1742-6
+  value: 92
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m3
+  only_in_ehr: false
+  in_ehr:
+  - o16
+- id: f019
+  date: '2025-11-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: Phosphatidylethanol (PEth) 412 ng/mL, consistent with heavy drinking
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 74661-0
+  value: 412
+  unit: ng/mL
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o24
+- id: f020
+  date: '2025-11-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: GGT 214 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2324-2
+  value: 214
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o18
+- id: f021
+  date: '2025-11-18'
+  about: patient
+  who: null
+  kind: condition
+  description: Alcoholic fatty liver recorded (FIB-4 2.77)
+  body_site: liver
+  drug: null
+  dose: null
+  icd10: K70.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - c6
+  - o27
+- id: f022
+  date: '2025-12-01'
+  about: patient
+  who: null
+  kind: other
+  description: Last drink after a Thanksgiving-weekend binge; sobriety date 2 December 2025
+  body_site: null
+  drug: null
+  dose: null
+  icd10: F10.20
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m2
+  - conv_p8_013:m14
+  - conv_p8_013:m20
+  - conv_p8_026:m8
+  - conv_p8_037:m1
+  - conv_p8_040:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f023
+  date: '2025-12-02'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Chlordiazepoxide taper for outpatient alcohol withdrawal
+  body_site: null
+  drug: chlordiazepoxide
+  dose: 25 mg capsules, tapering over 5 days
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m5
+- id: f024
+  date: '2025-12-06'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Chlordiazepoxide taper completed
+  body_site: null
+  drug: chlordiazepoxide
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m5
+- id: f025
+  date: '2025-12-02'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Thiamine 100 mg daily started; still taking it
+  body_site: null
+  drug: thiamine
+  dose: 100 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m12
+  only_in_ehr: false
+  in_ehr:
+  - m6
+- id: f026
+  date: '2025-12-08'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Naltrexone started at 25 mg (half tablet) daily for the first week
+  body_site: null
+  drug: naltrexone
+  dose: 25 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m7
+- id: f027
+  date: '2025-12-15'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Naltrexone increased to 50 mg daily
+  body_site: null
+  drug: naltrexone
+  dose: 50 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - m7
+- id: f028
+  date: '2025-12-08'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Started an intensive outpatient programme at Cedar Path Recovery, three evenings a week
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m14
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f029
+  date: '2026-02-27'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Finished the intensive outpatient programme; moved to a weekly Thursday continuing-care group (counsellor Maria),
+    plus Saturday morning AA with sponsor Lou
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m14
+  only_in_ehr: false
+  in_ehr:
+  - c7
+- id: f030
+  date: '2026-01-14'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Trazodone 50 mg at bedtime as needed for sleep, prescribed by primary care
+  body_site: null
+  drug: trazodone
+  dose: 50 mg at bedtime as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_insomnia
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m4
+  only_in_ehr: false
+  in_ehr:
+  - m8
+  - c8
+- id: f031
+  date: '2025-12-15'
+  about: patient
+  who: null
+  kind: sleep
+  description: 'Poor sleep since getting sober: falls asleep but wakes around 3 am and can''t get back to sleep'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_insomnia
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f032
+  date: '2026-02-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: ALT 61 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1742-6
+  value: 61
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m3
+  only_in_ehr: false
+  in_ehr:
+  - o31
+- id: f033
+  date: '2026-02-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: PEth below 10 ng/mL (negative)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 74661-0
+  value: <10
+  unit: ng/mL
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o35
+- id: f034
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped trazodone on his own because it left him groggy in the mornings; the record still lists it as active
+  body_site: null
+  drug: trazodone
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_insomnia
+  resolves_episode: false
+  contradicts_ehr:
+  - m8
+  said_in:
+  - conv_p8_009:m4
+  - conv_p8_035:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f035
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes over-the-counter diphenhydramine (ZzzQuil) some nights instead
+  body_site: null
+  drug: diphenhydramine
+  dose: one dose some nights
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_insomnia
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f036
+  date: '2026-05-09'
+  about: patient
+  who: null
+  kind: injury
+  description: Low back pain that started lifting bags of mulch on the Saturday before Mother's Day
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: M54.50
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_001:m11
+  - conv_p8_013:m2
+  - conv_p8_013:m4
+  - conv_p8_013:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f037
+  date: '2026-05-10'
+  about: patient
+  who: null
+  kind: symptom
+  description: Pain shooting down the back of the left leg (sciatica)
+  body_site: left leg
+  drug: null
+  dose: null
+  icd10: M54.32
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_002:m5
+  - conv_p8_002:m7
+  - conv_p8_010:m5
+  - conv_p8_013:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f038
+  date: '2026-05-12'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Urgent-care visit for the back; did not mention naltrexone there
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_002:m1
+  only_in_ehr: false
+  in_ehr:
+  - c9
+- id: f039
+  date: '2026-05-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Urgent care prescribed hydrocodone-acetaminophen 5/325 every 6 hours as needed (12 tablets)
+  body_site: null
+  drug: hydrocodone-acetaminophen
+  dose: 5/325 mg every 6 hours as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_002:m1
+  - conv_p8_002:m11
+  - conv_p8_003:m2
+  - conv_p8_013:m14
+  only_in_ehr: false
+  in_ehr:
+  - m9
+- id: f040
+  date: '2026-05-12'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Took one hydrocodone tablet that evening with no relief (blocked by naltrexone) and was about to take a second
+    before checking
+  body_site: null
+  drug: hydrocodone-acetaminophen
+  dose: one 5/325 tablet
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_002:m1
+  - conv_p8_002:m3
+  - conv_p8_003:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f041
+  date: '2026-05-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Methylprednisolone 6-day dose pack from urgent care
+  body_site: null
+  drug: methylprednisolone
+  dose: 4 mg tablets, 6-day taper pack
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_002:m1
+  only_in_ehr: false
+  in_ehr:
+  - m10
+- id: f042
+  date: '2026-05-13'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped the hydrocodone and put the 11 remaining tablets in the pharmacy take-back kiosk
+  body_site: null
+  drug: hydrocodone-acetaminophen
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_003:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f043
+  date: '2026-05-12'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes naltrexone 50 mg once a day in the morning for alcohol use disorder
+  body_site: null
+  drug: naltrexone
+  dose: 50 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_002:m1
+  - conv_p8_002:m3
+  - conv_p8_002:m9
+  - conv_p8_003:m2
+  - conv_p8_009:m8
+  - conv_p8_013:m12
+  - conv_p8_013:m14
+  - conv_p8_015:m6
+  - conv_p8_035:m6
+  only_in_ehr: false
+  in_ehr:
+  - m7
+- id: f044
+  date: '2026-05-13'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Taking over-the-counter ibuprofen (Advil, 2-3 tablets a few times a day) for the back
+  body_site: null
+  drug: ibuprofen
+  dose: 400-600 mg a few times a day
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_003:m8
+  - conv_p8_013:m12
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f045
+  date: '2026-05-27'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'Primary-care visit for the back: lumbar radiculopathy, MRI ordered, physical therapy referral'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_007:m9
+  only_in_ehr: false
+  in_ehr:
+  - c10
+- id: f046
+  date: '2026-05-27'
+  about: patient
+  who: null
+  kind: measurement
+  description: Blood pressure 152/96 at primary care
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 85354-9
+  value: 152/96
+  unit: mmHg
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o45
+  - o46
+- id: f047
+  date: '2026-05-27'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Lisinopril increased from 20 mg to 40 mg daily
+  body_site: null
+  drug: lisinopril
+  dose: 40 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m12
+  - conv_p8_015:m2
+  - conv_p8_015:m4
+  - conv_p8_021:m6
+  only_in_ehr: false
+  in_ehr:
+  - m11
+- id: f048
+  date: '2026-05-27'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Gabapentin 300 mg at bedtime started for the sciatica
+  body_site: null
+  drug: gabapentin
+  dose: 300 mg at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_007:m9
+  - conv_p8_009:m6
+  - conv_p8_013:m12
+  only_in_ehr: false
+  in_ehr:
+  - m12
+- id: f049
+  date: '2026-05-27'
+  about: patient
+  who: null
+  kind: measurement
+  description: ALT 48 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1742-6
+  value: 48
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m3
+  only_in_ehr: false
+  in_ehr:
+  - o39
+- id: f050
+  date: '2026-05-29'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Foggy and slow in the first days after starting gabapentin
+  body_site: null
+  drug: gabapentin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_007:m9
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f051
+  date: '2026-06-02'
+  about: patient
+  who: null
+  kind: other
+  description: Reached six months sober on 2 June; planned to pick up his chip at the Saturday meeting
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f052
+  date: '2026-06-08'
+  about: patient
+  who: null
+  kind: condition
+  description: 'Lumbar MRI: left paracentral L4-L5 disc extrusion compressing the left L5 nerve root'
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: M51.16
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_010:m1
+  - conv_p8_013:m2
+  only_in_ehr: false
+  in_ehr:
+  - c11
+- id: f053
+  date: '2026-06-09'
+  about: hypothetical
+  who: null
+  kind: other
+  description: If he ever needs back surgery he does not want a fusion like his coworker's
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_010:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f054
+  date: '2026-06-12'
+  about: patient
+  who: null
+  kind: other
+  description: Repeatedly offered beer at a client golf outing; declined, telling people he was on antibiotics
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_012:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f055
+  date: '2026-06-05'
+  about: patient
+  who: null
+  kind: mood
+  description: Anxious about an upcoming work golf outing with an open bar
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m10
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f056
+  date: '2026-06-10'
+  about: patient
+  who: null
+  kind: symptom
+  description: Heartburn at night
+  body_site: null
+  drug: null
+  dose: null
+  icd10: R12
+  loinc: null
+  value: null
+  unit: null
+  episode: e_reflux_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m12
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f057
+  date: '2026-06-10'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Taking over-the-counter famotidine (Pepcid) at night for heartburn
+  body_site: null
+  drug: famotidine
+  dose: 20 mg at night
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_reflux_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m12
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f058
+  date: '2026-06-14'
+  about: patient
+  who: null
+  kind: symptom
+  description: Numbness on the top of the left foot
+  body_site: left foot
+  drug: null
+  dose: null
+  icd10: R20.2
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m10
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f059
+  date: '2026-06-17'
+  about: patient
+  who: null
+  kind: symptom
+  description: Back and leg pain 5/10 at rest, 8/10 at worst, worse sitting
+  body_site: lower back, left leg
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_013:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f060
+  date: '2026-06-22'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'Spine surgeon consult (Dr. Hale): conservative care first, epidural steroid injection'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_015:m8
+  only_in_ehr: false
+  in_ehr:
+  - c11
+- id: f061
+  date: '2026-06-22'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Gabapentin increased from 300 mg at bedtime to 300 mg three times a day by the spine surgeon
+  body_site: null
+  drug: gabapentin
+  dose: 300 mg three times daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_015:m8
+  - conv_p8_021:m6
+  only_in_ehr: false
+  in_ehr:
+  - m13
+- id: f062
+  date: '2026-06-30'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Left L4-L5 transforaminal epidural steroid injection
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_021:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f063
+  date: '2026-07-20'
+  about: patient
+  who: null
+  kind: symptom
+  description: The injection helped for about three weeks, then the left leg pain came back
+  body_site: left leg
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_021:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f064
+  date: '2026-06-29'
+  about: patient
+  who: null
+  kind: missed_dose
+  description: Ran out of naltrexone while the refill waited on the doctor's office; went about a week without it
+  body_site: null
+  drug: naltrexone
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f065
+  date: '2026-07-03'
+  about: patient
+  who: null
+  kind: other
+  description: Drank at his brother's lake camp from Friday 3 July to Sunday 5 July (beer and whiskey; heaviest on the 4th)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: F10.20
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m2
+  - conv_p8_017:m4
+  - conv_p8_017:m8
+  - conv_p8_026:m8
+  - conv_p8_037:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f066
+  date: '2026-07-03'
+  about: patient
+  who: null
+  kind: other
+  description: His brother handed him a beer on the dock when they arrived on Friday and he took it
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f067
+  date: '2026-07-06'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Told his wife everything about the lapse
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f131
+  date: '2026-07-07'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Called his sponsor the morning after telling his wife about the lapse
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f068
+  date: '2026-07-07'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Restarted naltrexone 50 mg daily on a new prescription
+  body_site: null
+  drug: naltrexone
+  dose: 50 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m10
+  only_in_ehr: false
+  in_ehr:
+  - m14
+- id: f069
+  date: '2026-07-06'
+  about: patient
+  who: null
+  kind: other
+  description: Back to not drinking after the lapse; no alcohol since 5 July
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m4
+  - conv_p8_040:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f070
+  date: '2026-07-09'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Seeing his counsellor on Thursday 9 July; she wants him in an extra night a week for a month after the lapse
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_017:m8
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f071
+  date: '2026-07-21'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Early-morning blood draw for his programme (PEth monitoring)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_019:m9
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f072
+  date: '2026-07-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: PEth 38 ng/mL after the July lapse
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 74661-0
+  value: 38
+  unit: ng/mL
+  episode: e_lapse_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_040:m6
+  only_in_ehr: false
+  in_ehr:
+  - o52
+- id: f073
+  date: '2026-07-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: GGT 84 U/L (up after the lapse)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2324-2
+  value: 84
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o55
+- id: f074
+  date: '2026-07-25'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Weakness in the left foot: catching the left toes and tripping'
+  body_site: left foot
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_021:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f075
+  date: '2026-07-29'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Spine surgeon recommended a left L4-L5 microdiscectomy, scheduled for 18 August
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_021:m2
+  - conv_p8_023:m13
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f076
+  date: '2026-08-14'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: 'Naltrexone held before surgery: last dose Friday 14 August (at least 72 hours before)'
+  body_site: null
+  drug: naltrexone
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_021:m4
+  - conv_p8_025:m5
+  - conv_p8_026:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f077
+  date: '2026-08-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Pre-op ALT 43 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1742-6
+  value: 43
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o61
+- id: f078
+  date: '2026-08-18'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Left L4-L5 microdiscectomy, home the same day
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_025:m1
+  - conv_p8_026:m2
+  only_in_ehr: false
+  in_ehr:
+  - c12
+- id: f079
+  date: '2026-08-18'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Oxycodone 5 mg every 6 hours as needed after surgery; his wife kept the bottle
+  body_site: null
+  drug: oxycodone
+  dose: 5 mg every 6 hours as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_025:m3
+  only_in_ehr: false
+  in_ehr:
+  - m15
+- id: f080
+  date: '2026-08-18'
+  about: patient
+  who: null
+  kind: symptom
+  description: The left leg pain was gone when he woke up from surgery
+  body_site: left leg
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_025:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f081
+  date: '2026-08-19'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Constipation from the oxycodone
+  body_site: null
+  drug: oxycodone
+  dose: null
+  icd10: K59.03
+  loinc: null
+  value: null
+  unit: null
+  episode: e_constipation_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_025:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f086
+  date: '2026-08-21'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Taking the senna-docusate tablets from the surgeon for the constipation
+  body_site: null
+  drug: docusate-sennosides
+  dose: 2 tablets at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_constipation_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_025:m7
+  only_in_ehr: false
+  in_ehr:
+  - m17
+- id: f082
+  date: '2026-08-22'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Last oxycodone on Saturday 22 August after about nine tablets; his wife dropped the rest at the police-station
+    drop box
+  body_site: null
+  drug: oxycodone
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_026:m2
+  - conv_p8_026:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f083
+  date: '2026-08-24'
+  about: patient
+  who: null
+  kind: symptom
+  description: Constipation resolved
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_constipation_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_026:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f084
+  date: '2026-08-24'
+  about: patient
+  who: null
+  kind: mood
+  description: Stronger cravings while off naltrexone after surgery; going to meetings on Zoom while he can't drive
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_026:m2
+  - conv_p8_026:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f085
+  date: '2026-08-31'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Restarted naltrexone 50 mg on 31 August, nine days after the last oxycodone
+  body_site: null
+  drug: naltrexone
+  dose: 50 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_029:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f087
+  date: '2026-09-15'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Finished tapering off gabapentin after surgery; the primary-care list still shows gabapentin at bedtime
+  body_site: null
+  drug: gabapentin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr:
+  - m12
+  said_in:
+  - conv_p8_029:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f088
+  date: '2026-09-08'
+  about: patient
+  who: null
+  kind: exercise
+  description: Physical therapy twice a week after surgery and walking about two miles a day
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_029:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f089
+  date: '2026-09-12'
+  about: patient
+  who: null
+  kind: injury
+  description: Pain on the outer side of the right elbow after ripping out old shrubs
+  body_site: right elbow
+  drug: null
+  dose: null
+  icd10: M77.11
+  loinc: null
+  value: null
+  unit: null
+  episode: e_elbow_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_029:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f091
+  date: '2026-10-10'
+  about: patient
+  who: null
+  kind: symptom
+  description: Lightheaded when standing up
+  body_site: null
+  drug: null
+  dose: null
+  icd10: R42
+  loinc: null
+  value: null
+  unit: null
+  episode: e_dizzy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_033:m9
+  - conv_p8_034:m1
+  only_in_ehr: false
+  in_ehr:
+  - c13
+- id: f092
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'Primary-care follow-up: told to keep taking naltrexone for at least another six months'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m9
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f093
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: ALT 34 U/L, the best in years
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 1742-6
+  value: 34
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m3
+  only_in_ehr: false
+  in_ehr:
+  - o66
+- id: f094
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Blood pressure 112/70
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 85354-9
+  value: 112/70
+  unit: mmHg
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m1
+  only_in_ehr: false
+  in_ehr:
+  - o75
+  - o76
+- id: f095
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Lisinopril reduced from 40 mg back to 20 mg daily
+  body_site: null
+  drug: lisinopril
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_dizzy_2026
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m1
+  - conv_p8_035:m2
+  only_in_ehr: false
+  in_ehr:
+  - m19
+- id: f096
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Weight 224 lb, down about 24 lb since last November
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 29463-7
+  value: 224
+  unit: lb
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_034:m9
+  only_in_ehr: false
+  in_ehr:
+  - o77
+- id: f097
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: GGT 49 U/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2324-2
+  value: 49
+  unit: U/L
+  episode: e_fatty_liver
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in: []
+  only_in_ehr: true
+  in_ehr:
+  - o68
+- id: f098
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: PEth below 10 ng/mL (negative)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 74661-0
+  value: <10
+  unit: ng/mL
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_040:m6
+  only_in_ehr: false
+  in_ehr:
+  - o69
+- id: f099
+  date: '2026-10-24'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes melatonin 3 mg some nights instead of ZzzQuil
+  body_site: null
+  drug: melatonin
+  dose: 3 mg some nights
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_insomnia
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_035:m6
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f100
+  date: '2026-10-30'
+  about: patient
+  who: null
+  kind: symptom
+  description: The lightheadedness went away after the lisinopril dose was lowered
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_dizzy_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_037:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f101
+  date: '2026-10-31'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Back fully recovered: raked the whole yard with no pain'
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_back_2026
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_037:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f102
+  date: '2026-11-01'
+  about: patient
+  who: null
+  kind: sleep
+  description: Sleeping fine lately, hasn't really thought about it
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_insomnia
+  resolves_episode: true
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_037:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f103
+  date: '2026-11-01'
+  about: hypothetical
+  who: null
+  kind: other
+  description: If he got badly hurt on the trip and needed strong painkillers, whether the naltrexone would get in the way
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_037:m5
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f104
+  date: '2026-11-08'
+  about: patient
+  who: null
+  kind: mood
+  description: Nervous about his first sober Thanksgiving, a year after the binge that ended his drinking
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aud
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_040:m2
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f120
+  date: '2026-05-19'
+  about: other
+  who: brother Mike
+  kind: other
+  description: Brother drinks heavily (goes through a 30-rack over a weekend)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_005:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f121
+  date: '2019-10-01'
+  about: other
+  who: coworker Sal
+  kind: condition
+  description: Coworker had a lumbar fusion and still has back pain and misses work
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_007:m9
+  - conv_p8_010:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f122
+  date: '2026-05-24'
+  about: other
+  who: son Ryan
+  kind: injury
+  description: Son sprained his right ankle sliding into second at a baseball tournament
+  body_site: right ankle
+  drug: null
+  dose: null
+  icd10: S93.401A
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_008:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f123
+  date: '2026-05-28'
+  about: other
+  who: sponsor Lou
+  kind: care_contact
+  description: Sponsor had a heart stent put in
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_009:m12
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f124
+  date: '2026-07-24'
+  about: other
+  who: wife Denise
+  kind: care_contact
+  description: Wife called back after her mammogram for more imaging
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_020:m1
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f125
+  date: '2026-07-31'
+  about: other
+  who: wife Denise
+  kind: care_contact
+  description: Wife's follow-up imaging was benign (a cyst)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_022:m7
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f126
+  date: '2026-08-25'
+  about: other
+  who: friend Terry from meetings
+  kind: medication_taking
+  description: Friend from his meetings gets the monthly Vivitrol (injectable naltrexone) shot
+  body_site: null
+  drug: naltrexone (extended-release injection)
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_026:m4
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f127
+  date: '2026-10-08'
+  about: other
+  who: mother Joan
+  kind: care_contact
+  description: Mother's right hip replacement on 8 October
+  body_site: right hip
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_029:m9
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f128
+  date: '2026-10-05'
+  about: other
+  who: mother Joan
+  kind: medication_taking
+  description: Mother takes lisinopril and was told to skip it the morning of surgery
+  body_site: null
+  drug: lisinopril
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_032:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f129
+  date: '2026-09-27'
+  about: other
+  who: brother Mike
+  kind: other
+  description: Brother arrested for DUI on the way home from a cousin's wedding
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_032:m3
+  only_in_ehr: false
+  in_ehr: *id002
+- id: f130
+  date: '2026-10-14'
+  about: other
+  who: brother Mike
+  kind: care_contact
+  description: Brother entered a 30-day residential alcohol programme
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: *id001
+  said_in:
+  - conv_p8_039:m3
+  - conv_p8_040:m4
+  only_in_ehr: false
+  in_ehr: *id002

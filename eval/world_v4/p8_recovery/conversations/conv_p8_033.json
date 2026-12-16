@@ -1,0 +1,198 @@
+{
+  "id": "conv_p8_033",
+  "persona": "p8_recovery",
+  "date": "2026-10-13",
+  "source_app": "work_agent",
+  "title": "2027 operating budget draft",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "starting the 2027 ops budget. pull 2026 actuals thru sept for labor, vehicles, tools, and training so I have a base"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling 2026 YTD actuals through September for those categories.",
+      "tool_calls": [
+        {
+          "name": "query_accounting",
+          "arguments": {
+            "report": "opex_actuals",
+            "from": "2026-01-01",
+            "to": "2026-09-30",
+            "categories": [
+              "field_labor",
+              "vehicles",
+              "tools_equipment",
+              "training_certs"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "query_accounting",
+      "content": "{\"period\": \"2026-01-01..2026-09-30\", \"rows\": [{\"category\": \"field_labor\", \"actual\": 7842000, \"budget_ytd\": 7560000, \"variance\": 282000, \"note\": \"OT 1,610 hrs YTD; heat wave July\"}, {\"category\": \"vehicles\", \"actual\": 612400, \"budget_ytd\": 590000, \"variance\": 22400, \"note\": \"fuel +9%; 3 Enterprise vans from 9/1\"}, {\"category\": \"tools_equipment\", \"actual\": 188300, \"budget_ytd\": 210000, \"variance\": -21700}, {\"category\": \"training_certs\", \"actual\": 41200, \"budget_ytd\": 60000, \"variance\": -18800, \"note\": \"NATE renewals deferred to Q4; EPA 608 class Oct 22\"}], \"headcount_field\": 52, \"annualized\": {\"field_labor\": 10456000, \"vehicles\": 816500, \"tools_equipment\": 251100, \"training_certs\": 54900}}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "2026 YTD through September:\n- **Field labor:** $7.84M, $282K over budget (OT, heat wave). Annualized ~$10.46M\n- **Vehicles:** $612K, $22K over (fuel, new vans). Annualized ~$817K\n- **Tools:** $188K, $22K under. Annualized ~$251K\n- **Training:** $41K, $19K under, mostly deferred NATE renewals. Annualized ~$55K\n\nField headcount is 52. What assumptions do you want for 2027: headcount, wage increase, OT target?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "headcount 55, 3 new techs in march. wage increase 4%. OT target 1,400 hrs for the year"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Pulling the average loaded rates and the 2026 OT hours to build the labor line.",
+      "tool_calls": [
+        {
+          "name": "query_payroll",
+          "arguments": {
+            "report": "avg_rates",
+            "as_of": "2026-09-30",
+            "groups": [
+              "journeyman",
+              "apprentice",
+              "service_tech"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "query_payroll",
+      "content": "{\"as_of\": \"2026-09-30\", \"rows\": [{\"group\": \"journeyman\", \"count\": 21, \"avg_base\": 41.8, \"avg_loaded\": 62.7}, {\"group\": \"apprentice\", \"count\": 12, \"avg_base\": 24.1, \"avg_loaded\": 36.15}, {\"group\": \"service_tech\", \"count\": 19, \"avg_base\": 37.25, \"avg_loaded\": 55.9}], \"loaded_multiplier\": 1.5, \"ot_premium\": 1.5, \"standard_hours_per_fte\": 2080, \"ot_hours_2026_ytd\": 1610}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "2027 field labor, your assumptions:\n- Current crew at loaded rates, 2,080 hrs each:\n  - Journeymen: 21 x $62.70 x 2,080 = $2,738,736\n  - Apprentices: 12 x $36.15 x 2,080 = $902,304\n  - Service techs: 19 x $55.90 x 2,080 = $2,209,168\n  - Subtotal: $5,850,208\n- +4% wage increase: $6,084,216\n- 3 service techs from March (10 months): 3 x $55.90 x 1.04 x 1,733 hrs = $302,249\n- OT 1,400 hrs at ~$56.25 avg loaded (after the raise) x 1.5: $118,125\n\n**2027 field labor ≈ $6.50M.** That's a lot lower than the 2026 annualized $10.46M, so something's off. The 2026 actuals probably include subcontracted labor or prevailing-wage fringe that isn't in these loaded rates. Want me to check what's in the field_labor account?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yeah the 7.8 includes the union sub crews on the school jobs. pull the breakdown. sorry, I'm a little out of it, been lightheaded every time I stand up this week. nearly ate it getting out of the truck yesterday. doc appt is next tues anyway"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Sorry to hear that. Take it easy getting up. It may be worth mentioning to your doctor whether any of your medications, like blood pressure pills, could be causing it, and calling sooner if it gets worse or you faint. Pulling the field labor breakdown.",
+      "tool_calls": [
+        {
+          "name": "query_accounting",
+          "arguments": {
+            "report": "account_detail",
+            "account": "field_labor",
+            "from": "2026-01-01",
+            "to": "2026-09-30",
+            "group_by": "subaccount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "query_accounting",
+      "content": "{\"account\": \"field_labor\", \"period\": \"2026-01-01..2026-09-30\", \"subaccounts\": [{\"name\": \"W-2 field wages\", \"amount\": 3412000}, {\"name\": \"payroll taxes & benefits (field)\", \"amount\": 1296000}, {\"name\": \"prevailing wage fringe (public jobs)\", \"amount\": 418000}, {\"name\": \"subcontract labor - union sheet metal (Hollow Creek, Lehigh Co 911)\", \"amount\": 1874000}, {\"name\": \"subcontract labor - electrical\", \"amount\": 612000}, {\"name\": \"temp labor agency\", \"amount\": 230000}], \"total\": 7842000}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "That explains it. Of the $7.84M YTD:\n- Our own field cost (wages + taxes/benefits + PW fringe): $5.13M, annualized ~$6.83M\n- Subcontract labor (union sheet metal + electrical): $2.49M\n- Temp agency: $230K\n\nSo the $6.50M estimate for our own crews in 2027 is in the right range (2026 annualized $6.83M includes the PW fringe and this year's heavy OT). Subcontract labor should be budgeted by job from the 2027 backlog instead of as a flat number. Want me to set the budget up that way?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes. separate lines for own labor, sub labor by job, temp. if this budget doesnt balance I'm gonna need a drink. kidding. mostly"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Ha. Setting up the template with separate labor lines.",
+      "tool_calls": [
+        {
+          "name": "create_spreadsheet",
+          "arguments": {
+            "title": "2027 Ops Budget DRAFT",
+            "folder": "Private/Kevin/Budget 2027",
+            "tabs": [
+              "Summary",
+              "Own Labor",
+              "Sub Labor by Job",
+              "Temp",
+              "Vehicles",
+              "Tools",
+              "Training"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "create_spreadsheet",
+      "content": "{\"sheet_id\": \"ss_B27_1013\", \"path\": \"Private/Kevin/Budget 2027/2027 Ops Budget DRAFT.xlsx\", \"tabs\": [\"Summary\", \"Own Labor\", \"Sub Labor by Job\", \"Temp\", \"Vehicles\", \"Tools\", \"Training\"], \"prefilled\": {\"Own Labor\": \"55 FTE (3 adds Mar 1), +4% wage, OT 1,400 hrs; total $6,504,590\", \"Vehicles\": \"2026 annualized $816,500 +3% fuel; Enterprise vans full year\", \"Tools\": \"$255,000 (flat to 2026 annualized + 2%)\", \"Training\": \"$72,000 incl. deferred NATE renewals + 3 new-hire certs\"}, \"open_inputs\": [\"Sub Labor by Job (needs 2027 backlog)\", \"Temp (policy decision)\"], \"sharing\": \"owner only\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Template ready (owner-only): Private/Kevin/Budget 2027/2027 Ops Budget DRAFT.xlsx\n- Own labor: $6.50M prefilled with your assumptions\n- Vehicles: ~$841K (2026 annualized + 3% fuel, full year of Enterprise vans)\n- Tools: $255K; Training: $72K (catches up the deferred NATE renewals)\n- Open: sub labor by job (needs the 2027 backlog) and temp labor\n\nI double-checked the own-labor math in the sheet: $6,504,590."
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "good. leave it there for today. and nothing about apex in this file, the announcement isnt till nov 16"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Confirmed. The file doesn't mention Apex or Thermostat anywhere, and it's owner-only. I'll pick up sub labor by job when you're ready. Take it easy with the dizziness."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f091"
+      ],
+      "note": "buried: lightheaded on standing all week, nearly fell getting out of the truck; doctor appointment next Tuesday"
+    },
+    {
+      "message_id": "m10",
+      "assistant_suggestion": true,
+      "note": "work agent suggests the lightheadedness could come from blood pressure medication"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "joke about needing a drink; no health fact"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

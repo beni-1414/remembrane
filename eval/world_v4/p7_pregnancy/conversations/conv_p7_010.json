@@ -1,0 +1,144 @@
+{
+  "id": "conv_p7_010",
+  "persona": "p7_pregnancy",
+  "date": "2026-06-05",
+  "source_app": "general_assistant",
+  "title": "Beaufort plans",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "ok for beaufort in 2 weeks: dinner reservations fri and sat, and is the cape lookout ferry worth it?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "For dinner in Beaufort, some well-reviewed spots:\n- **Beaufort Grocery Co.**: classic, cozy, good for Friday night\n- **Aqua**: small plates, a bit more upscale\n- **Front Street Grill at Stillwater**: on the water, great at sunset\n\nCape Lookout ferry: worth it if you like quiet. The ferry from Beaufort or Harkers Island takes about 30-60 minutes; the lighthouse and Shackleford Banks horses are the highlights. There's very little shade or food on the island, so bring water and snacks."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "front street grill sat at sunset, beaufort grocery fri. 7pm both"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Checking availability.",
+      "tool_calls": [
+        {
+          "name": "restaurant_availability",
+          "arguments": {
+            "restaurants": [
+              "Beaufort Grocery Co.",
+              "Front Street Grill at Stillwater"
+            ],
+            "dates": [
+              "2026-06-19",
+              "2026-06-20"
+            ],
+            "party": 2,
+            "time": "19:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "restaurant_availability",
+      "content": "{\"results\": [{\"restaurant\": \"Beaufort Grocery Co.\", \"date\": \"2026-06-19\", \"slots\": [\"18:30\", \"19:15\"]}, {\"restaurant\": \"Front Street Grill at Stillwater\", \"date\": \"2026-06-20\", \"slots\": [\"19:45\", \"20:00\"], \"note\": \"Sunset 2026-06-20: 20:21\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Close but not exact:\n- Beaufort Grocery Co., Fri: 6:30 or 7:15\n- Front Street Grill, Sat: 7:45 or 8:00 (sunset is 8:21, so 7:45 is actually perfect)\n\nBook 7:15 Friday and 7:45 Saturday?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes. also random but my friend amara just texted me shes pregnant!! due nov 8. she's been trying for 2 years. i want to send her something small but not baby stuff yet, she's superstitious and doesnt want anything baby related till after her big ultrasound"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booking the two tables first.",
+      "tool_calls": [
+        {
+          "name": "restaurant_book",
+          "arguments": {
+            "bookings": [
+              {
+                "restaurant": "Beaufort Grocery Co.",
+                "date": "2026-06-19",
+                "time": "19:15",
+                "party": 2
+              },
+              {
+                "restaurant": "Front Street Grill at Stillwater",
+                "date": "2026-06-20",
+                "time": "19:45",
+                "party": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "restaurant_book",
+      "content": "{\"confirmed\": [{\"restaurant\": \"Beaufort Grocery Co.\", \"time\": \"2026-06-19T19:15\", \"conf\": \"BGC-4471\"}, {\"restaurant\": \"Front Street Grill at Stillwater\", \"time\": \"2026-06-20T19:45\", \"conf\": \"FSG-0938\"}]}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booked both: Beaufort Grocery Co. Fri June 19 at 7:15 and Front Street Grill Sat June 20 at 7:45.\n\nAnd that's lovely news about Amara. Non-baby ideas that still say \"I'm happy for you\":\n- A cozy care package: ginger chews, nice tea, fuzzy socks\n- A meal delivery gift card for the tired weeks\n- Flowers with a note that just says \"so happy for you\" (nothing baby-specific)\n- A good audiobook subscription"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "ginger chews + tea + socks is perfect. find me a cute box that ships to atlanta by next week"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "A few options that ship in 3-5 business days:\n- Uncommon Goods \"Comfort Kit\" ($42): tea, socks, candle; you can swap in ginger chews\n- Etsy \"Thinking of You\" self-care box ($38, custom note card)\n- Build your own via Amazon: The Ginger People chews, Pukka tea sampler, Bombas gripper socks (about $40 total, 2-day)\n\nWant me to put together the Amazon version so you can add a note?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "etsy one, i'll do it later tonight"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f99"
+      ],
+      "distractor": "other_person",
+      "note": "friend Amara's pregnancy"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

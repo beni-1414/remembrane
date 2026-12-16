@@ -1,0 +1,145 @@
+{
+  "id": "conv_p4_008",
+  "persona": "p4_caregiver",
+  "date": "2026-05-22",
+  "source_app": "work_agent",
+  "title": "PTO and coverage note for graduation week",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "draft my out of office + a coverage note to greg and the team. im out fri 5/29 and mon 6/1 (daughter's graduation weekend). deb covers corrugated, raj covers resin + film. anything urgent on corrudyne goes to greg since thats in dispute"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Let me check your calendar for those two days so the note covers anything that needs moving.",
+      "tool_calls": [
+        {
+          "name": "calendar_list",
+          "arguments": {
+            "start": "2026-05-29",
+            "end": "2026-06-01",
+            "calendar": "primary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "calendar_list",
+      "content": "{\"events\": [{\"date\": \"2026-05-29\", \"time\": \"09:00-09:30\", \"title\": \"Weekly resin buy (PolyNorth)\", \"organizer\": \"Jo Brennan\", \"attendees\": 3}, {\"date\": \"2026-05-29\", \"time\": \"13:00-14:00\", \"title\": \"Stretch film RFP - Q&A deadline sync\", \"organizer\": \"Raj Patel\", \"attendees\": 4}, {\"date\": \"2026-06-01\", \"time\": \"10:00-10:45\", \"title\": \"Ops review prep w/ Greg\", \"organizer\": \"Greg Lindqvist\", \"attendees\": 2}, {\"date\": \"2026-06-01\", \"time\": \"15:00-15:30\", \"title\": \"Corrudyne follow-up call (dispute)\", \"organizer\": \"Jo Brennan\", \"attendees\": 3}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "You have four meetings on those days. Here's a draft.\n\n**Auto-reply (5/29-6/1):**\n\"Thanks for your note. I'm out of the office Friday 5/29 and Monday 6/1, back Tuesday 6/2. For corrugated, please contact Deb Pasternak; for resin and film, Raj Patel. For anything related to the Corrudyne pricing review, please contact Greg Lindqvist. - Jo\"\n\n**To Greg + team:**\n\"Hi all, I'm out Fri 5/29 and Mon 6/1 for my daughter's graduation. Coverage:\n- Corrugated: Deb\n- Resin/film: Raj (Raj, can you run the 9:00 PolyNorth buy on Friday? Volumes are in the usual sheet.)\n- Corrudyne dispute: Greg. I'll move our 6/1 call with Phil to Wed 6/3.\n- Greg, can we move Monday's ops prep to Tuesday morning?\nThanks! Jo\"\n\nWant me to reschedule the Corrudyne call and propose the new prep time?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes move both. corrudyne to wed 6/3 2pm, prep to tue 6/2 9am. and set the OOO"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Doing all three.",
+      "tool_calls": [
+        {
+          "name": "calendar_update",
+          "arguments": {
+            "event": "Corrudyne follow-up call (dispute)",
+            "new_start": "2026-06-03T14:00",
+            "notify": true
+          }
+        },
+        {
+          "name": "calendar_update",
+          "arguments": {
+            "event": "Ops review prep w/ Greg",
+            "new_start": "2026-06-02T09:00",
+            "notify": true
+          }
+        },
+        {
+          "name": "set_out_of_office",
+          "arguments": {
+            "start": "2026-05-29T00:00",
+            "end": "2026-06-01T23:59",
+            "message": "Thanks for your note. I'm out of the office Friday 5/29 and Monday 6/1, back Tuesday 6/2. For corrugated, please contact Deb Pasternak; for resin and film, Raj Patel. For anything related to the Corrudyne pricing review, please contact Greg Lindqvist. - Jo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "calendar_update",
+      "content": "{\"status\": \"ok\", \"event\": \"Corrudyne follow-up call (dispute)\", \"start\": \"2026-06-03T14:00\", \"invites_sent\": 2}"
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "calendar_update",
+      "content": "{\"status\": \"ok\", \"event\": \"Ops review prep w/ Greg\", \"start\": \"2026-06-02T09:00\", \"invites_sent\": 1}"
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "set_out_of_office",
+      "content": "{\"status\": \"scheduled\", \"active_from\": \"2026-05-29T00:00\", \"active_to\": \"2026-06-01T23:59\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Done: Corrudyne call moved to Wed 6/3 at 2:00, ops prep to Tue 6/2 at 9:00 (updates sent), and your out-of-office is scheduled. Want me to send the coverage note to the team now?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "send it. congrats to me, my kid is graduating lol"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Sent. And congratulations, that's a big one! Enjoy the weekend.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "greg.lindqvist@halvorsenpkg.example",
+              "deb.pasternak@halvorsenpkg.example",
+              "raj.patel@halvorsenpkg.example"
+            ],
+            "subject": "Out 5/29 and 6/1 - coverage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"message_id\": \"<20260522.1532.jb@halvorsenpkg.example>\"}"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

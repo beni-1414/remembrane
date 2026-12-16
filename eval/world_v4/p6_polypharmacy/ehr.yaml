@@ -1,0 +1,169 @@
+# Record as held by four organisations at the end of the world (2026-10-31).
+# Primary care: Millcreek Family Medicine (Dr. Adaeze Okafor). Hospital: Bayfront Regional Medical Center
+# (admission 2026-07-09 to 2026-07-14). Cardiology: Bayfront Heart & Vascular (Dr. Paul Lindqvist).
+# Nephrology: North Coast Kidney Care (Dr. Miriam Feld), first visit 2026-10-06.
+conditions:
+  - {id: c01, display: "Essential hypertension", icd10: "I10", snomed: "59621000", onset: "2009-06-15", status: active, source: "primary care"}
+  - {id: c02, display: "Hyperlipidemia", icd10: "E78.5", snomed: "55822004", onset: "2014-03-04", status: active, source: "primary care"}
+  - {id: c03, display: "Right inguinal hernia, repaired 2014-09-23 (outpatient)", icd10: "K40.90", snomed: null, onset: "2014-08-19", status: resolved, source: "primary care"}
+  - {id: c04, display: "Type 2 diabetes mellitus with diabetic chronic kidney disease", icd10: "E11.22", snomed: "44054006", onset: "2015-04-20", status: active, source: "primary care"}
+  - {id: c05, display: "Tubular adenoma of colon, removed", icd10: "D12.6", snomed: null, onset: "2016-04-12", status: resolved, source: "primary care"}
+  - {id: c06, display: "Primary osteoarthritis of both knees", icd10: "M17.0", snomed: null, onset: "2016-09-20", status: active, source: "primary care"}
+  - {id: c07, display: "Idiopathic gout, right ankle and foot", icd10: "M10.071", snomed: "90560007", onset: "2017-06-10", status: active, source: "primary care"}
+  - {id: c08, display: "Atrial fibrillation, unspecified chronic", icd10: "I48.20", snomed: "49436004", onset: "2019-08-14", status: active, source: "primary care"}
+  - {id: c09, display: "Long term (current) use of anticoagulants", icd10: "Z79.01", snomed: null, onset: "2019-08-20", status: active, source: "primary care"}
+  - {id: c10, display: "Benign prostatic hyperplasia with lower urinary tract symptoms", icd10: "N40.1", snomed: null, onset: "2020-05-12", status: active, source: "primary care"}
+  - {id: c11, display: "Chronic kidney disease, stage 3a", icd10: "N18.31", snomed: null, onset: "2020-10-05", status: active, source: "primary care"}
+  - {id: c12, display: "Chronic diastolic (congestive) heart failure", icd10: "I50.32", snomed: null, onset: "2021-02-08", status: active, source: "primary care"}
+  - {id: c13, display: "Age-related cataract, both eyes, status post extraction (right eye 2022-03, left eye 2022-04)", icd10: "H25.9", snomed: null, onset: "2022-03-01", status: resolved, source: "primary care"}
+  - {id: c14, display: "COVID-19", icd10: "U07.1", snomed: "840539006", onset: "2022-09-06", status: resolved, source: "primary care"}
+  - {id: c15, display: "Erectile dysfunction", icd10: "N52.9", snomed: "397803000", onset: "2024-03-12", status: active, source: "primary care"}
+  - {id: c16, display: "Chronic kidney disease, stage 3b", icd10: "N18.32", snomed: null, onset: "2026-05-18", status: active, source: "primary care"}
+  - {id: c17, display: "Acute on chronic diastolic (congestive) heart failure", icd10: "I50.33", snomed: null, onset: "2026-07-09", status: resolved, source: "hospital"}
+  - {id: c18, display: "Atrial fibrillation with rapid ventricular response", icd10: "I48.20", snomed: "49436004", onset: "2026-07-09", status: active, source: "hospital"}
+  - {id: c19, display: "Hypertensive heart and chronic kidney disease with heart failure and stage 1-4 CKD", icd10: "I13.0", snomed: null, onset: "2026-07-09", status: active, source: "hospital"}
+  - {id: c20, display: "Acute kidney injury", icd10: "N17.9", snomed: "14669001", onset: "2026-07-11", status: resolved, source: "hospital"}
+  - {id: c21, display: "Elevated troponin, likely demand; outpatient ischemic evaluation", icd10: "R79.89", snomed: null, onset: "2026-07-10", status: active, source: "hospital"}
+  - {id: c22, display: "Type 2 diabetes mellitus without complications", icd10: "E11.9", snomed: "44054006", onset: "2015-04-20", status: active, source: "hospital"}
+  - {id: c23, display: "Acute gout flare, right great toe", icd10: "M10.071", snomed: null, onset: "2026-08-23", status: active, source: "primary care"}
+  - {id: c24, display: "Permanent atrial fibrillation", icd10: "I48.21", snomed: null, onset: "2026-09-10", status: active, source: "cardiology"}
+  - {id: c25, display: "Chronic kidney disease stage 3b with moderately increased albuminuria (A2)", icd10: "N18.32", snomed: null, onset: "2026-10-06", status: active, source: "nephrology"}
+  - {id: c26, display: "Orthostatic lightheadedness (reported on new-patient intake, since August 2026)", icd10: "R42", snomed: null, onset: "2026-08-14", status: active, source: "nephrology"}
+
+medications:
+  # ---- primary care (Millcreek Family Medicine) ----
+  - {id: m01, drug: "lisinopril 10 MG Oral Tablet", rxcui: "314076", sig: "1 tablet daily", authored_on: "2012-01-10", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Marked stopped 2026-08-11 when the 5 mg tablet was ordered; the hold from 2026-07-14 to 2026-08-11 is only in the visit note."}
+  - {id: m02, drug: "metformin hydrochloride 500 MG Oral Tablet", rxcui: "861007", sig: "1 tablet twice daily with meals", authored_on: "2015-04-20", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m03, drug: "metformin hydrochloride 1000 MG Oral Tablet", rxcui: "861004", sig: "1 tablet twice daily with meals", authored_on: "2017-03-14", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m04, drug: "furosemide 20 MG Oral Tablet", rxcui: "310429", sig: "1 tablet every morning", authored_on: "2021-02-10", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m05, drug: "furosemide 40 MG Oral Tablet", rxcui: "313988", sig: "1 tablet every morning", authored_on: "2026-06-11", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Never discontinued in the primary-care list after the hospital switched him to torsemide; torsemide was added alongside it on 2026-07-22."}
+  - {id: m06, drug: "aspirin 81 MG Delayed Release Oral Tablet", rxcui: "243670", sig: "1 tablet daily", authored_on: "2016-01-12", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m07, drug: "warfarin sodium 5 MG Oral Tablet", rxcui: "855332", sig: "As directed by anticoagulation clinic per INR", authored_on: "2019-08-20", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m08, drug: "metoprolol succinate 50 MG 24HR Extended Release Oral Tablet", rxcui: "866436", sig: "1 tablet daily", authored_on: "2019-08-20", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m09, drug: "apixaban 5 MG Oral Tablet", rxcui: "1364445", sig: "1 tablet twice daily", authored_on: "2021-03-02", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Confirmed at the 2026-07-22 post-discharge visit: 'pt meets 1/3 dose-reduction criteria (Cr >= 1.5); resume 5 mg BID.'"}
+  - {id: m10, drug: "atorvastatin 20 MG Oral Tablet", rxcui: "617310", sig: "1 tablet daily at bedtime", authored_on: "2014-03-04", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Patient stopped it himself in March 2026. The 2026-07-22 visit note reads 'pt stopped atorvastatin 3/2026 for myalgias; discuss alternative statin (e.g. low-dose rosuvastatin) at next visit', but the list was never updated."}
+  - {id: m11, drug: "allopurinol 100 MG Oral Tablet", rxcui: "197319", sig: "1 tablet daily", authored_on: "2018-01-09", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m12, drug: "tamsulosin hydrochloride 0.4 MG Oral Capsule", rxcui: "863669", sig: "1 capsule at bedtime", authored_on: "2020-05-12", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m13, drug: "sildenafil 50 MG Oral Tablet", rxcui: null, sig: "1 tablet 1 hour before sexual activity as needed, no more than once daily", authored_on: "2024-03-12", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m14, drug: "torsemide 20 MG Oral Tablet", rxcui: null, sig: "1 tablet every morning", authored_on: "2026-07-22", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Entered from the discharge summary. Not updated after nephrology halved the dose on 2026-10-06."}
+  - {id: m15, drug: "metoprolol succinate 100 MG 24HR Extended Release Oral Tablet", rxcui: "866412", sig: "1 tablet daily", authored_on: "2026-07-22", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m16, drug: "nitroglycerin 0.4 MG Sublingual Tablet", rxcui: null, sig: "1 tablet under the tongue every 5 minutes as needed for chest pain, max 3; call 911 if not relieved", authored_on: "2026-07-22", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Entered from the discharge summary; cardiology's discontinuation on 2026-09-10 never reached this list."}
+  - {id: m17, drug: "metformin hydrochloride 500 MG Oral Tablet", rxcui: "861007", sig: "1 tablet twice daily with meals", authored_on: "2026-02-18", status: stopped, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Dose reduced from 1000 mg BID for eGFR 44. Marked stopped 2026-08-11 when the once-daily order replaced it."}
+  - {id: m18, drug: "lisinopril 5 MG Oral Tablet", rxcui: "311354", sig: "1 tablet daily", authored_on: "2026-08-11", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m19, drug: "metformin hydrochloride 500 MG Oral Tablet", rxcui: "861007", sig: "1 tablet daily with supper", authored_on: "2026-08-11", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m20, drug: "colchicine 0.6 MG Oral Tablet", rxcui: "197541", sig: "Flare: 1 tablet now, then 1/2 tablet 1 hour later; then 1/2 tablet (0.3 mg) once daily. Do not take with clarithromycin or grapefruit juice.", authored_on: "2026-08-26", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care",
+     note: "Renal dosing for eGFR ~39. Continued 0.3 mg daily as flare prophylaxis on 2026-09-09 while allopurinol is titrated."}
+  - {id: m21, drug: "acetaminophen 500 MG Oral Tablet", rxcui: "198440", sig: "1-2 tablets every 6 hours as needed for pain, max 3,000 mg/day (OTC)", authored_on: "2026-08-26", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  - {id: m22, drug: "allopurinol 100 MG Oral Tablet", rxcui: "197319", sig: "2 tablets (200 mg) daily", authored_on: "2026-09-09", status: active, prescriber: "Dr. Adaeze Okafor", source: "primary care"}
+  # ---- hospital discharge list (Bayfront Regional Medical Center, 2026-07-14) ----
+  - {id: m30, drug: "atorvastatin 20 MG Oral Tablet", rxcui: "617310", sig: "1 tablet daily at bedtime (continue home medication)", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital",
+     note: "Copied from the outside medication list at admission."}
+  - {id: m31, drug: "torsemide 20 MG Oral Tablet", rxcui: null, sig: "1 tablet every morning. Weigh daily; call if up 3 lb in a day or 5 lb in a week.", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m32, drug: "metoprolol succinate 100 MG 24HR Extended Release Oral Tablet", rxcui: "866412", sig: "1 tablet daily", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m33, drug: "apixaban 2.5 MG Oral Tablet", rxcui: null, sig: "1 tablet twice daily", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital",
+     note: "Reduced at discharge 'for renal function and age'. Primary care restored 5 mg BID on 2026-07-22; the hospital record still shows 2.5 mg."}
+  - {id: m34, drug: "nitroglycerin 0.4 MG Sublingual Tablet", rxcui: null, sig: "1 tablet under the tongue every 5 minutes as needed for chest pain, max 3", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m35, drug: "allopurinol 100 MG Oral Tablet", rxcui: "197319", sig: "1 tablet daily", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m36, drug: "tamsulosin hydrochloride 0.4 MG Oral Capsule", rxcui: "863669", sig: "1 capsule at bedtime", authored_on: "2026-07-14", status: active, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m37, drug: "furosemide 40 MG Oral Tablet", rxcui: "313988", sig: "STOP taking this medication (replaced by torsemide)", authored_on: "2026-07-14", status: stopped, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m38, drug: "metformin hydrochloride 500 MG Oral Tablet", rxcui: "861007", sig: "STOP taking this medication (acute kidney injury)", authored_on: "2026-07-14", status: stopped, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  - {id: m39, drug: "lisinopril 10 MG Oral Tablet", rxcui: "314076", sig: "HOLD until reviewed by your primary care provider", authored_on: "2026-07-14", status: stopped, prescriber: "Dr. Sanjay Rao (hospitalist)", source: "hospital"}
+  # ---- cardiology ----
+  - {id: m40, drug: "nitroglycerin 0.4 MG Sublingual Tablet", rxcui: null, sig: "Discontinued: stress test without ischemia", authored_on: "2026-09-10", status: stopped, prescriber: "Dr. Paul Lindqvist", source: "cardiology"}
+  # ---- nephrology ----
+  - {id: m50, drug: "empagliflozin 10 MG Oral Tablet", rxcui: null, sig: "1 tablet every morning. Hold on sick days (vomiting, diarrhea, not eating).", authored_on: "2026-10-06", status: active, prescriber: "Dr. Miriam Feld", source: "nephrology"}
+  - {id: m51, drug: "torsemide 10 MG Oral Tablet", rxcui: null, sig: "1 tablet every morning (reduced from 20 mg with start of empagliflozin)", authored_on: "2026-10-06", status: active, prescriber: "Dr. Miriam Feld", source: "nephrology"}
+
+allergies:
+  - {id: a1, substance: "Codeine", code: "2670", reaction: "nausea and vomiting (intolerance)", recorded: "2015-11-03", status: active, source: "primary care"}
+  - {id: a2, substance: "Codeine", code: "2670", reaction: "GI upset", recorded: "2026-07-09", status: active, source: "hospital"}
+
+observations:
+  # kidney function (MDRD until 2021, CKD-EPI 2021 from 2022)
+  - {id: o01, loinc: "33914-3", display: "eGFR (MDRD)", value: 68, unit: "mL/min/1.73m2", date: "2018-01-09", source: "primary care"}
+  - {id: o02, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.08, unit: "mg/dL", date: "2018-01-09", source: "primary care"}
+  - {id: o03, loinc: "33914-3", display: "eGFR (MDRD)", value: 62, unit: "mL/min/1.73m2", date: "2019-08-20", source: "primary care"}
+  - {id: o04, loinc: "33914-3", display: "eGFR (MDRD)", value: 55, unit: "mL/min/1.73m2", date: "2020-10-05", source: "primary care"}
+  - {id: o05, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.30, unit: "mg/dL", date: "2020-10-05", source: "primary care"}
+  - {id: o60, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.40, unit: "mg/dL", date: "2022-03-15", source: "primary care"}
+  - {id: o61, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.45, unit: "mg/dL", date: "2023-03-21", source: "primary care"}
+  - {id: o62, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.52, unit: "mg/dL", date: "2024-02-27", source: "primary care"}
+  - {id: o63, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.55, unit: "mg/dL", date: "2025-02-25", source: "primary care"}
+  - {id: o64, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.58, unit: "mg/dL", date: "2025-08-19", source: "primary care"}
+  - {id: o65, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.84, unit: "mg/dL", date: "2026-07-21", source: "primary care"}
+  - {id: o06, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 53, unit: "mL/min/1.73m2", date: "2022-03-15", source: "primary care"}
+  - {id: o07, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 51, unit: "mL/min/1.73m2", date: "2023-03-21", source: "primary care"}
+  - {id: o08, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 48, unit: "mL/min/1.73m2", date: "2024-02-27", source: "primary care"}
+  - {id: o09, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 46, unit: "mL/min/1.73m2", date: "2025-02-25", source: "primary care"}
+  - {id: o10, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 45, unit: "mL/min/1.73m2", date: "2025-08-19", source: "primary care"}
+  - {id: o11, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 44, unit: "mL/min/1.73m2", date: "2026-02-12", source: "primary care"}
+  - {id: o12, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.62, unit: "mg/dL", date: "2026-02-12", source: "primary care"}
+  - {id: o13, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 42, unit: "mL/min/1.73m2", date: "2026-05-15", source: "primary care"}
+  - {id: o14, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.68, unit: "mg/dL", date: "2026-05-15", source: "primary care"}
+  - {id: o15, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.9, unit: "mmol/L", date: "2026-05-15", source: "primary care"}
+  - {id: o16, loinc: "9318-7", display: "Albumin/Creatinine [Mass Ratio] in Urine", value: 85, unit: "mg/g", date: "2026-05-15", source: "primary care"}
+  - {id: o17, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.88, unit: "mg/dL", date: "2026-07-09", source: "hospital"}
+  - {id: o18, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 37, unit: "mL/min/1.73m2", date: "2026-07-09", source: "hospital"}
+  - {id: o19, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 2.21, unit: "mg/dL", date: "2026-07-11", source: "hospital"}
+  - {id: o20, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 30, unit: "mL/min/1.73m2", date: "2026-07-11", source: "hospital"}
+  - {id: o21, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.92, unit: "mg/dL", date: "2026-07-14", source: "hospital"}
+  - {id: o22, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 36, unit: "mL/min/1.73m2", date: "2026-07-14", source: "hospital"}
+  - {id: o23, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 37, unit: "mL/min/1.73m2", date: "2026-07-21", source: "primary care"}
+  - {id: o24, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.6, unit: "mmol/L", date: "2026-07-21", source: "primary care"}
+  - {id: o25, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 39, unit: "mL/min/1.73m2", date: "2026-08-10", source: "primary care"}
+  - {id: o26, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.78, unit: "mg/dL", date: "2026-08-10", source: "primary care"}
+  - {id: o27, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.7, unit: "mmol/L", date: "2026-08-10", source: "primary care"}
+  - {id: o28, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 41, unit: "mL/min/1.73m2", date: "2026-10-01", source: "nephrology"}
+  - {id: o29, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 1.71, unit: "mg/dL", date: "2026-10-01", source: "nephrology"}
+  - {id: o30, loinc: "9318-7", display: "Albumin/Creatinine [Mass Ratio] in Urine", value: 112, unit: "mg/g", date: "2026-10-01", source: "nephrology"}
+  - {id: o31, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.8, unit: "mmol/L", date: "2026-10-01", source: "nephrology"}
+  # diabetes
+  - {id: o32, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.9, unit: "%", date: "2015-04-20", source: "primary care"}
+  - {id: o33, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.6, unit: "%", date: "2017-03-14", source: "primary care"}
+  - {id: o34, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.0, unit: "%", date: "2020-10-05", source: "primary care"}
+  - {id: o35, loinc: "4548-4", display: "Hemoglobin A1c", value: 6.9, unit: "%", date: "2023-03-21", source: "primary care"}
+  - {id: o36, loinc: "4548-4", display: "Hemoglobin A1c", value: 6.8, unit: "%", date: "2025-08-19", source: "primary care"}
+  - {id: o37, loinc: "4548-4", display: "Hemoglobin A1c", value: 6.9, unit: "%", date: "2026-02-12", source: "primary care"}
+  - {id: o38, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.1, unit: "%", date: "2026-05-15", source: "primary care"}
+  - {id: o39, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.2, unit: "%", date: "2026-07-10", source: "hospital"}
+  - {id: o40, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.4, unit: "%", date: "2026-10-01", source: "nephrology"}
+  # gout
+  - {id: o41, loinc: "3084-1", display: "Urate [Mass/volume] in Serum or Plasma", value: 9.2, unit: "mg/dL", date: "2017-06-20", source: "primary care"}
+  - {id: o42, loinc: "3084-1", display: "Urate [Mass/volume] in Serum or Plasma", value: 6.9, unit: "mg/dL", date: "2023-03-21", source: "primary care"}
+  - {id: o43, loinc: "3084-1", display: "Urate [Mass/volume] in Serum or Plasma", value: 7.4, unit: "mg/dL", date: "2026-05-15", source: "primary care"}
+  - {id: o44, loinc: "3084-1", display: "Urate [Mass/volume] in Serum or Plasma", value: 8.1, unit: "mg/dL", date: "2026-08-26", source: "primary care"}
+  - {id: o45, loinc: "3084-1", display: "Urate [Mass/volume] in Serum or Plasma", value: 6.6, unit: "mg/dL", date: "2026-10-01", source: "nephrology"}
+  # heart
+  - {id: o46, loinc: "10230-1", display: "Left ventricular ejection fraction (echo)", value: 58, unit: "%", date: "2021-02-08", source: "primary care"}
+  - {id: o47, loinc: "33762-6", display: "NT-proBNP", value: 640, unit: "pg/mL", date: "2021-02-08", source: "primary care"}
+  - {id: o48, loinc: "33762-6", display: "NT-proBNP", value: 2850, unit: "pg/mL", date: "2026-07-09", source: "hospital"}
+  - {id: o49, loinc: "89579-7", display: "Troponin I, cardiac, high sensitivity", value: 42, unit: "ng/L", date: "2026-07-10", source: "hospital"}
+  - {id: o50, loinc: "10230-1", display: "Left ventricular ejection fraction (echo)", value: 55, unit: "%", date: "2026-07-10", source: "hospital"}
+  - {id: o51, loinc: null, display: "Pharmacologic nuclear stress test (regadenoson SPECT)", value: "No ischemia or infarction; EF 56%", unit: null, date: "2026-09-08", source: "cardiology"}
+  - {id: o52, loinc: "6301-6", display: "INR", value: 2.4, unit: null, date: "2020-11-17", source: "primary care"}
+  # other
+  - {id: o53, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 92, unit: "mg/dL", date: "2025-08-19", source: "primary care"}
+  - {id: o54, loinc: "718-7", display: "Hemoglobin", value: 13.1, unit: "g/dL", date: "2026-07-14", source: "hospital"}
+  - {id: o55, loinc: "29463-7", display: "Body weight", value: 89.8, unit: "kg", date: "2026-05-15", source: "primary care"}
+  - {id: o56, loinc: "29463-7", display: "Body weight", value: 94.3, unit: "kg", date: "2026-07-09", source: "hospital"}
+  - {id: o57, loinc: "29463-7", display: "Body weight", value: 90.1, unit: "kg", date: "2026-07-14", source: "hospital"}
+  - {id: o58, loinc: "29463-7", display: "Body weight", value: 88.9, unit: "kg", date: "2026-08-26", source: "primary care"}
+  - {id: o59, loinc: "8480-6", display: "Systolic blood pressure", value: 118, unit: "mm[Hg]", date: "2026-08-26", source: "primary care"}
+
+notes: >
+  Diverging lists after the July discharge: the hospital list (m30-m39) keeps apixaban 2.5 mg BID, nitroglycerin and
+  atorvastatin, and does not know about sildenafil (never disclosed at admission). Primary care added torsemide,
+  metoprolol 100 and nitroglycerin on 2026-07-22 but never discontinued furosemide 40 (m05), kept atorvastatin
+  (m10) although the patient stopped it in March, and kept apixaban 5 mg (m09, correct). Cardiology stopped the
+  nitroglycerin (m40) but primary care (m16) and the hospital (m34) still show it. Nephrology halved torsemide
+  (m51) and started empagliflozin (m50); primary care still lists torsemide 20 (m14). Not in any record: the
+  patient's OTC naproxen, his September nosebleeds, and his foot numbness. His August dizziness reaches only the
+  nephrology record (c26), from his intake answers. The nephrology
+  intake does not list sildenafil because the patient left it off.

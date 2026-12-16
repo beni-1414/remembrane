@@ -1,0 +1,133 @@
+{
+  "id": "conv_p5_038",
+  "persona": "p5_runner",
+  "date": "2026-10-12",
+  "source_app": "general_assistant",
+  "title": "Marathon recap and thank-yous",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "I DID IT. chicago marathon yesterday, 4:03:41. not the 3:40 i wanted in may but after this summer im honestly so proud"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "CONGRATULATIONS!! 4:03:41 at Chicago is a huge accomplishment, and finishing after a rough summer makes it even more meaningful. How do you feel today?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "legs are DESTROYED, stairs are a joke. but the best part: my shin didnt hurt at all. i had a stress reaction in august and was out a month and i was so scared it would flare, nothing. not during, not today. i think i can officially call that done. and my IT band didnt make a peep either, honestly forgot that was even a thing this year"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That's the best possible outcome. Pain-free on a healed stress reaction over 26.2 miles is a big deal. The stair struggle is earned; a short easy walk today and tomorrow helps more than sitting all day.\n\nHow was the after-party?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "lol fun. sam bea jo and some run club ppl, i had like 4 beers which on marathon legs was a choice. worth it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Fully worth it. Want help with thank-you notes or race photos?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "both! thank you texts for sam (carried my bag everywhere, made the signs), bea (ran mile 20-24 with me), my parents (drove down w my mom's walker and cheered at mile 18!!), and my coach in the app lol. and find my race photos, bib 31842"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Searching for your photos.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Chicago Marathon 2026 race photos bib 31842"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Official race photos - bib 31842\", \"snippet\": \"18 photos found: start corral, mile 8 (Lincoln Park), mile 18 (Pilsen), mile 24, finish line (x4), medal photo. Digital download package $79.95 or $24.95 each.\", \"url\": \"https://example.com/photos/31842\"}]}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Found **18 photos** for bib 31842, including mile 18 (where your parents were), mile 24 and four finish line shots. The full digital package is $79.95; single photos are $24.95.\n\nThank-you texts:\n\n**Sam:** \"You carried my bag across the whole city, made the best signs on the course, and somehow put up with me all summer. Couldn't have done it without you. Love you. Dinner's on me.\"\n\n**Bea:** \"Miles 20-24 with you were the best miles of the race. Thank you for showing up for me. From comeback crew to comeback crew 💛\"\n\n**Mom & Dad:** \"Seeing you at mile 18 made me cry. Mom, you came WITH YOUR WALKER. Thank you for driving down. Love you both so much.\"\n\n**Coach:** best sent in the app itself, I can draft something."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "these are perfect. buy the photo package. i'll send the texts"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Buying the digital package.",
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "arguments": {
+            "item": "Race photo digital package, bib 31842",
+            "price": 79.95,
+            "payment": "saved_card_visa_4417"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "place_order",
+      "content": "{\"status\": \"placed\", \"order_id\": \"RP-31842-0091\", \"download_link\": \"emailed\", \"total\": 79.95}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Done: download link is in your email. Enjoy that mile 18 photo. You earned all of it."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f90"
+      ],
+      "note": "finished the 2026 Chicago Marathon on 10/11 in 4:03:41"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f91",
+        "f92"
+      ],
+      "note": "normal post-marathon soreness; left shin stress reaction from August did not hurt at all, she calls it done (resolves); IT band 'didn't make a peep', forgot about it (vague resolution)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f93"
+      ],
+      "note": "about four beers at the post-race party"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "thank-yous and photos; mother's walker is a passing detail about her recovery"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,3052 @@
+{
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15",
+   "resource": {
+    "birthDate": "1976-04-17",
+    "gender": "male",
+    "id": "3cbfba58-50d6-54c3-8f1d-40976e0dfd15",
+    "name": [
+     {
+      "family": "Dombrowski",
+      "given": [
+       "Kevin"
+      ]
+     }
+    ],
+    "resourceType": "Patient"
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "I10",
+       "display": "Essential (primary) hypertension",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "59621000",
+       "display": "Essential (primary) hypertension",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Essential (primary) hypertension"
+    },
+    "id": "7e351d84-49fc-59af-9f78-048fe7763a2e",
+    "onsetDateTime": "2016-03-14",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "S39.012A",
+       "display": "Strain of muscle, fascia and tendon of lower back, initial encounter",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Strain of muscle, fascia and tendon of lower back, initial encounter",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Strain of muscle, fascia and tendon of lower back, initial encounter"
+    },
+    "id": "7ed519ad-dec8-51dd-836b-39b58fcfa625",
+    "onsetDateTime": "2018-09-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "K76.0",
+       "display": "Fatty (change of) liver, not elsewhere classified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "197321007",
+       "display": "Fatty (change of) liver, not elsewhere classified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Fatty (change of) liver, not elsewhere classified"
+    },
+    "id": "f8eb01e6-3bd1-5c30-81dd-8a025655c032",
+    "onsetDateTime": "2019-05-02",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "E66.9",
+       "display": "Obesity, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "414916001",
+       "display": "Obesity, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Obesity, unspecified"
+    },
+    "id": "eca9735e-96b0-5f69-a197-fcf533726578",
+    "onsetDateTime": "2019-04-10",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "K21.9",
+       "display": "Gastro-esophageal reflux disease without esophagitis",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "235595009",
+       "display": "Gastro-esophageal reflux disease without esophagitis",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Gastro-esophageal reflux disease without esophagitis"
+    },
+    "id": "4a734b2d-18f0-5e63-a907-2cc8f261a6cb",
+    "onsetDateTime": "2020-08-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F10.20",
+       "display": "Alcohol dependence, uncomplicated",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Alcohol dependence, uncomplicated",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Alcohol dependence, uncomplicated"
+    },
+    "id": "a3362816-2793-5061-b600-b9892856564b",
+    "onsetDateTime": "2022-03-15",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "K70.0",
+       "display": "Alcoholic fatty liver",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "50325005",
+       "display": "Alcoholic fatty liver",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Alcoholic fatty liver"
+    },
+    "id": "ed873e43-7367-5d55-a16d-032b6d48e9de",
+    "onsetDateTime": "2025-11-18",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "G47.00",
+       "display": "Insomnia, unspecified",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "193462001",
+       "display": "Insomnia, unspecified",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Insomnia, unspecified"
+    },
+    "id": "5c33d007-37f0-52a8-b492-90dc6ad898bd",
+    "onsetDateTime": "2026-01-14",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "F10.21",
+       "display": "Alcohol dependence, in remission",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Alcohol dependence, in remission",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Alcohol dependence, in remission"
+    },
+    "id": "5621ec33-040c-500a-91ab-7ef401f957bd",
+    "onsetDateTime": "2026-03-05",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M54.42",
+       "display": "Sciatica, left side / lumbago with sciatica, left side",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Sciatica, left side / lumbago with sciatica, left side",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Sciatica, left side / lumbago with sciatica, left side"
+    },
+    "id": "a6019d1b-9acb-5b6a-a12c-26c290282b9b",
+    "onsetDateTime": "2026-05-12",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M54.16",
+       "display": "Radiculopathy, lumbar region",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Radiculopathy, lumbar region",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Radiculopathy, lumbar region"
+    },
+    "id": "7fc1f52d-ca2c-5670-90f5-7a24001cf25f",
+    "onsetDateTime": "2026-05-27",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "resolved"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "M51.16",
+       "display": "Other intervertebral disc disorders with radiculopathy, lumbar region (left L4-L5 extrusion, left L5)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Other intervertebral disc disorders with radiculopathy, lumbar region (left L4-L5 extrusion, left L5)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Other intervertebral disc disorders with radiculopathy, lumbar region (left L4-L5 extrusion, left L5)"
+    },
+    "id": "5d3397e4-bc94-5766-80b1-18d3690e7a74",
+    "onsetDateTime": "2026-06-22",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "Z98.890",
+       "display": "Other specified postprocedural states (status post left L4-L5 microdiscectomy)",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "",
+       "display": "Other specified postprocedural states (status post left L4-L5 microdiscectomy)",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Other specified postprocedural states (status post left L4-L5 microdiscectomy)"
+    },
+    "id": "8c43fc59-1bdc-59e0-ab4d-1b8d9d61add0",
+    "onsetDateTime": "2026-08-18",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "R42",
+       "display": "Dizziness and giddiness",
+       "system": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      {
+       "code": "404640003",
+       "display": "Dizziness and giddiness",
+       "system": "http://snomed.info/sct"
+      }
+     ],
+     "text": "Dizziness and giddiness"
+    },
+    "id": "89bef9be-47e1-58dd-b02e-554b8a99676d",
+    "onsetDateTime": "2026-10-20",
+    "resourceType": "Condition",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2016-03-14",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "31e01594-a71f-57e4-953d-c711e84684ce",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "314076",
+       "display": "lisinopril 10 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "lisinopril 10 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Howard Feldman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2019-04-10",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "da9d00ed-0f8f-5cbc-9660-22429c2acdbb",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "314077",
+       "display": "lisinopril 20 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "lisinopril 20 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Howard Feldman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2020-08-12",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule by mouth daily before breakfast"
+     }
+    ],
+    "id": "ba57d0bd-a13f-5d4f-a3b5-9548fa5090bc",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "198051",
+       "display": "omeprazole 20 MG Delayed Release Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "omeprazole 20 MG Delayed Release Oral Capsule"
+    },
+    "requester": {
+     "display": "Dr. Howard Feldman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2022-03-15",
+    "dosageInstruction": [
+     {
+      "text": "2 tablets by mouth three times daily"
+     }
+    ],
+    "id": "fe08048d-fddb-59d3-8c07-b0d6cc863609",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "835726",
+       "display": "acamprosate calcium 333 MG Delayed Release Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "acamprosate calcium 333 MG Delayed Release Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-12-02",
+    "dosageInstruction": [
+     {
+      "text": "Taper per written schedule over 5 days (50 mg four times daily on day 1, decreasing); #24, no refills"
+     }
+    ],
+    "id": "16cf0eb6-a058-591e-9846-4d2480d88893",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "905495",
+       "display": "chlordiazepoxide hydrochloride 25 MG Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "chlordiazepoxide hydrochloride 25 MG Oral Capsule"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-12-02",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "5d5f5976-1061-5a4e-ab5c-0632e2784db5",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "313323",
+       "display": "thiamine 100 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "thiamine 100 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2025-12-08",
+    "dosageInstruction": [
+     {
+      "text": "1/2 tablet by mouth once daily for 7 days, then 1 tablet once daily"
+     }
+    ],
+    "id": "b39ae12f-43d3-5e89-8b65-0e048ce24d6f",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1483744",
+       "display": "naltrexone hydrochloride 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "naltrexone hydrochloride 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-01-14",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth at bedtime as needed for sleep"
+     }
+    ],
+    "id": "24346cbb-09e0-5b48-a39b-ac7b2c78e221",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "856377",
+       "display": "trazodone hydrochloride 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "trazodone hydrochloride 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-12",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every 6 hours as needed for severe pain; #12, no refills"
+     }
+    ],
+    "id": "b9aca548-3042-59ea-b598-117117255740",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "857002",
+       "display": "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "acetaminophen 325 MG / hydrocodone bitartrate 5 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Jordan Mills, PA-C"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-12",
+    "dosageInstruction": [
+     {
+      "text": "6-day dose pack, take as directed on package (24 mg day 1 tapering to 4 mg day 6)"
+     }
+    ],
+    "id": "a6e80daa-f1ab-5e0a-b094-2699717779ed",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "259966",
+       "display": "methylprednisolone 4 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "methylprednisolone 4 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Jordan Mills, PA-C"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-27",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "ddfe3a91-1943-5357-91a5-94b0c66bad00",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "197884",
+       "display": "lisinopril 40 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "lisinopril 40 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-05-27",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule by mouth at bedtime"
+     }
+    ],
+    "id": "1658ffff-8718-5137-89df-ad10c5113057",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310431",
+       "display": "gabapentin 300 MG Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "gabapentin 300 MG Oral Capsule"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-06-22",
+    "dosageInstruction": [
+     {
+      "text": "1 capsule by mouth three times daily"
+     }
+    ],
+    "id": "d3d91777-cffc-5776-b7c3-13de16b75e15",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "310431",
+       "display": "gabapentin 300 MG Oral Capsule",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "gabapentin 300 MG Oral Capsule"
+    },
+    "requester": {
+     "display": "Dr. Gregory Hale"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-07-06",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "d0fe8743-42c7-562b-84df-b3deaeea0326",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1483744",
+       "display": "naltrexone hydrochloride 50 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "naltrexone hydrochloride 50 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-18",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth every 6 hours as needed for severe pain; #20, no refills"
+     }
+    ],
+    "id": "7e497c5e-e08a-5b23-a5e9-f7ddbe3e24e2",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "1049621",
+       "display": "oxycodone hydrochloride 5 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "oxycodone hydrochloride 5 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Gregory Hale"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-18",
+    "dosageInstruction": [
+     {
+      "text": "2 tablets by mouth every 8 hours for 5 days, then every 8 hours as needed for pain; do not exceed 3,000 mg per day"
+     }
+    ],
+    "id": "1f6073e1-9e96-5c3e-87a9-839458d3c9b7",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "198440",
+       "display": "acetaminophen 500 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "acetaminophen 500 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Gregory Hale"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-18",
+    "dosageInstruction": [
+     {
+      "text": "2 tablets by mouth at bedtime while taking oxycodone"
+     }
+    ],
+    "id": "cb373d69-6de8-5f09-a74d-3e1252f84692",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "998740",
+       "display": "docusate sodium 50 MG / sennosides, USP 8.6 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "docusate sodium 50 MG / sennosides, USP 8.6 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Gregory Hale"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-08-18",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet on the tongue every 8 hours as needed for nausea"
+     }
+    ],
+    "id": "fc1d6d9e-c8b6-512e-8f2e-c2a61f1a7106",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "104894",
+       "display": "ondansetron 4 MG Disintegrating Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "ondansetron 4 MG Disintegrating Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Gregory Hale"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "authoredOn": "2026-10-20",
+    "dosageInstruction": [
+     {
+      "text": "1 tablet by mouth once daily"
+     }
+    ],
+    "id": "75a85360-8286-5500-ae65-8bfc73d6b03f",
+    "intent": "order",
+    "medicationCodeableConcept": {
+     "coding": [
+      {
+       "code": "314077",
+       "display": "lisinopril 20 MG Oral Tablet",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "lisinopril 20 MG Oral Tablet"
+    },
+    "requester": {
+     "display": "Dr. Anita Raman"
+    },
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    }
+   }
+  },
+  {
+   "resource": {
+    "category": [
+     "medication"
+    ],
+    "clinicalStatus": {
+     "coding": [
+      {
+       "code": "active"
+      }
+     ]
+    },
+    "code": {
+     "coding": [
+      {
+       "code": "2670",
+       "display": "Codeine",
+       "system": "http://www.nlm.nih.gov/research/umls/rxnorm"
+      }
+     ],
+     "text": "Codeine"
+    },
+    "criticality": "low",
+    "id": "8d18be19-d17c-525e-a48e-f1294ee57196",
+    "patient": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "reaction": [
+     {
+      "manifestation": [
+       {
+        "coding": [
+         {
+          "display": "nausea and vomiting"
+         }
+        ],
+        "text": "nausea and vomiting"
+       }
+      ]
+     }
+    ],
+    "recordedDate": "2009-06-22",
+    "resourceType": "AllergyIntolerance"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2016-03-14",
+    "id": "c9d3f85b-e000-53af-89f9-940789f3bc18",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 158.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2016-03-14",
+    "id": "e5dc126c-5dd9-5e74-ba57-5962f388be59",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 98.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "3418c7d8-e199-5494-925e-64cbc56bbda1",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 58.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "de2f5c4c-0476-5e9b-98aa-65707a9b053d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 41.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "0730248e-e233-54cf-b3b4-9ce3b2b5e28d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 96.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "c7f0494c-32ed-54e0-b277-d4cdc9f565ea",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "[lb_av]",
+     "value": 252.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index (BMI) [Ratio]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index (BMI) [Ratio]"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "45c9537b-6e9f-5e65-b06e-942e1c8bf278",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 36.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "d9ccf6c7-57af-5ab9-b644-6d6ea42acb98",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 146.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "5fec37f4-0e44-5d0a-9ebc-980925af3dbc",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 92.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "75626-2",
+       "display": "Total score [AUDIT-C]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Total score [AUDIT-C]"
+    },
+    "effectiveDateTime": "2019-04-10",
+    "id": "9b3a4f2e-c6ba-5fe4-b7fe-5977303c0758",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 4.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-03-15",
+    "id": "8ccaed06-28f9-5d0f-a818-d2c75b4b204a",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 71.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-03-15",
+    "id": "1c1d82e4-6e38-5d8d-84cd-710cf4f2efde",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 55.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2022-03-15",
+    "id": "3a64e4ab-2447-5d9d-9543-035a959e5611",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 140.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "787-2",
+       "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
+    },
+    "effectiveDateTime": "2022-03-15",
+    "id": "3dc400b2-d233-5f7f-8c1c-5abddf29ce00",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "fL",
+     "value": 98.2
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "75626-2",
+       "display": "Total score [AUDIT-C]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Total score [AUDIT-C]"
+    },
+    "effectiveDateTime": "2022-03-15",
+    "id": "b7a25a9b-4d33-5ed3-b584-afde08af574e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 9.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "69116d20-10ac-5306-9042-34a4f3194fea",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 92.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "37c9e49e-af59-5c12-a608-28b5c1694c17",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 88.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "26e5efef-4183-5399-985d-282214399b4d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 214.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "6768-6",
+       "display": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "16beffcd-4549-5d95-9772-29d5bfa28328",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 104.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1975-2",
+       "display": "Bilirubin.total [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Bilirubin.total [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "82e25135-4593-5209-8765-54cba417fce4",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1751-7",
+       "display": "Albumin [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Albumin [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "10fe8ac1-b9d6-5ed3-8206-215a8d052efc",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 4.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "777-3",
+       "display": "Platelets [#/volume] in Blood by Automated count",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Platelets [#/volume] in Blood by Automated count"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "35e80d0e-9cd4-5083-914e-229fe479f861",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "10*3/uL",
+     "value": 162.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "787-2",
+       "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "4799347e-9d66-5bc7-87bf-d88208749f37",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "fL",
+     "value": 99.8
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "74661-0",
+       "display": "Phosphatidylethanol [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Phosphatidylethanol [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "9c35a0c5-89ef-5827-bbba-6c347c57b9e7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 412.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "48495-6",
+       "display": "Transferrin.carbohydrate deficient/Transferrin.total in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Transferrin.carbohydrate deficient/Transferrin.total in Serum or Plasma"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "9054b7c0-a57d-586f-bee9-d656dc89d506",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 2.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "75626-2",
+       "display": "Total score [AUDIT-C]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Total score [AUDIT-C]"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "90bd4c56-80b1-5577-8ec2-357bbd53f792",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 11.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98488-0",
+       "display": "Liver fibrosis score in Serum Calculated by FIB4",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Liver fibrosis score in Serum Calculated by FIB4"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "6cc59d8e-a892-5df6-bea6-2d10aa2e7508",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 2.77
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "5dc14072-1916-5a5d-ba66-f02532bfaa17",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 162.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "900be7ec-0250-5984-b58b-fb34328fac8f",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 100.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2025-11-18",
+    "id": "f94d411a-59fa-5c8b-9007-369576157405",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "[lb_av]",
+     "value": 248.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "964c2483-62e4-5ad3-8a5f-91c0a167626d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 61.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "94324f3c-8e5d-5646-a9c3-87f31e1c6cb3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 44.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "c0b89f8c-fd25-51a5-bcd6-212af52cc61b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 98.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "787-2",
+       "display": "MCV [Entitic mean volume] in Red Blood Cells by Automated count",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "MCV [Entitic mean volume] in Red Blood Cells by Automated count"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "85762a4b-b413-5cbb-ab08-579f40703d62",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "fL",
+     "value": 95.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "74661-0",
+       "display": "Phosphatidylethanol [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Phosphatidylethanol [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "efdc8511-b5ef-5acc-9df0-9290b0dbb337",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueString": "<10"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "179cd991-5f9d-58bf-84ce-e6c1179676b9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 144.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "93265793-603c-5071-8d17-b8e92cd5a78e",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 90.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-02-20",
+    "id": "2191637f-d5de-523c-9be0-bf56e0d800f0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "[lb_av]",
+     "value": 241.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "ec9a22fa-e389-5739-bfbe-21b3cd7cdf09",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 48.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "94f61ad9-1533-5382-a6b3-756aa40fbf01",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 35.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "4d8bd309-243b-588c-bba1-c2bc9c455989",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 71.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "74661-0",
+       "display": "Phosphatidylethanol [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Phosphatidylethanol [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "d94c11be-40b8-5160-bef4-d6e2714814b3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueString": "<10"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "20e872e9-07e5-540c-8557-18d8d6fa583b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.98
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "856d2e85-7681-5ad1-805e-a5aa01b92af2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 4.4
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "e3c0f345-fba1-58f6-8814-e5239bae3bcf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 152.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "f6f5d84d-1f31-553a-bfeb-0f00c899aacf",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 96.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "582e4ea9-6c82-51be-bebc-f5ea057cd127",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "[lb_av]",
+     "value": 236.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index (BMI) [Ratio]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index (BMI) [Ratio]"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "9062bbc6-709a-5ccd-ad87-1000097719b2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 33.9
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [CKD-EPI 2021]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [CKD-EPI 2021]"
+    },
+    "effectiveDateTime": "2026-05-27",
+    "id": "c271d6c5-43b6-5c7a-a4c8-d50b54b5bcd3",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/{1.73_m2}",
+     "value": 93.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-06-22",
+    "id": "1d3d844c-d5ab-53b3-a904-d524ab282948",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 148.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-06-22",
+    "id": "763edea4-600b-55a8-9533-b8842e1476bd",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 94.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "74661-0",
+       "display": "Phosphatidylethanol [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Phosphatidylethanol [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-07-21",
+    "id": "2140a1f3-61ff-51c5-bf8a-6567d5a107a6",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "ng/mL",
+     "value": 38.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-21",
+    "id": "86cff679-e546-5c28-9298-2c870c8ca5ab",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 50.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-21",
+    "id": "254dc1f4-3e47-5fec-aaeb-6a44218525ca",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 39.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-07-21",
+    "id": "401d3ba3-4fb4-530a-ad3c-254ff84bb906",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 84.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "718-7",
+       "display": "Hemoglobin [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Hemoglobin [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "1de6be9a-6b8c-51c0-bb7f-a997df45b673",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "g/dL",
+     "value": 14.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "777-3",
+       "display": "Platelets [#/volume] in Blood by Automated count",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Platelets [#/volume] in Blood by Automated count"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "9f487749-e456-5be7-a32e-339e406b2139",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "10*3/uL",
+     "value": 188.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "3c07b57f-8fe4-509c-b719-26c0c5e319a5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 1.02
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "1bbc4dba-bc4c-51c2-808f-7d88a3268ba2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 4.6
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "6301-6",
+       "display": "INR in Platelet poor plasma by Coagulation assay",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "INR in Platelet poor plasma by Coagulation assay"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "d7b9e8d7-9715-512a-9a6a-74fbc84dc3be",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "{INR}",
+     "value": 1.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "848e79df-1dcd-5a69-8c8c-179e612db579",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 43.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "e79c9cdb-1de7-5c86-a213-7328a27d9cac",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 31.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "e35f39a2-db80-50b7-b333-1d9c24fa027d",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 132.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "ee0922ec-1852-5bbf-9c29-f2637fe2c161",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 82.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-08-10",
+    "id": "f88d953a-9ce3-5f01-9eed-322ca2a3bbd2",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "[lb_av]",
+     "value": 231.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1742-6",
+       "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "f0d3da74-d5ff-5316-a3b0-194691dc96e7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 34.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "1920-8",
+       "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "b81152a6-0d61-5922-bb30-040c5c3711d7",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 26.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2324-2",
+       "display": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "b90631ee-eb7c-5678-8657-e84d7d347cfb",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "U/L",
+     "value": 49.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "74661-0",
+       "display": "Phosphatidylethanol [Mass/volume] in Blood",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Phosphatidylethanol [Mass/volume] in Blood"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "d993e18e-d727-5fac-a20a-0a6306bd6676",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueString": "<10"
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "48495-6",
+       "display": "Transferrin.carbohydrate deficient/Transferrin.total in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Transferrin.carbohydrate deficient/Transferrin.total in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "a665ec8c-00fd-5009-a394-51659d69c0ad",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "%",
+     "value": 1.3
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "777-3",
+       "display": "Platelets [#/volume] in Blood by Automated count",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Platelets [#/volume] in Blood by Automated count"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "575ce45b-de9e-5390-b37e-63942fc96305",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "10*3/uL",
+     "value": 201.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98488-0",
+       "display": "Liver fibrosis score in Serum Calculated by FIB4",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Liver fibrosis score in Serum Calculated by FIB4"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "a5bbce89-8072-5043-b00d-a73b48e69225",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "{score}",
+     "value": 1.11
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2160-0",
+       "display": "Creatinine [Mass/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Creatinine [Mass/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "ad0d7658-fb5a-5a33-8f84-96b17646c66b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mg/dL",
+     "value": 0.95
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "2823-3",
+       "display": "Potassium [Moles/volume] in Serum or Plasma",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Potassium [Moles/volume] in Serum or Plasma"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "c5881e84-5d91-5799-b717-e60b622752d9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mmol/L",
+     "value": 4.5
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8480-6",
+       "display": "Systolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Systolic blood pressure"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "a57db528-7e0e-5789-b4c1-f3269be7376b",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 112.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "8462-4",
+       "display": "Diastolic blood pressure",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Diastolic blood pressure"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "eb2225ff-84e9-5119-8fdf-09848983c2e9",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mm[Hg]",
+     "value": 70.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "29463-7",
+       "display": "Body weight",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body weight"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "5b91bc74-c8db-5ea4-8b29-624cb3af7ee5",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "[lb_av]",
+     "value": 224.0
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "39156-5",
+       "display": "Body mass index (BMI) [Ratio]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Body mass index (BMI) [Ratio]"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "7803fbf7-4640-53ce-93a7-bb9583a7a1c0",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "kg/m2",
+     "value": 32.1
+    }
+   }
+  },
+  {
+   "resource": {
+    "code": {
+     "coding": [
+      {
+       "code": "98979-8",
+       "display": "Glomerular filtration rate/1.73 sq M.predicted [CKD-EPI 2021]",
+       "system": "http://loinc.org"
+      }
+     ],
+     "text": "Glomerular filtration rate/1.73 sq M.predicted [CKD-EPI 2021]"
+    },
+    "effectiveDateTime": "2026-10-20",
+    "id": "f9ff17f6-df7d-502b-9fb9-75b62009f0dd",
+    "resourceType": "Observation",
+    "status": "final",
+    "subject": {
+     "reference": "urn:uuid:3cbfba58-50d6-54c3-8f1d-40976e0dfd15"
+    },
+    "valueQuantity": {
+     "unit": "mL/min/{1.73_m2}",
+     "value": 96.0
+    }
+   }
+  }
+ ],
+ "resourceType": "Bundle",
+ "type": "collection"
+}

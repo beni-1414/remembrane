@@ -1,0 +1,107 @@
+{
+ "relatedGroup": {
+  "conceptGroup": [
+   {
+    "conceptProperties": [
+     {
+      "language": "ENG",
+      "name": "naproxen",
+      "rxcui": "7258",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "IN",
+      "umlscui": ""
+     }
+    ],
+    "tty": "IN"
+   },
+   {
+    "conceptProperties": [
+     {
+      "language": "ENG",
+      "name": "acetaminophen / naproxen",
+      "rxcui": "1008561",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "naproxen / thiamine",
+      "rxcui": "1008689",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "misoprostol / naproxen",
+      "rxcui": "106637",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "diphenhydramine / naproxen",
+      "rxcui": "1550956",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "dextromethorphan / guaifenesin / naproxen",
+      "rxcui": "2737699",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "naproxen / pseudoephedrine",
+      "rxcui": "284641",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "naproxen / sumatriptan",
+      "rxcui": "797426",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "carisoprodol / naproxen",
+      "rxcui": "818929",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     },
+     {
+      "language": "ENG",
+      "name": "esomeprazole / naproxen",
+      "rxcui": "994202",
+      "suppress": "N",
+      "synonym": "",
+      "tty": "MIN",
+      "umlscui": ""
+     }
+    ],
+    "tty": "MIN"
+   }
+  ],
+  "rxcui": null
+ }
+}

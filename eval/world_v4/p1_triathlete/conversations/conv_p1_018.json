@@ -1,0 +1,174 @@
+{
+  "id": "conv_p1_018",
+  "persona": "p1_triathlete",
+  "date": "2026-08-09",
+  "source_app": "general_assistant",
+  "title": "Bailing on today's group ride",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "can u tell the 'Sunday Rides Poblenou' whatsapp group I'm out today? been throwing up since like 2am. had mussels at some seafood place in sitges last night (can pou or something, on the seafront), pretty sure that's it, lucía had the fish and she's fine"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sorry, that sounds miserable. Here's a message — OK to send?\n\n> Morning all, I'm out today, food poisoning 🤢 Have a great ride and don't drop Bernat on the climbs!"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "send it but no emoji"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "whatsapp_send",
+          "arguments": {
+            "chat": "Sunday Rides Poblenou",
+            "text": "Morning all, I'm out today, food poisoning. Have a great ride and don't drop Bernat on the climbs!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "whatsapp_send",
+      "content": "{\"status\": \"sent\", \"chat\": \"Sunday Rides Poblenou\", \"timestamp\": \"2026-08-09T07:12:44+02:00\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Sent. For today: small sips of water or an oral rehydration solution (Sueroral / any ORS from the farmacia) every few minutes, then plain stuff like rice or toast once you can keep liquids down. If you can't keep any fluids down for many hours, see blood in vomit or stool, get a high fever, or feel very dizzy, get seen at a CAP or urgencias."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok thx. and now diarhea too, great. do I report this to the restaurant or is that pointless"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Not pointless — if several people got sick from the same batch, the restaurant needs to know, and in Catalonia you can also notify the local public health service (Agència de Salut Pública de Catalunya) — they do take shellfish reports seriously. A short, factual message to the restaurant is enough. Want me to draft one for later once you feel better?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "later. back to bed, uf"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Rest up. I'll be here when you want that draft."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "alive again. ate actual food yesterday and did an easy spin this morning, all good. ok draft that restaurant msg now, short and in spanish"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Glad you're back on your feet. Draft:\n\n> Buenas tardes. El sábado 8 de agosto cenamos en su restaurante y pedí mejillones. Esa misma noche empecé con vómitos y diarrea que duraron hasta el lunes. Se lo comunico por si ha habido más casos con el mismo lote. Un saludo, Alex Moreno\n\nWant me to find their email and send it?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Looking up their contact details.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Can Pou restaurant Sitges passeig marítim email contacto"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Can Pou – Marisquería en Sitges | Contacto\", \"url\": \"https://canpousitges.example/contacto\", \"snippet\": \"Passeig de la Ribera 41, Sitges. Reservas: 938 94 xx xx · info@canpousitges.example · Abierto todos los días 13:00–16:00 y 20:00–23:30.\"}, {\"title\": \"Can Pou Sitges – opiniones\", \"url\": \"https://www.tripadvisor.es/canpou-sitges\", \"snippet\": \"4,1 de 5 · 612 opiniones · Pescado y marisco en primera línea…\"}]}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Found it: info@canpousitges.example. Sending.",
+      "tool_calls": [
+        {
+          "name": "email_send",
+          "arguments": {
+            "to": "info@canpousitges.example",
+            "subject": "Cena del sábado 8 de agosto",
+            "body": "Buenas tardes. El sábado 8 de agosto cenamos en su restaurante y pedí mejillones. Esa misma noche empecé con vómitos y diarrea que duraron hasta el lunes. Se lo comunico por si ha habido más casos con el mismo lote. Un saludo, Alex Moreno"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "role": "tool",
+      "name": "email_send",
+      "content": "{\"status\": \"sent\", \"message_id\": \"<CAF7z3d1@mail.gmail.com>\", \"timestamp\": \"2026-08-11T16:22:40+02:00\"}"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Sent at 16:22."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f064",
+        "f065",
+        "f066"
+      ],
+      "note": "explicit: mussels in Sitges Saturday night, vomiting since ~2 am; also Lucía (other person) ate the fish and is fine"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "assistant: oral rehydration, bland food, red flags for seeking care"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f065"
+      ],
+      "note": "adds diarrhoea to the same food reaction"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f102"
+      ],
+      "note": "thread picked up two days later: food poisoning over, eating normally since Monday, easy ride Tuesday (explicit resolution)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

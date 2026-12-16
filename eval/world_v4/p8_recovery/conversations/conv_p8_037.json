@@ -1,0 +1,152 @@
+{
+  "id": "conv_p8_037",
+  "persona": "p8_recovery",
+  "date": "2026-11-01",
+  "source_app": "general_assistant",
+  "title": "Planning a trip for December",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "dec 2 is my 1 year sober. well depending how you count, I slipped in july so the app says july. either way I want to take denise somewhere warm for a long weekend early dec. not a party town, no swim up bar all inclusive lol"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Congratulations, Kevin. However you count it, that's a big milestone and worth celebrating. Warm-ish, not a party town, early December, a long weekend from Allentown:\n- **Charleston, SC**: 60s, walkable, great food, historic, quieter in December\n- **Savannah, GA**: similar feel, squares and riverfront, holiday lights\n- **St. Augustine, FL**: low 70s, \"Nights of Lights\" starts late November\n- **Sedona, AZ**: hiking and scenery, but a long trip for 3-4 days\n\nI'd skip Key West and Nashville for this one."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "savannah or charleston could work. back's finally 100% btw, raked the whole yard yesterday no pain, so walking all day is fine"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That's great news. Both cities are best on foot, so that works out. Do you have dates in mind?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "dumb question first. if I fell and broke something on the trip, and I'm on the naltrexone, could they even give me pain meds?"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Not a dumb question. Yes, you can still get good pain control. Emergency teams have options:\n- Non-opioid medicines (IV acetaminophen, anti-inflammatories, ketamine)\n- Nerve blocks or local anesthetic for injuries like fractures\n- If opioids are really needed, they can be given at higher doses with close monitoring in the hospital, since the naltrexone blockade wears off over a day or two\n\nThe key is that they know about the naltrexone right away, which is what the wallet card is for."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok good. I still have the card in my wallet. also the dizzy thing is gone since she cut the bp pill. and sleep's been fine lately I guess, haven't really thought about it, which is probably a good sign"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "All good signs. Let me check flights from Allentown (ABE) for Dec 4-7.",
+      "tool_calls": [
+        {
+          "name": "flight_search",
+          "arguments": {
+            "from": "ABE",
+            "to": [
+              "CHS",
+              "SAV"
+            ],
+            "depart": "2026-12-04",
+            "return": "2026-12-07",
+            "passengers": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "flight_search",
+      "content": "{\"results\": [{\"route\": \"ABE-CHS\", \"airline\": \"Allegiant\", \"depart\": \"Fri Dec 4 10:15\", \"return\": \"Mon Dec 7 13:40\", \"nonstop\": true, \"price_pp\": 148}, {\"route\": \"ABE-SAV\", \"airline\": \"Allegiant\", \"depart\": \"Thu Dec 3 16:05\", \"return\": \"Sun Dec 6 18:30\", \"nonstop\": true, \"price_pp\": 132}, {\"route\": \"ABE-CHS\", \"airline\": \"American\", \"via\": \"CLT\", \"depart\": \"Fri Dec 4 06:00\", \"return\": \"Mon Dec 7 17:10\", \"price_pp\": 286}]}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Nonstop options from ABE:\n- **Charleston:** Allegiant, Fri Dec 4 10:15 AM - Mon Dec 7 1:40 PM, $148 per person\n- **Savannah:** Allegiant, Thu Dec 3 4:05 PM - Sun Dec 6 6:30 PM, $132 per person\n\nBoth are cheap. Savannah would mean leaving the day after your one-year date."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "charleston, the dec 4-7 one. denise doesnt know yet so dont put it on the shared calendar"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Booked: Allegiant nonstop ABE-CHS, Dec 4-7, 2 passengers, $296 total, confirmation AG-7Q3K2M. It's on your private calendar only, not the family one. Want me to look at hotels in the historic district next?",
+      "tool_calls": [
+        {
+          "name": "book_flight",
+          "arguments": {
+            "route": "ABE-CHS",
+            "depart": "2026-12-04",
+            "return": "2026-12-07",
+            "passengers": 2
+          }
+        },
+        {
+          "name": "create_event",
+          "arguments": {
+            "calendar": "Kevin (private)",
+            "title": "Charleston - surprise for Denise",
+            "start": "2026-12-04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes but tomorrow, getting late"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f022",
+        "f065"
+      ],
+      "note": "one year sober on 2 December counting from the original date; a lapse in July resets the app counter"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f101"
+      ],
+      "note": "back fully recovered: raked the yard yesterday with no pain"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f103"
+      ],
+      "distractor": "hypothetical",
+      "note": "hypothetical: if seriously hurt on the trip, could he get pain relief while on naltrexone"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f100",
+        "f102"
+      ],
+      "note": "lightheadedness gone since the lisinopril dose was lowered; sleep fine lately, hasn't thought about it"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

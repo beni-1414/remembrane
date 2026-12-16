@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use Remembrane, please cite it as below."
+title: "Remembrane: a person-owned health memory that shares only what each agent is allowed to see"
+abstract: >-
+  An open-source health memory that belongs to the person, sits beside all of their AI agents, and shares with other
+  agents only what each one is allowed to see. It captures health information from finished conversations and
+  clinical records (FHIR) into a health graph, shares policy-scoped context decided in code, and logs every
+  disclosure. Version 1 is a research prototype evaluated on synthetic patients.
+type: software
+authors:
+  - family-names: Fite Abril
+    given-names: Benet
+    affiliation: Harvard Medical School
+    orcid: "https://orcid.org/0009-0009-9184-8579"
+version: 1.0.0
+date-released: 2026-12-16
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/beni-1414/remembrane"
+keywords:
+  - health memory
+  - AI agents
+  - privacy
+  - access control
+  - FHIR
+  - MCP

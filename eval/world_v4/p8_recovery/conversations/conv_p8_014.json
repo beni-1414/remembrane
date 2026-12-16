@@ -1,0 +1,79 @@
+{
+  "id": "conv_p8_014",
+  "persona": "p8_recovery",
+  "date": "2026-06-23",
+  "source_app": "work_agent",
+  "title": "Service van lease comparison",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "3 of the service vans come off lease in sept. compare the enterprise fleet quote vs ford commercial for 3 transit 250s"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling both quotes from the Fleet folder.",
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "arguments": {
+            "path": "Fleet/2026 Van Replacement/quotes_summary.xlsx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "read_file",
+      "content": "{\"rows\": [{\"vendor\": \"Enterprise Fleet Management\", \"model\": \"2026 Ford Transit 250 Med Roof\", \"term_months\": 48, \"monthly_per_unit\": 1012.4, \"mileage_cap\": \"open-end lease\", \"maintenance\": \"full maintenance program +$118/mo\", \"upfit\": \"Ranger shelving package included\", \"residual_risk\": \"lessee (open-end)\"}, {\"vendor\": \"Ford Commercial Lease (via Ciocca Ford)\", \"model\": \"2026 Ford Transit 250 Med Roof\", \"term_months\": 36, \"monthly_per_unit\": 1089.0, \"mileage_cap\": \"18,000/yr, $0.18/mi over\", \"maintenance\": \"not included\", \"upfit\": \"$4,850 per van (Adrian Steel) financed in\", \"residual_risk\": \"lessor (closed-end)\"}], \"current_fleet_note\": \"Units 14, 17, 19 avg 21,400 mi/yr\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Per van per month:\n- **Enterprise (48-mo open-end):** $1,012.40 + $118 maintenance = $1,130.40, shelving included. Open-end means we carry the residual risk at turn-in.\n- **Ford (36-mo closed-end):** $1,089, upfit financed in, no maintenance. Our vans average 21,400 mi/yr vs the 18,000 cap: about 3,400 extra miles x $0.18 = ~$612/yr per van in overage, or ~$51/month.\n\nEffective Ford cost is about $1,140/month plus maintenance we'd pay ourselves, versus $1,130 all-in with Enterprise. For three vans, Enterprise looks cheaper and more predictable, as long as Pat's OK with the open-end residual."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "pat hates open end since the 2019 thing. put both in a short memo, recommend enterprise but flag the residual risk"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Memo drafted: 'Van Replacement - Units 14, 17, 19', recommending Enterprise with a highlighted risk box on open-end residual exposure, including a worst case if used-van prices drop 15% by 2030. Saved to Fleet/2026 Van Replacement.",
+      "tool_calls": [
+        {
+          "name": "create_document",
+          "arguments": {
+            "title": "Van Replacement - Units 14, 17, 19",
+            "folder": "Fleet/2026 Van Replacement"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

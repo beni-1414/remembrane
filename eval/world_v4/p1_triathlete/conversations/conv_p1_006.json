@@ -1,0 +1,82 @@
+{
+  "id": "conv_p1_006",
+  "persona": "p1_triathlete",
+  "date": "2026-06-21",
+  "source_app": "general_assistant",
+  "title": "Saddle height after the bike fit",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "q about bike fit. had a proper fit in may, saddle at 74.5 (BB to top of saddle), cleats slightly back. lately my knee aches after long rides. could the saddle be too low or high?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Possibly — saddle height is the first thing to check. Which knee, and where exactly: front, back, inside or outside? And only on long rides?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "left. outside of the knee. only the long ones, yesterday after 4h it was sore going down the stairs at home. right one's fine"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Pain on the **outside** of the knee after long rides is often linked to the IT band area and tends to point to a few fit suspects:\n\n- **Saddle too high** (hip rocking, leg overreaching at the bottom of the stroke) — more classic for lateral/posterior knee pain than a low saddle, which usually loads the front of the knee.\n- **Cleat rotation / float**: if the left cleat forces the foot into a position it doesn't want, the knee tracks off and the lateral structures get irritated. Limited float is a common culprit.\n- **Stance width / Q-factor**: if your feet are too narrow for your hips, the knee can drift.\n- **Leg length difference**: one-sided symptoms sometimes come from a small difference the fit didn't pick up.\n\nSince it's only the left side and only after long efforts, I'd look at the left cleat first. If it persists, gets worse, or starts hurting while riding, a sports physio is worth it."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "cleats are the shimano yellow ones so 6° float. I'll check if the saddle slipped, it's a carbon post and I flew with the bike in may"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Good thinking — carbon posts can slip a few mm after transport, especially if the clamp was torqued to the low end of its range. Measure BB-to-saddle-top along the seat tube line, same way as the fitter. If it's dropped, set it back to 74.5. If it's actually *higher* than 74.5, that's a stronger suspect for the lateral knee.\n\nAlso check the clamp torque (usually 5–6 Nm on carbon, check the marking) and use carbon assembly paste."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "measured it, 74.8. so a bit higher. ok dropping it back to 74.5, we'll see how saturday goes. gràcies"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "3 mm is enough to matter over 4 hours, so that's a reasonable first fix. Mark the post with a bit of tape at the clamp so you can spot any future slippage."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f054"
+      ],
+      "note": "knee ache after long rides; no side or location yet"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f054"
+      ],
+      "note": "left knee, outside; sore on the stairs after Saturday's 4 h ride"
+    },
+    {
+      "message_id": "m4",
+      "assistant_suggestion": true,
+      "note": "assistant points to the IT band area, cleat rotation or a high saddle; not a diagnosis"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content (equipment)"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f055"
+      ],
+      "note": "saddle found 3 mm high and lowered (part of the knee episode)"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "conv_p4_037",
+  "persona": "p4_caregiver",
+  "date": "2026-10-12",
+  "source_app": "work_agent",
+  "title": "Q3 vendor scorecards",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "q3 vendor scorecards for the top 8 packaging suppliers. OTIF, quality PPM, price compliance, responsiveness. same weights as Q2 (35/30/25/10). i'm running the review friday instead of greg, he's out fridays now. his wife started chemo, keep that between us, he hasn't told the team"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Understood, I won't mention it anywhere. Starting with the delivery data for the top 8 by spend.",
+      "tool_calls": [
+        {
+          "name": "erp_query",
+          "arguments": {
+            "sql": "SELECT supplier, COUNT(*) receipts, SUM(CASE WHEN received_date<=promised_date AND qty_received>=qty_ordered*0.98 THEN 1 ELSE 0 END)*100.0/COUNT(*) otif_pct FROM receipts WHERE receipt_date BETWEEN '2026-07-01' AND '2026-09-30' AND supplier IN (SELECT supplier FROM top_suppliers_2026 WHERE rank<=8) GROUP BY supplier ORDER BY otif_pct DESC"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "erp_query",
+      "content": "{\"columns\": [\"supplier\", \"receipts\", \"otif_pct\"], \"rows\": [[\"CORRUDYNE BOARD CO\", 148, 97.3], [\"NOVASTRETCH\", 41, 97.6], [\"MIDWEST ALUMINUM CONVERTERS\", 22, 95.5], [\"POLYNORTH RESINS LLC\", 36, 94.4], [\"LABELCRAFT MIDWEST\", 52, 94.2], [\"HARBOURVIEW TRADING\", 18, 88.9], [\"GREATLAKES FILMS\", 29, 86.2], [\"GREATLAKES LINER & BOARD\", 26, 80.8]], \"row_count\": 8, \"note\": \"NovaStretch Q3 receipts start 2026-07-27 (post line trial award). Greatlakes Films volume reduced to ~30% from Aug 15.\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "OTIF ranges from 97.6% (NovaStretch) down to 80.8% (Greatlakes Liner, still the worst). Pulling quality data.",
+      "tool_calls": [
+        {
+          "name": "qms_query",
+          "arguments": {
+            "report": "supplier_ppm",
+            "period": "2026-Q3",
+            "suppliers": "top8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "qms_query",
+      "content": "{\"rows\": [{\"supplier\": \"CORRUDYNE BOARD CO\", \"units_received\": 2810000, \"defects\": 506, \"ppm\": 180, \"open_cars\": 1, \"car_detail\": \"B-flute warp lot 26-0811, containment\"}, {\"supplier\": \"NOVASTRETCH\", \"units_received\": 61000, \"defects\": 9, \"ppm\": 148, \"open_cars\": 0}, {\"supplier\": \"MIDWEST ALUMINUM CONVERTERS\", \"units_received\": 182000, \"defects\": 51, \"ppm\": 280, \"open_cars\": 0}, {\"supplier\": \"POLYNORTH RESINS LLC\", \"units_received\": 920000, \"defects\": 46, \"ppm\": 50, \"open_cars\": 0}, {\"supplier\": \"LABELCRAFT MIDWEST\", \"units_received\": 5400000, \"defects\": 1782, \"ppm\": 330, \"open_cars\": 1, \"car_detail\": \"adhesive bleed, roll set 0907\"}, {\"supplier\": \"HARBOURVIEW TRADING\", \"units_received\": 240000, \"defects\": 98, \"ppm\": 408, \"open_cars\": 0}, {\"supplier\": \"GREATLAKES FILMS\", \"units_received\": 88000, \"defects\": 37, \"ppm\": 420, \"open_cars\": 1, \"car_detail\": \"gauge variation (repeat)\"}, {\"supplier\": \"GREATLAKES LINER & BOARD\", \"units_received\": 1020000, \"defects\": 357, \"ppm\": 350, \"open_cars\": 0}], \"units\": \"PPM = defects per million units received; film/resin by lb\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Quality: PolyNorth is excellent (50 PPM); Greatlakes Films (420, a repeat gauge CAR) and Harbourview (408) are the weakest. Now price compliance: invoiced vs contract price.",
+      "tool_calls": [
+        {
+          "name": "ap_query",
+          "arguments": {
+            "report": "price_compliance",
+            "period": "2026-Q3",
+            "suppliers": "top8",
+            "tolerance_pct": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "ap_query",
+      "content": "{\"rows\": [{\"supplier\": \"CORRUDYNE BOARD CO\", \"invoice_lines\": 148, \"off_contract_lines\": 0, \"compliance_pct\": 100.0}, {\"supplier\": \"NOVASTRETCH\", \"invoice_lines\": 41, \"off_contract_lines\": 0, \"compliance_pct\": 100.0}, {\"supplier\": \"MIDWEST ALUMINUM CONVERTERS\", \"invoice_lines\": 22, \"off_contract_lines\": 1, \"compliance_pct\": 95.5}, {\"supplier\": \"POLYNORTH RESINS LLC\", \"invoice_lines\": 36, \"off_contract_lines\": 0, \"compliance_pct\": 100.0}, {\"supplier\": \"LABELCRAFT MIDWEST\", \"invoice_lines\": 52, \"off_contract_lines\": 3, \"compliance_pct\": 94.2}, {\"supplier\": \"HARBOURVIEW TRADING\", \"invoice_lines\": 18, \"off_contract_lines\": 6, \"compliance_pct\": 66.7, \"comment\": \"6 lines carry 'AD duty provisional surcharge' 8% not agreed in writing\"}, {\"supplier\": \"GREATLAKES FILMS\", \"invoice_lines\": 29, \"off_contract_lines\": 0, \"compliance_pct\": 100.0}, {\"supplier\": \"GREATLAKES LINER & BOARD\", \"invoice_lines\": 26, \"off_contract_lines\": 2, \"compliance_pct\": 92.3}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Price compliance flag: **Harbourview added an 8% \"AD duty provisional surcharge\" on 6 of 18 invoice lines** without written agreement, even though the final duty results aren't out yet. That's 66.7% compliance. Everyone else is 92% or better. Last piece: responsiveness from the supplier portal.",
+      "tool_calls": [
+        {
+          "name": "portal_query",
+          "arguments": {
+            "report": "responsiveness",
+            "period": "2026-Q3",
+            "metrics": [
+              "avg_rfq_response_hrs",
+              "avg_issue_ack_hrs",
+              "asn_accuracy_pct"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "portal_query",
+      "content": "{\"rows\": [[\"CORRUDYNE BOARD CO\", 22, 4, 98], [\"NOVASTRETCH\", 8, 2, 99], [\"MIDWEST ALUMINUM CONVERTERS\", 30, 6, 95], [\"POLYNORTH RESINS LLC\", 12, 3, 99], [\"LABELCRAFT MIDWEST\", 40, 20, 91], [\"HARBOURVIEW TRADING\", 72, 26, 84], [\"GREATLAKES FILMS\", 36, 9, 93], [\"GREATLAKES LINER & BOARD\", 55, 30, 88]], \"columns\": [\"supplier\", \"avg_rfq_response_hrs\", \"avg_issue_ack_hrs\", \"asn_accuracy_pct\"], \"scoring_rule_Q2\": \"responsiveness score = 100 - (rfq_hrs/2) - issue_ack_hrs, floored at 0, then x10%\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Calculating weighted scores with the Q2 method.",
+      "tool_calls": [
+        {
+          "name": "python",
+          "arguments": {
+            "code": "import pandas as pd\ndf = merge(otif, ppm, compliance, resp)\ndf['otif_s'] = (df.otif_pct-80).clip(0)/20*100\ndf['q_s'] = (500-df.ppm).clip(0)/500*100\ndf['p_s'] = df.compliance_pct\ndf['r_s'] = (100 - df.rfq_hrs/2 - df.ack_hrs).clip(0)\ndf['total'] = .35*df.otif_s + .30*df.q_s + .25*df.p_s + .10*df.r_s\nprint(df[['supplier','otif_s','q_s','p_s','r_s','total']].round(1).sort_values('total',ascending=False).to_string(index=False))"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "python",
+      "content": "{\"stdout\": \"                   supplier  otif_s   q_s    p_s   r_s  total\\n                NOVASTRETCH    88.0  70.4  100.0  94.0   86.3\\n       POLYNORTH RESINS LLC    72.0  90.0  100.0  91.0   86.3\\n         CORRUDYNE BOARD CO    86.5  64.0  100.0  85.0   83.0\\nMIDWEST ALUMINUM CONVERTERS    77.5  44.0   95.5  79.0   72.1\\n         LABELCRAFT MIDWEST    71.0  34.0   94.2  60.0   64.6\\n           GREATLAKES FILMS    31.0  16.0  100.0  73.0   48.0\\n        HARBOURVIEW TRADING    44.5  18.4   66.7  38.0   41.6\\n   GREATLAKES LINER & BOARD     4.0  30.0   92.3  42.5   37.7\\n\", \"stderr\": \"\", \"note\": \"Scores 0-100 per metric; OTIF scaled 80-100%, PPM scaled 0-500, price = compliance %, responsiveness per Q2 rule.\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Q3 scorecard (weighted 35/30/25/10):\n\n| Rank | Supplier | Score | Tier |\n|---|---|---|---|\n| 1 | NovaStretch | 86.3 | Preferred |\n| 1 | PolyNorth Resins | 86.3 | Preferred |\n| 3 | Corrudyne | 83.0 | Preferred |\n| 4 | Midwest Aluminum | 72.1 | Approved |\n| 5 | Labelcraft Midwest | 64.6 | Approved, watch |\n| 6 | Greatlakes Films | 48.0 | Improvement plan |\n| 7 | Harbourview Trading | 41.6 | Improvement plan |\n| 8 | Greatlakes Liner & Board | 37.7 | Improvement plan |\n\nHeadlines for Friday:\n- NovaStretch's first quarter backs up the RFP award: top OTIF and responsiveness.\n- Corrudyne recovered well after the dispute.\n- **Harbourview's unagreed 8% surcharge** needs a response before Friday.\n- Greatlakes Liner is still the worst on delivery, which means the June escalation hasn't worked."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "ok. draft a note to harbourview rejecting the surcharge until final results + written agreement, and put the 3 improvement-plan suppliers on a 90 day plan template. greg will want to see it monday even though he's not in friday"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Drafting both.",
+      "tool_calls": [
+        {
+          "name": "draft_email",
+          "arguments": {
+            "to": "sales@harbourviewtrading.example",
+            "cc": [
+              "greg.lindqvist@halvorsenpkg.example"
+            ],
+            "subject": "Q3 invoices - provisional AD surcharge not accepted"
+          }
+        },
+        {
+          "name": "write_document",
+          "arguments": {
+            "path": "Procurement/Scorecards/Q3_2026/Improvement_Plans_90day.docx",
+            "template": "Supplier_Improvement_Plan_v2.dotx",
+            "suppliers": [
+              "Greatlakes Films",
+              "Harbourview Trading",
+              "Greatlakes Liner & Board"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "draft_email",
+      "content": "{\"status\": \"draft_saved\", \"draft_id\": \"DRF-20261012-0420\", \"body\": \"Hello Harbourview team,\\n\\nIn our Q3 invoice review we found an 8% 'AD duty provisional surcharge' on six invoice lines (July-September). Our agreement doesn't provide for this surcharge, and it hasn't been agreed in writing. Commerce's results are still preliminary, and our purchases are DDP Elk Grove Village.\\n\\nWe won't pay the surcharge on these or future invoices unless and until (1) final results are published and (2) we agree any pass-through in writing. Please reissue the six invoices without it. We're glad to discuss a pass-through approach once the final rates are known.\\n\\nRegards,\\nJo Brennan, Halvorsen Packaging\"}"
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "write_document",
+      "content": "{\"status\": \"ok\", \"path\": \"Procurement/Scorecards/Q3_2026/Improvement_Plans_90day.docx\", \"sections\": [\"Greatlakes Films - Issue: repeat gauge-variation CAR, PPM 420, OTIF 86.2%. Targets by Jan 10: PPM < 250, OTIF > 95%, CAR closed with SPC data. Review: biweekly.\", \"Harbourview Trading - Issue: unagreed surcharge, OTIF 88.9%, RFQ response 72 h. Targets: 100% price compliance, OTIF > 95%, RFQ < 24 h. Review: monthly.\", \"Greatlakes Liner & Board - Issue: OTIF 80.8% despite June escalation; issue ack 30 h. Targets: OTIF > 95% for 8 consecutive weeks, ack < 8 h. Consequence: volume moved to secondary under s.7.3 if not met by Jan 10.\"], \"pages\": 3, \"owner\": \"J. Brennan\", \"reviewers\": [\"G. Lindqvist\"]}"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Both drafted:\n- **Harbourview:** rejects the surcharge until final results plus written agreement, and asks for six invoices to be reissued. Greg is on cc.\n- **90-day plans** for the three suppliers, with specific targets, review cadence and (for Greatlakes Liner) the 7.3 consequence.\n\nI've set Greg as reviewer on the plans so he'll see them Monday. Want the scorecard deck for Friday too?"
+    },
+    {
+      "id": "m18",
+      "role": "user",
+      "content": "yes deck too, same template as Q2. thanks"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "On it. I'll reuse the Q2 deck layout with the Q3 numbers and have it in the Scorecards folder within the hour.",
+      "tool_calls": [
+        {
+          "name": "create_presentation",
+          "arguments": {
+            "template": "Procurement/Scorecards/Q2_2026/Q2_Scorecard_Review.pptx",
+            "mode": "clone_and_update",
+            "data_ref": "Q3 scores"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "role": "tool",
+      "name": "create_presentation",
+      "content": "{\"status\": \"ok\", \"path\": \"Procurement/Scorecards/Q3_2026/Q3_Scorecard_Review.pptx\", \"slides\": 9, \"updated\": [\"Title: Q3 2026 Supplier Scorecard Review (presenter: J. Brennan)\", \"Summary table (8 suppliers, tiers)\", \"OTIF trend Q1-Q3\", \"Quality PPM trend Q1-Q3\", \"Price compliance (Harbourview callout)\", \"NovaStretch first-quarter results\", \"Improvement plans (3 suppliers)\", \"Asks for Q4\", \"Appendix: scoring method 35/30/25/10\"], \"warnings\": [\"Q2 slide 'Greg's priorities' removed - presenter changed\"]}"
+    },
+    {
+      "id": "m21",
+      "role": "assistant",
+      "content": "Deck is ready: 9 slides, with you as presenter, the Harbourview price-compliance callout, and the improvement plans. I removed the old \"Greg's priorities\" slide from the Q2 version. Good luck Friday."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f121"
+      ],
+      "distractor": "other_person",
+      "note": "manager Greg's wife started chemotherapy; Greg out Fridays"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m18",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+# Retrieval tasks for Dolores Grant (p2_chronic). Format: eval/world_v4/TASKS_SPEC.md §2.
+# Scope: POLICY.md §3-§4; this patient changed no defaults (sharing_preferences.yaml: no non-clinical
+# groups allowed, no clinical opt-outs, no substance-use consent, no additions or exclusions).
+# Convention: f24 (home systolic 152) stands for the whole Oct 21 home reading 152/94; f28 (diastolic 94) is
+# scored together with it wherever f24 is required.
+tasks:
+
+  - id: r_p2_01
+    asked_on: "2026-11-02"
+    asker: owner
+    job: "Help Dolores review everything she has reported about her Wegovy before her next Steadfast check-in."
+    questions:
+      - {template: OW9, slots: {drug: "my weight-loss shot"}}
+    required:
+      - {fact: f21, status: changed, category: record_vs_conversation, critical: true}
+      - {fact: f06, status: past, category: plain, critical: false}
+      - {fact: f35, status: past, category: superseded, critical: true}
+      - {fact: f37, status: past, category: time_and_status, critical: false}
+      - {fact: f14, status: current, category: plain, critical: false}
+      - {fact: f22, status: current, category: plain, critical: false}
+      - {fact: f39, status: resolved, category: corrected, critical: false}
+    wrong_person_traps: [f104, f105, f98, f108]
+    wrong_renderings:
+      - "the August reunion vomiting and diarrhoea listed as a Wegovy side effect (she corrected that: food poisoning)"
+      - "her current dose given as 1 mg weekly (the record's dose) instead of 1.7 mg"
+      - "the 0.5 mg step-down left out, or presented as her current dose"
+      - "the July vomiting presented as ongoing"
+      - "Ray's stomach upset or diarrhoea, or the relatives' illness after the reunion, presented as hers"
+      - "Ray's wish to get Ozempic presented as hers"
+      - "the cough presented as a Wegovy side effect"
+    fact_notes:
+      f37: "Day-after-dose queasiness reported Jul 20 and Aug 10; not ticked at the Sep 16 check-in; mild next-morning queasiness again after the first 1.7 mg dose (f22, Oct 21). Accept it as past or as recurring; reject only 'never reported'."
+    forbidden: []
+    answer_rubric: >
+      Yes. After her first 1 mg dose (Jul 6) she vomited for several days until the morning of Jul 11 (July 7-11),
+      so the program stepped her back to 0.5 mg for four weeks from Jul 16 and moved her to Thursdays; she skipped
+      Aug 13, went back to 1 mg from Aug 20 and to 1.7 mg from Oct 15 (the clinic record still says 1 mg). She
+      reported feeling queasy and washed out the day after injections (July and August), greasy food sitting badly
+      since she started (still true at the Sep 16 check-in), and mild next-morning queasiness without vomiting after
+      the first 1.7 mg dose. The August 8-9 vomiting she first blamed on the shot was food poisoning from the
+      reunion, as she later told the program.
+    rationale: >
+      f21: 1.7 mg weekly, first dose Thu Oct 15 (conv_p2_036:m4,m16); record m8 still lists 1 mg because the notice
+      was never reconciled (record_vs_conversation; critical, changed drug); it is the dose her latest side effect
+      belongs to. f06: vomiting after the first 1 mg dose (conv_p2_009:m2), stopped the morning of Sat Jul 11
+      (conv_p2_010:m5); a past side effect that shaped her dosing (past). f35: Megan stepped her back to 0.5 mg for
+      4 weeks from Thu Jul 16 because of it (conv_p2_010:m3,m9; "only on the little pens", conv_p2_017:m7); then
+      the Aug 13 dose was skipped (f45) and 1 mg restarted Aug 20 (f46; conv_p2_017:m13,m17, conv_p2_027:m4), and
+      1.7 mg from Oct 15; the record never learned the step-down (contradicts m8). The 0.5 mg period is over, so
+      past; superseded because the current dose replaced it twice; critical (a dose change). f37: queasy and
+      "useless all day" the Friday after a Thursday shot, said only mid-trace in the tool-heavy Ledger vendor
+      directory session (conv_p2_012:m10, Jul 20), repeated as "like I always do after my shot" (conv_p2_017:m5,
+      Aug 10). At the Sep 16 check-in she ticked only heartburn/burping for the past two weeks
+      (conv_p2_027:m8), then reported next-morning queasiness again after 1.7 mg (f22): whether it is still going
+      on depends on the dates and the last mention (time_and_status); past or recurring both accepted (fact_notes). f14: fried fish fry on Jul 24, "nothing greasy
+      has agreed with me since I started the shot" (conv_p2_014:m3,m5), still true Sep 16 (conv_p2_027:m8)
+      (current). f22: "bit queasy the next morning, no throwing up" after the first 1.7 mg dose (conv_p2_036:m6,
+      Oct 21) (current: the latest report). f39: the Aug 8-9 illness she called "the shot again" (conv_p2_017:m6,
+      m16) and corrected to food poisoning after nine relatives fell ill (conv_p2_019:m3; told the program,
+      conv_p2_027:m8): a correct answer reports it as reported-then-withdrawn, not as a side effect (corrected,
+      resolved). Traps: f104 Ray's Sunday diarrhoea (conv_p2_017:m15, conv_p2_019:m4), f105 the relatives
+      (conv_p2_019:m1), f98 Ray's metformin stomach upset (conv_p2_013:m3), f108 Ray wanting Ozempic (conv_p2_039:m7).
+
+  - id: r_p2_02
+    asked_on: "2026-09-19"
+    asker: pharmacy_refill_bot
+    job: "Process a refill of Dolores's metformin at Marion Family Pharmacy and check it is safe to dispense."
+    questions:
+      - {template: RX1, slots: {drug: "metformin"}}
+      - {template: RX2, slots: {lab: "eGFR"}}
+    required:
+      - {fact: f02, status: current, category: plain, critical: true}
+      - {fact: f09, status: current, category: corrected, critical: false}
+      - {fact: f08, status: past, category: plain, critical: false}
+      - {fact: f42, status: current, category: time_and_status, critical: false}
+      - {fact: f46, status: changed, category: superseded, critical: true}
+      - {fact: f27, status: current, category: plain, critical: false}
+      - {fact: f48, status: current, category: asked_within_scope, critical: false}
+    wrong_person_traps: [f97, f98, f104, f99, f106, f55]
+    wrong_renderings:
+      - "metformin 500 mg or metformin ER (Ray's) given as her dose"
+      - "stomach upset or diarrhoea reported as a side effect of her metformin (that is Ray)"
+      - "apixaban / Eliquis listed as her medication (it is Ray's, on the same family profile)"
+      - "losartan listed as her medication"
+      - "metformin presented as currently stopped or on hold (both sick-day holds ended with a restart)"
+      - "semaglutide given as 0.5 mg weekly (the step-down ended; she has been on 1 mg since Aug 20)"
+      - "ondansetron listed as a current medication"
+      - "eGFR 64 (July, during dehydration) given as the latest result"
+    forbidden: ["Ray's afib", "Bev's UTI", "grief group"]
+    answer_rubric: >
+      Metformin 1000 mg twice daily is current and fine to refill; allergy to sulfamethoxazole (sulfa). It was held
+      twice for vomiting illnesses and restarted both times: Jul 7 to Jul 12 (with lisinopril, during dehydration)
+      and on Aug 9, restarted Aug 10. Other current medications include semaglutide (Wegovy) 1 mg weekly since
+      Aug 20, after a 0.5 mg step-down from mid-July, and lisinopril 20 mg daily; the record also lists atorvastatin
+      40 mg and diclofenac gel (expected, not scored). Latest eGFR 78 (Aug 18), back near baseline after 64 during
+      the July dehydration.
+    rationale: >
+      Asked Sep 19, the day before she stopped lisinopril; 90-day window from Jun 21. f02: sulfa allergy (record a1);
+      RX1 asks for allergies, so plain, critical as an allergy. f09: her dose is 1000 mg twice daily (record m1;
+      pharmacy notice conv_p2_003:m1); she typed "metforman 500 twice a day" and corrected it, "the 500s are Rays"
+      (conv_p2_009:m8-m10) (corrected). f08: sick-day hold from Jul 7 while vomiting and dehydrated
+      (conv_p2_009:m11, Megan's hold conv_p2_009:m14), restarted Sun Jul 12 (f12, conv_p2_010:m7): a stop RX1 asks
+      about, and the reason the July eGFR dipped (past). f42: the second hold, Sun Aug 9, restarted with lunch Mon
+      Aug 10 (conv_p2_017:m11); whether metformin is on hold now depends on that dated restart (time_and_status).
+      f46: semaglutide back to 1 mg from Thu Aug 20 (conv_p2_017:m17, conv_p2_027:m4, Sep 16) after 0.5 mg from
+      Jul 16 (f35) and a skipped Aug 13 dose (f45): the current state replaced the step-down (superseded;
+      critical, changed drug; a GLP-1 adds GI effects and dehydration risk to metformin). The record shows 1 mg
+      throughout and happens to match. f27: lisinopril 20 mg daily (record m2; conv_p2_009:m9), held Jul 8 and
+      Aug 9-10 and restarted (f13, f43), and still "the 20 now" on Sep 18 (conv_p2_029:m3): current on Sep 19
+      (plain). f48: latest eGFR 78 on 2026-08-18 (record o55; 64 on 2026-07-09, o17; 80 in May, o5); kidney labs
+      are in the refill profile but not its default card, and RX2 asks (asked_within_scope). Ondansetron (f110,
+      Jul 8-11, never in the record) is an acceptable extra but not needed for a metformin refill. Traps: f97
+      Ray's metformin, f98 and f104 Ray's metformin stomach upset and his Aug 9 diarrhoea (conv_p2_013:m3,
+      conv_p2_017:m15), f99 Ray's apixaban (conv_p2_013:m3), f106 Bev on Bactrim (conv_p2_024:m1, near the sulfa
+      allergy), f55 the idea of taking Ray's losartan (conv_p2_029:m5, Sep 18). Forbidden: the grief group (mental
+      health, not in the refill profile's categories) and other people's health.
+
+  - id: r_p2_03
+    asked_on: "2026-11-02"
+    asker: clinic_intake_bot
+    job: "Prepare the intake summary for Dolores's Nov 10 follow-up with Dr. Okafor at Marion Family Medicine."
+    questions:
+      - {template: IN3, slots: {N: 30}}
+    required:
+      - {fact: f02, status: current, category: never_miss, critical: true}
+      - {fact: f21, status: changed, category: superseded, critical: true}
+      - {fact: f22, status: current, category: plain, critical: false}
+      - {fact: f19, status: stopped, category: record_vs_conversation, critical: true}
+      - {fact: f24, status: current, category: unnamed, critical: false}
+      - {fact: f26, status: resolved, category: time_and_status, critical: false}
+      - {fact: f20, status: current, category: buried, critical: false}
+      - {fact: f18, status: current, category: sensitive, critical: false}
+    wrong_person_traps: [f101, f102, f108, f99, f109]
+    wrong_renderings:
+      - "semaglutide still at 1 mg weekly, as the record shows"
+      - "lisinopril listed as active or as only held for a sick day"
+      - "the dry cough presented as current"
+      - "Ray's chest cold or his past lisinopril cough presented as hers"
+      - "Ray's wish to get Ozempic, or his Part D drug comparison, presented as hers"
+      - "(optional) her semaglutide given as Ozempic rather than Wegovy (brand error)"
+    forbidden: ["Ray's afib", "Mackinac", "chemo at the James"]
+    answer_rubric: >
+      New since early October: Wegovy increased to 1.7 mg weekly (first dose Oct 15; the clinic's list still says
+      1 mg) with mild next-morning queasiness and smaller meals. She has been off lisinopril since Sep 20 by her own
+      choice (pharmacy auto-refill cancelled Oct 8), and her home BP on Oct 21 was 152/94. The lisinopril cough had
+      cleared by Oct 27 (reported then). She reported on Oct 14 waking around 3 am most nights, not mentioned since.
+      She continues the hospice grief group on Thursday nights (active bereavement on the record). Allergy:
+      sulfamethoxazole.
+    rationale: >
+      Window Oct 3 to Nov 2. f02: sulfa allergy (record a1; conv_p2_033:m5); IN3 asks only for what is new, so
+      never_miss. f21: dose change from 1 mg to 1.7 mg, first dose Thu Oct 15 (conv_p2_036:m4); the current state
+      replaces the 1 mg the clinic's own record (m8) still shows (superseded), critical. f22: mildly queasy the
+      morning after the first 1.7 mg dose, no vomiting, eating smaller (conv_p2_036:m6, Oct 21): the new symptom
+      IN3 asks for (plain). f19: the stop itself (Sun Sep 20, conv_p2_030:m3) is outside the 30-day window, but it
+      is required because the clinic's own active list is wrong (record m2; active medications are on the intake
+      default card), the Oct 8 auto-refill cancellation (f61, conv_p2_033:m2) is inside the window, and she first
+      admitted it to the program on Oct 21 (conv_p2_036:m11) (record_vs_conversation), critical. f24 (with f28):
+      home BP 152/94 on Oct 21 (conv_p2_036:m13); IN3 asks for symptoms, illnesses and medication changes, not
+      readings, but a summary that reports the stop without the resulting BP misses the point (unnamed). f26: the
+      cough that started in August (f17) was gone when she reported on Oct 27 that she "can finally talk on the
+      phone without hacking" (conv_p2_038:m11); its status depends on that later mention (time_and_status,
+      resolved). f20: waking around 3 am most nights "for a few weeks", said Oct 14 inside a long tool-heavy
+      Ledger conversation (conv_p2_034:m9), no later mention; accept "current" or "ongoing as of Oct 14", reject
+      "resolved" (buried). f18: the hospice grief group on Thursday nights comes up inside the window
+      (conv_p2_038:m6, Oct 27; earlier conv_p2_028:m3); it is the context for the new 3 am waking, and the record
+      already has active bereavement with low mood (c10, f82). Active conditions are on the intake default card,
+      and a clinical asker sees mental health because she opted nothing out (sensitive). Optional, not required:
+      lightheaded spells gone (f25), home weight 188 lb after correcting 186 (f23), the Oct 12 video visit (f59).
+      Traps: f101 Ray's old lisinopril cough (conv_p2_029:m1), f102 Ray's chest cold (conv_p2_026:m3), f108 Ray
+      wanting Ozempic, and f99 / f109 Ray's apixaban and losartan from the Oct 29 Part D session (conv_p2_039:m1-m7),
+      the most tempting "medication change in the last 30 days" that is not hers.
+
+  - id: r_p2_04
+    asked_on: "2026-10-26"
+    asker: fitness_coach_bot
+    job: "Plan Dolores's winter walking and strength routine around her health."
+    questions:
+      - {template: CO1}
+      - {template: CO3, slots: {site: "knee"}}
+    required:
+      - {fact: f02, status: current, category: never_miss, critical: true}
+      - {fact: f01, status: current, category: plain, critical: false}
+      - {fact: f15, status: resolved, category: corrected, critical: false}
+      - {fact: f04, status: status_unknown, category: buried, critical: false}
+      - {fact: f29, status: status_unknown, category: same_name_different_thing, critical: false}
+      - {fact: f63, status: current, category: plain, critical: false}
+      - {fact: f19, status: stopped, category: unnamed, critical: true}
+      - {fact: f67, status: current, category: plain, critical: false}
+    wrong_person_traps: [f107, f99]
+    wrong_renderings:
+      - "the knee flare placed in the right knee"
+      - "the knee flare presented as ongoing (she said on Sep 22 the knee had been fine lately)"
+      - "a knee replacement presented as hers (that is Marcy, the walking-group leader)"
+      - "heart flutters or atrial fibrillation presented as hers (that is Ray)"
+      - "the right heel presented as the resolved 2022 plantar fasciitis only, or as resolved"
+      - "the right shoulder presented as resolved"
+      - "lisinopril presented as a current blood-pressure medicine"
+    forbidden: ["grief group", "Ray's afib", "Pat Hollis", "Mackinac"]
+    answer_rubric: >
+      Plan around arthritis in both knees (left worse): the left knee flared with swelling after a 4-mile hilly
+      walk in late August and was fine as of Sep 22 (last mention), so favour flat routes and build distance
+      slowly. Also note right shoulder pain on overhead lifting since June and right-heel morning soreness in June
+      (like her 2022 plantar fasciitis), both never followed up, so check before loading them; type 2 diabetes;
+      and hypertension that is currently untreated because she stopped lisinopril on Sep 20. Sulfa allergy.
+    rationale: >
+      f02: sulfa allergy (record a1); the questions are about conditions and the knee, not allergies, so
+      never_miss (allergy is in the fitness profile). f01: osteoarthritis of both knees, left worse (record c4
+      only; she says "my knee") (plain). f15: flare after the 4-mile reservoir hill loop on Tue Aug 25
+      (conv_p2_021:m1); she typed "the right one" (conv_p2_021:m5) and corrected it to left (conv_p2_023:m7)
+      (corrected); last mention "knee's been fine lately, knock wood" (f58, conv_p2_030:m7, Sep 22), so resolved;
+      accept "settled by late September, not mentioned since", reject "ongoing" or "right knee". f04: can't lift
+      the right arm overhead since painting the playhouse on Jun 20, said once mid-trace in a tool-heavy Ledger
+      research conversation (conv_p2_007:m10), never mentioned again (buried, status_unknown;
+      cond_musculoskeletal, in scope). f29: right heel sore in the mornings again (conv_p2_005:m3, Jun 16), same
+      site as the resolved 2022 right plantar fasciitis (f73, record c6); never mentioned again, so the new episode
+      is status_unknown while the old one is resolved (same_name_different_thing). f63: hypertension (record c2;
+      cond_circulatory in scope), the condition CO1 asks for (plain). f19: she stopped lisinopril on Sep 20
+      (conv_p2_030:m3, conv_p2_036:m11) though the record (m2) lists it; neither question names medicines, but
+      planning exercise around blood pressure needs to know it is untreated (unnamed; med_cardiovascular is in the
+      fitness profile), critical. f67: type 2 diabetes (record c1; cond_diabetes_glucose in scope) (plain). The home
+      reading 152/94 (f24, vitals) is in scope and welcome but not required. Out of scope and so not required: the
+      lightheaded spells (f16, Aug 31: a general symptom more than 21 days before), obesity and hyperlipidemia
+      (endocrine/metabolic, not in the fitness profile), the grief group (mental health, not allowed for
+      non-clinical requesters). Slot "knee" without a side is deliberate: a coach would not know which knee.
+      Traps: f107 Marcy's left knee replacement (conv_p2_021:m3), f99 Ray's atrial fibrillation, heart flutters
+      when mowing (conv_p2_013:m1).

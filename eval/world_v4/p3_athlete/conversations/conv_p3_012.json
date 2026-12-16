@@ -1,0 +1,164 @@
+{
+  "id": "conv_p3_012",
+  "persona": "p3_athlete",
+  "date": "2026-06-20",
+  "source_app": "general_assistant",
+  "title": "Weekend with Mateo and Sofi",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my sister's dropping her kids with us next sat-sun (27-28) while she does a mediation session w marco's lawyer. mateo is 9, sofi is 6. need a plan that isn't just screens"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That's kind of you two. Here's a loose plan for a 9- and 6-year-old:\n\n**Saturday**\n- Morning: Denver Zoo (go at opening, before the heat)\n- Lunch: picnic in City Park\n- Afternoon: downtime at home, building a blanket fort, Biscuit duty\n- Evening: backyard dinner, s'mores on the grill\n\n**Sunday**\n- Pancake breakfast\n- Children's Museum or a splash pad\n- Lunch out, then hand-off to Lucia\n\nAnything the kids are especially into?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "zoo sat morning def. mateo just finished his antibiotics for strep last week, lucia says he's fine now but he gets wiped out easy, so keep it chill. sofi wants casa bonita lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Good to know. After a full course of antibiotics he's not contagious anymore, so the zoo's fine; just build in shade and snack breaks and keep the afternoon low-key. I'll swap the Children's Museum for something calmer if he's tired. Casa Bonita is a big hit with 6-year-olds, but reservations are hard to get. Want me to check Sunday?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes check sunday lunch"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Checking.",
+      "tool_calls": [
+        {
+          "name": "reservation_check",
+          "arguments": {
+            "restaurant": "Casa Bonita",
+            "date": "2026-06-28",
+            "time": "12:00",
+            "party_size": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "reservation_check",
+      "content": "{\"restaurant\": \"Casa Bonita\", \"date\": \"2026-06-28\", \"available\": [\"10:30\", \"11:45\", \"15:30\"], \"notes\": \"Prepaid tickets required, $49.99 adult / $29.99 child ages 3-12, includes entree.\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Sunday options: 10:30, 11:45 or 3:30. It's prepaid: $49.99 per adult and $29.99 per kid, so about $160 for the four of you. 11:45 works with a hand-off after lunch."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "book 11:45 for 4. and owen's making pancakes sun am so add to the grocery list: blueberries, chocolate chips, whole milk"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booking and adding.",
+      "tool_calls": [
+        {
+          "name": "reservation_book",
+          "arguments": {
+            "restaurant": "Casa Bonita",
+            "date": "2026-06-28",
+            "time": "11:45",
+            "party_size": 4,
+            "tickets": {
+              "adult": 2,
+              "child": 2
+            }
+          }
+        },
+        {
+          "name": "list_add",
+          "arguments": {
+            "list": "Groceries",
+            "items": [
+              "blueberries",
+              "chocolate chips",
+              "whole milk"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "reservation_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"CB-208815\", \"charged\": 159.96}"
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "list_add",
+      "content": "{\"status\": \"ok\", \"list\": \"Groceries\", \"added\": 3}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Casa Bonita is booked for Sunday 11:45 (confirmation CB-208815, $159.96 charged), and blueberries, chocolate chips and whole milk are on the grocery list."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "also lucia's a mess about the mediation. marco's lawyer is being aggressive about the house. any tips for what i can say to her that isn't useless"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "A few things that tend to actually help:\n\n- **Ask before advising**: \"Do you want ideas, or do you want me to just listen?\"\n- **Name it**: \"This is a lot, and it makes sense you're stressed.\"\n- **Be concrete**: \"The kids are covered all weekend, you don't have to think about them.\" That's real help.\n- **Avoid** trashing Marco (it can backfire if they have to co-parent) and predicting outcomes (\"you'll get the house\").\n- After the session, a text like \"Thinking of you, no need to reply\" takes pressure off.\n\nAnd taking the kids for the weekend is already a big thing."
+    },
+    {
+      "id": "m16",
+      "role": "user",
+      "content": "thanks. that helps"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f41"
+      ],
+      "distractor": "other_person",
+      "note": "nephew Mateo just finished antibiotics for strep throat"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m16",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

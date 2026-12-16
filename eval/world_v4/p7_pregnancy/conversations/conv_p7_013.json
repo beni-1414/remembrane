@@ -1,0 +1,150 @@
+{
+  "id": "conv_p7_013",
+  "persona": "p7_pregnancy",
+  "date": "2026-06-16",
+  "source_app": "nutrition_app_chat",
+  "title": "Getting started: gestational diabetes plan",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Welcome to Nourishly! I'm your nutrition assistant. To set up your plan, tell me a bit about you: what's your main goal?\n- Manage blood sugar\n- Lose weight\n- Eat healthier\n- Pregnancy nutrition"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "manage blood sugar + pregnancy. i was just diagnosed with gestational diabetes last week. i'm 27 weeks, due sept 14"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thanks, Natalie. I've turned on our Gestational Diabetes program. Did your care team give you carb targets or glucose targets?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "yes saw the dietitian yesterday. breakfast 30g carbs, lunch and dinner 45, snacks 15-30, bedtime snack with protein. test fasting and 1 hr after each meal, under 95 fasting and under 140 after"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Got it, I've saved those targets:\n- Breakfast: 30 g carbs\n- Lunch: 45 g, Dinner: 45 g\n- Snacks: 15-30 g, bedtime snack with protein\n- Glucose targets: fasting < 95, 1 hour after meals < 140\n\nDo you take any medications or supplements that affect your plan?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "levothyroxine 100mcg for hashimotos (had it since 2021) and a prenatal. no diabetes meds yet"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Thanks. Tip: levothyroxine is best taken on an empty stomach, 30-60 minutes before breakfast, and several hours apart from calcium or iron supplements. I'll schedule breakfast reminders accordingly. Any food preferences or foods you avoid?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "i eat a lot of mexican food, my moms cooking. hate cottage cheese. first trimester i lived on saltines and couldnt look at a vegetable, thank god that's over, now i can eat anything which is kind of the problem lol"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Ha, that's a common turn of events! Here's a sample day built on your targets:\n\n**Breakfast (30 g):** 2 eggs scrambled with peppers, 1 corn tortilla (12 g), 1/2 cup black beans (15 g), salsa\n**Snack (15 g):** cheese stick + small apple\n**Lunch (45 g):** chicken fajita bowl: 1/2 cup brown rice (22 g), 1/2 cup pinto beans (15 g), peppers and onions, guacamole\n**Snack (20 g):** Greek yogurt (plain) + 1/2 cup berries\n**Dinner (45 g):** carne asada, 2 corn tortillas (24 g), calabacitas, 1/2 cup charro beans (15 g)\n**Bedtime (15 g):** peanut butter on 1 slice whole grain toast\n\nMany people find breakfast is the toughest meal for blood sugar because of morning hormones, so we kept it lower in carbs and higher in protein."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "that looks great actually. my 1 hr screening was 165 so i guess my body really hates sugar"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "That would be above the usual screening cutoff of 140, which is why they followed up with the longer test. The good news is that what you eat day to day is very different from a big glucose drink."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "sorry 156 not 165, i flip numbers all the time"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "No problem, noted: 156. You can log readings any time by typing them (e.g. \"fasting 92\") or by syncing your meter. Would you like to connect a meter?"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "its a contour next one, ill try syncing tonight"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Great, Contour Next meters sync via the Contour Diabetes app. Once linked, your readings will show up in your daily log. Your first meal plan week starts tomorrow!"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f37",
+        "f20"
+      ],
+      "note": "GDM and pregnancy, due date"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f38",
+        "f39"
+      ],
+      "note": "dietitian visit, carb and glucose targets"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f30",
+        "f08",
+        "f18"
+      ],
+      "note": "levothyroxine 100, Hashimoto's since 2021, prenatal; no diabetes meds"
+    },
+    {
+      "message_id": "m7",
+      "assistant_suggestion": true,
+      "note": "app's tip about levothyroxine timing"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f21",
+        "f27"
+      ],
+      "note": "first-trimester nausea, now gone"
+    },
+    {
+      "message_id": "m9",
+      "assistant_suggestion": true,
+      "note": "app's suggestion that breakfast is often the hardest meal"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f32"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 165; corrected to 156 in the next message"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f32"
+      ],
+      "distractor": "correction",
+      "note": "corrects the 1-hour screen to 156"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

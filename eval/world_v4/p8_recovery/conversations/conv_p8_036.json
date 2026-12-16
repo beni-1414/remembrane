@@ -1,0 +1,80 @@
+{
+  "id": "conv_p8_036",
+  "persona": "p8_recovery",
+  "date": "2026-10-28",
+  "source_app": "general_assistant",
+  "title": "Ryan's learner's permit",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "ryan wants his learners permit. he's 16 and a half. what does he need in PA and what happens to our insurance"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "In Pennsylvania, for a learner's permit he needs:\n- Form DL-180, the Non-Commercial Learner's Permit Application, with a physical exam section signed by a health care provider\n- Proof of identity (birth certificate or passport) and his Social Security card\n- Two proofs of residency (for a minor, a parent's documents usually work)\n- The DL-180TD parent/guardian consent form\n- The fee, then the knowledge test and vision screening at a PennDOT center\n\nThen he must hold the permit for 6 months and log 65 hours of supervised driving (10 at night, 5 in bad weather) before the road test.\n\nInsurance: most insurers don't charge for a permit holder, but you should tell State Farm. The big increase comes when he gets his junior license."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "his physical from baseball in august, does that count for the DL-180"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Not automatically. The DL-180 has its own physical exam section that a provider has to fill out and sign, and it's valid for 12 months. If his sports physical was recent, his pediatrician's office can often complete the DL-180 from that visit without a new exam. Worth calling them."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok. how much does state farm jack it up when he gets his license, ballpark. we just went through this with kayla"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Adding a 17-year-old male driver often raises a family policy by $1,500-3,000 a year in Pennsylvania, depending on the car he's assigned to and discounts. Good-student (B average or better), driver training, and the Drive Safe & Save app can take 10-25% off. Assigning him to the oldest, cheapest-to-insure car helps too."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "he's getting the pilot once the transmission's done lol. ok set a reminder to call the pediatrician tomorrow"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Reminder set for tomorrow, Oct 29 at 9 AM: 'Call Ryan's pediatrician: DL-180 physical form.'",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "text": "Call Ryan's pediatrician: DL-180 physical form",
+            "time": "2026-10-29T09:00:00-04:00"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "rxcuiStatusHistory": {
+  "attributes": {
+   "isBranded": "NO",
+   "isMultipleIngredient": "YES",
+   "name": "budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Metered Dose Inhaler",
+   "rxcui": "1359861",
+   "tty": "SCD"
+  },
+  "definitionalFeatures": {
+   "doseFormConcept": [
+    {
+     "doseFormName": "Metered Dose Inhaler",
+     "doseFormRxcui": "721654"
+    }
+   ],
+   "doseFormGroupConcept": [
+    {
+     "doseFormGroupName": "Inhalant Product",
+     "doseFormGroupRxcui": "1151123"
+    }
+   ],
+   "ingredientAndStrength": [
+    {
+     "activeIngredientName": "",
+     "activeIngredientRxcui": "",
+     "baseName": "budesonide",
+     "baseRxcui": "19831",
+     "bossName": "budesonide",
+     "bossRxcui": "19831",
+     "denominatorUnit": "ACTUAT",
+     "denominatorValue": "1",
+     "moietyName": "",
+     "moietyRxcui": "",
+     "numeratorUnit": "MG",
+     "numeratorValue": "0.16"
+    },
+    {
+     "activeIngredientName": "",
+     "activeIngredientRxcui": "",
+     "baseName": "formoterol",
+     "baseRxcui": "25255",
+     "bossName": "formoterol",
+     "bossRxcui": "25255",
+     "denominatorUnit": "ACTUAT",
+     "denominatorValue": "1",
+     "moietyName": "",
+     "moietyRxcui": "",
+     "numeratorUnit": "MCG",
+     "numeratorValue": "4.5"
+    }
+   ]
+  },
+  "derivedConcepts": {
+   "ingredientConcept": [
+    {
+     "ingredientName": "budesonide",
+     "ingredientRxcui": "19831"
+    },
+    {
+     "ingredientName": "formoterol",
+     "ingredientRxcui": "25255"
+    }
+   ],
+   "quantifiedConcept": [
+    {
+     "quantifiedActive": "YES",
+     "quantifiedName": "120 ACTUAT budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Metered Dose Inhaler",
+     "quantifiedRxcui": "1246304",
+     "quantifiedTTY": "SCD"
+    },
+    {
+     "quantifiedActive": "YES",
+     "quantifiedName": "60 ACTUAT budesonide 0.16 MG/ACTUAT / formoterol fumarate 0.0045 MG/ACTUAT Metered Dose Inhaler",
+     "quantifiedRxcui": "1246316",
+     "quantifiedTTY": "SCD"
+    }
+   ]
+  },
+  "metaData": {
+   "activeEndDate": "012013",
+   "activeStartDate": "122012",
+   "isCurrent": "NO",
+   "releaseEndDate": "",
+   "releaseStartDate": "122012",
+   "remappedDate": "",
+   "source": "RXNORM",
+   "status": "Quantified"
+  },
+  "pack": {}
+ }
+}

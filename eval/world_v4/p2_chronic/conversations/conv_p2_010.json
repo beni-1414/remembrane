@@ -1,0 +1,118 @@
+{
+  "id": "conv_p2_010",
+  "persona": "p2_chronic",
+  "date": "2026-07-13",
+  "source_app": "steadfast_health_support_bot",
+  "title": "Support chat: follow-up and step-down",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Dolores, this is your Steadfast Health check-in. You have 1 new message from your care team. Reply READ to view it."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "read"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "From Megan Lutz, CNP (Fri 7/10, 4:52 PM):\n\nDolores, your labs from Thursday are back. Your kidney numbers were a little off from May (creatinine 0.98 and eGFR 64; in May your eGFR was 80) and your BUN was 26, which fits with being dried out. Potassium and sodium were normal. I'd like to recheck in about 6 weeks, and I'll send that order closer to the time. As we talked about on the phone this afternoon, keep sipping and use the ondansetron when you need it.\n\nFor your Wegovy: let's step back to 0.5 mg for 4 weeks and let your stomach settle before we try 1 mg again. A box of 0.5 mg pens ships to you on Monday. Take your first 0.5 mg dose on Thursday 7/16 and keep Thursday as your injection day from now on. Restart metformin and lisinopril once you've been eating and drinking normally for a day. - Megan"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "How are you feeling today?\n1) Better\n2) About the same\n3) Worse"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "1!! so much better. the throwing up finally stopped saturday morning, those nausea pills helped, havent needed one since. eating little bland stuff, toast, scrambled eggs, chicken noodle soup. drinking fine and peeing normal again"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Great. Have you restarted the medicines your care team asked you to pause? (Yes/No)"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes. the metformin and the lisinopril both, yesterday with breakfast. no problems"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Thank you. Your 0.5 mg pens: UPS tracking 1Z84F2W00344128817, estimated delivery Tue 7/14. Store unopened pens in the refrigerator."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "ok so back to the little pens thursday and thursdays from now on. what do I do with the big ones I have left"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Please follow your care team's instructions for your dose. For questions about your treatment plan, a care team member will reply within 1 business day. Reply AGENT to send a message to your care team."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "agent. there are 3 of the 1 mg pens left in the fridge, keep them or throw them out? and can I still do my walking group tues and thurs"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "(Mon 7/13, 3:05 PM) Hi Dolores, Jen here, RN with the Steadfast care team. Keep the 3 unused 1 mg pens in the fridge; Megan plans to move you back up to 1 mg after the 4 weeks on 0.5 (around 8/13), so you'll likely use them then. Walking is fine now that you're eating and drinking again. Take water, go a little easier this week, and sit down if you feel lightheaded. Your next monthly check-in is in August. - Jen R., RN"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "thank you Jen"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f11",
+        "f111"
+      ],
+      "note": "vomiting stopped Sat Jul 11 (July episode resolved); ondansetron helped, no longer needed"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f12",
+        "f13"
+      ],
+      "note": "restarted metformin and lisinopril Sun Jul 12"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f35",
+        "f36"
+      ],
+      "note": "acknowledges step-down to 0.5 mg from Thu Jul 16 and Thursday as injection day"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f03"
+      ],
+      "distractor": "past_already_known",
+      "note": "refers to her walking group (already known, f03)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

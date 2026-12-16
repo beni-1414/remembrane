@@ -1,0 +1,82 @@
+{
+  "id": "conv_p2_023",
+  "persona": "p2_chronic",
+  "date": "2026-09-01",
+  "source_app": "general_assistant",
+  "title": "Salsa canning recipe",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "tomatoes are coming in like crazy, I have maybe 25 lbs of romas. need a tested salsa canning recipe, water bath, not too spicy because of Ray"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a mild version based on standard tested proportions (follow the vinegar/lemon amounts exactly, they make it safe for water-bath canning):\n\n**Mild tomato salsa (about 6 pints per batch)**\n- 7 cups peeled, cored, chopped Roma tomatoes\n- 2 cups chopped green bell pepper\n- 1 cup chopped onion\n- 1-2 jalapeños, seeded (or skip and add another 1/2 cup bell pepper)\n- 3 cloves garlic, minced\n- 2/3 cup bottled lemon juice\n- 1 tsp salt, 1 tsp cumin, 2 tbsp cilantro\n\nBring to a boil, simmer 10 minutes, ladle into hot jars with 1/2 inch headspace, process pints 15 minutes in a boiling water bath (adjust for altitude)."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "can I use fresh lime instead of the bottled lemon juice"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Use bottled juice: fresh citrus varies in acidity, and the bottled kind is standardized, which matters for safety. Bottled lime juice can be swapped one-for-one for bottled lemon juice in tested salsa recipes."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok. I'll do it tommorow morning when its cooler. had a weird couple of spells the last few days. I've been weeding the tomato bed off my little garden stool on account of my knee, and twice when I stood up from it I got woozy and everything went grey for a few seconds. nearly went down, had to grab the fence. so I'm sitting down for the canning lol"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Sitting is a good idea. Feeling woozy and greying out when you stand up quickly can happen when blood pressure drops on standing, which is more likely in heat, if you're a bit dehydrated, after weight loss, or with blood pressure medicines. Stand up slowly, drink plenty of fluids while you work, and it's worth mentioning to your doctor, especially since it happened twice. If you actually faint, hit your head, or have chest pain or palpitations, get seen right away. And with your right knee acting up, the stool is a smart idea."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "left knee, the right ones fine. and yes mom. how many pint jars will 25 lbs make"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Each batch takes 7 cups of chopped tomatoes, which is about 4 to 4 1/2 lbs of whole Romas once they're peeled and cored. So 25 lbs is about 5 1/2 batches; call it 5 batches with a few tomatoes left for eating.\n\nAt about 6 pints per batch, plan on **roughly 30 pint jars**, plus a few spares. A standard water-bath canner holds 7 to 9 pints, so that's 4 or 5 canner loads. You might split it over two mornings."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f16",
+        "f15"
+      ],
+      "note": "lightheaded and greying out twice on standing in the last few days (f16, new); weeding from a stool because of the knee (f15, already known)"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "suggests a blood-pressure drop on standing, possibly from heat, dehydration, weight loss or blood-pressure medicine; advice, not a diagnosis"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f15"
+      ],
+      "distractor": "correction",
+      "note": "corrects the side the assistant repeated from conv_p2_021: it is the left knee"
+    }
+  ]
+}

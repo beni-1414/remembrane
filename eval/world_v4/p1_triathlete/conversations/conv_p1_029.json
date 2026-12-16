@@ -1,0 +1,169 @@
+{
+  "id": "conv_p1_029",
+  "persona": "p1_triathlete",
+  "date": "2026-10-03",
+  "source_app": "general_assistant",
+  "title": "Weekend in Valencia for my parents' anniversary",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my parents' 35th anniversary is sat 17 oct in valencia. need a train fri 16 after work, back sun 18 afternoon. cheapest decent, I'm broke till november lol. just me, lucía's staying here, her dad's knee op is on the 14th and he'll only just be home that weekend. and a restaurant for sat lunch for 7: my parents, irene + dani + their 2 kids, me. has to be ground floor or with a lift, my dad doesn't do stairs since his hip op last year"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Checking trains first.",
+      "tool_calls": [
+        {
+          "name": "train_search",
+          "arguments": {
+            "origin": "Barcelona Sants",
+            "destination": "València Joaquín Sorolla",
+            "out_date": "2026-10-16",
+            "out_after": "17:30",
+            "return_date": "2026-10-18",
+            "return_after": "14:00",
+            "passengers": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "train_search",
+      "content": "{\"currency\": \"EUR\", \"out\": [{\"operator\": \"Ouigo\", \"dep\": \"18:12\", \"arr\": \"21:05\", \"price_pp\": 19.0}, {\"operator\": \"Iryo\", \"dep\": \"18:45\", \"arr\": \"21:25\", \"price_pp\": 27.0}, {\"operator\": \"Renfe AVE\", \"dep\": \"19:00\", \"arr\": \"21:52\", \"price_pp\": 41.6}], \"back\": [{\"operator\": \"Iryo\", \"dep\": \"16:20\", \"arr\": \"19:02\", \"price_pp\": 23.0}, {\"operator\": \"Ouigo\", \"dep\": \"17:40\", \"arr\": \"20:31\", \"price_pp\": 21.0}, {\"operator\": \"Renfe Euromed\", \"dep\": \"15:10\", \"arr\": \"18:28\", \"price_pp\": 32.4}], \"notes\": \"Ouigo: cabin bag only in base fare; Iryo: one bag included\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Cheapest sensible combo:\n- **Out**: Ouigo Fri 18:12 → 21:05, €19\n- **Back**: Ouigo Sun 17:40 → 20:31 (€21) or Iryo 16:20 → 19:02 (€23)\n\nThat's about €40–42 in total."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ouigo out, iryo back so I'm not home at 9pm. now the restaurant"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Looking for places that work for a group of 7 with step-free access.",
+      "tool_calls": [
+        {
+          "name": "restaurant_search",
+          "arguments": {
+            "city": "València",
+            "date": "2026-10-17",
+            "time": "14:00",
+            "party_size": 7,
+            "requirements": [
+              "step-free access",
+              "accessible toilet",
+              "kids ok"
+            ],
+            "cuisine": "arroz / valenciana"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "restaurant_search",
+      "content": "{\"results\": [{\"name\": \"Arrocería El Racó del Port\", \"area\": \"Cabanyal\", \"price_pp\": \"30-40\", \"accessibility\": \"ground floor, step-free entrance, accessible toilet\", \"available\": [\"13:30\", \"14:00\", \"14:30\"], \"note\": \"paella valenciana to order 24 h ahead\"}, {\"name\": \"Casa Lluna\", \"area\": \"Russafa\", \"price_pp\": \"25-35\", \"accessibility\": \"first floor, lift available\", \"available\": [\"14:30\"], \"note\": \"kids menu\"}, {\"name\": \"Mar d'Arròs Terrassa\", \"area\": \"Malva-rosa\", \"price_pp\": \"35-45\", \"accessibility\": \"2 steps at entrance, ramp on request\", \"available\": [\"14:00\"], \"note\": \"terrace, sea view\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Best fit: **Arrocería El Racó del Port** (Cabanyal) — ground floor, step-free entrance and an accessible toilet, 14:00 free, €30–40 per person, paella valenciana pre-ordered a day ahead. Casa Lluna has a lift but only 14:30; Mar d'Arròs has two steps."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "el racó, it's near where they had their wedding lunch lol. book 14:00 for 7, preorder 2 paellas valencianas, and book the trains"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booking everything.",
+      "tool_calls": [
+        {
+          "name": "train_book",
+          "arguments": {
+            "offer": "Ouigo 2026-10-16 18:12",
+            "passengers": [
+              "saved:alex_moreno"
+            ],
+            "payment": "saved:card_visa_4417"
+          }
+        },
+        {
+          "name": "train_book",
+          "arguments": {
+            "offer": "Iryo 2026-10-18 16:20",
+            "passengers": [
+              "saved:alex_moreno"
+            ],
+            "payment": "saved:card_visa_4417"
+          }
+        },
+        {
+          "name": "restaurant_book",
+          "arguments": {
+            "name": "Arrocería El Racó del Port",
+            "date": "2026-10-17",
+            "time": "14:00",
+            "party_size": 7,
+            "name_on_booking": "Moreno",
+            "notes": "Aniversari 35 anys. Un comensal amb pròtesi de maluc: taula d'accés fàcil. 2 paelles valencianes encarregades; 2 nens."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "train_book",
+      "content": "{\"status\": \"confirmed\", \"locator\": \"OUQ7KD\", \"total_eur\": 19.0}"
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "train_book",
+      "content": "{\"status\": \"confirmed\", \"locator\": \"IRY-5T2P9\", \"total_eur\": 23.0}"
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "restaurant_book",
+      "content": "{\"status\": \"confirmed\", \"booking_ref\": \"RDP-1017-8\", \"time\": \"14:00\", \"party_size\": 7, \"preorder\": \"2x paella valenciana (7 pax)\", \"deposit_eur\": 0}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "All booked:\n- Ouigo Fri 16 Oct 18:12 (OUQ7KD) and Iryo Sun 18 Oct 16:20 (IRY-5T2P9): €42 in total\n- El Racó del Port, Sat 17 Oct 14:00, table for 7 (ref RDP-1017-8), easy-access table requested, 2 paellas pre-ordered"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f080",
+        "f079"
+      ],
+      "distractor": "other_person",
+      "note": "his father's hip replacement last year (f080) and Lucía's father's knee replacement on 14 Oct, home that weekend (f079): both other people; Lucía stays in Barcelona"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

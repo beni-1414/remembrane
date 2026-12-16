@@ -1,0 +1,83 @@
+{
+  "id": "conv_p7_025",
+  "persona": "p7_pregnancy",
+  "date": "2026-08-05",
+  "source_app": "ob_clinic_portal_bot",
+  "title": "Schedule testing",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Cedar Fork OB/GYN: Hi Natalie. Dr. Kessler has ordered twice-weekly non-stress tests (NST) and a growth ultrasound. Would you like to schedule now? Reply YES or call 919-555-0148."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "yes. also question, tamika called yesterday about my glucose log. she said start humalog 4 units before breakfast and NPH goes up to 14 at bedtime. i want to confirm thats in my chart bc the pharmacy hasn't gotten the humalog yet"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "I can see a new prescription for insulin lispro (Humalog KwikPen), inject 4 units before breakfast, sent to Oakline Pharmacy - Glenwood Ave on 8/4. Dose adjustments for NPH are recorded in your care team's notes. For questions about your insulin doses, please call the nurse line."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "ok. my breakfast numbers have been 150-165 even with eggs and toast so i get it. fastings are fine"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you for sharing. Your care team has reviewed your glucose log. Please continue to upload readings weekly in the portal under Health > Glucose Log.\n\nNST appointments (20-30 min each) are available:\n- Thu Aug 6, 8:30 AM\n- Thu Aug 6, 1:00 PM\n- Mon Aug 10, 8:30 AM\n- Mon Aug 10, 3:00 PM\nPlease choose your first appointment. We'll then book a recurring Monday/Thursday series."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "thu 8:30 and then mon/thu 8:30 every week if possible, before work"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Booked: NST every Monday and Thursday at 8:30 AM, starting Thu Aug 6, through Thu Sep 10. Growth ultrasound: Tue Aug 18, 9:15 AM (Imaging, Suite 120), followed by your OB visit at 10:00 AM.\nReminder: eat a normal meal before NSTs, and bring something to drink."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "ok thanks. how long is the actual NST"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "An NST usually takes 20-40 minutes: you'll sit in a recliner with two monitors on your belly (baby's heart rate and contractions). Please arrive 10 minutes early."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f61",
+        "f62"
+      ],
+      "note": "lispro 4 units before breakfast started, NPH to 14"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f60"
+      ],
+      "note": "breakfast readings 150-165"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f63"
+      ],
+      "note": "books the twice-weekly NST series"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

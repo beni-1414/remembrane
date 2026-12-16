@@ -1,0 +1,188 @@
+{
+  "id": "conv_p2_025",
+  "persona": "p2_chronic",
+  "date": "2026-09-08",
+  "source_app": "general_assistant",
+  "title": "Shared fall calendar with Ray",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "can you make a shared google calendar for me and Ray for the fall. he never knows where I am and then acts surprised. call it Grant family"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sure. What should go on it? Send me whatever you have, in any order."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "choir wednesdays 7 to 8:30 at St Marks till Christmas. Mason's soccer saturdays at 9 at Lincoln Park thru october. Ledger copy goes to Barb the 15th every month. Mackinac sept 25-29. Danny's birthday oct 3. Rays cardiology oct 19 at 2:20. Pats last chemo is oct 8, Deb is driving but put it on so I remember to take her flowers. and thanksgiving here at 3"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Creating the calendar and adding those now.",
+      "tool_calls": [
+        {
+          "name": "calendar_create",
+          "arguments": {
+            "summary": "Grant family",
+            "time_zone": "America/New_York"
+          }
+        },
+        {
+          "name": "calendar_create_events",
+          "arguments": {
+            "calendar": "Grant family",
+            "events": [
+              {
+                "title": "Choir practice",
+                "start": "2026-09-09T19:00",
+                "end": "2026-09-09T20:30",
+                "recurrence": "weekly WED until 2026-12-16",
+                "location": "St. Mark's Lutheran"
+              },
+              {
+                "title": "Mason soccer",
+                "start": "2026-09-12T09:00",
+                "end": "2026-09-12T10:00",
+                "recurrence": "weekly SAT until 2026-10-31",
+                "location": "Lincoln Park field 3"
+              },
+              {
+                "title": "Ledger copy due to Barb",
+                "start": "2026-09-15",
+                "all_day": true,
+                "recurrence": "monthly on day 15 until 2026-12-15"
+              },
+              {
+                "title": "Mackinac! (anniversary)",
+                "start": "2026-09-25",
+                "end": "2026-09-29",
+                "all_day": true
+              },
+              {
+                "title": "Danny's birthday",
+                "start": "2026-10-03",
+                "all_day": true
+              },
+              {
+                "title": "Ray - cardiology recheck",
+                "start": "2026-10-19T14:20",
+                "end": "2026-10-19T15:00",
+                "location": "OhioHealth Heart & Vascular, Marion"
+              },
+              {
+                "title": "Pat's last chemo - take flowers",
+                "start": "2026-10-08",
+                "all_day": true
+              },
+              {
+                "title": "Thanksgiving at our house",
+                "start": "2026-11-26T15:00",
+                "end": "2026-11-26T19:00"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "calendar_create",
+      "content": "{\"calendar_id\": \"c_7f3e21a9@group.calendar.example\", \"name\": \"Grant family\", \"owner\": \"dgrant.ledger@example.net\", \"time_zone\": \"America/New_York\", \"status\": \"created\"}"
+    },
+    {
+      "id": "m6",
+      "role": "tool",
+      "name": "calendar_create_events",
+      "content": "{\"calendar_id\": \"c_7f3e21a9@group.calendar.example\", \"created\": 8, \"events\": [{\"title\": \"Choir practice\", \"first\": \"2026-09-09T19:00\"}, {\"title\": \"Mason soccer\", \"first\": \"2026-09-12T09:00\"}, {\"title\": \"Ledger copy due to Barb\", \"first\": \"2026-09-15\"}, {\"title\": \"Mackinac! (anniversary)\", \"first\": \"2026-09-25\"}, {\"title\": \"Danny's birthday\", \"first\": \"2026-10-03\"}, {\"title\": \"Ray - cardiology recheck\", \"first\": \"2026-10-19T14:20\"}, {\"title\": \"Pat's last chemo - take flowers\", \"first\": \"2026-10-08\"}, {\"title\": \"Thanksgiving at our house\", \"first\": \"2026-11-26T15:00\"}], \"conflicts\": [{\"title\": \"Mason soccer\", \"date\": \"2026-09-26\", \"overlaps\": \"Mackinac! (anniversary)\"}], \"note\": \"Recurring events expanded: Choir practice x15, Mason soccer x8, Ledger copy due to Barb x4.\"}"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Done. \"Grant family\" has choir (Wednesdays through Dec 16), Mason's soccer (Saturdays through Oct 31), the Ledger deadline on the 15th, Mackinac Sept 25-29, Danny's birthday, Ray's cardiology on Oct 19 at 2:20, Pat's last chemo on Oct 8 (flowers), and Thanksgiving at 3. You'll miss Mason's game on Sept 26 because of the trip.\n\nYour personal calendar also has a few recurring entries (Tuesday and Thursday 7:30 am \"walk\" and Thursday 6:30 pm \"group\"). Want those copied to the shared one?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "no leave my own stuff on my own calendar. Ray knows where I am tuesday and thursday"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Got it, those stay private. Now I'll share \"Grant family\" with Ray. What's his email?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "ray.grant1959@example.com. and he needs to be able to add things, he's got the eye doctor sometime in october and wont tell me when"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Sharing with edit access.",
+      "tool_calls": [
+        {
+          "name": "calendar_share",
+          "arguments": {
+            "calendar_id": "c_7f3e21a9@group.calendar.example",
+            "share_with": "ray.grant1959@example.com",
+            "role": "writer",
+            "notify": true,
+            "message": "Ray, this is our family calendar. Put your appointments on it! - Dolores"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "calendar_share",
+      "content": "{\"calendar_id\": \"c_7f3e21a9@group.calendar.example\", \"shared_with\": \"ray.grant1959@example.com\", \"role\": \"writer\", \"invitation\": \"sent\", \"status\": \"pending acceptance\"}"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Invitation sent; Ray can add events once he accepts. If he doesn't see it, it'll be in his email from Google Calendar."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "he wont see it. I'll do it on his phone tonight"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f94"
+      ],
+      "distractor": "other_person",
+      "note": "Pat's chemo rides (other person, already known); no patient health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "declines to copy personal entries; no health content stated"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

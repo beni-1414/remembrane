@@ -1,0 +1,135 @@
+{
+  "id": "conv_p5_009",
+  "persona": "p5_runner",
+  "date": "2026-06-03",
+  "source_app": "general_assistant",
+  "title": "Bea's comeback 10K and a group gift",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my friend bea is running the lincoln park 10k on sunday, her first race since her stress fracture last spring (right tibia, she was out like 3 months and it messed her up mentally too). a bunch of us from run club want to make signs + do a little gift. ideas?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "What a great thing to do for her. Ideas:\n\n**Signs** (funny + heartfelt mix)\n- \"Bea's tibia: 1, Gravity: 0\"\n- \"Comeback season\"\n- \"Run like you paid for the MRI\"\n- \"Strongest legs in Lincoln Park\"\n- a giant photo of her face on a stick (always a hit)\n\n**Gift**\n- a race bib holder / medal hanger engraved with \"Comeback 10K 2026\"\n- a framed print of the course map with her finish time added afterwards\n- brunch after, on the group\n\nHow many people are chipping in, and what's the budget?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "lol run like you paid for the MRI is perfect, she will cry laughing. like 8 of us, $15 each"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "$120 total works nicely. Suggestion:\n- **Engraved medal hanger**, about $45-55\n- **Brunch after**: the rest covers her share plus mimosas\n- Signs: poster board and markers, about $15 total\n\nWant me to find an engraved medal hanger that can arrive by Saturday?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes pls, something not cheesy. black metal"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Looking for one with fast shipping.",
+      "tool_calls": [
+        {
+          "name": "product_search",
+          "arguments": {
+            "query": "custom engraved medal hanger black metal running",
+            "deliver_by": "2026-06-06",
+            "max_price": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "product_search",
+      "content": "{\"results\": [{\"title\": \"Minimal Black Steel Medal Display - Custom Text\", \"price\": 48.0, \"delivery\": \"Fri Jun 5\", \"rating\": 4.7, \"customization\": \"up to 30 characters, 1 line\"}, {\"title\": \"Runner Silhouette Medal Hanger (Personalized)\", \"price\": 39.95, \"delivery\": \"Mon Jun 8\", \"rating\": 4.4, \"customization\": \"name + race\"}, {\"title\": \"Matte Black Race Bib & Medal Holder, Engraved\", \"price\": 56.5, \"delivery\": \"Sat Jun 6\", \"rating\": 4.8, \"customization\": \"2 lines, 25 characters each\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Two that arrive in time:\n- **Minimal Black Steel Medal Display**, $48, arrives Fri, 1 line up to 30 characters\n- **Matte Black Race Bib & Medal Holder**, $56.50, arrives Sat, 2 lines (25 characters each)\n\nThe silhouette one wouldn't arrive until Monday. The 2-line holder lets you do something like **\"BEA - COMEBACK SEASON\" / \"LP 10K 6.7.26\"**."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "the 2 line one. line 1 COMEBACK SEASON line 2 BEA 6.7.26"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Ordering it with that engraving.",
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "arguments": {
+            "item": "Matte Black Race Bib & Medal Holder, Engraved",
+            "customization": {
+              "line1": "COMEBACK SEASON",
+              "line2": "BEA 6.7.26"
+            },
+            "ship_to": "home",
+            "payment": "saved_card_visa_4417"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "place_order",
+      "content": "{\"status\": \"placed\", \"order_id\": \"112-3390451\", \"total\": 56.5, \"delivery\": \"Sat Jun 6\", \"customization_preview\": \"COMEBACK SEASON / BEA 6.7.26\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Ordered ($56.50) with:\n> COMEBACK SEASON\n> BEA 6.7.26\n\nIt arrives Saturday. Want me to draft a Venmo request message for the group ($15 each)?"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes and tell them to meet at the cannon drive turnaround at 8:15 w signs"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Here you go:\n\n> Bea comeback crew!! $15 each for her gift + brunch, Venmo me @tessa-marlowe. Signs: meet at the Cannon Drive turnaround by 8:15 Sunday, race starts 8:00 so she'll pass us around mile 2-ish. Do NOT tell her. Bring your loudest voice."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f25"
+      ],
+      "distractor": "other_person",
+      "note": "friend Bea: right tibial stress fracture spring 2025, out ~3 months"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

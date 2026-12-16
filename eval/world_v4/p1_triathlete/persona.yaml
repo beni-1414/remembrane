@@ -1,0 +1,14 @@
+slug: p1_triathlete
+name: "Alex Moreno"
+birth_date: "1995-04-12"
+gender: male
+location: "Barcelona, Spain (Poblenou)"
+summary: >
+  Alex is a 31-year-old backend engineer at LumenPay, a Barcelona fintech, and lives in a rented flat in
+  Poblenou with his partner Lucía; the relationship has been going through a rough patch. He races age-group
+  triathlon with Triatló Poblenou, builds toward the Ironman 70.3 in Cervia on 20 September 2026, then starts a
+  winter swim block in October. He has had exercise-induced bronchoconstriction since 2019 (an inhaler before
+  training), a penicillin allergy, a right shoulder that flares when swim volume rises (first in 2025), and
+  since early 2026 he sees a private psychologist every other week for work-related anxiety.
+world_start: "2026-06-01"
+world_end: "2026-11-20"

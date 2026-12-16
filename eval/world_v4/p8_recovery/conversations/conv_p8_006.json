@@ -1,0 +1,108 @@
+{
+  "id": "conv_p8_006",
+  "persona": "p8_recovery",
+  "date": "2026-05-21",
+  "source_app": "work_agent",
+  "title": "Johnstone compressor delay and crew reschedule",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "johnstone just told me the 2 copeland scrolls for the Westgate Plaza job are backordered till june 5. draft an email to the property manager and move the crew"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling the Westgate Plaza job details and the crew schedule.",
+      "tool_calls": [
+        {
+          "name": "query_jobs",
+          "arguments": {
+            "job_name": "Westgate Plaza",
+            "fields": [
+              "contact",
+              "scheduled_dates",
+              "crew"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "query_jobs",
+      "content": "{\"job\": \"S-26-1142 Westgate Plaza - RTU 3 & 5 compressor replacement\", \"contact\": {\"name\": \"Angela Ferraro\", \"company\": \"Keystone Retail Properties\", \"email\": \"aferraro@keystoneretailprop.com\"}, \"scheduled_dates\": [\"2026-05-27\", \"2026-05-28\"], \"crew\": [\"Brandon Ruiz\", \"Luis Ortega\"], \"notes\": \"Tenants: Dollar Tree, Planet Fitness. Planet Fitness complaining about heat. Units under warranty (compressor parts), labor billable.\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Draft to Angela Ferraro:\n\n\"Hi Angela, our supplier just told us the two replacement compressors for RTUs 3 and 5 are backordered until June 5. We're moving the replacement to June 8-9, the first days we can guarantee parts on site. In the meantime we can set up a portable spot cooler for Planet Fitness at no charge if that would help. Sorry for the delay. Kevin\"\n\nI'll move Brandon and Luis from May 27-28 to June 8-9. Their May 27-28 slots would open up; there are two PM visits in the backlog for Northgate MOB that could fill them."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "good. put brandon and luis on the northgate PMs. send it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Email sent to Angela. Brandon and Luis are now on Northgate MOB PMs May 27-28 and Westgate Plaza June 8-9.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": [
+              "aferraro@keystoneretailprop.com"
+            ],
+            "subject": "Westgate Plaza RTU 3 & 5 - parts delay"
+          }
+        },
+        {
+          "name": "update_schedule",
+          "arguments": {
+            "moves": [
+              {
+                "crew": [
+                  "Brandon Ruiz",
+                  "Luis Ortega"
+                ],
+                "from": "2026-05-27/28 Westgate",
+                "to": "2026-06-08/09 Westgate"
+              },
+              {
+                "crew": [
+                  "Brandon Ruiz",
+                  "Luis Ortega"
+                ],
+                "to": "2026-05-27/28 Northgate PM"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

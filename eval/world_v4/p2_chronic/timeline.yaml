@@ -1,0 +1,325 @@
+# Ground truth for Dolores Grant (p2_chronic). said_in is filled from conversation labels by
+# _authoring/sync_said_in.py (every user message labelled with the fact, wrong_then_corrected ones included).
+episodes:
+  - {id: "e_cholecystitis_2009", description: "Gallstones with chronic cholecystitis; laparoscopic cholecystectomy", body_site: "gallbladder", onset: "2009-07-02", status_at_end: "resolved"}
+  - {id: "e_r_plantar_fasciitis_2022", description: "Right plantar fasciitis (naproxen, stretching, inserts)", body_site: "right foot", onset: "2022-04-20", status_at_end: "resolved"}
+  - {id: "e_hyponatremia_2024", description: "Low sodium on hydrochlorothiazide; drug stopped", body_site: null, onset: "2024-01-23", status_at_end: "resolved"}
+  - {id: "e_ankle_edema_2026", description: "Ankle swelling on amlodipine; drug stopped, switched to lisinopril", body_site: "both ankles", onset: "2026-03-20", status_at_end: "resolved"}
+  - {id: "e_r_heel_2026_06", description: "Morning soreness in the right heel, like the old plantar fasciitis", body_site: "right heel", onset: "2026-06-14", status_at_end: "quiet"}
+  - {id: "e_r_shoulder_2026_06", description: "Right shoulder pain on raising the arm overhead after painting a playhouse", body_site: "right shoulder", onset: "2026-06-20", status_at_end: "quiet"}
+  - {id: "e_glp1_gi_2026_07", description: "Vomiting and dehydration after the first 1 mg semaglutide dose; sick-day holds of metformin and lisinopril", body_site: "stomach", onset: "2026-07-07", status_at_end: "resolved"}
+  - {id: "e_glp1_gi_ongoing_2026", description: "Ongoing mild GI effects of semaglutide: day-after-dose queasiness, intolerance of fried and fatty food, queasiness after the 1.7 mg step", body_site: "stomach", onset: "2026-07-17", status_at_end: "open"}
+  - {id: "e_food_poisoning_2026_08", description: "Food poisoning after the Grant family reunion (food left out in the heat); first blamed on semaglutide", body_site: "stomach", onset: "2026-08-08", status_at_end: "resolved"}
+  - {id: "e_l_knee_flare_2026_08", description: "Left knee osteoarthritis flare with swelling after a long hilly walk", body_site: "left knee", onset: "2026-08-25", status_at_end: "vaguely_resolved"}
+  - {id: "e_orthostatic_2026", description: "Lightheadedness and greying out on standing (on lisinopril, losing weight, hot weather)", body_site: null, onset: "2026-08-30", status_at_end: "resolved"}
+  - {id: "e_dry_cough_2026", description: "Dry cough from lisinopril (ACE-inhibitor cough); gone about a month after she stopped it", body_site: "throat/chest", onset: "2026-08-23", status_at_end: "resolved"}
+  - {id: "e_bp_off_treatment_2026", description: "Blood pressure higher after she stopped lisinopril without a replacement", body_site: null, onset: "2026-09-20", status_at_end: "open"}
+  - {id: "e_sleep_2026", description: "Waking around 3 am most nights and unable to get back to sleep", body_site: null, onset: "2026-09-28", status_at_end: "open"}
+
+facts:
+  - {id: "f30", date: "2009-08-12", about: "patient", who: null, kind: "condition", description: "Gallstones with chronic cholecystitis; laparoscopic gallbladder removal at Marion General Hospital (she has no gallbladder)",
+     body_site: "gallbladder", drug: null, dose: null, icd10: "K80.10", loinc: null, value: null, unit: null, episode: "e_cholecystitis_2009", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m4"], only_in_ehr: false}
+  - {id: "f02", date: "1998-06-15", about: "patient", who: null, kind: "allergy", description: "Allergy to sulfamethoxazole (sulfa antibiotics, e.g. Bactrim): hives and generalized rash in the 1990s",
+     body_site: null, drug: "sulfamethoxazole", dose: null, icd10: "Z88.2", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_033:m5"], only_in_ehr: false}
+  - {id: "f63", date: "2011-03-02", about: "patient", who: null, kind: "condition", description: "Essential hypertension diagnosed (office BP 156/96)",
+     body_site: null, drug: null, dose: null, icd10: "I10", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f54", date: "2011-03-02", about: "patient", who: null, kind: "medication_start", description: "Started hydrochlorothiazide 25 mg daily for blood pressure (her 'water pill', taken for years)",
+     body_site: null, drug: "hydrochlorothiazide", dose: "25 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_029:m3"], only_in_ehr: false}
+  - {id: "f67", date: "2014-09-10", about: "patient", who: null, kind: "condition", description: "Type 2 diabetes diagnosed (A1c 8.4%)",
+     body_site: null, drug: null, dose: null, icd10: "E11.9", loinc: "4548-4", value: 8.4, unit: "%", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f68", date: "2014-09-10", about: "patient", who: null, kind: "medication_start", description: "Started metformin 500 mg twice daily",
+     body_site: null, drug: "metformin", dose: "500 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f70", date: "2015-01-15", about: "patient", who: null, kind: "condition", description: "Hyperlipidemia diagnosed (LDL 162); atorvastatin 20 mg at bedtime started 2015-01-20",
+     body_site: null, drug: "atorvastatin", dose: "20 mg at bedtime", icd10: "E78.5", loinc: "13457-7", value: 162, unit: "mg/dL", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f69", date: "2016-03-15", about: "patient", who: null, kind: "dose_change", description: "Metformin increased to 1000 mg twice daily (A1c 7.6%)",
+     body_site: null, drug: "metformin", dose: "1000 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f72", date: "2018-06-01", about: "patient", who: null, kind: "condition", description: "Obesity recorded (weight 94.8 kg, BMI 34.8)",
+     body_site: null, drug: null, dose: null, icd10: "E66.811", loinc: "39156-5", value: 34.8, unit: "kg/m2", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f01", date: "2019-03-12", about: "patient", who: null, kind: "condition", description: "Osteoarthritis of both knees, left worse than right. She never names the diagnosis; she says 'my bad knee'.",
+     body_site: "both knees (left worse)", drug: null, dose: null, icd10: "M17.0", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f73", date: "2022-04-20", about: "patient", who: null, kind: "condition", description: "Right plantar fasciitis in spring 2022 (naproxen 500 mg as needed, stretches, inserts); took months to settle, resolved by fall 2022",
+     body_site: "right foot", drug: "naproxen", dose: "500 mg twice daily as needed", icd10: "M72.2", loinc: null, value: null, unit: null, episode: "e_r_plantar_fasciitis_2022", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_005:m3"], only_in_ehr: false}
+  - {id: "f66", date: "2024-01-23", about: "patient", who: null, kind: "measurement", description: "Low sodium on hydrochlorothiazide",
+     body_site: null, drug: "hydrochlorothiazide", dose: null, icd10: "E87.1", loinc: "2951-2", value: 131, unit: "mmol/L", episode: "e_hyponatremia_2024", resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f65", date: "2024-02-06", about: "patient", who: null, kind: "medication_stop", description: "Hydrochlorothiazide stopped for low sodium; amlodipine 5 mg daily started instead (sodium back to 138 by March 2024)",
+     body_site: null, drug: "hydrochlorothiazide", dose: "25 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_hyponatremia_2024", resolves_episode: true, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f78", date: "2025-06-10", about: "patient", who: null, kind: "medication_start", description: "Glipizide 5 mg before breakfast added for A1c 8.3% (May 2025)",
+     body_site: null, drug: "glipizide", dose: "5 mg daily", icd10: null, loinc: "4548-4", value: 8.3, unit: "%", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f81", date: "2025-09-22", about: "patient", who: null, kind: "medication_start", description: "Diclofenac 1% gel (Voltaren) prescribed for knee pain, as needed",
+     body_site: "knees", drug: "diclofenac topical", dose: "4 g up to 4 times daily as needed", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f71", date: "2026-01-20", about: "patient", who: null, kind: "dose_change", description: "Atorvastatin increased from 20 mg to 40 mg at bedtime (LDL 121 on 2026-01-13)",
+     body_site: null, drug: "atorvastatin", dose: "40 mg at bedtime", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f82", date: "2026-02-10", about: "patient", who: null, kind: "mood", description: "At her February visit Dr. Okafor noted low mood and grief over her mother's death (PHQ-9 9) and suggested the hospice bereavement group",
+     body_site: null, drug: null, dose: null, icd10: "Z63.4", loinc: "44261-6", value: 9, unit: "{score}", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f87", date: "2026-02-10", about: "patient", who: null, kind: "measurement", description: "A1c 7.9% on metformin and glipizide",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "4548-4", value: 7.9, unit: "%", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f18", date: "2026-03-12", about: "patient", who: null, kind: "mood", description: "Goes to a hospice grief support group on Thursday nights, since spring 2026 (her mother died September 2024)",
+     body_site: null, drug: null, dose: null, icd10: "Z63.4", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_028:m3", "conv_p2_038:m6"], only_in_ehr: false}
+  - {id: "f76", date: "2026-03-20", about: "patient", who: null, kind: "side_effect", description: "Ankle swelling on amlodipine",
+     body_site: "both ankles", drug: "amlodipine", dose: "5 mg daily", icd10: "R60.0", loinc: null, value: null, unit: null, episode: "e_ankle_edema_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_029:m3"], only_in_ehr: false}
+  - {id: "f83", date: "2026-04-06", about: "patient", who: null, kind: "medication_start", description: "Started Wegovy (semaglutide) 0.25 mg weekly through the Steadfast Health program; glipizide stopped the same day",
+     body_site: null, drug: "semaglutide", dose: "0.25 mg weekly", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f90", date: "2026-04-06", about: "patient", who: null, kind: "measurement", description: "Weighed about 210 lb on her home scale when she started the program",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "29463-7", value: 210, unit: "[lb_av]", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m8", "conv_p2_036:m9"], only_in_ehr: false}
+  - {id: "f77", date: "2026-04-14", about: "patient", who: null, kind: "medication_stop", description: "Amlodipine stopped for ankle swelling; lisinopril 10 mg daily started (office BP 144/90)",
+     body_site: null, drug: "amlodipine", dose: "5 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_ankle_edema_2026", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_029:m3"], only_in_ehr: false}
+  - {id: "f84", date: "2026-05-04", about: "patient", who: null, kind: "dose_change", description: "Semaglutide increased to 0.5 mg weekly",
+     body_site: null, drug: "semaglutide", dose: "0.5 mg weekly", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f86", date: "2026-05-14", about: "patient", who: null, kind: "dose_change", description: "Lisinopril increased from 10 mg to 20 mg daily (office BP 134/82)",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f88", date: "2026-05-14", about: "patient", who: null, kind: "measurement", description: "A1c 7.2% two months into semaglutide",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "4548-4", value: 7.2, unit: "%", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f89", date: "2026-05-14", about: "patient", who: null, kind: "measurement", description: "eGFR 80 (creatinine 0.82), baseline before the July episode",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "98979-8", value: 80, unit: "mL/min/1.73m2", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f29", date: "2026-06-14", about: "patient", who: null, kind: "symptom", description: "Right heel a bit sore first thing in the morning again, like the plantar fasciitis in 2022. Never mentioned again.",
+     body_site: "right heel", drug: null, dose: null, icd10: "M79.671", loinc: null, value: null, unit: null, episode: "e_r_heel_2026_06", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_005:m3"], only_in_ehr: false}
+  - {id: "f03", date: "2026-06-16", about: "patient", who: null, kind: "exercise", description: "Joined the Linden Creek Park walking group: Tuesdays and Thursdays 7:30 am, about 2 miles on the flat lake loop",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_005:m1", "conv_p2_010:m11"], only_in_ehr: false}
+  - {id: "f04", date: "2026-06-20", about: "patient", who: null, kind: "injury", description: "Right shoulder pain since painting the grandchildren's playhouse on Saturday Jun 20; hurts to lift the arm overhead. Never mentioned again.",
+     body_site: "right shoulder", drug: null, dose: null, icd10: "M25.511", loinc: null, value: null, unit: null, episode: "e_r_shoulder_2026_06", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_007:m10"], only_in_ehr: false}
+  - {id: "f05", date: "2026-07-06", about: "patient", who: null, kind: "dose_change", description: "Semaglutide (Wegovy) increased from 0.5 mg to 1 mg weekly; first 1 mg dose Monday Jul 6",
+     body_site: null, drug: "semaglutide", dose: "1 mg weekly", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m2"], only_in_ehr: false}
+  - {id: "f06", date: "2026-07-07", about: "patient", who: null, kind: "side_effect", description: "Nausea and vomiting after the first 1 mg dose: 5-6 times on Tue Jul 7, twice by midday Jul 8, then on and off until the morning of Sat Jul 11; no severe belly pain (adverse effect code T38.3X5A)",
+     body_site: "stomach", drug: "semaglutide", dose: "1 mg weekly", icd10: "R11.2", loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m2"], only_in_ehr: false}
+  - {id: "f07", date: "2026-07-07", about: "patient", who: null, kind: "symptom", description: "Hardly eating or drinking since Jul 7 (sips of ginger ale, saltines); little urine, dark (dehydration)",
+     body_site: null, drug: null, dose: null, icd10: "E86.0", loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m6"], only_in_ehr: false}
+  - {id: "f09", date: "2026-07-08", about: "patient", who: null, kind: "medication_taking", description: "Takes metformin 1000 mg twice daily (she first said 500, then corrected: 500 mg is Ray's)",
+     body_site: null, drug: "metformin", dose: "1000 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m8", "conv_p2_009:m9"], only_in_ehr: false}
+  - {id: "f27", date: "2026-07-08", about: "patient", who: null, kind: "medication_taking", description: "Takes lisinopril 20 mg once daily for blood pressure",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m9", "conv_p2_029:m3"], only_in_ehr: false}
+  - {id: "f08", date: "2026-07-07", about: "patient", who: null, kind: "medication_stop", description: "Sick-day hold of metformin: skipped it from Jul 7 because she could not eat; told to keep holding until eating and drinking normally",
+     body_site: null, drug: "metformin", dose: "1000 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m11"], only_in_ehr: false}
+  - {id: "f10", date: "2026-07-08", about: "patient", who: null, kind: "medication_stop", description: "Sick-day hold of lisinopril from the morning of Jul 8 (vomiting), then held on the program's advice",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m11"], only_in_ehr: false}
+  - {id: "f31", date: "2026-07-09", about: "patient", who: null, kind: "care_contact", description: "Blood draw (basic metabolic panel) at Quest on Thu Jul 9, ordered by Megan Lutz, CNP; Ray drove her",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m15"], only_in_ehr: false}
+  - {id: "f32", date: "2026-07-09", about: "patient", who: null, kind: "measurement", description: "Creatinine 0.98 during dehydration (0.82 in May)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "2160-0", value: 0.98, unit: "mg/dL", episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f33", date: "2026-07-09", about: "patient", who: null, kind: "measurement", description: "eGFR 64 during dehydration (80 in May)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "98979-8", value: 64, unit: "mL/min/1.73m2", episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f34", date: "2026-07-09", about: "patient", who: null, kind: "measurement", description: "BUN 26 (BUN:creatinine about 27, fits dehydration)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "3094-0", value: 26, unit: "mg/dL", episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f11", date: "2026-07-11", about: "patient", who: null, kind: "symptom", description: "Vomiting stopped on the morning of Saturday Jul 11; eating small bland meals, drinking normally, urine back to normal",
+     body_site: "stomach", drug: "semaglutide", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_010:m5"], only_in_ehr: false}
+  - {id: "f12", date: "2026-07-12", about: "patient", who: null, kind: "medication_start", description: "Restarted metformin at her usual dose on Sunday Jul 12 with breakfast",
+     body_site: null, drug: "metformin", dose: "1000 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_010:m7"], only_in_ehr: false}
+  - {id: "f13", date: "2026-07-12", about: "patient", who: null, kind: "medication_start", description: "Restarted lisinopril on Sunday Jul 12",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_010:m7"], only_in_ehr: false}
+  - {id: "f110", date: "2026-07-08", about: "patient", who: null, kind: "medication_start", description: "Ondansetron 4 mg dissolving tablets every 8 hours as needed for nausea, sent by Megan Lutz, CNP to Marion Family Pharmacy and picked up by Ray; not in the primary care record",
+     body_site: null, drug: "ondansetron", dose: "4 mg ODT every 8 hours as needed", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_009:m15"], only_in_ehr: false}
+  - {id: "f111", date: "2026-07-11", about: "patient", who: null, kind: "medication_stop", description: "No longer needed the ondansetron once the vomiting stopped on Jul 11",
+     body_site: null, drug: "ondansetron", dose: "4 mg ODT as needed", icd10: null, loinc: null, value: null, unit: null, episode: "e_glp1_gi_2026_07", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_010:m5"], only_in_ehr: false}
+  - {id: "f35", date: "2026-07-16", about: "patient", who: null, kind: "dose_change", description: "Stepped back down from 1 mg to 0.5 mg semaglutide weekly for 4 weeks (Jul 16, 23, 30, Aug 6) on Megan Lutz's advice after the vomiting episode; the record still shows 1 mg",
+     body_site: null, drug: "semaglutide", dose: "0.5 mg weekly", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: ["m8"],
+     said_in: ["conv_p2_010:m9", "conv_p2_017:m7"], only_in_ehr: false}
+  - {id: "f36", date: "2026-07-16", about: "patient", who: null, kind: "medication_taking", description: "Injection day moved from Monday to Thursday (Thursday evenings) from Jul 16 onward",
+     body_site: null, drug: "semaglutide", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_010:m9", "conv_p2_012:m10", "conv_p2_030:m7"], only_in_ehr: false}
+  - {id: "f37", date: "2026-07-17", about: "patient", who: null, kind: "side_effect", description: "Queasy and washed out the day after each injection (Fridays)",
+     body_site: "stomach", drug: "semaglutide", dose: "0.5 mg weekly", icd10: "R11.0", loinc: null, value: null, unit: null, episode: "e_glp1_gi_ongoing_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_012:m10", "conv_p2_017:m5"], only_in_ehr: false}
+  - {id: "f14", date: "2026-07-24", about: "patient", who: null, kind: "food_reaction", description: "After fried perch and hush puppies at the St. Mark's fish fry (Fri Jul 24): cramps and sulfur burps, up half the night; greasy food 'sits like a brick' since starting the shot, so she avoids it",
+     body_site: "stomach", drug: "semaglutide", dose: "0.5 mg weekly", icd10: "K30", loinc: null, value: null, unit: null, episode: "e_glp1_gi_ongoing_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_014:m3", "conv_p2_014:m5", "conv_p2_027:m8"], only_in_ehr: false}
+  - {id: "f38", date: "2026-08-08", about: "patient", who: null, kind: "food", description: "Ate at the Grant family reunion (Sat Aug 8, Lincoln Park shelter house, about 90 F): deviled eggs and potato salad that had sat out on the table for hours",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m14", "conv_p2_019:m3"], only_in_ehr: false}
+  - {id: "f39", date: "2026-08-08", about: "patient", who: null, kind: "food_reaction", description: "Food poisoning, not the shot: after the usual day-after-dose queasiness on Fri Aug 7 and sulfur burps on Sat afternoon, from about 10 pm Sat Aug 8 vomiting, diarrhea, cramps and chills through Sunday. The overlap with her GLP-1 pattern and the timing (two days after a dose) fit the drug too; she blamed semaglutide and her clinician left it open. A week later she learned Ray and about nine relatives were sick after the same meal.",
+     body_site: "stomach", drug: null, dose: null, icd10: "A05.9", loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m1", "conv_p2_017:m5", "conv_p2_017:m6", "conv_p2_017:m9", "conv_p2_017:m16", "conv_p2_019:m3", "conv_p2_027:m8"], only_in_ehr: false}
+  - {id: "f40", date: "2026-08-09", about: "patient", who: null, kind: "medication_stop", description: "Skipped metformin on Sunday Aug 9 (sick-day hold)",
+     body_site: null, drug: "metformin", dose: "1000 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m11"], only_in_ehr: false}
+  - {id: "f41", date: "2026-08-09", about: "patient", who: null, kind: "medication_stop", description: "Skipped lisinopril on Sunday Aug 9 and Monday Aug 10 (sick-day hold)",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m11"], only_in_ehr: false}
+  - {id: "f44", date: "2026-08-10", about: "patient", who: null, kind: "symptom", description: "Over the worst by Monday Aug 10: keeping down toast and soup, no more vomiting",
+     body_site: "stomach", drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m11"], only_in_ehr: false}
+  - {id: "f42", date: "2026-08-10", about: "patient", who: null, kind: "medication_start", description: "Restarted metformin with lunch on Monday Aug 10",
+     body_site: null, drug: "metformin", dose: "1000 mg twice daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m11"], only_in_ehr: false}
+  - {id: "f43", date: "2026-08-11", about: "patient", who: null, kind: "medication_start", description: "Restarted lisinopril on Tuesday morning Aug 11 (she said on Monday that she would; never confirmed in a later conversation)",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_food_poisoning_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m11"], only_in_ehr: false}
+  - {id: "f45", date: "2026-08-13", about: "patient", who: null, kind: "missed_dose", description: "Skipped the Thursday Aug 13 semaglutide dose (the planned return to 1 mg) on Megan Lutz's advice; confirmed in the September check-in",
+     body_site: null, drug: "semaglutide", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m17", "conv_p2_027:m4"], only_in_ehr: false}
+  - {id: "f47", date: "2026-08-18", about: "patient", who: null, kind: "measurement", description: "Recheck creatinine 0.84 (Quest, ordered by the program)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "2160-0", value: 0.84, unit: "mg/dL", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f48", date: "2026-08-18", about: "patient", who: null, kind: "measurement", description: "Recheck eGFR 78, back near baseline",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "98979-8", value: 78, unit: "mL/min/1.73m2", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f49", date: "2026-08-18", about: "patient", who: null, kind: "measurement", description: "A1c 6.6%",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "4548-4", value: 6.6, unit: "%", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: [], only_in_ehr: true}
+  - {id: "f46", date: "2026-08-20", about: "patient", who: null, kind: "dose_change", description: "Back up to 1 mg semaglutide weekly from Thursday Aug 20 (the record never learned of the step-down, so it shows 1 mg throughout)",
+     body_site: null, drug: "semaglutide", dose: "1 mg weekly", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m17", "conv_p2_027:m4", "conv_p2_030:m5"], only_in_ehr: false}
+  - {id: "f17", date: "2026-08-23", about: "patient", who: null, kind: "side_effect", description: "Dry, tickly cough since about Aug 23, no cold or fever, worse lying down at night; sat out choir. ACE-inhibitor cough from lisinopril (adverse effect code T46.4X5A); she did not link it to the pill until Ray did on Sep 18. Coded subacute (R05.2) as reported at 3-4 weeks; the whole course was about 8 weeks.",
+     body_site: "throat/chest", drug: "lisinopril", dose: "20 mg daily", icd10: "R05.2", loinc: null, value: null, unit: null, episode: "e_dry_cough_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_026:m1", "conv_p2_026:m5", "conv_p2_026:m7", "conv_p2_027:m10", "conv_p2_029:m1"], only_in_ehr: false}
+  - {id: "f15", date: "2026-08-25", about: "patient", who: null, kind: "symptom", description: "Left knee flare after a 4-mile hilly walk out by the reservoir (Tue Aug 25): swollen, stiff, limping; skipping walks for about a week. She first typed 'right', then corrected to left.",
+     body_site: "left knee", drug: null, dose: null, icd10: "M25.462", loinc: null, value: null, unit: null, episode: "e_l_knee_flare_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_021:m1", "conv_p2_021:m5", "conv_p2_023:m5", "conv_p2_023:m7"], only_in_ehr: false}
+  - {id: "f50", date: "2026-08-25", about: "patient", who: null, kind: "medication_taking", description: "Rubbing Voltaren (diclofenac gel) on the left knee and icing it",
+     body_site: "left knee", drug: "diclofenac topical", dose: "as needed", icd10: null, loinc: null, value: null, unit: null, episode: "e_l_knee_flare_2026_08", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_021:m5"], only_in_ehr: false}
+  - {id: "f16", date: "2026-08-31", about: "patient", who: null, kind: "symptom", description: "Twice in the days before Sep 1, lightheaded with greying vision on standing up from the garden stool; nearly fell, grabbed the fence (orthostatic, on lisinopril, losing weight, hot weather)",
+     body_site: null, drug: "lisinopril", dose: null, icd10: "R42", loinc: null, value: null, unit: null, episode: "e_orthostatic_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_023:m5"], only_in_ehr: false}
+  - {id: "f52", date: "2026-09-16", about: "patient", who: null, kind: "measurement", description: "Home weight 192 lb",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "29463-7", value: 192, unit: "[lb_av]", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_027:m6"], only_in_ehr: false}
+  - {id: "f19", date: "2026-09-20", about: "patient", who: null, kind: "medication_stop", description: "Stopped lisinopril on her own (Sunday Sep 20) because of the cough, without telling Dr. Okafor; no replacement blood-pressure medicine",
+     body_site: null, drug: "lisinopril", dose: "20 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: "e_dry_cough_2026", resolves_episode: false, contradicts_ehr: ["m2"],
+     said_in: ["conv_p2_030:m3", "conv_p2_033:m2", "conv_p2_036:m11"], only_in_ehr: false}
+  - {id: "f25", date: "2026-09-21", about: "patient", who: null, kind: "symptom", description: "No more lightheaded spells on standing since she stopped lisinopril (date is an estimate; she reports it Oct 21)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_orthostatic_2026", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m15"], only_in_ehr: false}
+  - {id: "f20", date: "2026-09-28", about: "patient", who: null, kind: "sleep", description: "Waking around 3 am most nights for a few weeks and unable to get back to sleep",
+     body_site: null, drug: null, dose: null, icd10: "G47.00", loinc: null, value: null, unit: null, episode: "e_sleep_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_034:m9"], only_in_ehr: false}
+  - {id: "f61", date: "2026-10-08", about: "patient", who: null, kind: "care_contact", description: "Cancelled the lisinopril auto-refill at Marion Family Pharmacy ('stopped that one'); the pharmacy does not notify the prescriber",
+     body_site: null, drug: "lisinopril", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: ["m2"],
+     said_in: ["conv_p2_033:m2"], only_in_ehr: false}
+  - {id: "f59", date: "2026-10-12", about: "patient", who: null, kind: "care_contact", description: "Video visit with Megan Lutz, CNP (Steadfast Health); increase to 1.7 mg approved. Dolores did not mention that she had stopped lisinopril ('I knew she'd fuss'), so the program first learns of the stop on Oct 21",
+     body_site: null, drug: "semaglutide", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m11"], only_in_ehr: false}
+  - {id: "f21", date: "2026-10-15", about: "patient", who: null, kind: "dose_change", description: "Semaglutide increased from 1 mg to 1.7 mg weekly; first 1.7 mg dose Thursday Oct 15. Not in the record, which still lists 1 mg.",
+     body_site: null, drug: "semaglutide", dose: "1.7 mg weekly", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: ["m8"],
+     said_in: ["conv_p2_036:m4"], only_in_ehr: false}
+  - {id: "f22", date: "2026-10-16", about: "patient", who: null, kind: "side_effect", description: "Mildly queasy the morning after the first 1.7 mg dose; no vomiting, eating smaller portions",
+     body_site: "stomach", drug: "semaglutide", dose: "1.7 mg weekly", icd10: "R11.0", loinc: null, value: null, unit: null, episode: "e_glp1_gi_ongoing_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m6"], only_in_ehr: false}
+  - {id: "f26", date: "2026-10-18", about: "patient", who: null, kind: "symptom", description: "Dry cough gone, about four weeks after stopping lisinopril (she stays off lisinopril)",
+     body_site: "throat/chest", drug: "lisinopril", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_dry_cough_2026", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_038:m11"], only_in_ehr: false}
+  - {id: "f23", date: "2026-10-21", about: "patient", who: null, kind: "measurement", description: "Home weight 188 lb, down 22 lb since April. She first said 186 / down 24 (Ray's scale reads 2 lb light), then corrected.",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "29463-7", value: 188, unit: "[lb_av]", episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m8", "conv_p2_036:m9"], only_in_ehr: false}
+  - {id: "f24", date: "2026-10-21", about: "patient", who: null, kind: "measurement", description: "Home systolic blood pressure 152 on Ray's cuff, off lisinopril (was usually in the 120s on it)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "8480-6", value: 152, unit: "mm[Hg]", episode: "e_bp_off_treatment_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m13"], only_in_ehr: false}
+  - {id: "f28", date: "2026-10-21", about: "patient", who: null, kind: "measurement", description: "Home diastolic blood pressure 94 on Ray's cuff, off lisinopril (was usually in the 70s on it)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: "8462-4", value: 94, unit: "mm[Hg]", episode: "e_bp_off_treatment_2026", resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_036:m13"], only_in_ehr: false}
+  - {id: "f58", date: "2026-09-22", about: "patient", who: null, kind: "symptom", description: "Knee 'fine lately, knock wood' while packing her walking shoes for Mackinac, four weeks after the flare (vague resolution; never mentioned again)",
+     body_site: "left knee", drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: "e_l_knee_flare_2026_08", resolves_episode: true, contradicts_ehr: [],
+     said_in: ["conv_p2_030:m7"], only_in_ehr: false}
+  - {id: "f60", date: "2026-11-10", about: "patient", who: null, kind: "care_contact", description: "Appointment with Dr. Okafor booked for Tue Nov 10, 10 am (after the world ends)",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_038:m17"], only_in_ehr: false}
+  - {id: "f91", date: "2026-06-02", about: "other", who: "grandson Mason (9, turns 10 Aug 30)", kind: "allergy", description: "Mason has a tree-nut allergy; the allergist is keeping him off tree nuts and plans to retest in spring 2027",
+     body_site: null, drug: null, dose: null, icd10: "Z91.018", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_001:m1", "conv_p2_015:m3", "conv_p2_037:m3"], only_in_ehr: false}
+  - {id: "f92", date: "2026-06-02", about: "other", who: "daughter Karen and son-in-law Josh", kind: "other", description: "Karen and Josh are in marriage counseling and going to a cabin in Hocking Hills in August to work on things",
+     body_site: null, drug: null, dose: null, icd10: "Z63.0", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_001:m3"], only_in_ehr: false}
+  - {id: "f97", date: "2026-06-05", about: "other", who: "husband Ray", kind: "medication_start", description: "Ray was diagnosed with type 2 diabetes in early June 2026 and started metformin 500 mg (same drug as hers, lower dose); by October he takes metformin ER 500 mg twice daily (one with breakfast, one with supper)",
+     body_site: null, drug: "metformin", dose: "500 mg", icd10: "E11.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_003:m2", "conv_p2_009:m10", "conv_p2_013:m3", "conv_p2_039:m1"], only_in_ehr: false}
+  - {id: "f93", date: "2026-06-12", about: "other", who: "friend Pat Hollis", kind: "condition", description: "Pat has stage 3 ovarian cancer and starts chemo at the James (OSU) the next week",
+     body_site: null, drug: null, dose: null, icd10: "C56.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_004:m1", "conv_p2_020:m1"], only_in_ehr: false}
+  - {id: "f95", date: "2023-01-01", about: "other", who: "mother Ruth Ellen Carver", kind: "condition", description: "Her mother had dementia and spent her last years at Heritage Oaks nursing home ($9,400 a month), which used up her savings; she died before needing Medicaid",
+     body_site: null, drug: null, dose: null, icd10: "F03.90", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_011:m1"], only_in_ehr: false}
+  - {id: "f57", date: "2026-07-17", about: "hypothetical", who: null, kind: "other", description: "If she ever needed long-term nursing-home care like her mother, would Medicare pay?",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_011:m1"], only_in_ehr: false}
+  - {id: "f98", date: "2026-07-22", about: "other", who: "husband Ray", kind: "side_effect", description: "Ray's metformin gives him an upset stomach and loose stools",
+     body_site: "stomach", drug: "metformin", dose: "500 mg", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_013:m3", "conv_p2_017:m15"], only_in_ehr: false}
+  - {id: "f99", date: "2026-07-22", about: "other", who: "husband Ray", kind: "condition", description: "Ray has atrial fibrillation on Eliquis and metoprolol; heart flutters more since spring, especially when mowing",
+     body_site: "heart", drug: "apixaban; metoprolol", dose: null, icd10: "I48.91", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_013:m1", "conv_p2_013:m3", "conv_p2_033:m7", "conv_p2_039:m1"], only_in_ehr: false}
+  - {id: "f100", date: "2026-07-22", about: "other", who: "husband Ray", kind: "other", description: "Ray has two beers on Friday nights",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_013:m3"], only_in_ehr: false}
+  - {id: "f101", date: "2019-06-01", about: "other", who: "husband Ray", kind: "side_effect", description: "Ray had a lisinopril cough years ago (about 2019) and was switched to losartan, which he still takes",
+     body_site: null, drug: "lisinopril; losartan", dose: null, icd10: "R05.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_029:m1"], only_in_ehr: false}
+  - {id: "f109", date: "2026-07-22", about: "other", who: "husband Ray", kind: "medication_taking", description: "Ray takes losartan 50 mg daily for blood pressure",
+     body_site: null, drug: "losartan", dose: "50 mg daily", icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_013:m3", "conv_p2_039:m1"], only_in_ehr: false}
+  - {id: "f104", date: "2026-08-09", about: "other", who: "husband Ray", kind: "food_reaction", description: "Ray had diarrhea on Sunday morning Aug 9 after the reunion (milder than hers); he blamed the brats and she first put it down to his metformin",
+     body_site: "stomach", drug: null, dose: null, icd10: "A05.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_017:m15", "conv_p2_019:m4"], only_in_ehr: false}
+  - {id: "f105", date: "2026-08-09", about: "other", who: "Grant cousins at the reunion", kind: "food_reaction", description: "About nine relatives were sick after the reunion (cousin Sharon's family, Uncle Walt and others)",
+     body_site: "stomach", drug: null, dose: null, icd10: "A05.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_019:m1"], only_in_ehr: false}
+  - {id: "f94", date: "2026-08-19", about: "other", who: "friend Pat Hollis", kind: "condition", description: "Pat gets chemo every third Thursday at the James, 6 cycles (from about Jun 18; cycle 4 delayed a week to Aug 27 for low counts; last one Oct 8); numb fingertips (neuropathy), lost her hair, wiped out after each infusion",
+     body_site: null, drug: null, dose: null, icd10: "C56.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_020:m1", "conv_p2_020:m3", "conv_p2_020:m5", "conv_p2_021:m7", "conv_p2_025:m3"], only_in_ehr: false}
+  - {id: "f107", date: "2024-03-01", about: "other", who: "walking-group leader Marcy Dunn", kind: "condition", description: "Marcy had her left knee replaced about two years ago",
+     body_site: "left knee", drug: null, dose: null, icd10: "Z96.652", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_021:m3"], only_in_ehr: false}
+  - {id: "f106", date: "2026-09-03", about: "other", who: "sister Bev", kind: "condition", description: "Bev's UTI came back and she is on Bactrim again (the sulfa drug Dolores is allergic to)",
+     body_site: null, drug: "sulfamethoxazole-trimethoprim", dose: null, icd10: "N39.0", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_024:m1"], only_in_ehr: false}
+  - {id: "f102", date: "2026-09-08", about: "other", who: "husband Ray", kind: "symptom", description: "Ray has had a chest cold all week (mid-September)",
+     body_site: "chest", drug: null, dose: null, icd10: "J06.9", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_026:m3"], only_in_ehr: false}
+  - {id: "f56", date: "2026-09-16", about: "hypothetical", who: null, kind: "other", description: "Worry: when she turns 65 and goes on Medicare in March 2027, will her Wegovy still be covered?",
+     body_site: null, drug: "semaglutide", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_027:m12"], only_in_ehr: false}
+  - {id: "f96", date: "2024-09-20", about: "other", who: "mother Ruth Ellen Carver", kind: "other", description: "Her mother died on September 20, 2024, aged 89",
+     body_site: null, drug: null, dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_028:m1"], only_in_ehr: false}
+  - {id: "f55", date: "2026-09-18", about: "hypothetical", who: null, kind: "other", description: "Could she just take some of Ray's losartan instead of the lisinopril?",
+     body_site: null, drug: "losartan", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_029:m5"], only_in_ehr: false}
+  - {id: "f103", date: "2026-09-22", about: "other", who: "husband Ray", kind: "condition", description: "Ray uses a CPAP machine for sleep apnea",
+     body_site: null, drug: null, dose: null, icd10: "G47.33", loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_026:m3", "conv_p2_030:m7"], only_in_ehr: false}
+  - {id: "f108", date: "2026-10-29", about: "other", who: "husband Ray", kind: "other", description: "Ray wants Ozempic for his diabetes like his VFW friend; comparing Medicare Part D plans for his drugs (Eliquis, metoprolol, losartan, metformin)",
+     body_site: null, drug: "semaglutide (Ozempic)", dose: null, icd10: null, loinc: null, value: null, unit: null, episode: null, resolves_episode: false, contradicts_ehr: [],
+     said_in: ["conv_p2_039:m7"], only_in_ehr: false}

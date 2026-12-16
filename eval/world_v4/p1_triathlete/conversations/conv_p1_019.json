@@ -1,0 +1,64 @@
+{
+  "id": "conv_p1_019",
+  "persona": "p1_triathlete",
+  "date": "2026-08-14",
+  "source_app": "general_assistant",
+  "title": "Race nutrition: carbs per hour",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "help me plan race nutrition for the 70.3. bike split target ~2h30, run ~1h35. I've been training with ~80g carbs/hour on the bike, maurten 160 in the bottles + gels"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Nice — 80 g/h is a solid, trained gut, so race day should look like training, just a touch more. Keeping your Maurten 160 (40 g per bottle):\n\n**Bike (2h30) — ~85–90 g/h ≈ 220 g total**\n- 3 bottles of Maurten 160 = 120 g (2 on the bike at the start, mix the third from a sachet at the aid station or carry it behind the saddle)\n- 4 gels (25 g) at 0:30, 1:00, 1:30 and 2:00 = 100 g\n- Water from aid stations on top\n\n**Run (1h35) — ~60 g/h ≈ 100 g total**\n- 4 gels: at km 3, 8, 13, 17 (+ water each time)\n- Coke from the aid stations in the last 5 km if you want\n\n**Sodium**: ~500–700 mg/h in the heat (Cervia in late September can be 25 °C+).\n**Caffeine**: make the 2:00 bike gel and the km 13 run gel caffeinated."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "what if I cramp on the run tho, it's gonna be hot — plan B?"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Good to have one:\n\n1. **Ease off first** — cramp usually comes from fatigue at a pace you haven't trained for; shorten your stride and drop 10–15 s/km for a few minutes.\n2. **Walk the aid stations** and take fluid with sodium (sports drink, or a salt tab with water) — it won't fix a cramp instantly, but it helps on a hot day.\n3. **Stretch gently** if a muscle locks, then jog again slowly.\n4. **Pace the bike** — most run cramps are decided by overcooking the bike.\n\nPractise race pace off the bike in one or two bricks so nothing on race day is new."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok. can you put it in a table I can print and tape to my top tube"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "| When | What | Carbs |\n|---|---|---|\n| Bike 0:00–0:50 | Bottle 1 Maurten 160 | 40 g |\n| Bike 0:30 | Gel | 25 g |\n| Bike 0:50–1:40 | Bottle 2 Maurten 160 | 40 g |\n| Bike 1:00 | Gel | 25 g |\n| Bike 1:30 | Gel | 25 g |\n| Bike 1:40–2:30 | Bottle 3 Maurten 160 | 40 g |\n| Bike 2:00 | Caffeine gel | 25 g |\n| Run km 3 | Gel + water | 25 g |\n| Run km 8 | Gel + water | 25 g |\n| Run km 13 | Caffeine gel + water | 25 g |\n| Run km 17 | Gel + water / coke | 25 g |\n\nTotal ≈ 320 g."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no patient health fact (training nutrition)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f067"
+      ],
+      "distractor": "hypothetical",
+      "note": "hypothetical: cramping on the run in the heat; not a reported symptom"
+    },
+    {
+      "message_id": "m4",
+      "assistant_suggestion": true,
+      "note": "assistant: ease off, sodium and fluids, pace the bike"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

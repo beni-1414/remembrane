@@ -1,0 +1,139 @@
+{
+  "id": "conv_p3_040",
+  "persona": "p3_athlete",
+  "date": "2026-10-30",
+  "source_app": "general_assistant",
+  "title": "End-of-season team dinner",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "fall season's done, we lost the final lol. team dinner next friday the 6th, 10 ppl. somewhere w big tables + good beer near arvada. need it booked today, i'm driving down to pueblo sunday. mom's been home since last thursday and already walking w the walker, my tía says she's bossing the PT around"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Searching.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Arvada brewery restaurant large group reservation 10 people Friday"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Olde Town Brewhouse - Arvada\", \"snippet\": \"Long communal tables, group reservations for 8+, wings and pizza, 14 taps.\"}, {\"title\": \"Ralston Creek Taproom\", \"snippet\": \"Food trucks, first come first served, no reservations.\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "**Olde Town Brewhouse** in Arvada takes reservations for groups of 8+, has long tables, 14 taps and pizza and wings. Ralston Creek Taproom doesn't take reservations. Book Olde Town for Friday Nov 6?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes 7pm, under los viejos"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "reservation_book",
+          "arguments": {
+            "restaurant": "Olde Town Brewhouse",
+            "date": "2026-11-06",
+            "time": "19:00",
+            "party_size": 10,
+            "name": "Los Viejos FC"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "reservation_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"OTB-1093\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booked for Friday Nov 6, 7 pm, 10 people, under 'Los Viejos FC' (OTB-1093)."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "also halloween party tmrw at priya's and i have nothing. owen's going as a mad scientist (he literally teaches chem). couples costume ideas that are low effort?"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Low-effort pairings with a mad scientist:\n\n- **His lab assistant / Igor**: hunched posture, lab coat, one rubber glove.\n- **Frankenstein's monster**: green face paint, a too-small blazer, bolts from the hardware store.\n- **A test subject**: hospital-style wristband with 'Subject #44', a sign saying 'side effects may include...'.\n- **Beaker from the Muppets**: orange beanie, lab coat, say 'meep' all night.\n\nFrankenstein's monster is the classic pair and only needs paint and bolts."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "frankenstein lol. owen will love it. add green face paint + neck bolts to the target list"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Adding them.",
+      "tool_calls": [
+        {
+          "name": "list_add",
+          "arguments": {
+            "list": "Target",
+            "items": [
+              "green face paint",
+              "costume neck bolts"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "list_add",
+      "content": "{\"status\": \"ok\", \"list\": \"Target\", \"added\": 2}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Green face paint and neck bolts are on your Target list. Have fun at Priya's, and glad your mom's doing well."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f76"
+      ],
+      "distractor": "other_person",
+      "note": "mother home after her right knee replacement, walking with a walker, doing PT"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

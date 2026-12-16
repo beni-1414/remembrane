@@ -1,0 +1,97 @@
+{
+  "id": "conv_p6_035",
+  "persona": "p6_polypharmacy",
+  "date": "2026-10-03",
+  "source_app": "general_assistant",
+  "title": "Sarasota itinerary",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "the fare alert went off, booked the american flight for 378. hotel and the hertz are booked too. can you put it all together on one page for me, and Stan called, he finished radiation last week and his PSA is way down, he's in good spirits"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Wonderful news about Stan; that'll make the visit a lot more fun. Pulling your bookings.",
+      "tool_calls": [
+        {
+          "name": "email_search",
+          "arguments": {
+            "query": "confirmation American Airlines OR Best Western OR Hertz",
+            "since": "2026-08-01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "email_search",
+      "content": "{\"messages\": [{\"from\": \"American Airlines\", \"subject\": \"Your trip confirmation - QZKLMB\", \"snippet\": \"Tue Oct 20: AA 5442 ERI 6:05a - CLT 7:52a; AA 2187 CLT 9:20a - SRQ 11:01a. Tue Oct 27: AA 1934 SRQ 12:15p - CLT 1:58p; AA 5409 CLT 4:40p - ERI 6:24p. Seats 9C, 12D, 11C, 8C. Total $378.20.\"}, {\"from\": \"Best Western Plus Siesta Key Gateway\", \"subject\": \"Reservation confirmed #88412907\", \"snippet\": \"Check-in Oct 20 (3 PM), check-out Oct 27 (11 AM). King, ground floor requested. $139/night + tax. Free cancellation until Oct 18.\"}, {\"from\": \"Hertz\", \"subject\": \"Reservation H58823410\", \"snippet\": \"Pick up SRQ Oct 20 11:30 AM, return Oct 27 10:30 AM. Midsize (Nissan Altima or similar). AARP rate CDP 1234567. Est. total $371.86.\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "**Sarasota trip, Oct 20-27**\n\n**Tue Oct 20**\n- AA 5442 Erie 6:05 AM → Charlotte 7:52 AM (seat 9C)\n- AA 2187 Charlotte 9:20 AM → Sarasota 11:01 AM (seat 12D)\n- Hertz at SRQ, 11:30 AM, midsize, confirmation H58823410 (AARP rate)\n- Best Western Plus Siesta Key Gateway, check-in 3 PM, #88412907, ground floor requested\n\n**Tue Oct 27**\n- Hotel check-out 11 AM; return Hertz by 10:30 AM\n- AA 1934 Sarasota 12:15 PM → Charlotte 1:58 PM (seat 11C)\n- AA 5409 Charlotte 4:40 PM → Erie 6:24 PM (seat 8C)\n\nFlight confirmation QZKLMB, $378.20.\n\nReminders: Medicare and Plan G cards, your medication list, and enough pills for the week plus a couple of spare days. Free hotel cancellation until Oct 18. And the Historical Society board meeting on Oct 21 is still on your calendar."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "I told the society I'd miss it. take it off. and print the page"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Done.",
+      "tool_calls": [
+        {
+          "name": "calendar_delete_event",
+          "arguments": {
+            "title": "Historical Society board meeting",
+            "date": "2026-10-21"
+          }
+        },
+        {
+          "name": "create_document",
+          "arguments": {
+            "title": "Sarasota trip Oct 20-27",
+            "font_size": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "calendar_delete_event",
+      "content": "{\"status\": \"deleted\", \"title\": \"Historical Society board meeting\", \"date\": \"2026-10-21\"}"
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "create_document",
+      "content": "{\"status\": \"created\", \"path\": \"Documents/Sarasota trip Oct 20-27.docx\", \"pages\": 1}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Board meeting removed from your calendar, and the itinerary is in Documents as \"Sarasota trip Oct 20-27\", ready to print. Give Stan my congratulations on finishing treatment."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f215"
+      ],
+      "distractor": "other_person",
+      "note": "brother Stan finished radiation and his PSA is down (about: other); trip bookings"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

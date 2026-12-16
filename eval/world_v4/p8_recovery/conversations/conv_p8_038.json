@@ -1,0 +1,81 @@
+{
+  "id": "conv_p8_038",
+  "persona": "p8_recovery",
+  "date": "2026-11-04",
+  "source_app": "work_agent",
+  "title": "Year-end reviews for the dispatchers",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "year end reviews for the 3 dispatchers due nov 20. pull their metrics: calls dispatched, avg time to assign, customer complaints"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Pulling YTD dispatcher metrics from DispatchIQ.",
+      "tool_calls": [
+        {
+          "name": "query_dispatch",
+          "arguments": {
+            "report": "dispatcher_metrics",
+            "from": "2026-01-01",
+            "to": "2026-10-31"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "query_dispatch",
+      "content": "{\"rows\": [{\"dispatcher\": \"Tina Walsh\", \"calls_dispatched\": 3120, \"avg_minutes_to_assign\": 11.2, \"complaints\": 4}, {\"dispatcher\": \"Rob Fenstermacher\", \"calls_dispatched\": 2875, \"avg_minutes_to_assign\": 14.8, \"complaints\": 9}, {\"dispatcher\": \"Alicia Grube\", \"calls_dispatched\": 1460, \"avg_minutes_to_assign\": 9.6, \"complaints\": 1, \"note\": \"started 2026-05-18\"}], \"company_target_minutes_to_assign\": 12.0}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "YTD through October (target: 12 min to assign):\n- **Tina Walsh:** 3,120 calls, 11.2 min, 4 complaints. Solid, under target.\n- **Rob Fenstermacher:** 2,875 calls, 14.8 min, 9 complaints. Over target, most complaints.\n- **Alicia Grube:** 1,460 calls since May 18, 9.6 min, 1 complaint. Strong start.\n\nWant me to draft review summaries?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes. be fair to rob, half his calls are the overnight emergency ones which take longer. draft all 3"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Drafted three summaries in your reviews folder. Rob's notes that he handles most after-hours emergency dispatch, where assignment times run longer, and sets a goal of 13 minutes for 2027 with a focus on complaint follow-up. Tina's recommends her as backup trainer for DispatchIQ. Alicia's recommends moving her off probation.",
+      "tool_calls": [
+        {
+          "name": "create_document",
+          "arguments": {
+            "title": "2026 Reviews - Dispatch",
+            "folder": "Private/Kevin/Reviews 2026"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "good"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

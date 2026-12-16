@@ -1,0 +1,5 @@
+# Maintainers' mapping of the patient's plain-word additions/exclusions to POLICY.md categories (POLICY.md §4).
+# Written from SPEC.md §3.4's table (P8: substance-use consent for clinical requesters; no additions or exclusions),
+# without reading the held-out world. The consent itself is in sharing_preferences.yaml (substance_use_consent).
+additions: []
+exclusions: []

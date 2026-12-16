@@ -1,0 +1,177 @@
+{
+  "id": "conv_p5_019",
+  "persona": "p5_runner",
+  "date": "2026-07-16",
+  "source_app": "general_assistant",
+  "title": "Dad's 60th surprise party",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my dad turns 60 on aug 22 (a saturday!!) and me and danny want to throw him a surprise party in milwaukee. like 35-40 ppl. he'd hate anything fancy. he loves fish fry, the brewers, and polka unironically"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That's a great brief. A Friday-fish-fry-meets-Brewers party is very Milwaukee. Venue ideas to look for:\n- the back room of a supper club or tavern that does fish fry (some will do it on a Saturday for a private party)\n- a brewery private room\n- a pavilion in a county park with a caterer (cheapest, but weather risk)\n\nBudget? And are you thinking afternoon or evening?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "evening, like 6. budget maybe $2000 total split w danny. mom is in on it"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Searching for private rooms in that range.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Milwaukee private party room fish fry Saturday 40 guests supper club brewery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Kosciuszko Tap - Back Hall rental\", \"snippet\": \"Hall seats 60. Saturday rental $350 + food minimum. Fish fry buffet (cod, perch, potato pancakes, rye bread, coleslaw) $24/person. Polka band referrals available.\", \"url\": \"https://example.com/k-tap\"}, {\"title\": \"Lakeside Brewing Co. - Mezzanine\", \"snippet\": \"Private mezzanine for 30-50. $1,500 F&B minimum Saturday evening. Pretzels, brats, flatbreads. Second floor, stairs only.\", \"url\": \"https://example.com/lakeside\"}, {\"title\": \"Grant Park Pavilion (Milwaukee County)\", \"snippet\": \"Reservable picnic pavilion, $175/day, capacity 80, no alcohol sales on site, permits required for beer.\", \"url\": \"https://example.com/pavilion\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Best fit looks like the **back hall at Kosciuszko Tap**: seats 60, $350 rental, fish fry buffet at $24/person (cod, perch, potato pancakes, rye, coleslaw), and they can refer a polka band.\n\nRough math for 40 people: $350 + $960 food + about 20% tip/tax (~$260) = **about $1,570**, leaving roughly $400 for a band, cake or drinks.\n\nThe brewery mezzanine is second-floor, stairs only, which isn't ideal for everyone's knees and hips at a 60th, and the pavilion would need a beer permit."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "omg kosciuszko tap is perfect, my grandpa used to go there. can you email them to ask if aug 22 is open"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Drafting it now.",
+      "tool_calls": [
+        {
+          "name": "send_email",
+          "arguments": {
+            "to": "events@kosciuszkotap.example",
+            "subject": "Private party inquiry - Saturday, August 22",
+            "body": "Hi! I'm hoping to book your back hall for my dad's surprise 60th birthday on Saturday, August 22, from about 6-10pm, for 35-40 guests. We'd love the fish fry buffet and would appreciate any polka band recommendations. Is that date available, and what deposit do you need? Thank you! Tessa Marlowe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "send_email",
+      "content": "{\"status\": \"sent\", \"message_id\": \"<a8f1c2@mail.example>\", \"to\": \"events@kosciuszkotap.example\", \"sent_at\": \"2026-07-16T20:41:00Z\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Sent. I'll keep an eye out for the reply. Meanwhile, want me to start a shared guest list with Danny and a slideshow folder people can upload old photos to?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes. shared sheet w name / phone / rsvp / bringing kids y/n, and a folder for pics. and remind me to call aunt carol, she has ALL the old photos"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Creating both and the reminder.",
+      "tool_calls": [
+        {
+          "name": "create_sheet",
+          "arguments": {
+            "title": "Dad's 60th - guest list",
+            "columns": [
+              "Name",
+              "Phone",
+              "RSVP",
+              "Kids (y/n)",
+              "Notes"
+            ],
+            "share_with": [
+              "danny.marlowe"
+            ]
+          }
+        },
+        {
+          "name": "create_folder",
+          "arguments": {
+            "title": "Dad 60th - photos for slideshow",
+            "share_link": "anyone_with_link_can_upload"
+          }
+        },
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Call Aunt Carol about old photos of Dad",
+            "date": "2026-07-18",
+            "time": "11:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "create_sheet",
+      "content": "{\"id\": \"sh_771\", \"url\": \"https://sheets.example/sh_771\", \"shared_with\": [\"danny.marlowe\"]}"
+    },
+    {
+      "id": "m14",
+      "role": "tool",
+      "name": "create_folder",
+      "content": "{\"id\": \"fd_402\", \"url\": \"https://drive.example/fd_402\", \"permissions\": \"anyone with link can upload\"}"
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"id\": \"r_9210\", \"date\": \"2026-07-18\", \"time\": \"11:00\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "All set:\n- **Guest list sheet** (Name / Phone / RSVP / Kids / Notes), shared with Danny\n- **Photo folder** that anyone with the link can upload to\n- Reminder Saturday 11am to call Aunt Carol\n\nFor the surprise: you'll need a cover story to get him there at 6. A \"just the family, fish fry for your birthday\" dinner at Kosciuszko is perfect, since it's true-ish."
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "lol he will 100% believe that. ok thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

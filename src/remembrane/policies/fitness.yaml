@@ -1,0 +1,22 @@
+id: fitness
+version: 1
+name: Coach or fitness app
+class: non_clinical
+categories: [cond_circulatory, cond_respiratory, cond_musculoskeletal, cond_injury, cond_diabetes_glucose,
+             cond_blood_immune, cond_neuro, med_cardiovascular, med_antithrombotic, med_diabetes, med_respiratory,
+             med_pain_nsaid, med_corticosteroid, allergy, vitals, lab_glucose, lab_blood_count, life_sleep,
+             life_exercise, life_food]
+windows: {life_sleep: 21, life_exercise: 21, life_food: 21}
+also:
+  - name: passing symptoms
+    kinds: [finding]
+    started_within_days: 21
+    not_during_ongoing: true
+card:
+  - {kinds: [allergy]}
+  - {kinds: [medication], status: [active, contested], categories: [med_antithrombotic, med_diabetes]}
+  - {kinds: [diagnosis, finding], status: [active, contested], timescale: chronic}
+questions:
+  - "What injuries or conditions should I plan training around?"
+  - "Any medicines that affect exercise?"
+  - "How has sleep been lately?"

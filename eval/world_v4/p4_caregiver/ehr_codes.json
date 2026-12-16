@@ -1,0 +1,74 @@
+[
+ {
+  "drug": "sumatriptan 50 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "313161",
+  "rxnorm_name": "sumatriptan 50 MG Oral Tablet"
+ },
+ {
+  "drug": "sumatriptan 100 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "313160",
+  "rxnorm_name": "sumatriptan 100 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.05 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "966221",
+  "rxnorm_name": "levothyroxine sodium 0.05 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.075 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "966222",
+  "rxnorm_name": "levothyroxine sodium 0.075 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.088 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "966253",
+  "rxnorm_name": "levothyroxine sodium 0.088 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.075 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "966222",
+  "rxnorm_name": "levothyroxine sodium 0.075 MG Oral Tablet"
+ },
+ {
+  "drug": "cholecalciferol 50 MCG (2000 UNT) Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "801663",
+  "rxnorm_name": "cholecalciferol 0.05 MG Oral Tablet"
+ },
+ {
+  "drug": "estradiol 0.0375 MG/Day Transdermal System",
+  "authored_rxcui": null,
+  "rxcui": "403922",
+  "rxnorm_name": "168 HR estradiol 0.00156 MG/HR Transdermal System"
+ },
+ {
+  "drug": "progesterone 100 MG Oral Capsule",
+  "authored_rxcui": null,
+  "rxcui": "260243",
+  "rxnorm_name": "progesterone 100 MG Oral Capsule"
+ },
+ {
+  "drug": "cyclobenzaprine hydrochloride 5 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "828320",
+  "rxnorm_name": "cyclobenzaprine hydrochloride 5 MG Oral Tablet"
+ },
+ {
+  "drug": "ibuprofen 600 MG Oral Tablet",
+  "authored_rxcui": "197806",
+  "rxcui": "197806",
+  "rxnorm_name": "ibuprofen 600 MG Oral Tablet"
+ },
+ {
+  "drug": "rizatriptan 10 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "314209",
+  "rxnorm_name": "rizatriptan 10 MG Oral Tablet"
+ }
+]

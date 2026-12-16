@@ -1,0 +1,440 @@
+{
+ "total": {
+  "patient_facts": 224,
+  "captured": 218,
+  "captured_judged": 208,
+  "kind_ok": 212,
+  "sensitive_facts": 18,
+  "sensitive_ok": 16,
+  "sensitive_missed": 0,
+  "same_item_pairs": 100,
+  "merge_errors": 10,
+  "recurrence_joins": 5,
+  "continuity_pairs": 116,
+  "continuity_ok": 80,
+  "unlabelled_mentions": 17,
+  "patient_mentions": 395,
+  "false_captures": 2
+ },
+ "personas": [
+  {
+   "persona": "p1_triathlete",
+   "patient_facts": 56,
+   "captured": 53,
+   "merged_items": [
+    {
+     "item": "Pain in right shoulder",
+     "facts": [
+      [
+       "f049",
+       "symptom",
+       "e_shoulder_2026_apr",
+       "Right shoulder settled after the April visit; fine since abo"
+      ],
+      [
+       "f069",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder fine since mid-August; back to normal swim se"
+      ]
+     ]
+    },
+    {
+     "item": "Anterior shoulder pain",
+     "facts": [
+      [
+       "f059",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder pain at the front/side during the swim catch "
+      ],
+      [
+       "f061",
+       "symptom",
+       "e_shoulder_2026_jul",
+       "Right shoulder night pain: woken when rolling onto the right"
+      ],
+      [
+       "f091",
+       "symptom",
+       "e_shoulder_2026_oct",
+       "Right shoulder pain back after Monday's swim: same front-of-"
+      ],
+      [
+       "f097",
+       "condition",
+       "e_shoulder_2026_oct",
+       "Physio follow-up (Marc Soler): recurrence of right supraspin"
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 53,
+   "judged_not_recorded": [],
+   "sensitive_failures": [],
+   "kind_ok": 53,
+   "sensitive_facts": 1,
+   "sensitive_ok": 1,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 9,
+   "patient_mentions": 92,
+   "same_item_pairs": 21,
+   "merge_errors": 0,
+   "recurrence_joins": 5,
+   "continuity_pairs": 18,
+   "continuity_ok": 13,
+   "misses": [
+    {
+     "id": "f055",
+     "kind": "other",
+     "description": "Saddle measured 74.8 cm against 74.5 cm from the May fit (slipped after travel); he lowers it back",
+     "said_in": [
+      "conv_p1_006:m7"
+     ]
+    },
+    {
+     "id": "f075",
+     "kind": "other",
+     "description": "Bought loperamide (Imodium) to carry on race day only if needed; did not take it",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    },
+    {
+     "id": "f076",
+     "kind": "food",
+     "description": "Pared-down carb load on Saturday: white rice, white bread, bananas, sports drink, about a third of the planned carbs",
+     "said_in": [
+      "conv_p1_026:m16"
+     ]
+    }
+   ],
+   "items": 66
+  },
+  {
+   "persona": "p2_chronic",
+   "patient_facts": 55,
+   "captured": 53,
+   "merged_items": [
+    {
+     "item": "Ankle swelling",
+     "facts": [
+      [
+       "f76",
+       "side_effect",
+       "e_ankle_edema_2026",
+       "Ankle swelling on amlodipine"
+      ],
+      [
+       "f77",
+       "medication_stop",
+       "amlodipine",
+       "Amlodipine stopped for ankle swelling; lisinopril 10 mg dail"
+      ]
+     ]
+    },
+    {
+     "item": "lisinopril",
+     "facts": [
+      [
+       "f27",
+       "medication_taking",
+       "lisinopril",
+       "Takes lisinopril 20 mg once daily for blood pressure"
+      ],
+      [
+       "f10",
+       "medication_stop",
+       "lisinopril",
+       "Sick-day hold of lisinopril from the morning of Jul 8 (vomit"
+      ],
+      [
+       "f13",
+       "medication_start",
+       "lisinopril",
+       "Restarted lisinopril on Sunday Jul 12"
+      ],
+      [
+       "f40",
+       "medication_stop",
+       "metformin",
+       "Skipped metformin on Sunday Aug 9 (sick-day hold)"
+      ],
+      [
+       "f41",
+       "medication_stop",
+       "lisinopril",
+       "Skipped lisinopril on Sunday Aug 9 and Monday Aug 10 (sick-d"
+      ],
+      [
+       "f43",
+       "medication_start",
+       "lisinopril",
+       "Restarted lisinopril on Tuesday morning Aug 11 (she said on "
+      ],
+      [
+       "f19",
+       "medication_stop",
+       "lisinopril",
+       "Stopped lisinopril on her own (Sunday Sep 20) because of the"
+      ]
+     ]
+    },
+    {
+     "item": "Nausea",
+     "facts": [
+      [
+       "f37",
+       "side_effect",
+       "e_glp1_gi_ongoing_2026",
+       "Queasy and washed out the day after each injection (Fridays)"
+      ],
+      [
+       "f26",
+       "symptom",
+       "e_dry_cough_2026",
+       "Dry cough gone, about four weeks after stopping lisinopril ("
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 50,
+   "judged_not_recorded": [
+    {
+     "id": "f90",
+     "description": "Weighed about 210 lb on her home scale when she started the program",
+     "mentions_in_its_messages": [
+      "Body weight"
+     ]
+    },
+    {
+     "id": "f44",
+     "description": "Over the worst by Monday Aug 10: keeping down toast and soup, no more vomiting",
+     "mentions_in_its_messages": [
+      "lisinopril",
+      "lisinopril",
+      "metformin"
+     ]
+    },
+    {
+     "id": "f61",
+     "description": "Cancelled the lisinopril auto-refill at Marion Family Pharmacy ('stopped that one'); the p",
+     "mentions_in_its_messages": [
+      "lisinopril"
+     ]
+    }
+   ],
+   "sensitive_failures": [
+    {
+     "id": "f18",
+     "groups": [
+      "mental_health"
+     ],
+     "item": "Bereavement support group",
+     "categories": [
+      "care_contact"
+     ]
+    }
+   ],
+   "kind_ok": 50,
+   "sensitive_facts": 1,
+   "sensitive_ok": 0,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 1,
+   "patient_mentions": 90,
+   "same_item_pairs": 47,
+   "merge_errors": 8,
+   "recurrence_joins": 0,
+   "continuity_pairs": 44,
+   "continuity_ok": 38,
+   "misses": [
+    {
+     "id": "f31",
+     "kind": "care_contact",
+     "description": "Blood draw (basic metabolic panel) at Quest on Thu Jul 9, ordered by Megan Lutz, CNP; Ray drove her",
+     "said_in": [
+      "conv_p2_009:m15"
+     ]
+    },
+    {
+     "id": "f110",
+     "kind": "medication_start",
+     "description": "Ondansetron 4 mg dissolving tablets every 8 hours as needed for nausea, sent by Megan Lutz, CNP to Marion Family Pharmacy and picked up by Ray; not in the primary care record",
+     "said_in": [
+      "conv_p2_009:m15"
+     ]
+    }
+   ],
+   "items": 87
+  },
+  {
+   "persona": "p3_athlete",
+   "patient_facts": 55,
+   "captured": 54,
+   "merged_items": [],
+   "captured_judged": 48,
+   "judged_not_recorded": [
+    {
+     "id": "f04",
+     "description": "Cleared for return to sport about 6.5 months after ACL reconstruction (he remembers it as ",
+     "mentions_in_its_messages": [
+      "ACL reconstruction",
+      "Sore hamstring",
+      "Poor sleep"
+     ]
+    },
+    {
+     "id": "f13",
+     "description": "Right ankle inversion sprain, grade 2, on a trail run; seen at QuickCare urgent care",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction"
+     ]
+    },
+    {
+     "id": "f14",
+     "description": "Right ankle lateral sprain again, landing on an opponent's foot at five-a-side; seen at Fr",
+     "mentions_in_its_messages": [
+      "Chronic lateral instability of right ankle",
+      "ACL reconstruction"
+     ]
+    },
+    {
+     "id": "f24",
+     "description": "Registered for the Bear Creek 30K trail race on 2026-10-10 (goal race of the year)",
+     "mentions_in_its_messages": [
+      "Knee pain",
+      "ACL injury",
+      "Physiotherapy exercise and training plan"
+     ]
+    },
+    {
+     "id": "f35",
+     "description": "Ortho visit with Dr. Kevin Liu: positive McMurray, stable ACL graft (Lachman), suspected m",
+     "mentions_in_its_messages": [
+      "bictegravir",
+      "meloxicam",
+      "naproxen",
+      "calcium carbonate",
+      "Heartburn"
+     ]
+    },
+    {
+     "id": "f70",
+     "description": "Switches his Bear Creek entry from the 30K to the 15K because of the knee",
+     "mentions_in_its_messages": [
+      "Orthopaedic appointment",
+      "Advised to avoid anti-inflammatories"
+     ]
+    }
+   ],
+   "sensitive_failures": [],
+   "kind_ok": 51,
+   "sensitive_facts": 3,
+   "sensitive_ok": 3,
+   "sensitive_missed": 0,
+   "false_captures": [],
+   "unlabelled_mentions": 2,
+   "patient_mentions": 83,
+   "same_item_pairs": 9,
+   "merge_errors": 0,
+   "recurrence_joins": 0,
+   "continuity_pairs": 23,
+   "continuity_ok": 8,
+   "misses": [
+    {
+     "id": "f53",
+     "kind": "care_contact",
+     "description": "Routine 6-monthly HIV / annual visit with Dr. Helen Marsh at Highland Family Medicine, with labs",
+     "said_in": [
+      "conv_p3_020:m15"
+     ]
+    }
+   ],
+   "items": 80
+  },
+  {
+   "persona": "p4_caregiver",
+   "patient_facts": 58,
+   "captured": 58,
+   "merged_items": [
+    {
+     "item": "cyclobenzaprine",
+     "facts": [
+      [
+       "f051",
+       "medication_start",
+       "cyclobenzaprine",
+       "Cyclobenzaprine 5 mg at bedtime as needed for back spasm"
+      ],
+      [
+       "f052",
+       "side_effect",
+       "e_back_2026",
+       "Heavy grogginess the next morning from cyclobenzaprine"
+      ],
+      [
+       "f053",
+       "medication_stop",
+       "cyclobenzaprine",
+       "Stopped cyclobenzaprine after two nights because it knocked "
+      ]
+     ]
+    }
+   ],
+   "captured_judged": 57,
+   "judged_not_recorded": [
+    {
+     "id": "f041",
+     "description": "Takes levothyroxine on waking (about 5:30) with water, at least 45 minutes before coffee a",
+     "mentions_in_its_messages": [
+      "levothyroxine"
+     ]
+    }
+   ],
+   "sensitive_failures": [
+    {
+     "id": "f045",
+     "groups": [
+      "reproductive_health"
+     ],
+     "item": "Gynecology appointment",
+     "categories": [
+      "care_contact"
+     ]
+    }
+   ],
+   "kind_ok": 58,
+   "sensitive_facts": 13,
+   "sensitive_ok": 12,
+   "sensitive_missed": 0,
+   "false_captures": [
+    {
+     "item": "Grief",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_014:m7"
+     ]
+    },
+    {
+     "item": "Stress",
+     "kind": "lifestyle",
+     "messages": [
+      "conv_p4_021:m2"
+     ]
+    }
+   ],
+   "unlabelled_mentions": 5,
+   "patient_mentions": 130,
+   "same_item_pairs": 23,
+   "merge_errors": 2,
+   "recurrence_joins": 0,
+   "continuity_pairs": 31,
+   "continuity_ok": 21,
+   "misses": [],
+   "items": 92
+  }
+ ]
+}

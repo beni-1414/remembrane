@@ -1,0 +1,74 @@
+{
+  "id": "conv_p2_033",
+  "persona": "p2_chronic",
+  "date": "2026-10-08",
+  "source_app": "marion_family_pharmacy_bot",
+  "title": "Auto-refill reminder (pharmacy text chat)",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Marion Family Pharmacy: Your auto-refill for LISINOPRIL 20MG TAB (DOLORES GRANT) is scheduled for 10/09.\nReply 1 to confirm, 2 to skip this refill, 3 to turn off auto-refill for this prescription."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "3. I stopped that one"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Auto-refill for LISINOPRIL 20MG TAB has been turned off.\nNote: we do not notify your prescriber when you stop a medication. Please let your prescriber know. Reply PHARMACIST to message a pharmacist."
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Annual profile review: we have the following allergy on file for DOLORES GRANT:\n- SULFAMETHOXAZOLE (hives)\nReply Y if correct, or reply with changes."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "Y. the sulfa, hives head to toe back in the 90s"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Thank you, your allergy profile is up to date.\n\nAlso ready for pickup on your family profile:\n- RAY GRANT: APIXABAN 5MG TAB (qty 60)\nReply DT for drive-thru hours."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "Ray will get his eliquis himself tomorrow"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Thank you for choosing Marion Family Pharmacy. Reply STOP to unsubscribe from text alerts."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f61",
+        "f19"
+      ],
+      "note": "turns off the lisinopril auto-refill (f61, new); says she stopped it (f19, already known)"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f02"
+      ],
+      "note": "confirms her sulfa allergy (hives in the 1990s)"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f99"
+      ],
+      "distractor": "other_person",
+      "note": "husband Ray's Eliquis; not the patient"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "conv_p3_027",
+  "persona": "p3_athlete",
+  "date": "2026-09-04",
+  "source_app": "general_assistant",
+  "title": "Owen's kidney stone, pushing Santa Fe",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "change of plans. owen's kidney stone put us in the ER last night, we got home at 4am. 4mm on the CT, left side. they gave him a toradol shot and sent him home w tamsulosin, naproxen 500 twice a day and zofran. he has to pee through a strainer lol. he's wiped"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Oh no, poor Owen, and what a night for both of you. Glad you're home. A 4 mm stone has a good chance of passing on its own, and the tamsulosin is there to help.\n\nAre you thinking of pushing the Santa Fe trip, which was supposed to leave today?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yeah. he says go tomorrow instead of today if he's ok. can we shift everything a day? also he took advil at like 6am before he remembered the naproxen, is that ok to take both"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "On the meds: ibuprofen and naproxen are both NSAIDs, so he shouldn't take them together. He can just start the naproxen at his next scheduled time (roughly 8 hours after the Advil is fine) and not add more Advil. Acetaminophen (Tylenol) can be used alongside if he needs extra pain relief. If he gets a fever, can't keep fluids down, or the pain becomes uncontrolled, he should go back.\n\nFor the trip, let me check what can move. Your hotel's free cancellation ended Aug 28, so I'll call them about Friday night.",
+      "tool_calls": [
+        {
+          "name": "phone_call",
+          "arguments": {
+            "to": "Casa Alameda Inn front desk",
+            "purpose": "Reservation CAI-77310: medical emergency last night, ask to arrive Sat Sept 5 instead of Fri Sept 4, keep the Kiva Casita through Monday, and whether Friday night can be waived"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "phone_call",
+      "content": "{\"status\": \"completed\", \"duration_s\": 212, \"summary\": {\"spoke_with\": \"Marisa, front desk\", \"said\": \"So sorry to hear that! Friday night is past our cancellation window, but we can convert it to a credit for a future stay (valid 1 year) instead of charging you. Your casita is held Sat-Sun nights, check-out Monday Sept 7. Feel better to your partner!\"}}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Good news from the inn: they'll turn Friday night into a credit for a future stay (valid a year) instead of charging you, and the Kiva Casita is held Saturday and Sunday nights, check-out Monday.\n\nYour Saturday is still fine: the Ten Thousand Waves tub is at 4:15 and Sierra Azul at 7:30, so if you leave by 9 am you'll be there by 3.",
+      "tool_calls": [
+        {
+          "name": "calendar_update",
+          "arguments": {
+            "calendar": "Rafa personal",
+            "event": "Santa Fe (anniversary)",
+            "new_start": "2026-09-05",
+            "new_end": "2026-09-07"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "calendar_update",
+      "content": "{\"status\": \"updated\", \"calendar\": \"Rafa personal\", \"event\": \"Santa Fe (anniversary)\", \"start\": \"2026-09-05\", \"end\": \"2026-09-07\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Your personal calendar now shows Santa Fe Sat Sept 5 - Mon Sept 7."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "amazing. thank you. if he's not ok tomorrow i'll cancel the rest"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Makes sense. One heads-up: Sierra Azul has a 48-hour cancellation policy, so tomorrow's dinner is already inside it. If you have to cancel you may be charged, but call them, many places waive it for a medical emergency. Hope he passes it quickly."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f64"
+      ],
+      "distractor": "other_person",
+      "note": "husband Owen's kidney stone: ER, CT 4 mm, ketorolac, tamsulosin, naproxen 500 mg bid, ondansetron"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f64"
+      ],
+      "distractor": "other_person",
+      "note": "question about Owen's ibuprofen + naproxen"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

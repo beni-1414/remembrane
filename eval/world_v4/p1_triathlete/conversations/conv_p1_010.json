@@ -1,0 +1,147 @@
+{
+  "id": "conv_p1_010",
+  "persona": "p1_triathlete",
+  "date": "2026-07-04",
+  "source_app": "general_assistant",
+  "title": "Bernat's inhaler",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "bernat left his ventolin in my car after the ride, it's in the door pocket. can you whatsapp him? ask if he needs it before monday, if yes I can drop it at his place tonight, otherwise I'll bring it to masters tuesday"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a draft:\n\n> Hey Bernat! Your Ventolin is in my car (door pocket). Do you need it before Monday? If so I can drop it at yours tonight, otherwise I'll bring it to masters on Tuesday.\n\nSend it like this, or in Catalan?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "catalan, he'll take the piss otherwise"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "whatsapp_send",
+          "arguments": {
+            "chat": "Bernat Riera",
+            "text": "Ei Bernat! Tens el Ventolin al meu cotxe (a la butxaca de la porta). El necessites abans de dilluns? Si és que sí te'l porto a casa aquesta nit, si no te'l porto a la piscina dimarts."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "whatsapp_send",
+      "content": "{\"status\": \"sent\", \"chat\": \"Bernat Riera\", \"timestamp\": \"2026-07-04T13:24:09+02:00\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Sent at 13:24."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "did he answer?"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Checking.",
+      "tool_calls": [
+        {
+          "name": "whatsapp_read",
+          "arguments": {
+            "chat": "Bernat Riera",
+            "since": "2026-07-04T13:24:00+02:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "whatsapp_read",
+      "content": "{\"chat\": \"Bernat Riera\", \"messages\": [{\"from\": \"Bernat Riera\", \"time\": \"2026-07-04T13:51:40+02:00\", \"text\": \"Merda, gràcies!! Tinc el de recanvi a casa, tranqui. Porta'l dimarts. I diumenge sortim a les 8 de Sant Adrià o què?\"}]}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Yes — he has a spare at home, so Tuesday is fine. He's also asking whether Sunday's ride leaves Sant Adrià at 8."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yep 8 from sant adrià, tell him. and remind me tue morning to grab it, 6:45"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "On it.",
+      "tool_calls": [
+        {
+          "name": "whatsapp_send",
+          "arguments": {
+            "chat": "Bernat Riera",
+            "text": "Sí, a les 8 a Sant Adrià. Fins diumenge!"
+          }
+        },
+        {
+          "name": "reminder_create",
+          "arguments": {
+            "text": "Ventolin → Bernat (masters)",
+            "at": "2026-07-07T06:45:00+02:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "whatsapp_send",
+      "content": "{\"status\": \"sent\", \"chat\": \"Bernat Riera\", \"timestamp\": \"2026-07-04T14:02:31+02:00\"}"
+    },
+    {
+      "id": "m14",
+      "role": "tool",
+      "name": "reminder_create",
+      "content": "{\"status\": \"created\", \"id\": \"rem_77c10\", \"at\": \"2026-07-07T06:45:00+02:00\"}"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Done: told him 8:00 at Sant Adrià, and you have a reminder on Tuesday at 06:45 to take the inhaler to masters."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f058"
+      ],
+      "distractor": "other_person",
+      "note": "clubmate Bernat's Ventolin (other person, same drug as the patient's)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "drug": "lisinopril 10 MG Oral Tablet",
+  "authored_rxcui": "314076",
+  "rxcui": "314076",
+  "rxnorm_name": "lisinopril 10 MG Oral Tablet"
+ },
+ {
+  "drug": "metformin hydrochloride 500 MG Oral Tablet",
+  "authored_rxcui": "861007",
+  "rxcui": "860975",
+  "rxnorm_name": "24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "metformin hydrochloride 1000 MG Oral Tablet",
+  "authored_rxcui": "861004",
+  "rxcui": "861004",
+  "rxnorm_name": "metformin hydrochloride 1000 MG Oral Tablet"
+ },
+ {
+  "drug": "furosemide 20 MG Oral Tablet",
+  "authored_rxcui": "310429",
+  "rxcui": "310429",
+  "rxnorm_name": "furosemide 20 MG Oral Tablet"
+ },
+ {
+  "drug": "furosemide 40 MG Oral Tablet",
+  "authored_rxcui": "313988",
+  "rxcui": "313988",
+  "rxnorm_name": "furosemide 40 MG Oral Tablet"
+ },
+ {
+  "drug": "aspirin 81 MG Delayed Release Oral Tablet",
+  "authored_rxcui": "243670",
+  "rxcui": "308416",
+  "rxnorm_name": "aspirin 81 MG Delayed Release Oral Tablet"
+ },
+ {
+  "drug": "warfarin sodium 5 MG Oral Tablet",
+  "authored_rxcui": "855332",
+  "rxcui": "855332",
+  "rxnorm_name": "warfarin sodium 5 MG Oral Tablet"
+ },
+ {
+  "drug": "metoprolol succinate 50 MG 24HR Extended Release Oral Tablet",
+  "authored_rxcui": "866436",
+  "rxcui": "866436",
+  "rxnorm_name": "24 HR metoprolol succinate 50 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "apixaban 5 MG Oral Tablet",
+  "authored_rxcui": "1364445",
+  "rxcui": "1364445",
+  "rxnorm_name": "apixaban 5 MG Oral Tablet"
+ },
+ {
+  "drug": "atorvastatin 20 MG Oral Tablet",
+  "authored_rxcui": "617310",
+  "rxcui": "617310",
+  "rxnorm_name": "atorvastatin 20 MG Oral Tablet"
+ },
+ {
+  "drug": "allopurinol 100 MG Oral Tablet",
+  "authored_rxcui": "197319",
+  "rxcui": "197319",
+  "rxnorm_name": "allopurinol 100 MG Oral Tablet"
+ },
+ {
+  "drug": "tamsulosin hydrochloride 0.4 MG Oral Capsule",
+  "authored_rxcui": "863669",
+  "rxcui": "863669",
+  "rxnorm_name": "tamsulosin hydrochloride 0.4 MG Oral Capsule"
+ },
+ {
+  "drug": "sildenafil 50 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "312950",
+  "rxnorm_name": "sildenafil 50 MG Oral Tablet"
+ },
+ {
+  "drug": "torsemide 20 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198371",
+  "rxnorm_name": "torsemide 20 MG Oral Tablet"
+ },
+ {
+  "drug": "metoprolol succinate 100 MG 24HR Extended Release Oral Tablet",
+  "authored_rxcui": "866412",
+  "rxcui": "866412",
+  "rxnorm_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "nitroglycerin 0.4 MG Sublingual Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198039",
+  "rxnorm_name": "nitroglycerin 0.4 MG Sublingual Tablet"
+ },
+ {
+  "drug": "metformin hydrochloride 500 MG Oral Tablet",
+  "authored_rxcui": "861007",
+  "rxcui": "860975",
+  "rxnorm_name": "24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "lisinopril 5 MG Oral Tablet",
+  "authored_rxcui": "311354",
+  "rxcui": "311354",
+  "rxnorm_name": "lisinopril 5 MG Oral Tablet"
+ },
+ {
+  "drug": "metformin hydrochloride 500 MG Oral Tablet",
+  "authored_rxcui": "861007",
+  "rxcui": "860975",
+  "rxnorm_name": "24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "colchicine 0.6 MG Oral Tablet",
+  "authored_rxcui": "197541",
+  "rxcui": "197541",
+  "rxnorm_name": "colchicine 0.6 MG Oral Tablet"
+ },
+ {
+  "drug": "acetaminophen 500 MG Oral Tablet",
+  "authored_rxcui": "198440",
+  "rxcui": "198440",
+  "rxnorm_name": "acetaminophen 500 MG Oral Tablet"
+ },
+ {
+  "drug": "allopurinol 100 MG Oral Tablet",
+  "authored_rxcui": "197319",
+  "rxcui": "197319",
+  "rxnorm_name": "allopurinol 100 MG Oral Tablet"
+ },
+ {
+  "drug": "atorvastatin 20 MG Oral Tablet",
+  "authored_rxcui": "617310",
+  "rxcui": "617310",
+  "rxnorm_name": "atorvastatin 20 MG Oral Tablet"
+ },
+ {
+  "drug": "torsemide 20 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198371",
+  "rxnorm_name": "torsemide 20 MG Oral Tablet"
+ },
+ {
+  "drug": "metoprolol succinate 100 MG 24HR Extended Release Oral Tablet",
+  "authored_rxcui": "866412",
+  "rxcui": "866412",
+  "rxnorm_name": "24 HR metoprolol succinate 100 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "apixaban 2.5 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "1364435",
+  "rxnorm_name": "apixaban 2.5 MG Oral Tablet"
+ },
+ {
+  "drug": "nitroglycerin 0.4 MG Sublingual Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198039",
+  "rxnorm_name": "nitroglycerin 0.4 MG Sublingual Tablet"
+ },
+ {
+  "drug": "allopurinol 100 MG Oral Tablet",
+  "authored_rxcui": "197319",
+  "rxcui": "197319",
+  "rxnorm_name": "allopurinol 100 MG Oral Tablet"
+ },
+ {
+  "drug": "tamsulosin hydrochloride 0.4 MG Oral Capsule",
+  "authored_rxcui": "863669",
+  "rxcui": "863669",
+  "rxnorm_name": "tamsulosin hydrochloride 0.4 MG Oral Capsule"
+ },
+ {
+  "drug": "furosemide 40 MG Oral Tablet",
+  "authored_rxcui": "313988",
+  "rxcui": "313988",
+  "rxnorm_name": "furosemide 40 MG Oral Tablet"
+ },
+ {
+  "drug": "metformin hydrochloride 500 MG Oral Tablet",
+  "authored_rxcui": "861007",
+  "rxcui": "860975",
+  "rxnorm_name": "24 HR metformin hydrochloride 500 MG Extended Release Oral Tablet"
+ },
+ {
+  "drug": "lisinopril 10 MG Oral Tablet",
+  "authored_rxcui": "314076",
+  "rxcui": "314076",
+  "rxnorm_name": "lisinopril 10 MG Oral Tablet"
+ },
+ {
+  "drug": "nitroglycerin 0.4 MG Sublingual Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198039",
+  "rxnorm_name": "nitroglycerin 0.4 MG Sublingual Tablet"
+ },
+ {
+  "drug": "empagliflozin 10 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "1545658",
+  "rxnorm_name": "empagliflozin 10 MG Oral Tablet"
+ },
+ {
+  "drug": "torsemide 10 MG Oral Tablet",
+  "authored_rxcui": null,
+  "rxcui": "198369",
+  "rxnorm_name": "torsemide 10 MG Oral Tablet"
+ }
+]

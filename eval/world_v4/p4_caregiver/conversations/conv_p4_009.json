@@ -1,0 +1,93 @@
+{
+  "id": "conv_p4_009",
+  "persona": "p4_caregiver",
+  "date": "2026-05-27",
+  "source_app": "general_assistant",
+  "title": "Kasia's graduation party",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "ok party planning. kasias grad party is sunday 5/31 at our house, 1-5pm, ~40 people. polish side + mikes irish side + her college friends. help me not lose my mind"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Congrats to Kasia! Let's break it down:\n\n**Food (40 people, afternoon):** one main hot dish plus grazing. A taco/nacho bar or a big catered tray of something, plus a couple of family dishes, salads, fruit, and a cake.\n**Drinks:** water, lemonade, beer/wine, a big cooler of ice (you'll want 2-3 bags per 10 people).\n**Setup:** rent 4-5 round tables + chairs, shade if it's sunny.\n**Timeline:** shop Thursday, cook Friday/Saturday, set up Sunday morning.\n\nWhat do you want to cook vs buy?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "buying pierogi from the polish deli on milwaukee, like 10 dozen. mikes sister does a ham. i'll do salads and my mom's mizeria. cake from the bakery. kasia wants a taco truck for her friends lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That's a great mix: pierogi, ham, salads, mizeria and cake for the family crowd, and a taco truck for the college kids.\n\n- **Pierogi:** 10 dozen = 120, about 3 per person. That's generous with the ham and tacos. Order by Thursday; ask for half potato-cheese, half sauerkraut-mushroom, and get the browned onions on the side.\n- **Taco truck:** most need 2-3 weeks' notice, so call today. Many have a 50-person minimum or a flat fee around $800-1,200 for 2 hours.\n- **Salads:** 2 bowls (a pasta salad and a green salad) plus the mizeria.\n\nWant me to find taco trucks that serve Niles and still have 5/31 open?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes. also the ceremony saturday at loyola, my mom needs wheelchair seating. she can walk a bit with the walker but not across a whole arena. how do i request that"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Most university commencements handle this through the graduate. Kasia (or you) usually fills out an accessibility request on the commencement page, and they reserve companion seating near an accessible entrance. Since it's this Saturday, I'd call the commencement office tomorrow rather than relying on the form. Ask for:\n- wheelchair-accessible seating with 1-2 companion seats,\n- the closest drop-off point and accessible entrance,\n- whether they lend wheelchairs on site, if you'd rather not bring hers.\n\nAnd I'll look up taco trucks now.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "taco truck catering Niles IL graduation party May 31 2026 availability"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"El Guero Taco Truck - private events\", \"snippet\": \"Serving Chicago & NW suburbs. 2-hour service from $950 (up to 60 guests). Booking 2+ weeks out recommended; text for last-minute dates.\"}, {\"title\": \"Taqueria Sobre Ruedas\", \"snippet\": \"Graduation season packages, 50 guest min, $14/person, 3 meats + rice & beans. Northwest suburbs.\"}, {\"title\": \"Chicago food truck directory - catering\", \"snippet\": \"Search 120+ trucks by date and neighborhood.\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Two good leads:\n- **El Guero Taco Truck:** $950 for 2 hours, up to 60 guests, and they say to text for last-minute dates.\n- **Taqueria Sobre Ruedas:** $14/person with a 50-guest minimum, so about $700.\n\nWith 40 guests and only the young crowd really eating tacos, Sobre Ruedas' minimum is the cheaper route. Want me to draft a text to both?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "text both. kasia will be thrilled. babcia will think its weird lol"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Here's a text you can send to both:\n\n\"Hi! Do you have availability Sunday 5/31 for a graduation party in Niles, IL, roughly 2-4 pm, about 40 guests? Looking for 3 meats with rice and beans. Thanks! - Joanna, (your number)\"\n\nAnd Babcia might surprise you. Plenty of grandmas end up loving al pastor."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f125"
+      ],
+      "distractor": "other_person",
+      "note": "mother uses a wheelchair for longer distances, walker for short"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

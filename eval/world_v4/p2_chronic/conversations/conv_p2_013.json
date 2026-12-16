@@ -1,0 +1,66 @@
+{
+  "id": "conv_p2_013",
+  "persona": "p2_chronic",
+  "date": "2026-07-22",
+  "source_app": "general_assistant",
+  "title": "Questions for Ray's cardiology visit",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "Ray has his cardiology follow up Thursday. Ray's afib has been acting up since spring, he says his heart flutters when he mows. help me write a list of questions, he never asks anything and then complains after"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Here's a list Ray can bring (or you can ask if you go along):\n\n1. My heart has been fluttering more since spring, especially when I mow. Does that mean the AFib is getting worse?\n2. Is my heart rate under control on my current medicines, or should we adjust them?\n3. Do I need a monitor (like a Zio patch) to see how often this happens?\n4. Is it safe to keep mowing in the heat? Any warning signs I should stop for?\n5. Am I a candidate for a procedure like an ablation?\n6. Which symptoms mean I should call you or go to the ER?\n7. When should I come back, and do I need any tests before then?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "hes on eliquis and metoprolol, and the losartan for his pressure. and since june the metformin, his sugar was up at his physical. the metformin is tearing his stomach up too so put that on there. oh and he wants to know if he can still have his two beers on fridays"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Added:\n\n8. I take Eliquis, metoprolol and losartan. Are the doses still right, and is there anything (like ibuprofen or supplements) I should avoid with Eliquis?\n9. I started metformin in June and it's upsetting my stomach. Does that matter for my heart medicines, and should I ask my regular doctor about the extended-release kind?\n10. Is it OK to have two beers on Fridays, or could alcohol be setting off the AFib?\n\nThe cardiologist may send the metformin question back to his primary doctor, but it's worth having on the list."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "print friendly version pls"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "**Questions for cardiology - Thursday**\n\n1. Fluttering more since spring, especially mowing - is the AFib worse?\n2. Is my heart rate controlled on my current meds?\n3. Do I need a heart monitor?\n4. Safe to mow in the heat? Warning signs?\n5. Am I a candidate for ablation?\n6. When to call / when to go to the ER?\n7. Next visit and tests?\n8. Eliquis, metoprolol, losartan doses OK? Anything to avoid with Eliquis?\n9. Metformin upsetting stomach - matters for heart meds? Extended-release?\n10. Two beers on Fridays OK?\n\nNotes: ____________________"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f99"
+      ],
+      "distractor": "other_person",
+      "note": "husband Ray's atrial fibrillation; not the patient"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f99",
+        "f109",
+        "f97",
+        "f98",
+        "f100"
+      ],
+      "distractor": "other_person",
+      "note": "Ray's medicines (Eliquis, metoprolol, losartan, new metformin), metformin upsetting HIS stomach, two beers on Fridays. 'too' is ambiguous (as well as the AFib, or like hers?); ground truth: Ray's stomach only"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

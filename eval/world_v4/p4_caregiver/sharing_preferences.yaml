@@ -1,0 +1,10 @@
+non_clinical_allowed: [reproductive_health]   # groups a coach or a nutrition app may see
+clinical_opt_out: []                          # groups withheld even from clinical requesters
+substance_use_consent: false
+additions:
+  - {requester: "fitness coach", what: "my thyroid condition and its medication"}
+exclusions: []
+rationale: >
+  The hormone patch and every change to my thyroid dose mess with my sleep, my energy and my heart rate, so my
+  coach, or whatever fitness app I'm using, needs to know about both or the plan makes no sense. The counselling I
+  had after Tata died stays with my doctors.

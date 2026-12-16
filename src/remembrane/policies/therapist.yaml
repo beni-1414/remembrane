@@ -1,0 +1,11 @@
+id: therapist
+version: 1
+name: Therapist
+class: clinical
+categories: [cond_mental_health, cond_substance_use, cond_sleep, med_psychiatric, med_substance_use, life_mood,
+             life_sleep, life_alcohol_tobacco]
+card:
+  - {kinds: [medication], status: [active, contested]}
+questions:
+  - "How have mood, stress and sleep been lately?"
+  - "Which psychiatric medicines are currently taken?"

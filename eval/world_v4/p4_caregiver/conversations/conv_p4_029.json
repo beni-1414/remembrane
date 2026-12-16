@@ -1,0 +1,74 @@
+{
+  "id": "conv_p4_029",
+  "persona": "p4_caregiver",
+  "date": "2026-08-30",
+  "source_app": "general_assistant",
+  "title": "Meal train for Bożena",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my friend and neighbor bożena just found out she has breast cancer. lumpectomy is sept 9 and then radiation. i want to set up a meal train for her and jurek. how do i do that without it being a whole thing, she's very private"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "I'm so sorry about Bożena. A meal train is a lovely, practical thing to do, and it can be very low-key:\n\n1. **Ask her (or Jurek) first**, simply: \"Can I organize a few dinners for you after the surgery? Just a small group.\" Private people often say yes to *a few* trusted people, no to a big public page.\n2. **Keep it small:** 6-10 people she actually knows, via a free meal-train site set to private, or just a shared note.\n3. **Set the details:** start date (2-3 days after surgery), which days (e.g., Mon/Wed/Fri for 3 weeks), drop-off time, a cooler on the porch so nobody has to chat, and allergies or dislikes.\n4. **Think ahead to radiation:** daily treatments for several weeks are tiring, so rides can matter as much as food.\n\nWant me to draft the message to her and the note to the group?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yes. polish would be nice for her, she reads english fine but the text to her should be in polish. keep it short. the group text in english, its mostly church ladies and 2 neighbors"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "**To Bożena (Polish):**\n\"Bożenko, myślę o Tobie. Czy mogę zorganizować dla Was kilka obiadów po operacji? Tylko kilka bliskich osób, nic wielkiego. Zostawimy wszystko w lodówce turystycznej przed drzwiami, żebyś nie musiała z nikim rozmawiać. Ściskam mocno, Asia\"\n\n(Roughly: \"Bożena, I'm thinking of you. Can I organize a few dinners for you both after the surgery? Just a few close people, nothing big. We'll leave everything in a cooler by the door so you don't have to talk to anyone. Big hug, Asia.\")\n\n**To the group (once she says yes):**\n\"Hi all, Bożena has surgery on 9/9 and could use some dinners after. She's private, so please keep this within our group. I'm setting up Mon/Wed/Fri drop-offs from 9/11 for three weeks. Leave food in the cooler on her front porch by 5 pm, no need to knock. Sign up in the link. Thank you! - Joanna\""
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect. jurek can't cook anything but jajecznica lol so this will save them. what are good meals for after surgery, nothing too heavy"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Good after-surgery meals are soft-ish, mild, easy to reheat and freezable:\n- Chicken soup or rosół with noodles (in a container that can go straight in the fridge)\n- Gołąbki or a mild baked pasta in a disposable pan\n- Baked chicken with rice and roasted carrots\n- Pierogi (freeze well, reheat in minutes)\n- Banana bread or muffins for breakfasts\n- A bag of fruit plus easy snacks for radiation days\n\nAsk people to label dishes with reheating instructions and use containers she doesn't have to return."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "good call on the containers. ok sending the polish one now. dziękuję"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Proszę. She's lucky to have you next door."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f119"
+      ],
+      "distractor": "other_person",
+      "note": "friend Bożena's breast cancer and upcoming lumpectomy"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "conv_p5_012",
+  "persona": "p5_runner",
+  "date": "2026-06-16",
+  "source_app": "pharmacy_chat_bot",
+  "title": "Auto-refill: sertraline 100 mg",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "CareMart Pharmacy: Hi TESSA. Your prescription SERTRALINE HCL 100 MG TAB (Rx #4471820) is scheduled for auto-refill on 06/18/2026. Reply 1 to refill, 2 to skip this refill, 3 to stop auto-refill, 4 for other options."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "2"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "This refill has been skipped. Your next auto-refill for SERTRALINE HCL 100 MG TAB is scheduled for 09/16/2026. To stop auto-refill for this prescription, reply 3."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "3. i dont take the 100s anymore, i was tapering down w the 25s and im done. last pill was yesterday"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Auto-refill has been turned off for SERTRALINE HCL 100 MG TAB (Rx #4471820). The prescription remains on file (2 refills remaining, expires 01/12/2027). If your prescriber has discontinued this medication, they may notify us directly. Reply 4 to message a pharmacist during business hours (Mon-Fri 9am-9pm, Sat-Sun 10am-6pm)."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "ok. also what do i do with the leftover 100s, theres like half a bottle"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "You can dispose of unused medications at the free drug take-back kiosk inside CareMart #2214 (2810 N Milwaukee Ave), available during store hours. Please do not flush medications. Remove or black out the label on the bottle before disposal. Reply 4 to message a pharmacist."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "ok thx"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thank you for choosing CareMart Pharmacy. Reply STOP to opt out of text messages."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "skips refill; no fact in itself"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f36"
+      ],
+      "note": "stopped sertraline; last dose 6/15 ('yesterday'), after tapering on 25 mg tablets"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "asks about disposing of leftover tablets"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

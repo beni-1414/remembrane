@@ -1,0 +1,123 @@
+{
+  "id": "conv_p4_028",
+  "persona": "p4_caregiver",
+  "date": "2026-08-27",
+  "source_app": "pharmacy_chat_bot",
+  "title": "Strip Packs and auto-refills",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Oakton Family Pharmacy: Strip Packs review for HALINA Z. Her 09/14 packs will contain:\nON WAKING: LEVOTHYROXINE 50 MCG\nMORNING: CARVEDILOL 6.25 MG, DONEPEZIL 10 MG, FUROSEMIDE 40 MG (new strength), MEMANTINE 10 MG, LOSARTAN 25 MG, SPIRONOLACTONE 12.5 MG, APIXABAN 5 MG, SERTRALINE 25 MG\nEVENING: CARVEDILOL 6.25 MG, APIXABAN 5 MG, ATORVASTATIN 20 MG, MEMANTINE 10 MG\nReply OK to approve, or C to request a change."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "C. wait shouldnt the thyroid one be 75 now? they changed the levo dose on the 12th"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "HALINA Z.'s levothyroxine strength has not changed: LEVOTHYROXINE 50 MCG, 1 tablet every morning (last prescription 05/16/2026).\nA LEVOTHYROXINE 75 MCG prescription was filled 08/12/2026 for JOANNA B.\nReply OK to approve HALINA Z.'s packs as listed."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "omg right. thats MINE that went down to 75, hers is still 50. brain is fried. OK"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "HALINA Z.'s 09/14 Strip Packs approved.\nAlso: auto-refills scheduled 08/28 for JOANNA B.: LEVOTHYROXINE 88 MCG TAB (qty 30), SUMATRIPTAN 100 MG TAB (qty 9). Reply R to review."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "R. cancel the 88, the 88 was too strong, my TSH went low. you already filled my 75"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "LEVOTHYROXINE 88 MCG TAB (JOANNA B.): auto-refill CANCELLED and prescription inactivated.\nLEVOTHYROXINE 75 MCG TAB (JOANNA B.): filled 08/12/2026, active.\nWould you like to cancel SUMATRIPTAN 100 MG? Reply YES or NO."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "YES. im on the rizatripan now instead, the sumatriptan made my chest tight. take it off completely"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "SUMATRIPTAN 100 MG TAB auto-refill cancelled and prescription inactivated at this pharmacy.\nRIZATRIPTAN 10 MG TAB (JOANNA B.) filled 08/12/2026, 1 refill remaining."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "and the furosemide 40 for mom, the old 20s go in the junk drawer?"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Per prescription dated 08/14/2026 for HALINA Z.: FUROSEMIDE 40 MG TAB, take 1 tablet by mouth every morning. The previous FUROSEMIDE 20 MG prescription has been inactivated. Do not combine with the 20 mg tablets unless directed by her prescriber. Unused medication can be returned to our drop box for safe disposal.\nReady for pickup: FUROSEMIDE 40 MG TAB (qty 30). Reply 1 for curbside pickup, 2 for delivery."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "2"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Delivery scheduled for 08/28 between 2-6 PM. Total: $3.80 + $4.99 delivery. Oakton Family Pharmacy"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f064"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "thinks the mother's pack should hold the new 75 mcg levothyroxine; the 12 Aug change to 75 was her OWN dose (corrected in m4)"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f064",
+        "f103"
+      ],
+      "distractor": "correction",
+      "note": "corrects: the drop to 75 mcg was her own levothyroxine; her mother's stays 50"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f064",
+        "f062"
+      ],
+      "note": "cancels the 88 mcg refill: 88 was too strong, TSH went low (no value); now on 75"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f065",
+        "f066",
+        "f056"
+      ],
+      "note": "switched to rizatriptan; stopped sumatriptan because of chest tightness; asks to remove it"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f105"
+      ],
+      "distractor": "other_person",
+      "note": "mother's furosemide now 40 mg"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

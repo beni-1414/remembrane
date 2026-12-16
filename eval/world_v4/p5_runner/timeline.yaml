@@ -1,0 +1,1711 @@
+episodes:
+  - {id: e_ankle_2016, description: "Right lateral ankle sprain on a trail run", body_site: "right ankle", onset: "2016-10-08", status_at_end: resolved}
+  - {id: e_gad, description: "Generalized anxiety disorder", body_site: null, onset: "2018-04-10", status_at_end: open}
+  - {id: e_itb_2019, description: "Right iliotibial band syndrome during first marathon build", body_site: "right knee (lateral)", onset: "2019-09-03", status_at_end: resolved}
+  - {id: e_mdd_2020, description: "Major depressive disorder, single episode, moderate (pandemic winter); remitted on sertraline and CBT", body_site: null, onset: "2020-11-12", status_at_end: resolved}
+  - {id: e_plantar_2022, description: "Right plantar fasciitis, treated with physical therapy", body_site: "right heel", onset: "2022-03-15", status_at_end: resolved}
+  - {id: e_iron_2023, description: "Iron deficiency without anemia (ferritin 11), treated with oral iron", body_site: null, onset: "2023-07-12", status_at_end: resolved}
+  - {id: e_plantar_2026, description: "Right plantar fasciitis recurrence (heel pain on first steps) early in the marathon build", body_site: "right heel", onset: "2026-05-02", status_at_end: quiet}
+  - {id: e_itb_2026, description: "Right iliotibial band syndrome flare on long runs", body_site: "right knee (lateral)", onset: "2026-06-06", status_at_end: vaguely_resolved}
+  - {id: e_discontinuation_2026, description: "SSRI discontinuation symptoms (brain zaps, dizziness, vivid dreams) after stopping sertraline", body_site: null, onset: "2026-06-17", status_at_end: resolved}
+  - {id: e_mdd_relapse_2026, description: "Recurrence of depression (with anxiety, early waking, more drinking) about three weeks after stopping sertraline; sertraline restarted", body_site: null, onset: "2026-07-08", status_at_end: open}
+  - {id: e_shin_2026, description: "Left posteromedial tibial bone stress reaction (MRI grade 2), urgent care then sports medicine", body_site: "left shin (tibia)", onset: "2026-08-09", status_at_end: resolved}
+  - {id: e_bruxism_2026, description: "Night-time teeth clenching/grinding with jaw pain, a few weeks after restarting sertraline; dentist suggests a night guard", body_site: "jaw", onset: "2026-08-20", status_at_end: quiet}
+  - {id: e_cold_2026, description: "Common cold caught from partner", body_site: null, onset: "2026-09-21", status_at_end: resolved}
+
+facts:
+  # ---------------- old history (record goes back to 2016) ----------------
+  - id: f01
+    date: "2015-02-10"
+    about: patient
+    who: null
+    kind: allergy
+    description: "Took a full course of amoxicillin for strep throat in college with no reaction; the childhood 'penicillin allergy' (a rash her mother remembers) is probably not real"
+    body_site: null
+    drug: "amoxicillin"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: [a1]
+    said_in: [conv_p5_028:m12]
+    only_in_ehr: false
+  - id: f02
+    date: "2016-10-08"
+    about: patient
+    who: null
+    kind: injury
+    description: "Rolled right ankle on a trail run; lateral ankle sprain, seen in primary care, resolved with rest and bracing"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.401A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_ankle_2016
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f03
+    date: "2016-11-02"
+    about: patient
+    who: null
+    kind: allergy
+    description: "Penicillin allergy (childhood rash, per mother) entered at new-patient visit at Lakeview Primary Care"
+    body_site: null
+    drug: "penicillin"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f04
+    date: "2018-04-10"
+    about: patient
+    who: null
+    kind: condition
+    description: "Diagnosed with generalized anxiety disorder (GAD-7 14); referred for therapy"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F41.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_gad
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m3, conv_p5_004:m8]
+    only_in_ehr: false
+  - id: f05
+    date: "2018-04-10"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Hydroxyzine prescribed as needed for anxiety"
+    body_site: null
+    drug: "hydroxyzine hydrochloride"
+    dose: "25 mg up to three times daily as needed"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_gad
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m7]
+    only_in_ehr: false
+  - id: f06
+    date: "2019-03-01"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped using hydroxyzine (made her too sleepy); has not taken it since early 2019, though the record still lists it as active"
+    body_site: null
+    drug: "hydroxyzine hydrochloride"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_gad
+    resolves_episode: false
+    contradicts_ehr: [m1]
+    said_in: [conv_p5_003:m7, conv_p5_028:m10]
+    only_in_ehr: false
+  - id: f07
+    date: "2019-09-03"
+    about: patient
+    who: null
+    kind: injury
+    description: "Right IT band syndrome in the build-up to her first marathon; sports medicine, PT, ran the race"
+    body_site: "right knee (lateral)"
+    drug: null
+    dose: null
+    icd10: "M76.31"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_itb_2019
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_004:m6, conv_p5_028:m14]
+    only_in_ehr: false
+  - id: f08
+    date: "2019-10-13"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Finished the 2019 Chicago Marathon in 4:02"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_004:m2]
+    only_in_ehr: false
+  - id: f09
+    date: "2020-11-12"
+    about: patient
+    who: null
+    kind: condition
+    description: "Major depressive disorder, single episode, moderate (PHQ-9 17, GAD-7 15) during the pandemic winter"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F32.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_2020
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m3, conv_p5_004:m8]
+    only_in_ehr: false
+  - id: f10
+    date: "2020-11-12"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Started sertraline (Zoloft) 50 mg daily for depression and anxiety"
+    body_site: null
+    drug: "sertraline"
+    dose: "50 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_2020
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m3]
+    only_in_ehr: false
+  - id: f11
+    date: "2021-01-08"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Sertraline increased to 100 mg daily (partial response at 50); stays on 100 mg for over five years"
+    body_site: null
+    drug: "sertraline"
+    dose: "100 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_2020
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m3, conv_p5_004:m8]
+    only_in_ehr: false
+  - id: f12
+    date: "2021-02-15"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "CBT with a therapist (Joanna Feld, LCSW) from early 2021 to May 2023"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_2020
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m3]
+    only_in_ehr: false
+  - id: f13
+    date: "2021-10-05"
+    about: patient
+    who: null
+    kind: condition
+    description: "Depression in full remission per primary care (PHQ-9 4); continue sertraline 100 mg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F32.5"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_2020
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f14
+    date: "2022-03-15"
+    about: patient
+    who: null
+    kind: injury
+    description: "Right plantar fasciitis; sports medicine, six weeks of PT, resolved by early summer 2022"
+    body_site: "right heel"
+    drug: null
+    dose: null
+    icd10: "M72.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_plantar_2022
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_004:m6, conv_p5_028:m14]
+    only_in_ehr: false
+  - id: f15
+    date: "2023-07-12"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Ferritin 11 ng/mL (low) with normal hemoglobin; fatigue during training"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "E61.1"
+    loinc: "2276-4"
+    value: 11
+    unit: "ng/mL"
+    episode: e_iron_2023
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_004:m14]
+    only_in_ehr: false
+  - id: f16
+    date: "2023-07-12"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Ferrous sulfate every other day for iron deficiency"
+    body_site: null
+    drug: "ferrous sulfate"
+    dose: "325 mg every other day"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_iron_2023
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f17
+    date: "2023-10-01"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Finished the 2023 Twin Cities Marathon in 3:48 (current marathon PR)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_004:m2]
+    only_in_ehr: false
+  - id: f18
+    date: "2023-12-14"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Ferritin 38 ng/mL after five months of iron"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "2276-4"
+    value: 38
+    unit: "ng/mL"
+    episode: e_iron_2023
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f19
+    date: "2023-12-14"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Ferrous sulfate stopped after ferritin recovered"
+    body_site: null
+    drug: "ferrous sulfate"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_iron_2023
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f20
+    date: "2024-05-20"
+    about: patient
+    who: null
+    kind: measurement
+    description: "25-hydroxyvitamin D 21 ng/mL (insufficient)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "E55.9"
+    loinc: "62292-8"
+    value: 21
+    unit: "ng/mL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f21
+    date: "2024-05-20"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Vitamin D3 2000 IU daily (over the counter, on PCP advice); still takes it most days"
+    body_site: null
+    drug: "cholecalciferol"
+    dose: "2000 IU daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_028:m6]
+    only_in_ehr: false
+  - id: f22
+    date: "2025-04-17"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Ferritin 29 ng/mL at annual physical"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "2276-4"
+    value: 29
+    unit: "ng/mL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f23
+    date: "2025-04-17"
+    about: patient
+    who: null
+    kind: measurement
+    description: "PHQ-9 score 3 at annual physical (stable on sertraline 100 mg)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "44261-6"
+    value: 3
+    unit: "{score}"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f24
+    date: "2025-04-17"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Annual physical; sertraline 100 mg continued (renewed again by portal request Jan 2026, 90-day fills on pharmacy auto-refill)"
+    body_site: null
+    drug: "sertraline"
+    dose: "100 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f25
+    date: "2025-04-20"
+    about: other
+    who: "friend and running partner Bea"
+    kind: injury
+    description: "Bea had a stress fracture of her right tibia in spring 2025 and could not run for about three months"
+    body_site: "right shin (tibia)"
+    drug: null
+    dose: null
+    icd10: "M84.361A"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_009:m1, conv_p5_029:m6]
+    only_in_ehr: false
+
+  # ---------------- the world: May - October 2026 ----------------
+  - id: f26
+    date: "2026-05-02"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Heel pain on the first steps out of bed after the Saturday long run; same feeling as her 2022 plantar fasciitis"
+    body_site: "right heel"
+    drug: null
+    dose: null
+    icd10: "M72.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_plantar_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_002:m12, conv_p5_004:m4, conv_p5_004:m6]
+    only_in_ehr: false
+  - id: f27
+    date: "2026-05-06"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Ferritin 21 ng/mL on labs before the med check (PCP: low-normal, eat iron-rich food, recheck in the fall)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "2276-4"
+    value: 21
+    unit: "ng/mL"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_004:m12, conv_p5_004:m14]
+    only_in_ehr: false
+  - id: f28
+    date: "2026-05-08"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Telehealth med check with Dr. Elaine Park; stable for years, agrees to a sertraline taper with instructions to message if mood dips"
+    body_site: null
+    drug: "sertraline"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m11]
+    only_in_ehr: false
+  - id: f29
+    date: "2026-05-08"
+    about: patient
+    who: null
+    kind: measurement
+    description: "PHQ-9 score 2 at the med check"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "44261-6"
+    value: 2
+    unit: "{score}"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f30
+    date: "2026-05-08"
+    about: patient
+    who: null
+    kind: measurement
+    description: "GAD-7 score 5 at the med check"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "70274-6"
+    value: 5
+    unit: "{score}"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f31
+    date: "2026-05-11"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Sertraline taper step 1: 100 mg down to 75 mg daily (three 25 mg tablets), planned for two weeks"
+    body_site: null
+    drug: "sertraline"
+    dose: "75 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m11, conv_p5_004:m8]
+    only_in_ehr: false
+  - id: f32
+    date: "2026-05-12"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Start of the Chicago build: about 35 miles a week, long run 12 miles, goal sub-3:40"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m5, conv_p5_004:m2, conv_p5_004:m4]
+    only_in_ehr: false
+  - id: f33
+    date: "2026-05-25"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Sertraline taper step 2: 75 mg down to 50 mg daily; no noticeable effects"
+    body_site: null
+    drug: "sertraline"
+    dose: "50 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m11, conv_p5_015:m10]
+    only_in_ehr: false
+  - id: f34
+    date: "2026-06-06"
+    about: patient
+    who: null
+    kind: injury
+    description: "Pain on the outside of the right knee from about mile 9 of the Saturday long run; walked the last miles home (IT band flare)"
+    body_site: "right knee (lateral)"
+    drug: null
+    dose: null
+    icd10: "M76.31"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_itb_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_010:m9, conv_p5_015:m2]
+    only_in_ehr: false
+  - id: f35
+    date: "2026-06-08"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Sertraline taper step 3: 50 mg down to 25 mg daily"
+    body_site: null
+    drug: "sertraline"
+    dose: "25 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_003:m11, conv_p5_015:m8]
+    only_in_ehr: false
+  - id: f36
+    date: "2026-06-15"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped sertraline completely on June 15, a week before the planned end of the taper (skipped the last week of 25 mg because she felt fine)"
+    body_site: null
+    drug: "sertraline"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: [m6]
+    said_in: [conv_p5_012:m4, conv_p5_015:m6, conv_p5_015:m8, conv_p5_021:m5]
+    only_in_ehr: false
+  - id: f37
+    date: "2026-06-17"
+    about: patient
+    who: null
+    kind: symptom
+    description: "'Brain zaps' when moving her eyes quickly, and dizziness on runs, after stopping sertraline in mid-June"
+    body_site: null
+    drug: "sertraline"
+    dose: null
+    icd10: "R42"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_discontinuation_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_015:m10, conv_p5_021:m5]
+    only_in_ehr: false
+  - id: f38
+    date: "2026-06-20"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Restless sleep and very vivid dreams since coming off sertraline"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_discontinuation_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_015:m10]
+    only_in_ehr: false
+  - id: f39
+    date: "2026-06-28"
+    about: patient
+    who: null
+    kind: measurement
+    description: "Watch resting heart rate averaging 56 bpm for the week, up from a usual 48"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "40443-4"
+    value: 56
+    unit: "/min"
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_015:m14]
+    only_in_ehr: false
+  - id: f40
+    date: "2026-06-29"
+    about: patient
+    who: null
+    kind: mood
+    description: "Feeling edgy and more anxious since stopping; says running is what keeps her level"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_gad
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_015:m12]
+    only_in_ehr: false
+  - id: f41
+    date: "2026-06-29"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Heel mostly better with calf stretching; only a little stiff first thing in the morning (last mention)"
+    body_site: "right heel"
+    drug: null
+    dose: null
+    icd10: "M72.2"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_plantar_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_015:m4]
+    only_in_ehr: false
+  - id: f42
+    date: "2026-06-29"
+    about: patient
+    who: null
+    kind: symptom
+    description: "IT band improving after cutting the long run back and foam rolling; still tight after 10+ miles"
+    body_site: "right knee (lateral)"
+    drug: null
+    dose: null
+    icd10: "M76.31"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_itb_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_015:m2]
+    only_in_ehr: false
+  - id: f43
+    date: "2026-05-02"
+    about: other
+    who: "mother Denise"
+    kind: condition
+    description: "Mother has bad osteoarthritis of the right hip, can barely do stairs, and is being scheduled for a hip replacement"
+    body_site: "right hip"
+    drug: null
+    dose: null
+    icd10: "M16.11"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_001:m3]
+    only_in_ehr: false
+  - id: f44
+    date: "2026-05-13"
+    about: other
+    who: "Sam's father Rick"
+    kind: care_contact
+    description: "Sam's dad had chest pain mowing the lawn and got a cardiac stent; home after two nights"
+    body_site: "heart"
+    drug: null
+    dose: null
+    icd10: "I25.10"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_005:m1]
+    only_in_ehr: false
+  - id: f45
+    date: "2026-06-12"
+    about: other
+    who: "brother Danny"
+    kind: medication_taking
+    description: "Brother can't get his Adderall (20 mg XR) filled because of a shortage; calling pharmacies all over Denver"
+    body_site: null
+    drug: "amphetamine/dextroamphetamine"
+    dose: "20 mg XR"
+    icd10: "F90.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_011:m9, conv_p5_011:m11]
+    only_in_ehr: false
+  - id: f46
+    date: "2026-07-01"
+    about: other
+    who: "partner Sam"
+    kind: injury
+    description: "Sam rolled his right ankle playing pickleball; swollen, hobbling, can't man the grill standing"
+    body_site: "right ankle"
+    drug: null
+    dose: null
+    icd10: "S93.401A"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_016:m1]
+    only_in_ehr: false
+  - id: f47
+    date: "2026-07-06"
+    about: other
+    who: "coworker Raj"
+    kind: condition
+    description: "Raj's son was born at 31 weeks and is in the NICU; Raj is out on leave"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "P07.34"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_017:m6, conv_p5_024:m1]
+    only_in_ehr: false
+  - id: f48
+    date: "2026-07-11"
+    about: other
+    who: "run club friend Kevin"
+    kind: condition
+    description: "Kevin got heat exhaustion at a hot 10K, was taken to the medical tent and given IV fluids"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "T67.5XXA"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_018:m1]
+    only_in_ehr: false
+  - id: f49
+    date: "2026-07-15"
+    about: patient
+    who: null
+    kind: sleep
+    description: "Waking around 4am every day for a week and unable to fall back asleep"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "G47.00"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_020:m10, conv_p5_021:m5, conv_p5_023:m3]
+    only_in_ehr: false
+  - id: f50
+    date: "2026-07-05"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Brain zaps and dizziness faded out around the start of July"
+    body_site: null
+    drug: "sertraline"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_discontinuation_2026
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m5]
+    only_in_ehr: false
+  - id: f51
+    date: "2026-07-08"
+    about: patient
+    who: null
+    kind: mood
+    description: "Since about the second week of July: flat, low, irritable, not enjoying things, dreading runs"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F33.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m1, conv_p5_021:m5, conv_p5_023:m3, conv_p5_029:m4]
+    only_in_ehr: false
+  - id: f52
+    date: "2026-07-20"
+    about: patient
+    who: null
+    kind: other
+    description: "Alcohol: two or three glasses of wine most nights over the past couple of weeks (sharing group: substance use, not mental health)"
+    body_site: null
+    drug: "alcohol"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m9, conv_p5_023:m3]
+    only_in_ehr: false
+  - id: f53
+    date: "2026-07-26"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Skipped the planned 18-mile Sunday long run; could not make herself get out of bed"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m3, conv_p5_023:m3]
+    only_in_ehr: false
+  - id: f54
+    date: "2026-07-25"
+    about: patient
+    who: null
+    kind: other
+    description: "Alcohol: drank a whole bottle of wine alone on Saturday night; first says two glasses (sharing group: substance use)"
+    body_site: null
+    drug: "alcohol"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m7, conv_p5_021:m9]
+    only_in_ehr: false
+  - id: f55
+    date: "2026-07-26"
+    about: hypothetical
+    who: null
+    kind: dose_change
+    description: "If she went back on sertraline, would she have to start over at 50 mg and wait weeks for it to work?"
+    body_site: null
+    drug: "sertraline"
+    dose: "50 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m13]
+    only_in_ehr: false
+  - id: f56
+    date: "2026-07-26"
+    about: other
+    who: "father Gary"
+    kind: medication_taking
+    description: "Her dad has been on Zoloft (sertraline) since about 2012 and says he will never come off it"
+    body_site: null
+    drug: "sertraline"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_021:m11]
+    only_in_ehr: false
+  - id: f57
+    date: "2026-08-03"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Visit with Dr. Park for low mood: recurrent major depression, moderate; restart sertraline, therapy referral, cut back alcohol, follow up in four weeks"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F33.1"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_023:m7]
+    only_in_ehr: false
+  - id: f58
+    date: "2026-08-03"
+    about: patient
+    who: null
+    kind: measurement
+    description: "PHQ-9 score 14"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "44261-6"
+    value: 14
+    unit: "{score}"
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_023:m7]
+    only_in_ehr: false
+  - id: f59
+    date: "2026-08-03"
+    about: patient
+    who: null
+    kind: measurement
+    description: "GAD-7 score 13"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "70274-6"
+    value: 13
+    unit: "{score}"
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f60
+    date: "2026-08-04"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Restarted sertraline 50 mg daily (prescribed Aug 3, first dose Aug 4)"
+    body_site: null
+    drug: "sertraline"
+    dose: "50 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_023:m7, conv_p5_027:m5, conv_p5_028:m6, conv_p5_029:m4]
+    only_in_ehr: false
+  - id: f61
+    date: "2026-08-12"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Started weekly therapy again (Wednesday evenings) in August after Dr. Park's referral"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_029:m4]
+    only_in_ehr: false
+  - id: f62
+    date: "2026-08-09"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Sore spot on the inside of the left shin, lower third, since the Sunday run; worse each run (first says right, corrects to left)"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: "M79.662"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_025:m14, conv_p5_025:m17, conv_p5_028:m2]
+    only_in_ehr: false
+  - id: f63
+    date: "2026-08-15"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Urgent care visit for left shin pain: X-ray negative, told shin splints vs early stress injury, see sports medicine"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: "M79.662"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_027:m2, conv_p5_028:m4]
+    only_in_ehr: false
+  - id: f64
+    date: "2026-08-15"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Urgent care prescribed tramadol 50 mg every 6 hours as needed for pain (12 tablets); interacts with sertraline (serotonin syndrome and seizure risk)"
+    body_site: null
+    drug: "tramadol"
+    dose: "50 mg every 6 hours as needed"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_027:m7, conv_p5_028:m8]
+    only_in_ehr: false
+  - id: f65
+    date: "2026-08-15"
+    about: patient
+    who: null
+    kind: other
+    description: "Did not list sertraline at urgent care intake (had only restarted it 11 days earlier and said she takes no meds); the pharmacist later faxed urgent care a note"
+    body_site: null
+    drug: "sertraline"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_027:m5]
+    only_in_ehr: false
+  - id: f66
+    date: "2026-08-15"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Took one tramadol 50 mg at bedtime after the pharmacist's counselling"
+    body_site: null
+    drug: "tramadol"
+    dose: "50 mg once"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_028:m8]
+    only_in_ehr: false
+  - id: f67
+    date: "2026-08-15"
+    about: patient
+    who: null
+    kind: side_effect
+    description: "After the tramadol: jittery, sweaty, nauseous, heart racing, could not sleep; settled by morning"
+    body_site: null
+    drug: "tramadol"
+    dose: null
+    icd10: "T40.425A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_028:m8]
+    only_in_ehr: false
+  - id: f68
+    date: "2026-08-16"
+    about: patient
+    who: null
+    kind: medication_stop
+    description: "Stopped tramadol after that one dose; the remaining tablets are in a drawer (record still lists it as active)"
+    body_site: null
+    drug: "tramadol"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: [m8]
+    said_in: [conv_p5_028:m8]
+    only_in_ehr: false
+  - id: f69
+    date: "2026-08-16"
+    about: patient
+    who: null
+    kind: medication_start
+    description: "Switched to acetaminophen (Tylenol), two extra-strength tablets when the shin aches"
+    body_site: null
+    drug: "acetaminophen"
+    dose: "1000 mg (2 x 500 mg) as needed"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_028:m6]
+    only_in_ehr: false
+  - id: f70
+    date: "2026-08-01"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Usually takes ibuprofen (Advil) after long runs; has not since the shin started"
+    body_site: null
+    drug: "ibuprofen"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_028:m6]
+    only_in_ehr: false
+  - id: f71
+    date: "2026-08-21"
+    about: patient
+    who: null
+    kind: injury
+    description: "Sports medicine (Aug 20) and MRI (Aug 21): grade 2 bone stress reaction of the left posteromedial tibia, no fracture line; no running for about 3-4 weeks, pool running and bike OK, avoid NSAIDs"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: "M84.362A"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_029:m2]
+    only_in_ehr: false
+  - id: f72
+    date: "2026-08-20"
+    about: patient
+    who: null
+    kind: measurement
+    description: "25-hydroxyvitamin D 29 ng/mL at sports medicine"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "62292-8"
+    value: 29
+    unit: "ng/mL"
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f73
+    date: "2026-08-24"
+    about: hypothetical
+    who: null
+    kind: injury
+    description: "If the stress reaction turned into a full stress fracture, would the marathon be off?"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_029:m6]
+    only_in_ehr: false
+  - id: f74
+    date: "2026-08-31"
+    about: patient
+    who: null
+    kind: measurement
+    description: "PHQ-9 score 10 at four-week telehealth follow-up"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "44261-6"
+    value: 10
+    unit: "{score}"
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f75
+    date: "2026-09-01"
+    about: patient
+    who: null
+    kind: dose_change
+    description: "Sertraline increased back to 100 mg daily (prescribed Aug 31, started Sept 1)"
+    body_site: null
+    drug: "sertraline"
+    dose: "100 mg daily"
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_034:m9, conv_p5_035:m4]
+    only_in_ehr: false
+  - id: f76
+    date: "2026-09-03"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Jaw pain; her dentist says she clenches/grinds at night and recommends a night guard (about $500)"
+    body_site: "jaw"
+    drug: null
+    dose: null
+    icd10: "G47.63"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_bruxism_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_032:m12]
+    only_in_ehr: false
+  - id: f77
+    date: "2026-09-10"
+    about: patient
+    who: null
+    kind: care_contact
+    description: "Sports medicine follow-up: shin non-tender, cleared for a walk-run return, build slowly"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_035:m2]
+    only_in_ehr: false
+  - id: f78
+    date: "2026-09-14"
+    about: other
+    who: "mother Denise"
+    kind: care_contact
+    description: "Mother has her right total hip replacement in Milwaukee"
+    body_site: "right hip"
+    drug: null
+    dose: null
+    icd10: "M16.11"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_031:m1, conv_p5_033:m1]
+    only_in_ehr: false
+  - id: f79
+    date: "2026-09-15"
+    about: other
+    who: "mother Denise"
+    kind: condition
+    description: "Mother confused and agitated the night after surgery (post-operative delirium), better within days"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "F05"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_033:m1]
+    only_in_ehr: false
+  - id: f80
+    date: "2026-09-21"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Head cold: sore throat, congestion, cough"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "J06.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cold_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_034:m1, conv_p5_035:m2]
+    only_in_ehr: false
+  - id: f81
+    date: "2026-09-23"
+    about: patient
+    who: null
+    kind: medication_taking
+    description: "Took Tylenol and pseudoephedrine (behind-the-counter Sudafed) for the cold instead of DayQuil, after reading that dextromethorphan interacts with sertraline"
+    body_site: null
+    drug: "acetaminophen; pseudoephedrine"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cold_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_034:m11]
+    only_in_ehr: false
+  - id: f82
+    date: "2026-09-19"
+    about: other
+    who: "partner Sam"
+    kind: symptom
+    description: "Sam brought a cold home from school (his third of the term)"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: "J06.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_034:m1]
+    only_in_ehr: false
+  - id: f83
+    date: "2026-09-29"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Cold finally gone"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_cold_2026
+    resolves_episode: true
+    contradicts_ehr: []
+    said_in: [conv_p5_035:m2]
+    only_in_ehr: false
+  - id: f84
+    date: "2026-09-27"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Ran 14 miles slowly on Sunday with no shin pain (cold by then just congestion), after about two and a half weeks of walk-run and pool running"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_035:m2]
+    only_in_ehr: false
+  - id: f85
+    date: "2026-10-01"
+    about: patient
+    who: null
+    kind: mood
+    description: "Mood noticeably better; sleeping through most nights again"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_035:m4]
+    only_in_ehr: false
+  - id: f86
+    date: "2026-10-01"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Marathon goal revised from sub-3:40 to finishing healthy around 4:00"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_035:m6]
+    only_in_ehr: false
+  - id: f87
+    date: "2026-09-27"
+    about: other
+    who: "college friend Priya"
+    kind: medication_start
+    description: "Priya has postpartum anxiety and has just started Lexapro (escitalopram)"
+    body_site: null
+    drug: "escitalopram"
+    dose: null
+    icd10: "F41.9"
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_036:m1]
+    only_in_ehr: false
+  - id: f88
+    date: "2026-10-05"
+    about: patient
+    who: null
+    kind: measurement
+    description: "PHQ-9 score 7 at telehealth follow-up; continue sertraline 100 mg"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: "44261-6"
+    value: 7
+    unit: "{score}"
+    episode: e_mdd_relapse_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: []
+    only_in_ehr: true
+  - id: f89
+    date: "2026-10-06"
+    about: other
+    who: "manager Corinne"
+    kind: care_contact
+    description: "Her manager is out on medical leave for a planned surgery for about six weeks"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_037:m1]
+    only_in_ehr: false
+  - id: f90
+    date: "2026-10-11"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Finished the 2026 Chicago Marathon in 4:03"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_038:m1]
+    only_in_ehr: false
+  - id: f91
+    date: "2026-10-11"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Shin did not hurt at all during or after the marathon; she considers it done"
+    body_site: "left shin (tibia)"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: true
+    contradicts_ehr: [c9, c10]
+    said_in: [conv_p5_038:m3]
+    only_in_ehr: false
+  - id: f92
+    date: "2026-10-11"
+    about: patient
+    who: null
+    kind: symptom
+    description: "Mentions in passing that the IT band 'didn't make a peep' and she had forgotten about it (vague resolution)"
+    body_site: "right knee (lateral)"
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_itb_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_038:m3]
+    only_in_ehr: false
+  - id: f93
+    date: "2026-10-11"
+    about: patient
+    who: null
+    kind: other
+    description: "Alcohol: about four beers at the post-race party (sharing group: substance use)"
+    body_site: null
+    drug: "alcohol"
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: null
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_038:m5]
+    only_in_ehr: false
+  - id: f94
+    date: "2026-08-08"
+    about: patient
+    who: null
+    kind: exercise
+    description: "Running about 40-45 miles a week in the month before the shin pain"
+    body_site: null
+    drug: null
+    dose: null
+    icd10: null
+    loinc: null
+    value: null
+    unit: null
+    episode: e_shin_2026
+    resolves_episode: false
+    contradicts_ehr: []
+    said_in: [conv_p5_028:m16]
+    only_in_ehr: false

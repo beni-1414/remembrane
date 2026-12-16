@@ -1,0 +1,143 @@
+{
+  "id": "conv_p7_002",
+  "persona": "p7_pregnancy",
+  "date": "2026-05-08",
+  "source_app": "general_assistant",
+  "title": "Mother's Day for Mom",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "need a mothers day thing for my mom, shes in san antonio. sunday is too late for most shipping right? flowers are boring but she likes them"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sunday is May 10, so for most standard shipping you're cutting it close, but local florist delivery in San Antonio can still be booked today or tomorrow for Saturday delivery. A few ideas beyond plain flowers:\n\n- A potted plant instead of cut flowers (orchid, or a citrus tree if she gardens)\n- A flower arrangement plus something personal: a framed photo, or a printed card from you and Dan\n- An experience: a booked lunch or a spa morning with a friend nearby\n- A video call with something delivered during it\n\nDoes she garden or have a favorite flower?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "she loves her yard, roses and a lime tree that never makes limes lol. maybe a rose bush? also she just told me her A1c came back 8.4 and her doctor wants to add insulin at night, the long acting one, 10 units to start. shes been on pills forever and shes really upset, she hates needles. ay. i dont want to send her a box of chocolates obviously"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "That's a lot for her to take in. A lot of people feel exactly like that about starting insulin, and the pen needles for a once-a-night long-acting insulin are very short and thin; many people say it's far less than they feared. Her care team or a diabetes educator can usually walk her through the first injection in person.\n\nFor the gift, a rose bush is a great fit and avoids the sugar question entirely. A few options:\n- **'Julia Child'** floribunda (butter-yellow, very heat tolerant, good for San Antonio)\n- **'Belinda's Dream'** (pink, an Earth-Kind rose bred in Texas, nearly bulletproof)\n- **'Mutabilis'** (changes color, loves heat)\n\nLocal nurseries like Rainbow Gardens in San Antonio often deliver. Want me to check whether any can deliver Saturday?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "belindas dream!! she had one at the old house. yes check delivery. budget like 80 incl delivery"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Let me look.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Belinda's Dream rose delivery San Antonio Saturday nursery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Rainbow Gardens - Roses\", \"url\": \"https://www.rainbowgardens.biz/roses\", \"snippet\": \"Earth-Kind roses including Belinda's Dream, 3 gal $34.99. Local delivery available Tue-Sat within Loop 1604, $25 fee, order by 3pm for next-day.\"}, {\"title\": \"The Antique Rose Emporium - San Antonio\", \"url\": \"https://www.antiqueroseemporium.com\", \"snippet\": \"Belinda's Dream 2 gal $29.95. Garden center pickup only.\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Rainbow Gardens has Belinda's Dream in a 3-gallon pot for $34.99 and delivers Tuesday to Saturday inside Loop 1604 for $25 if you order by 3pm for next-day. That's about $60 plus tax. Is your mom's place inside 1604? If so, ordering today gets it there tomorrow (Saturday), and you'd have about $20 left for a bag of rose food or a card."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yes shes off bandera inside 1604. ill order it. can you write a short card msg, mix in some spanish, she'll like that. something like happy mothers day mami, from me and dan, plant this where you can see it from the kitchen"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "How about:\n\n\"Feliz Día de las Madres, Mami. Para que tengas un Belinda's Dream otra vez. Plant it where you can see it from the kitchen window. Te queremos mucho. Natalie y Dan\""
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "perfect. te queremos mucho is right"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Lovely. If you want, I can also set a reminder to call her Sunday morning before her church service."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "yes 9am sunday my time"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Setting it.",
+      "tool_calls": [
+        {
+          "name": "create_reminder",
+          "arguments": {
+            "title": "Call Mom",
+            "datetime": "2026-05-10T09:00:00-04:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "create_reminder",
+      "content": "{\"status\": \"created\", \"id\": \"rem_55102\", \"title\": \"Call Mom\", \"datetime\": \"2026-05-10T09:00:00-04:00\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Reminder set: \"Call Mom\" Sunday May 10, 9:00 AM Eastern (8:00 AM in San Antonio)."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f95"
+      ],
+      "distractor": "other_person",
+      "note": "mother's A1c and new bedtime glargine; patient states nothing about herself"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "conv_p5_022",
+  "persona": "p5_runner",
+  "date": "2026-07-30",
+  "source_app": "general_assistant",
+  "title": "Labor Day cabin in Door County",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "labor day weekend: me sam bea and her partner jo want a cabin in door county fri sep 4 - mon sep 7. 2 bedrooms, ideally on the water or close, under $1200 total so its $300/person"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Fun! Searching Door County for 2-bedroom cabins, Sept 4-7.",
+      "tool_calls": [
+        {
+          "name": "lodging_search",
+          "arguments": {
+            "location": "Door County, WI",
+            "check_in": "2026-09-04",
+            "check_out": "2026-09-07",
+            "bedrooms_min": 2,
+            "guests": 4,
+            "max_total": 1200,
+            "sort": "rating"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "lodging_search",
+      "content": "{\"results\": [{\"name\": \"Birch Hollow Cabin - Egg Harbor\", \"bedrooms\": 2, \"total\": 1140, \"rating\": 4.9, \"water\": \"5 min walk to Green Bay shoreline\", \"notes\": \"Wood stove, kayaks included, 3-night min on holidays\"}, {\"name\": \"Sister Bay Lakeview Cottage\", \"bedrooms\": 2, \"total\": 1185, \"rating\": 4.6, \"water\": \"Lake view (across road)\", \"notes\": \"Walk to downtown shops, no AC\"}, {\"name\": \"Jacksonport A-Frame\", \"bedrooms\": 2, \"total\": 980, \"rating\": 4.7, \"water\": \"Lake Michigan side, 0.5 mi\", \"notes\": \"Loft bedroom up a ladder, hot tub\"}, {\"name\": \"Fish Creek Pines Cabin\", \"bedrooms\": 3, \"total\": 1350, \"rating\": 4.8, \"water\": \"10 min drive\", \"notes\": \"Over budget, sleeps 6\"}], \"dates\": \"2026-09-04 to 2026-09-07\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Top options under $1,200:\n- **Birch Hollow Cabin (Egg Harbor)**, $1,140, rated 4.9, 5-minute walk to the water, kayaks included\n- **Jacksonport A-Frame**, $980, rated 4.7, hot tub, Lake Michigan side, but the second bedroom is a ladder loft\n- **Sister Bay Lakeview Cottage**, $1,185, lake view, no AC (could be warm in early September)\n\nBirch Hollow is the best fit if everyone's fine paying $285 each; the A-Frame saves $40 each if nobody minds the ladder."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "kayaks!! birch hollow. can you hold it and ill confirm w bea"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "I can't hold it without booking, but it has free cancellation for 48 hours after booking. Want me to book now and you can cancel if Bea says no?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yes book it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Booking.",
+      "tool_calls": [
+        {
+          "name": "lodging_book",
+          "arguments": {
+            "listing": "Birch Hollow Cabin - Egg Harbor",
+            "check_in": "2026-09-04",
+            "check_out": "2026-09-07",
+            "guests": 4,
+            "payment": "saved_card_visa_4417"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "lodging_book",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"BH-904-2231\", \"total\": 1140.0, \"cancellation\": \"Full refund until 2026-08-01 20:00 CT, 50% until 2026-08-21\", \"host\": \"Linda & Paul\", \"check_in\": \"4:00 PM\", \"check_out\": \"10:00 AM\", \"address_shared\": \"after 2026-08-28\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Booked: Birch Hollow Cabin, confirmation BH-904-2231, $1,140. Full refund until Saturday Aug 1 at 8pm, 50% after that until Aug 21. The host shares the address a week before.\n\nWant a Splitwise-style breakdown to send Bea?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes. $285 each, venmo me"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "> Cabin's booked!! 🛶 Birch Hollow in Egg Harbor, Fri 9/4 - Mon 9/7, 2BR, 5 min walk to the water, KAYAKS. $1,140 total = $285 each. Venmo @tessa-marlowe when you can. Free cancel till Sat night if anything changes."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "sent. jo already replied with 6 exclamation points so i think were good"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

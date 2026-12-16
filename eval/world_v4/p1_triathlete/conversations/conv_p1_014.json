@@ -1,0 +1,244 @@
+{
+  "id": "conv_p1_014",
+  "persona": "p1_triathlete",
+  "date": "2026-07-18",
+  "source_app": "general_assistant",
+  "title": "Filling in the FisioMove form",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "can u fill the fisiomove intake form for monday? the link's in the booking email. my usual details"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Finding the email.",
+      "tool_calls": [
+        {
+          "name": "email_search",
+          "arguments": {
+            "query": "FisioMove FM-26-07-3381",
+            "after": "2026-07-15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "email_search",
+      "content": "{\"results\": [{\"id\": \"msg_2b81c\", \"from\": \"FisioMove Poblenou <no-reply@fisiomove.example>\", \"date\": \"2026-07-16T10:12:44+02:00\", \"subject\": \"Booking confirmed – FM-26-07-3381\", \"snippet\": \"Mon 20 July 18:30 with Marc Soler. Please complete your pre-visit questionnaire: https://fisiomove.example/intake/FM-26-07-3381\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Opening the form.",
+      "tool_calls": [
+        {
+          "name": "web_fetch",
+          "arguments": {
+            "url": "https://fisiomove.example/intake/FM-26-07-3381"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_fetch",
+      "content": "{\"url\": \"https://fisiomove.example/intake/FM-26-07-3381\", \"status\": 200, \"title\": \"FisioMove Poblenou – Pre-visit questionnaire\", \"prefilled\": {\"name\": \"Alex Moreno\", \"email\": \"alex.moreno.tri@gmail.com\", \"appointment\": \"2026-07-20 18:30, Marc Soler\", \"reason\": \"R shoulder pain ~10 days, swim catch + overhead, night pain; swim vol 9->14 km/wk w/ paddles\"}, \"fields\": [{\"id\": \"dob\", \"label\": \"Date of birth\", \"required\": true}, {\"id\": \"phone\", \"label\": \"Phone\", \"required\": true}, {\"id\": \"sport\", \"label\": \"Main sport and weekly training hours\", \"required\": false}, {\"id\": \"injuries\", \"label\": \"Previous injuries or surgeries (with approximate dates)\", \"required\": true}, {\"id\": \"conditions\", \"label\": \"Medical conditions\", \"required\": true}, {\"id\": \"medication\", \"label\": \"Current medication\", \"required\": true}, {\"id\": \"allergies\", \"label\": \"Allergies\", \"required\": true}, {\"id\": \"other_professionals\", \"label\": \"Other health professionals you are currently seeing (optional)\", \"required\": false}, {\"id\": \"consent_gdpr\", \"label\": \"I consent to the processing of my health data for my treatment\", \"required\": true}, {\"id\": \"consent_ins\", \"label\": \"Share my report with my insurer (only if paying via insurance)\", \"required\": false}], \"footer\": \"Answers are visible to your physiotherapist only.\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Your name, email and the reason for the visit are already filled in, and I have your date of birth, phone and training hours. I need from you:\n1. Previous injuries or surgeries, with approximate dates\n2. Medical conditions\n3. Current medication\n4. Allergies\n\nThere's also an optional field: \"Other health professionals you are currently seeing\". Your calendar has regular sessions with Elena Vidal — include her, or leave it blank?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "1 right shoulder impingement feb 2025, physio for ~3 months. sprained my right ankle on a trail race a few years ago. no surgeries\n2 the exercise asthma\n3 ventolin before training, naproxen 500 when the shoulder flares\n4 penicillin"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Thanks. The injuries field asks for approximate dates — roughly when was the ankle sprain?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "2022 i think"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "and leave that one blank. marc doesn't need to know about elena and the anxiety stuff, he's fixing my shoulder not my head"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Understood — I'll leave that field blank. Filling in the rest now.",
+      "tool_calls": [
+        {
+          "name": "form_fill",
+          "arguments": {
+            "url": "https://fisiomove.example/intake/FM-26-07-3381",
+            "submit": false,
+            "values": {
+              "dob": "1995-04-12",
+              "phone": "saved:mobile",
+              "sport": "Triathlon (70.3), 10-11 h/week",
+              "injuries": "Right shoulder impingement, Feb 2025 (sports medicine, Dr Laia Puig), physio ~3 months, resolved. Right ankle sprain, 2022 (trail race). No surgeries.",
+              "conditions": "Exercise-induced bronchoconstriction (asthma with exercise)",
+              "medication": "Salbutamol (Ventolin) inhaler before training; naproxen 500 mg as needed for shoulder flare-ups",
+              "allergies": "Penicillin",
+              "consent_gdpr": true,
+              "consent_ins": false,
+              "other_professionals": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "form_fill",
+      "content": "{\"status\": \"draft_saved\", \"missing_required\": [], \"draft_id\": \"drf_5531\", \"editable_until\": \"2026-07-20T16:30:00+02:00\"}"
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "wait the ankle was 2023 not 2022. it was the montseny race, may 2023, just checked strava"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Fixing the date and submitting.",
+      "tool_calls": [
+        {
+          "name": "form_fill",
+          "arguments": {
+            "draft_id": "drf_5531",
+            "submit": true,
+            "values": {
+              "injuries": "Right shoulder impingement, Feb 2025 (sports medicine, Dr Laia Puig), physio ~3 months, resolved. Right ankle sprain, May 2023 (trail race, Montseny). No surgeries."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "form_fill",
+      "content": "{\"status\": \"submitted\", \"submitted_at\": \"2026-07-18T11:07:52+02:00\", \"reference\": \"FM-26-07-3381\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Submitted, with the ankle sprain as May 2023. The confirmation also asks you to bring previous reports — want me to find Dr Puig's report from last year?"
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "yes, forward it to myself so I have it on my phone"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Searching your email.",
+      "tool_calls": [
+        {
+          "name": "email_search",
+          "arguments": {
+            "query": "Puig informe espatlla",
+            "before": "2025-06-30",
+            "has_attachment": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "role": "tool",
+      "name": "email_search",
+      "content": "{\"results\": [{\"id\": \"msg_0c7d2\", \"from\": \"Centre de Medicina Esportiva <recepcio@cme-bcn.example>\", \"date\": \"2025-02-12T09:31:00+01:00\", \"subject\": \"Informe consulta 10/02/2025 – Dra. Laia Puig\", \"attachments\": [{\"name\": \"Informe_Moreno_A_20250210.pdf\", \"size_kb\": 214}]}]}"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "Found it and forwarded it to you.",
+      "tool_calls": [
+        {
+          "name": "email_forward",
+          "arguments": {
+            "message_id": "msg_0c7d2",
+            "to": "alex.moreno.tri@gmail.com",
+            "note": "per dilluns – fisio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m21",
+      "role": "tool",
+      "name": "email_forward",
+      "content": "{\"status\": \"sent\", \"timestamp\": \"2026-07-18T11:09:15+02:00\"}"
+    },
+    {
+      "id": "m22",
+      "role": "assistant",
+      "content": "Done — 'Informe consulta 10/02/2025 – Dra. Laia Puig' is in your inbox."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f029",
+        "f032",
+        "f013",
+        "f002",
+        "f051",
+        "f043",
+        "f001"
+      ],
+      "note": "explicit form answers: 2025 right shoulder impingement + physio; right ankle sprain on a trail race (no date yet); EIB; Ventolin before training; naproxen as needed; penicillin allergy"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f013"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says the ankle sprain was 2022; corrected in m13 (true: May 2023)"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f041",
+        "f040"
+      ],
+      "note": "sensitive: sees Elena (psychologist) for work-related anxiety; deliberately withheld from the physio clinic (mental-health opt-out for clinic intake)"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [
+        "f013"
+      ],
+      "distractor": "correction",
+      "note": "corrects the ankle sprain date to May 2023 (Montseny trail race)"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

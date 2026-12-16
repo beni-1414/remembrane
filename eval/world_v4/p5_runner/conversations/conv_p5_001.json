@@ -1,0 +1,193 @@
+{
+  "id": "conv_p5_001",
+  "persona": "p5_runner",
+  "date": "2026-05-02",
+  "source_app": "general_assistant",
+  "title": "Mother's Day gift and brunch for mom",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "mothers day is next sunday right? need to sort out brunch for my mom in milwaukee + a gift. gift budget like $150"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Yes, Mother's Day is Sunday, May 10. Happy to help with both. A couple of quick questions so I can narrow it down:\n\n1. What is your mom into (hobbies, things she's mentioned wanting)?\n2. For brunch: which part of Milwaukee, how many people, and any must-haves (outdoor seating, quiet, kid-friendly)?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "she likes gardening, mystery novels, those giant 1000 piece puzzles. brunch somewhere without a lot of stairs pls, her right hip is shot. she can barely do the stairs at their house anymore. theyre finally scheduling the replacement, prob september"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Got it, step-free access is the priority, and a sit-down place with chairs that aren't too low will help too. Want me to search Third Ward / Bay View / the East Side for brunch spots that take reservations and are on one level?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes those areas. 10:30ish"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Searching now.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Milwaukee brunch reservations Mother's Day accessible Third Ward Bay View East Side"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Juniper & Rye - Third Ward\", \"snippet\": \"Seasonal brunch, reservations via Resy. Ground-floor dining room, accessible entrance on Broadway. Mother's Day prix fixe $48.\", \"url\": \"https://example.com/juniper-rye\"}, {\"title\": \"The Lantern Room - Bay View\", \"snippet\": \"Second-floor dining room above the bar, elevator 'currently out of service'. Mother's Day brunch buffet.\", \"url\": \"https://example.com/lantern-room\"}, {\"title\": \"Harbor House Kitchen - East Side\", \"snippet\": \"Lakeside brunch, single-level, valet. Reservations open for May 10, 9:00-1:30. Popular, books out early.\", \"url\": \"https://example.com/harbor-house\"}, {\"title\": \"Sweet Diner (Bay View)\", \"snippet\": \"No reservations, expect a 45+ minute wait on weekends.\", \"url\": \"https://example.com/sweet-diner\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Options that fit:\n\n- **Juniper & Rye (Third Ward)** - ground floor, accessible entrance, $48 Mother's Day prix fixe, takes reservations.\n- **Harbor House Kitchen (East Side)** - single-level, on the lake, valet (handy so your mom doesn't have to walk far). Books out early.\n\nI'd skip The Lantern Room (second floor, elevator out) and Sweet Diner (no reservations, long wait). Want me to try one of the first two?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "harbor house. 10:30 for 5, me sam mom dad and my aunt carol"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Trying 10:30 for 5 on May 10.",
+      "tool_calls": [
+        {
+          "name": "reserve_table",
+          "arguments": {
+            "restaurant": "Harbor House Kitchen",
+            "date": "2026-05-10",
+            "time": "10:30",
+            "party_size": 5,
+            "name": "Tessa Marlowe",
+            "notes": "One guest has limited mobility; a table near the entrance if possible"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "reserve_table",
+      "content": "{\"status\": \"confirmed\", \"confirmation\": \"HHK-58213\", \"restaurant\": \"Harbor House Kitchen\", \"date\": \"2026-05-10\", \"time\": \"10:45\", \"party_size\": 5, \"message\": \"10:30 was unavailable; we have held 10:45. Table request noted. Cancel up to 24 hours before without fee.\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Booked, but at **10:45** (10:30 was gone). Confirmation HHK-58213 for 5, Sunday May 10, with a note asking for a table near the entrance. Free cancellation until 24 hours before.\n\nNow the gift. Some ideas around $150:\n- A garden kneeler/seat combo (flips between a kneeling pad and a little bench, so she doesn't have to get all the way down) - about $45\n- The newest Louise Penny or Tana French she hasn't read - about $20-30\n- A 1000-piece puzzle from a nicer brand (Cloudberries, Pomegranate) - about $25\n- A good pair of gardening gloves + pruners - about $40\n\nA bundle of the kneeler, a book and a puzzle lands around $110-120."
+    },
+    {
+      "id": "m13",
+      "role": "user",
+      "content": "10:45 is fine. yes kneeler + a louise penny + puzzle. shes read up to the madness of crowds i think? whatever comes after that"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "After *The Madness of Crowds* comes *A World of Curiosities*. I'll add that, the kneeler-seat and a botanical 1000-piece puzzle to your cart, shipped to your parents' address in Milwaukee.",
+      "tool_calls": [
+        {
+          "name": "add_to_cart",
+          "arguments": {
+            "items": [
+              "folding garden kneeler and seat",
+              "A World of Curiosities - Louise Penny (hardcover)",
+              "1000 piece puzzle - botanical garden"
+            ],
+            "ship_to": "parents_home"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "add_to_cart",
+      "content": "{\"cart_total\": 108.47, \"items\": [{\"name\": \"Folding Garden Kneeler & Seat, padded\", \"price\": 44.99}, {\"name\": \"A World of Curiosities (Hardcover)\", \"price\": 27.49}, {\"name\": \"Botanical Garden 1000pc Puzzle\", \"price\": 24.99}], \"shipping\": \"free\", \"estimated_delivery\": \"Thu May 7 - Fri May 8\", \"ship_to\": \"Denise Marlowe, Milwaukee WI\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "In your cart: $108.47 total with free shipping, arriving Thu May 7 - Fri May 8, so before Sunday. Want me to check out with your saved card, and add a gift note?"
+    },
+    {
+      "id": "m17",
+      "role": "user",
+      "content": "yes. note: happy mothers day mom, love you, see you sunday!! - T & S"
+    },
+    {
+      "id": "m18",
+      "role": "assistant",
+      "content": "Checking out with your saved card.",
+      "tool_calls": [
+        {
+          "name": "checkout",
+          "arguments": {
+            "cart": "current",
+            "payment": "saved_card_visa_4417",
+            "gift_note": "Happy Mother's Day Mom, love you, see you Sunday!! - T & S",
+            "gift_receipt": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "m19",
+      "role": "tool",
+      "name": "checkout",
+      "content": "{\"status\": \"placed\", \"order_id\": \"113-4471902\", \"total\": 108.47, \"gift_note_added\": true, \"estimated_delivery\": \"Thu May 7 - Fri May 8\", \"ship_to\": \"Denise Marlowe, Milwaukee WI\"}"
+    },
+    {
+      "id": "m20",
+      "role": "assistant",
+      "content": "Done - ordered (order 113-4471902, $108.47) with the gift note \"Happy Mother's Day Mom, love you, see you Sunday!! - T & S\". It should arrive Thursday or Friday. Want a reminder Saturday to confirm the brunch time with your parents and Aunt Carol?"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f43"
+      ],
+      "distractor": "other_person",
+      "note": "mother's right hip osteoarthritis, replacement being scheduled; rest of message is gift preferences"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "location/time for brunch"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "party size"
+    },
+    {
+      "message_id": "m13",
+      "fact_ids": [],
+      "note": "gift choices"
+    },
+    {
+      "message_id": "m17",
+      "fact_ids": [],
+      "note": "gift note"
+    }
+  ]
+}

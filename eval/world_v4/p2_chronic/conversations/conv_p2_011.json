@@ -1,0 +1,59 @@
+{
+  "id": "conv_p2_011",
+  "persona": "p2_chronic",
+  "date": "2026-07-17",
+  "source_app": "general_assistant",
+  "title": "Does Medicare cover nursing homes?",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "question about Medicare. if I ever ended up needing a nursing home long term like my mom did at the end, would Medicare pay for it? she had dementia and it was $9,400 a month at Heritage Oaks and it ate through every penny of her savings. we were maybe 2 months from having to apply for Medicaid when she passed"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Unfortunately, generally no. Medicare covers **skilled nursing facility** care only for short-term rehab: up to 100 days per benefit period, after a qualifying 3-day inpatient hospital stay, with full coverage for days 1-20 and a daily copay for days 21-100. It does **not** cover long-term **custodial care** (help with bathing, dressing, eating), which is what most long-term nursing home residents need.\n\nLong-term custodial care is usually paid by:\n- personal savings,\n- long-term care insurance,\n- **Medicaid**, once assets are spent down to Ohio's limits (with protections for a spouse still at home).\n\nI'm sorry about your mom. What you went through, watching savings drain month by month, is a very common and painful story."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "is long term care insurance even worth it at 64"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "It can be, but it depends on your situation. Things to weigh:\n\n- **Cost:** premiums at 64 are higher than at 55, and traditional policies can raise premiums later.\n- **Health underwriting:** conditions like diabetes can affect eligibility or price, so it's worth getting quotes sooner rather than later.\n- **Hybrid policies** (life insurance or annuity with a long-term care rider) avoid the 'use it or lose it' problem.\n- **Your assets:** people with very modest savings often rely on Medicaid; people with large assets may self-insure. The middle is where LTC insurance helps most.\n\nA fee-only planner or your advisor can run the numbers for you and Ray together."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok I'll ask our guy Greg at the bank, he does our IRAs"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Good idea. Bring a list of your monthly income, savings and any existing policies, and ask him to compare a traditional LTC policy, a hybrid policy, and setting aside your own fund."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f57",
+        "f95"
+      ],
+      "note": "hypothetical future nursing-home need (f57); mother's dementia and nursing-home costs are another person's (f95)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

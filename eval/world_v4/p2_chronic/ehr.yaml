@@ -1,0 +1,193 @@
+# Clinical record for Dolores Grant as her primary care practice holds it
+# (Marion Family Medicine, Dr. Linda Okafor, Marion, OH), with outside results and notices it has received.
+# Entries dated inside the world window (2026-06-01 .. 2026-11-02) were added on that date.
+# The record is incomplete and partly out of date on purpose: see notes.
+
+conditions:
+  - {id: c1, display: "Type 2 diabetes mellitus without complications", icd10: "E11.9", snomed: "44054006",
+     onset: "2014-09-10", status: active, source: "primary care"}
+  - {id: c2, display: "Essential (primary) hypertension", icd10: "I10", snomed: "59621000",
+     onset: "2011-03-02", status: active, source: "primary care"}
+  - {id: c3, display: "Hyperlipidemia, unspecified", icd10: "E78.5", snomed: "55822004",
+     onset: "2015-01-15", status: active, source: "primary care"}
+  - {id: c4, display: "Primary osteoarthritis of both knees (left worse than right)", icd10: "M17.0",
+     snomed: "239873007", onset: "2019-03-12", status: active, source: "primary care"}
+  - {id: c5, display: "Obesity, class 1; BMI 34.0-34.9, adult", icd10: "E66.811; Z68.34", snomed: "414916001",
+     onset: "2018-06-01", status: active, source: "primary care"}
+  - {id: c6, display: "Plantar fasciitis, right foot", icd10: "M72.2", snomed: "202882003",
+     onset: "2022-04-20", status: resolved, source: "primary care"}
+  - {id: c7, display: "Calculus of gallbladder with chronic cholecystitis (laparoscopic cholecystectomy 2009-08-12)",
+     icd10: "K80.10", snomed: null, onset: "2009-07-02", status: resolved, source: "Marion General Hospital"}
+  - {id: c8, display: "Hyponatremia (on hydrochlorothiazide)", icd10: "E87.1", snomed: "89627008",
+     onset: "2024-01-23", status: resolved, source: "primary care"}
+  - {id: c9, display: "Bilateral ankle edema (attributed to amlodipine)", icd10: "R60.0", snomed: null,
+     onset: "2026-03-20", status: resolved, source: "primary care"}
+  - {id: c10, display: "Bereavement (mother died 2024-09); low mood, PHQ-9 9; referred to hospice bereavement group",
+     icd10: "Z63.4", snomed: null, onset: "2026-02-10", status: active, source: "primary care"}
+
+medications:
+  # --- current list as the practice shows it
+  - {id: m1, drug: "metformin hydrochloride 1000 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth twice daily with meals", authored_on: "2016-03-15", status: active,
+     prescriber: "Dr. Linda Okafor", source: "primary care",
+     note: "last renewed 2025-11-03 (90-day supply, 3 refills)"}
+  - {id: m2, drug: "lisinopril 20 MG Oral Tablet", rxcui: "314077",
+     sig: "1 tablet by mouth once daily", authored_on: "2026-05-14", status: active,
+     prescriber: "Dr. Linda Okafor", source: "primary care"}
+  - {id: m4, drug: "atorvastatin 40 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth at bedtime", authored_on: "2026-01-20", status: active,
+     prescriber: "Dr. Linda Okafor", source: "primary care"}
+  - {id: m8, drug: "0.5 ML semaglutide 2 MG/ML Auto-Injector [Wegovy]", rxcui: null,
+     sig: "inject 1 mg subcutaneously once weekly", authored_on: "2026-07-02", status: active,
+     prescriber: "Megan Lutz, CNP", source: "Steadfast Health (outside prescriber; entered by practice from program notice)"}
+  - {id: m9, drug: "diclofenac sodium 10 MG/G Topical Gel", rxcui: null,
+     sig: "apply 4 g to affected knee up to 4 times daily as needed", authored_on: "2025-09-22", status: active,
+     prescriber: "Dr. Linda Okafor", source: "primary care"}
+  # --- history
+  - {id: m3, drug: "amlodipine 5 MG Oral Tablet", rxcui: "197361",
+     sig: "1 tablet by mouth once daily", authored_on: "2024-02-06", status: stopped,
+     prescriber: "Dr. Linda Okafor", source: "primary care", note: "stopped 2026-04-14: ankle edema"}
+  - {id: m5, drug: "glipizide 5 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth once daily before breakfast", authored_on: "2025-06-10", status: stopped,
+     prescriber: "Dr. Linda Okafor", source: "primary care",
+     note: "added for A1c 8.3 (2025-05); stopped 2026-04-06 when semaglutide started (hypoglycemia risk)"}
+  - {id: m6, drug: "0.5 ML semaglutide 0.5 MG/ML Auto-Injector [Wegovy]", rxcui: null,
+     sig: "inject 0.25 mg subcutaneously once weekly (weeks 1-4)", authored_on: "2026-04-03", status: completed,
+     prescriber: "Megan Lutz, CNP", source: "Steadfast Health (outside prescriber; entered by practice from program notice)"}
+  - {id: m7, drug: "0.5 ML semaglutide 1 MG/ML Auto-Injector [Wegovy]", rxcui: null,
+     sig: "inject 0.5 mg subcutaneously once weekly", authored_on: "2026-05-01", status: completed,
+     prescriber: "Megan Lutz, CNP", source: "Steadfast Health (outside prescriber; entered by practice from program notice)"}
+  - {id: m10, drug: "lisinopril 10 MG Oral Tablet", rxcui: "314076",
+     sig: "1 tablet by mouth once daily", authored_on: "2026-04-14", status: stopped,
+     prescriber: "Dr. Linda Okafor", source: "primary care",
+     note: "replaced amlodipine; increased to 20 mg 2026-05-14 (office BP 134/82)"}
+  - {id: m11, drug: "hydrochlorothiazide 25 MG Oral Tablet", rxcui: "310798",
+     sig: "1 tablet by mouth once daily", authored_on: "2011-03-02", status: stopped,
+     prescriber: "Dr. Linda Okafor", source: "primary care", note: "stopped 2024-02-06: sodium 131"}
+  - {id: m12, drug: "metformin hydrochloride 500 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth twice daily with meals", authored_on: "2014-09-10", status: stopped,
+     prescriber: "Dr. Linda Okafor", source: "primary care", note: "increased to 1000 mg twice daily 2016-03-15"}
+  - {id: m13, drug: "atorvastatin 20 MG Oral Tablet", rxcui: null,
+     sig: "1 tablet by mouth at bedtime", authored_on: "2015-01-20", status: stopped,
+     prescriber: "Dr. Linda Okafor", source: "primary care", note: "increased to 40 mg 2026-01-20 (LDL 121)"}
+  - {id: m14, drug: "naproxen 500 MG Oral Tablet", rxcui: "198013",
+     sig: "1 tablet by mouth twice daily with food as needed, up to 14 days", authored_on: "2022-04-20",
+     status: completed, prescriber: "Dr. Linda Okafor", source: "primary care", note: "for right plantar fasciitis"}
+
+allergies:
+  - {id: a1, substance: "Sulfamethoxazole", code: "10180", reaction: "hives and generalized rash", recorded: "1998-06-15",
+     status: active, source: "primary care"}
+
+observations:
+  # Hemoglobin A1c
+  - {id: o20, loinc: "4548-4", display: "Hemoglobin A1c", value: 8.4, unit: "%", date: "2014-09-10", source: "primary care"}
+  - {id: o21, loinc: "4548-4", display: "Hemoglobin A1c", value: 6.9, unit: "%", date: "2015-03-11", source: "primary care"}
+  - {id: o22, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.6, unit: "%", date: "2016-03-15", source: "primary care"}
+  - {id: o23, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.0, unit: "%", date: "2018-06-01", source: "primary care"}
+  - {id: o24, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.2, unit: "%", date: "2020-08-18", source: "primary care"}
+  - {id: o25, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.3, unit: "%", date: "2022-04-20", source: "primary care"}
+  - {id: o26, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.6, unit: "%", date: "2024-01-23", source: "primary care"}
+  - {id: o27, loinc: "4548-4", display: "Hemoglobin A1c", value: 8.3, unit: "%", date: "2025-05-28", source: "primary care"}
+  - {id: o28, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.4, unit: "%", date: "2025-11-03", source: "primary care"}
+  - {id: o1, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.9, unit: "%", date: "2026-02-10", source: "primary care"}
+  - {id: o2, loinc: "4548-4", display: "Hemoglobin A1c", value: 7.2, unit: "%", date: "2026-05-14", source: "primary care"}
+  - {id: o40, loinc: "4548-4", display: "Hemoglobin A1c", value: 6.6, unit: "%", date: "2026-08-18",
+     source: "Quest Diagnostics (ordered by Steadfast Health; copied to primary care 2026-08-19)"}
+  # Lipids
+  - {id: o29, loinc: "2093-3", display: "Cholesterol [Mass/volume] in Serum or Plasma", value: 248, unit: "mg/dL", date: "2015-01-15", source: "primary care"}
+  - {id: o30, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 162, unit: "mg/dL", date: "2015-01-15", source: "primary care"}
+  - {id: o31, loinc: "2085-9", display: "HDL cholesterol", value: 44, unit: "mg/dL", date: "2015-01-15", source: "primary care"}
+  - {id: o32, loinc: "2571-8", display: "Triglycerides", value: 210, unit: "mg/dL", date: "2015-01-15", source: "primary care"}
+  - {id: o33, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 94, unit: "mg/dL", date: "2016-03-15", source: "primary care"}
+  - {id: o34, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 98, unit: "mg/dL", date: "2020-08-18", source: "primary care"}
+  - {id: o35, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 108, unit: "mg/dL", date: "2024-01-23", source: "primary care"}
+  - {id: o36, loinc: "2093-3", display: "Cholesterol [Mass/volume] in Serum or Plasma", value: 205, unit: "mg/dL", date: "2026-01-13", source: "primary care"}
+  - {id: o37, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 121, unit: "mg/dL", date: "2026-01-13", source: "primary care"}
+  - {id: o38, loinc: "2085-9", display: "HDL cholesterol", value: 43, unit: "mg/dL", date: "2026-01-13", source: "primary care"}
+  - {id: o39, loinc: "2571-8", display: "Triglycerides", value: 205, unit: "mg/dL", date: "2026-01-13", source: "primary care"}
+  - {id: o7, loinc: "2093-3", display: "Cholesterol [Mass/volume] in Serum or Plasma", value: 172, unit: "mg/dL", date: "2026-05-14", source: "primary care"}
+  - {id: o8, loinc: "13457-7", display: "LDL cholesterol (calculated)", value: 88, unit: "mg/dL", date: "2026-05-14", source: "primary care"}
+  - {id: o9, loinc: "2085-9", display: "HDL cholesterol", value: 46, unit: "mg/dL", date: "2026-05-14", source: "primary care"}
+  - {id: o10, loinc: "2571-8", display: "Triglycerides", value: 190, unit: "mg/dL", date: "2026-05-14", source: "primary care"}
+  # Kidney function and electrolytes
+  - {id: o41, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.74, unit: "mg/dL", date: "2016-03-15", source: "primary care"}
+  - {id: o42, loinc: "62238-1", display: "eGFR (CKD-EPI 2009)", value: 92, unit: "mL/min/1.73m2", date: "2016-03-15", source: "primary care"}
+  - {id: o43, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.78, unit: "mg/dL", date: "2020-08-18", source: "primary care"}
+  - {id: o44, loinc: "62238-1", display: "eGFR (CKD-EPI 2009)", value: 84, unit: "mL/min/1.73m2", date: "2020-08-18", source: "primary care"}
+  - {id: o45, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.80, unit: "mg/dL", date: "2024-01-23", source: "primary care"}
+  - {id: o46, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 84, unit: "mL/min/1.73m2", date: "2024-01-23", source: "primary care"}
+  - {id: o47, loinc: "2951-2", display: "Sodium [Moles/volume] in Serum or Plasma", value: 131, unit: "mmol/L", date: "2024-01-23", source: "primary care"}
+  - {id: o48, loinc: "2951-2", display: "Sodium [Moles/volume] in Serum or Plasma", value: 138, unit: "mmol/L", date: "2024-03-05", source: "primary care"}
+  - {id: o3, loinc: "1558-6", display: "Fasting glucose [Mass/volume] in Serum or Plasma", value: 138, unit: "mg/dL", date: "2026-05-14", source: "primary care"}
+  - {id: o4, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.82, unit: "mg/dL", date: "2026-05-14", source: "primary care"}
+  - {id: o5, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 80, unit: "mL/min/1.73m2", date: "2026-05-14", source: "primary care"}
+  - {id: o6, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.4, unit: "mmol/L", date: "2026-05-14", source: "primary care"}
+  # 2026-07-09 basic metabolic panel during the vomiting episode (Quest; ordered by Steadfast Health; copied 2026-07-10)
+  - {id: o16, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.98, unit: "mg/dL", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o17, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 64, unit: "mL/min/1.73m2", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o18, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.6, unit: "mmol/L", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o19, loinc: "2951-2", display: "Sodium [Moles/volume] in Serum or Plasma", value: 138, unit: "mmol/L", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o49, loinc: "3094-0", display: "Urea nitrogen [Mass/volume] in Serum or Plasma", value: 26, unit: "mg/dL", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o50, loinc: "2075-0", display: "Chloride [Moles/volume] in Serum or Plasma", value: 97, unit: "mmol/L", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o51, loinc: "2028-9", display: "Carbon dioxide, total [Moles/volume] in Serum or Plasma", value: 28, unit: "mmol/L", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o52, loinc: "2345-7", display: "Glucose [Mass/volume] in Serum or Plasma", value: 94, unit: "mg/dL", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o53, loinc: "17861-6", display: "Calcium [Mass/volume] in Serum or Plasma", value: 9.6, unit: "mg/dL", date: "2026-07-09", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  # 2026-08-18 recheck (Quest; ordered by Steadfast Health; copied 2026-08-19)
+  - {id: o54, loinc: "2160-0", display: "Creatinine [Mass/volume] in Serum or Plasma", value: 0.84, unit: "mg/dL", date: "2026-08-18", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o55, loinc: "98979-8", display: "eGFR (CKD-EPI 2021)", value: 78, unit: "mL/min/1.73m2", date: "2026-08-18", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o56, loinc: "3094-0", display: "Urea nitrogen [Mass/volume] in Serum or Plasma", value: 16, unit: "mg/dL", date: "2026-08-18", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o57, loinc: "2823-3", display: "Potassium [Moles/volume] in Serum or Plasma", value: 4.5, unit: "mmol/L", date: "2026-08-18", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o58, loinc: "2951-2", display: "Sodium [Moles/volume] in Serum or Plasma", value: 140, unit: "mmol/L", date: "2026-08-18", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  - {id: o59, loinc: "1558-6", display: "Fasting glucose [Mass/volume] in Serum or Plasma", value: 121, unit: "mg/dL", date: "2026-08-18", source: "Quest Diagnostics (ordered by Steadfast Health)"}
+  # Urine albumin/creatinine ratio
+  - {id: o60, loinc: "9318-7", display: "Albumin/Creatinine [Mass Ratio] in Urine", value: 12, unit: "mg/g", date: "2016-03-15", source: "primary care"}
+  - {id: o61, loinc: "9318-7", display: "Albumin/Creatinine [Mass Ratio] in Urine", value: 15, unit: "mg/g", date: "2020-08-18", source: "primary care"}
+  - {id: o62, loinc: "9318-7", display: "Albumin/Creatinine [Mass Ratio] in Urine", value: 22, unit: "mg/g", date: "2024-01-23", source: "primary care"}
+  - {id: o11, loinc: "9318-7", display: "Albumin/Creatinine [Mass Ratio] in Urine", value: 18, unit: "mg/g", date: "2026-05-14", source: "primary care"}
+  # Blood pressure (office)
+  - {id: o63, loinc: "8480-6", display: "Systolic blood pressure", value: 156, unit: "mm[Hg]", date: "2011-03-02", source: "primary care"}
+  - {id: o64, loinc: "8462-4", display: "Diastolic blood pressure", value: 96, unit: "mm[Hg]", date: "2011-03-02", source: "primary care"}
+  - {id: o65, loinc: "8480-6", display: "Systolic blood pressure", value: 132, unit: "mm[Hg]", date: "2020-08-18", source: "primary care"}
+  - {id: o66, loinc: "8462-4", display: "Diastolic blood pressure", value: 80, unit: "mm[Hg]", date: "2020-08-18", source: "primary care"}
+  - {id: o67, loinc: "8480-6", display: "Systolic blood pressure", value: 136, unit: "mm[Hg]", date: "2024-02-06", source: "primary care"}
+  - {id: o68, loinc: "8462-4", display: "Diastolic blood pressure", value: 84, unit: "mm[Hg]", date: "2024-02-06", source: "primary care"}
+  - {id: o69, loinc: "8480-6", display: "Systolic blood pressure", value: 144, unit: "mm[Hg]", date: "2026-04-14", source: "primary care"}
+  - {id: o70, loinc: "8462-4", display: "Diastolic blood pressure", value: 90, unit: "mm[Hg]", date: "2026-04-14", source: "primary care"}
+  - {id: o12, loinc: "8480-6", display: "Systolic blood pressure", value: 134, unit: "mm[Hg]", date: "2026-05-14", source: "primary care"}
+  - {id: o13, loinc: "8462-4", display: "Diastolic blood pressure", value: 82, unit: "mm[Hg]", date: "2026-05-14", source: "primary care"}
+  # Weight and BMI (height 165 cm)
+  - {id: o71, loinc: "29463-7", display: "Body weight", value: 88.0, unit: "kg", date: "2014-09-10", source: "primary care"}
+  - {id: o72, loinc: "29463-7", display: "Body weight", value: 94.8, unit: "kg", date: "2018-06-01", source: "primary care"}
+  - {id: o73, loinc: "39156-5", display: "Body mass index", value: 34.8, unit: "kg/m2", date: "2018-06-01", source: "primary care"}
+  - {id: o74, loinc: "29463-7", display: "Body weight", value: 97.2, unit: "kg", date: "2022-04-20", source: "primary care"}
+  - {id: o75, loinc: "29463-7", display: "Body weight", value: 98.1, unit: "kg", date: "2024-02-06", source: "primary care"}
+  - {id: o76, loinc: "29463-7", display: "Body weight", value: 96.2, unit: "kg", date: "2026-02-10", source: "primary care"}
+  - {id: o77, loinc: "39156-5", display: "Body mass index", value: 35.3, unit: "kg/m2", date: "2026-02-10", source: "primary care"}
+  - {id: o14, loinc: "29463-7", display: "Body weight", value: 93.4, unit: "kg", date: "2026-05-14", source: "primary care"}
+  - {id: o15, loinc: "39156-5", display: "Body mass index", value: 34.3, unit: "kg/m2", date: "2026-05-14", source: "primary care"}
+  # Screening
+  - {id: o78, loinc: "44261-6", display: "PHQ-9 total score", value: 9, unit: "{score}", date: "2026-02-10", source: "primary care"}
+  - {id: o79, loinc: null, display: "Diabetic retinal exam: no diabetic retinopathy either eye", value: null, unit: null,
+     date: "2025-10-07", source: "Eye Care of Marion (optometry report)"}
+  - {id: o80, loinc: null, display: "Diabetic foot exam: monofilament sensation intact both feet, pulses normal", value: null,
+     unit: null, date: "2026-02-10", source: "primary care"}
+
+notes: >
+  History: hydrochlorothiazide 2011-2024 (stopped for sodium 131), amlodipine 2024-2026 (stopped for ankle edema),
+  lisinopril 10 mg from 2026-04-14, increased to 20 mg on 2026-05-14. Metformin 500 mg twice daily from 2014,
+  1000 mg twice daily from 2016; glipizide added 2025-06 and stopped 2026-04-06 when semaglutide started.
+  Semaglutide (Wegovy) is prescribed by the Steadfast Health weight-management program (Megan Lutz, CNP) and filled
+  by the program's mail-order pharmacy; the practice enters it only from program notices (m6, m7, m8). Escalation:
+  0.25 mg from 2026-04-06, 0.5 mg from 2026-05-04, 1 mg from 2026-07-06 (she stayed at 0.5 mg for 9 weeks because
+  1 mg pens were backordered at the program's mail-order pharmacy in June). How notices arrive: the program faxes a notice for each new prescription. Staff
+  enter notices that match the program's standard titration plan (0.25, 0.5 and 1 mg: m6-m8). The unscheduled 0.5 mg
+  represcription (notice of 2026-07-13) and the 1.7 mg prescription (notice of 2026-10-13) arrived but were filed to
+  the chart as scanned documents and never reconciled into the list. Ondansetron 4 mg ODT, sent by the
+  program to the community pharmacy on 2026-07-08, never reached the record at all. What the record does NOT know by the end
+  of the world: (1) the program stepped her back down to 0.5 mg from 2026-07-16 to 2026-08-06 after the July
+  vomiting episode and restarted 1 mg on 2026-08-20; (2) the program increased her to 1.7 mg ("0.75 ML semaglutide
+  2.27 MG/ML Auto-Injector") at a 2026-10-12 video visit, first dose 2026-10-15; the notice was filed but not
+  reconciled, so m8 (1 mg) still shows active; (3) the patient stopped lisinopril on her own on 2026-09-20 because of a dry cough; her
+  community pharmacy turned off its auto-refill on 2026-10-08 but the practice was never told, so m2 still shows
+  active. The 2026-07-09 and 2026-08-18 Quest results were ordered by the program and copied to the practice. Next
+  primary care visit: 2026-11-10 (after the world ends). RxCUIs left null where the authoring team was not certain.

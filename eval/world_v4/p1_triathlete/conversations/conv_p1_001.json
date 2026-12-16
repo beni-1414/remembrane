@@ -1,0 +1,153 @@
+{
+  "id": "conv_p1_001",
+  "persona": "p1_triathlete",
+  "date": "2026-06-03",
+  "source_app": "general_assistant",
+  "title": "June build: weekly training schedule",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "hey can you help me lay out a training week? 70.3 is 20 sept so I'm ~16 wks out. fixed stuff: masters swim tue+thu 7:00-8:15, standup every day 9:30, sprint planning every other monday 10-12. want 3 swims 3 bikes 3 runs incl one track session, long ride sat, long run sun. max ~11h this week"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sure. Here's a 16-weeks-out week at roughly 10h45, built around your fixed slots:\n\n**Mon** – Rest or 30' easy spin + mobility (sprint planning day)\n**Tue** – 07:00 masters swim (~3.2 km) · 18:30 track: 15' warm-up, 6x1k at 10k pace w/ 2' jog, 10' cool-down (~60')\n**Wed** – 06:45 bike 75' on the trainer, 3x10' sweet spot · lunch: 20' core\n**Thu** – 07:00 masters swim (~3.2 km) · 18:30 easy run 40'\n**Fri** – 07:00 solo swim 2.5 km technique/pull · evening off\n**Sat** – Long ride 3h Z2, last 30' at 70.3 effort\n**Sun** – Long run 75' Z2 + 10' brick-style pickup\n\nTotals: swim ~8.9 km, bike ~4h45, run ~2h45. Want me to push it into your calendar?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "looks good. swap wed and fri? fridays i usually wfh so the trainer is easier then, and wed i can get to the pool before standup"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Done — swapped:\n\n**Wed** – 07:00 solo swim 2.5 km technique/pull\n**Fri** – 06:45 trainer 75', 3x10' sweet spot\n\nEverything else stays. One note: Thursday is now swim + run and Friday a quality bike, so keep Thursday's run truly easy."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "perfect, yes put it in the calendar pls, label them TRI so I can filter"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Adding the 8 sessions (Monday is rest) with a 'TRI –' prefix.",
+      "tool_calls": [
+        {
+          "name": "calendar_create_events",
+          "arguments": {
+            "calendar": "personal",
+            "events": [
+              {
+                "title": "TRI – Masters swim",
+                "start": "2026-06-09T07:00",
+                "end": "2026-06-09T08:15"
+              },
+              {
+                "title": "TRI – Track 6x1k",
+                "start": "2026-06-09T18:30",
+                "end": "2026-06-09T19:30"
+              },
+              {
+                "title": "TRI – Swim 2.5k technique",
+                "start": "2026-06-10T07:00",
+                "end": "2026-06-10T08:00"
+              },
+              {
+                "title": "TRI – Masters swim",
+                "start": "2026-06-11T07:00",
+                "end": "2026-06-11T08:15"
+              },
+              {
+                "title": "TRI – Easy run 40'",
+                "start": "2026-06-11T18:30",
+                "end": "2026-06-11T19:15"
+              },
+              {
+                "title": "TRI – Trainer 75' sweet spot",
+                "start": "2026-06-12T06:45",
+                "end": "2026-06-12T08:00"
+              },
+              {
+                "title": "TRI – Long ride 3h",
+                "start": "2026-06-13T08:00",
+                "end": "2026-06-13T11:15"
+              },
+              {
+                "title": "TRI – Long run 75'",
+                "start": "2026-06-14T08:30",
+                "end": "2026-06-14T09:55"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "calendar_create_events",
+      "content": "{\"created\": 8, \"calendar\": \"personal\", \"conflicts\": [], \"warnings\": [\"30 min gap between 'TRI – Track 6x1k' (ends 19:30) and 'Dinner w/ Lucía's parents' (20:00)\"], \"ids\": [\"evt_8f21a\", \"evt_8f21b\", \"evt_8f21c\", \"evt_8f21d\", \"evt_8f21e\", \"evt_8f21f\", \"evt_8f220\", \"evt_8f221\"]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "All 8 for next week are in (Monday is rest, so nothing to add). Heads-up: Tuesday's track session ends at 19:30 and you have dinner with Lucía's parents at 20:00 — tight if you need to shower and cross town. Want me to move the session to 18:00?"
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "yeah move it to 18:00, they're in gracia, takes me 25 min"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Moved Tuesday's track session to 18:00–19:00. That leaves an hour to shower and get to Gràcia.",
+      "tool_calls": [
+        {
+          "name": "calendar_update_event",
+          "arguments": {
+            "id": "evt_8f21b",
+            "start": "2026-06-09T18:00",
+            "end": "2026-06-09T19:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "calendar_update_event",
+      "content": "{\"id\": \"evt_8f21b\", \"status\": \"updated\", \"start\": \"2026-06-09T18:00:00+02:00\", \"end\": \"2026-06-09T19:00:00+02:00\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Done. You're set for the week."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

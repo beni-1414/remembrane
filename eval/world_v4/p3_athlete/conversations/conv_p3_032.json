@@ -1,0 +1,94 @@
+{
+  "id": "conv_p3_032",
+  "persona": "p3_athlete",
+  "date": "2026-09-29",
+  "source_app": "general_assistant",
+  "title": "Owen's parents visiting",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "owen's parents are coming oct 9-12. guest room needs help: the mattress is awful. topper recs? also gary just got hearing aids and hates them, he can't hear anything on the phone, so all the planning has to go through linda"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "For a quick fix on a bad guest mattress, a 3\" memory foam or latex topper makes the biggest difference. Options:\n\n- **Tempur-Pedic 3\" topper**: plush, pricey (~$300 queen)\n- **Sleep Innovations 3\" gel memory foam**: good value (~$110 queen)\n- **Latex 3\" (e.g. Sleep On Latex)**: firmer, cooler, ~$230\n\nOn Gary: new hearing aids often take a few weeks to get used to. Many models can stream phone calls straight to the aids over Bluetooth, so it may be worth having the audiologist set that up. For the visit, texting Linda makes sense."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "queen, the sleep innovations one. and give me a plan for the weekend. they like easy walking, history, good food. nothing crazy, linda's 72"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Ordering the topper.",
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "arguments": {
+            "item": "Sleep Innovations 3in gel memory foam topper, queen",
+            "qty": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "place_order",
+      "content": "{\"status\": \"confirmed\", \"order_id\": \"112-2299017\", \"delivery\": \"2026-10-02\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Topper arrives Friday Oct 2. Weekend plan:\n\n**Fri 9**: arrive, dinner at home.\n**Sat 10**: Golden: easy Clear Creek walk, Colorado Railroad Museum, lunch on Washington Ave.\n**Sun 11**: Molly Brown House tour + Denver Art Museum, early dinner.\n**Mon 12**: breakfast, Red Rocks visitor center on the way to the airport.\n\nWant me to text Linda a version of this?"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "saturday morning i'm busy til like noon, so owen will take them to the farmers market and we'll do golden in the afternoon. then yes text linda"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Updated Saturday: Owen takes them to the farmers market in the morning, you all do Golden from ~12:30. Text to Linda:\n\n> Hi Linda! So excited for your visit. Rough plan: Fri dinner at home, Sat farmers market with Owen then Golden in the afternoon, Sun Molly Brown House + art museum, Mon Red Rocks on the way to the airport. Tell us if Gary wants anything different!",
+      "tool_calls": [
+        {
+          "name": "send_text",
+          "arguments": {
+            "to": "Linda Pratt",
+            "text": "Hi Linda! So excited for your visit. Rough plan: Fri dinner at home, Sat farmers market with Owen then Golden in the afternoon, Sun Molly Brown House + art museum, Mon Red Rocks on the way to the airport. Tell us if Gary wants anything different!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "send_text",
+      "content": "{\"status\": \"sent\"}"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f79"
+      ],
+      "distractor": "other_person",
+      "note": "father-in-law Gary's new hearing aids, trouble on the phone"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

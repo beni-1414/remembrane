@@ -1,0 +1,7 @@
+# Maintainers' mapping of the patient's plain-word additions/exclusions to POLICY.md categories (POLICY.md §4).
+# Written from SPEC.md §3.4's table, without reading the held-out world.
+# "a nutrition app may see his gout": gout counts as cond_musculoskeletal (POLICY.md §1), its drugs as
+# med_musculoskeletal_other. (The category is wider than gout: a known imprecision of category rules.)
+additions:
+  - {purpose: nutrition, categories: [cond_musculoskeletal, med_musculoskeletal_other]}
+exclusions: []

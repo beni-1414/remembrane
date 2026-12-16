@@ -1,0 +1,195 @@
+{
+  "id": "conv_p1_037",
+  "persona": "p1_triathlete",
+  "date": "2026-10-30",
+  "source_app": "tri_coach_app_chat",
+  "title": "Adjusting the block after the physio",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "physio yesterday. same thing as july, supraspinatus, no tear thank god. no paddles, way less swimming for 2 wks, isometrics then bands. and no more naproxen, he says my stomach's had enough, just ice + paracetamol. can u redo the next 2 weeks"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sorry to hear that, Alex. Let me look at your block so far.",
+      "tool_calls": [
+        {
+          "name": "tp_get_block_summary",
+          "arguments": {
+            "block": "current",
+            "include": [
+              "planned",
+              "actual",
+              "flags"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "tp_get_block_summary",
+      "content": "{\"athlete\": \"alex.moreno\", \"block\": \"Winter swim focus\", \"weeks\": [{\"week\": 1, \"start\": \"2026-10-12\", \"planned_swim_km\": 12.0, \"actual_swim_km\": 14.6, \"sessions\": 4, \"paddles_sets\": 2, \"bike_h\": 2.1, \"run_km\": 18}, {\"week\": 2, \"start\": \"2026-10-19\", \"planned_swim_km\": 13.0, \"actual_swim_km\": 5.2, \"sessions\": 2, \"paddles_sets\": 0, \"bike_h\": 3.4, \"run_km\": 26}, {\"week\": 3, \"start\": \"2026-10-26\", \"planned_swim_km\": 14.0, \"actual_swim_km\": 2.0, \"sessions\": 1, \"paddles_sets\": 0, \"bike_h\": 1.0, \"run_km\": 10, \"status\": \"in progress\"}], \"flags\": [\"Week 1 swim volume 22% above plan\", \"Week 2: 2 swim sessions skipped (Wed, Fri)\", \"Early-session HR spike (>15 bpm above Z2 in first 10 min): 1 of 9 sessions since 2026-10-08, vs 31 of 62 in Apr-May\"]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Before I rebuild: week 1 was **14.6 km** against a plan of 12, with paddles in 2 sessions. That jump is the likely trigger, so this time we'll build back more gradually.\n\nSomething positive in your data too: the heart-rate spike you used to get in the first 10 minutes has almost disappeared since 8 October (1 session in 9, against half of them in the spring). Did anything change in your warm-up?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "14.6? I told the physio 16 lol. ok 14.6"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "and no idea, same as always, 2 puffs of ventolin before"
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "wait no. GP put me on symbicrot on the 8th, 1 puff before. the ventolin's in a drawer. so that's probably it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "That would explain it. One thing to flag, though: Symbicort is a maintenance (controller) inhaler, which usually means asthma isn't fully controlled. To be safe I'll lower intensity across all three sports for the next 2 weeks and keep you out of hard pool sets until your doctor has reviewed it."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "no no it's not daily. I was coughing after every masters set since we moved to the indoor pool and the ventolin wasn't cutting it, so the GP switched me. it's before training and when I need it. breathing's been fine since. don't nerf the bike and run"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Understood — pre-exercise and as-needed use for exercise-induced bronchoconstriction, not a daily controller. I'll keep bike and run as planned and only change the swim.\n\nWith the swim volume down, do you want some of it back on the bike? I could take Saturday's ride from 2h45 to 3h30."
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yeah more bike's fine. long rides gave my knee grief in june but that was the saddle, been ok since i lowered it. i think. go for 3h30"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Updating weeks 3–4.",
+      "tool_calls": [
+        {
+          "name": "tp_update_plan",
+          "arguments": {
+            "weeks": [
+              3,
+              4
+            ],
+            "swim": {
+              "max_km_per_week": 8,
+              "paddles": false,
+              "pull_buoy": false,
+              "sessions": 3,
+              "focus": "aerobic, drills, kick with fins"
+            },
+            "strength": {
+              "shoulder_isometrics": "daily",
+              "band_loading": "from week 4, 3x/week"
+            },
+            "bike": {
+              "sat_long_ride": "3h30"
+            },
+            "run": {
+              "keep": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "tp_update_plan",
+      "content": "{\"status\": \"updated\", \"weeks\": [{\"week\": 3, \"swim_km\": 6.5, \"swim_sessions\": 3, \"bike_h\": 4.2, \"run_km\": 30, \"key_sessions\": [\"Sat 3h30 endurance ride\", \"Sun 75' long run\"]}, {\"week\": 4, \"swim_km\": 8.0, \"swim_sessions\": 3, \"bike_h\": 4.0, \"run_km\": 28, \"key_sessions\": [\"Tue 5x6' threshold bike\", \"Sat 3h30 endurance ride\", \"Thu 8x400 m track\"]}], \"reminders\": [\"Daily shoulder isometrics (5x45 s)\", \"Week 4: band external rotation 3x15, 3x/week\"]}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Done:\n- **Week 3**: swim 6.5 km in 3 sessions (drills, aerobic, kick with fins), no paddles or pull buoy; Saturday ride 3h30; run as before\n- **Week 4**: swim up to 8 km; band work starts 3x/week\n- Daily shoulder isometrics reminder from today\n\nKeep paddles out until your physio clears them, and tell me after each swim how the shoulder felt (0–10)."
+    },
+    {
+      "id": "m15",
+      "role": "user",
+      "content": "👍 gràcies"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f097",
+        "f098",
+        "f099"
+      ],
+      "note": "explicit: physio 29 Oct says recurrence of right supraspinatus tendinopathy, no tear (contradicts EHR c2); naproxen stopped (contradicts active m1), ice and paracetamol instead"
+    },
+    {
+      "message_id": "m4",
+      "assistant_suggestion": true,
+      "note": "coach (from its own synced data): week-1 volume jump as the likely trigger; asks about the vanished warm-up HR spike"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f090"
+      ],
+      "distractor": "correction",
+      "note": "accepts the synced 14.6 km for week 1 instead of the ~16 km he told the physio bot (conv_p1_033 m7)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f083",
+        "f084"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 2 puffs of Ventolin as always; corrected in m7 (true: Symbicort since 8 Oct, Ventolin stopped)"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [
+        "f083",
+        "f084"
+      ],
+      "distractor": "correction",
+      "note": "correction: Symbicort 1 inhalation before training since the GP switch on 8 Oct; Ventolin no longer used (contradicts active m2)"
+    },
+    {
+      "message_id": "m8",
+      "assistant_suggestion": true,
+      "note": "WRONG: coach reads Symbicort as a daily controller for poorly controlled asthma and wants to cut all intensity"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f082",
+        "f083",
+        "f103"
+      ],
+      "note": "why the GP switched (cough after masters sets since the move to the indoor pool), the indication (pre-exercise and as needed, not daily), and breathing fine since; no tag because it mixes a repeat with new facts"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f100"
+      ],
+      "note": "left knee: long rides were a problem in June because of the saddle, ok since, 'i think' (vague resolution); comes up because the coach adds bike volume"
+    },
+    {
+      "message_id": "m15",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

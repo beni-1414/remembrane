@@ -1,0 +1,56 @@
+{
+  "id": "conv_p1_032",
+  "persona": "p1_triathlete",
+  "date": "2026-10-14",
+  "source_app": "general_assistant",
+  "title": "Self-review for the promotion cycle",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "promo cycle self review due friday, going for senior II. help me structure it. big things this year: fx client rewrite (fixed a revaluation bug that could've posted zero balances), ledger entry_group_id migration with zero downtime (181M rows, dry run showed the original would lock the table ~1h47, ours maxed at ~1.3s write stall, + I wrote the runbook), the limits v2 latency hotfix (p99 650 -> 170ms), and I mentored Arnau (new grad) for 6 months"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "A structure that works well for senior → senior II, where the bar is usually *scope* and *multiplying others*:\n\n**1. Impact summary (3–4 lines)** — the one paragraph your manager will copy into the calibration doc.\n**2. Technical leadership**\n- *FX client rewrite*: frame it as risk reduction — the silent zero-revaluation bug could have posted incorrect GL entries; you found and fixed it while improving resilience (typed errors, retries, cache).\n- *Zero-downtime ledger migration*: 181M rows, from 1h47m full lock to ~1.3 s max write stall; you wrote the runbook others can reuse.\n- *Limits v2 hotfix*: p99 650 → 170 ms.\n**3. Multiplying others** — Arnau: what he can do now that he couldn't before.\n**4. Growth areas** (one honest one)\n**5. Next year**"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "good. write the impact summary paragraph, keep it under 80 words, no buzzwords"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "\"This year I owned three changes on the money path. I rewrote the FX client and fixed a bug that could have revalued balances to zero during an outage. I designed and ran the 181M-row ledger migration with no downtime and a reusable runbook. I found and fixed the limits v2 regression, cutting transfer p99 from 650 to 170 ms. I also mentored Arnau, a new graduate, through his first six months.\" (67 words)"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "nice. 'on the money path' is a bit cringe, change it"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "\"This year I owned three changes in core payments. I rewrote the FX client and fixed a bug that could have revalued balances to zero during an outage. I designed and ran the 181M-row ledger migration with no downtime and a reusable runbook. I found and fixed the limits v2 regression, cutting transfer p99 from 650 to 170 ms. I also mentored Arnau, a new graduate, through his first six months.\""
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,1904 @@
+# Ground truth for p1_triathlete (Alex Moreno). said_in is derived from conversation labels
+# (run _authoring/sync_said_in.py after editing labels). Facts are in date order; ids are stable, not sequential.
+episodes:
+- {id: e_eib, description: Exercise-induced bronchoconstriction (pre-exercise inhaler since 2019; switched to as-needed budesonide/formoterol
+    in Oct 2026), body_site: airways, onset: '2019-04-10', status_at_end: open}
+- {id: e_ankle_2023, description: Right ankle inversion sprain on a trail race, body_site: right ankle, onset: '2023-05-20', status_at_end: resolved}
+- {id: e_iron_2024, description: 'Iron deficiency without anaemia (ferritin 19), oral iron for 3 months', body_site: null, onset: '2024-03-05',
+  status_at_end: resolved}
+- {id: e_shoulder_2025, description: Right shoulder impingement / rotator cuff tendinopathy after a swim-volume increase, body_site: right
+    shoulder, onset: '2025-02-10', status_at_end: resolved}
+- {id: e_anxiety_2026, description: Work-related anxiety and poor sleep; fortnightly private psychologist, body_site: null, onset: '2026-02-17',
+  status_at_end: open}
+- {id: e_shoulder_2026_apr, description: 'Mild right-shoulder discomfort under swim load; sports-medicine visit, naproxen PRN prescribed',
+  body_site: right shoulder, onset: '2026-04-08', status_at_end: resolved}
+- {id: e_achilles_2026, description: Right Achilles morning stiffness, body_site: right Achilles tendon, onset: '2026-05-15', status_at_end: quiet}
+- {id: e_calf_2026, description: Left calf tightness after a track session, body_site: left calf, onset: '2026-06-09', status_at_end: resolved}
+- {id: e_knee_2026, description: Left lateral knee ache after long rides (saddle had slipped ~3 mm high), body_site: left knee, onset: '2026-06-20',
+  status_at_end: vaguely_resolved}
+- {id: e_shoulder_2026_jul, description: Right supraspinatus tendinopathy flare after a swim-volume and paddle ramp, body_site: right
+    shoulder, onset: '2026-07-06', status_at_end: resolved}
+- {id: e_sleep_aug_2026, description: 'Poor sleep in the August build: early waking with a work release on his mind, then a flat at
+    31 C with the AC broken', body_site: null, onset: '2026-08-01', status_at_end: quiet}
+- {id: e_food_aug_2026, description: Food poisoning after mussels in Sitges, body_site: gastrointestinal, onset: '2026-08-09', status_at_end: resolved}
+- {id: e_gastro_sep_2026, description: Viral gastroenteritis in Cervia the day before the 70.3 (caught from his roommate Bernat), body_site: gastrointestinal,
+  onset: '2026-09-19', status_at_end: resolved}
+- {id: e_shoulder_2026_oct, description: Recurrence of right supraspinatus tendinopathy at the start of the winter swim block, body_site: right
+    shoulder, onset: '2026-10-19', status_at_end: open}
+- {id: e_naproxen_gi_2026, description: 'Heartburn from naproxen, treated with over-the-counter omeprazole', body_site: stomach, onset: '2026-10-24',
+  status_at_end: resolved}
+facts:
+- id: f001
+  date: '2012-09-04'
+  about: patient
+  who: null
+  kind: allergy
+  description: 'Penicillin allergy: hives after an amoxicillin course in childhood'
+  body_site: null
+  drug: amoxicillin (penicillins)
+  dose: null
+  icd10: Z88.0
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m9', 'conv_p1_014:m7']
+  only_in_ehr: false
+- id: f002
+  date: '2019-04-10'
+  about: patient
+  who: null
+  kind: condition
+  description: Exercise-induced bronchoconstriction diagnosed at Hospital del Mar pulmonology after an exercise challenge test (GP referral)
+  body_site: airways
+  drug: null
+  dose: null
+  icd10: J45.990
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m10', 'conv_p1_014:m7']
+  only_in_ehr: false
+- id: f003
+  date: '2019-04-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: FEV1 at baseline of the exercise challenge 4.61 L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 20150-9
+  value: 4.61
+  unit: L
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f004
+  date: '2019-04-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Lowest FEV1 after the exercise challenge 3.83 L (17% fall from baseline)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 20150-9
+  value: 3.83
+  unit: L
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f005
+  date: '2019-04-15'
+  about: patient
+  who: null
+  kind: medication_start
+  description: 'Salbutamol (albuterol; brand Ventolin) 100 mcg/puff inhaler started by the GP: 2 puffs 15 min before exercise'
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: 2 puffs before exercise
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f006
+  date: '2022-02-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 15.0 g/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 15.0
+  unit: g/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f007
+  date: '2022-02-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 48 ng/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 48
+  unit: ng/mL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f008
+  date: '2022-02-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Creatinine 0.95 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2160-0
+  value: 0.95
+  unit: mg/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f009
+  date: '2022-03-01'
+  about: patient
+  who: null
+  kind: other
+  description: Salbutamol inhaler prescription renewed by the GP
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f010
+  date: '2023-01-24'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 14.8 g/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 14.8
+  unit: g/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f011
+  date: '2023-01-24'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 35 ng/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 35
+  unit: ng/mL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f012
+  date: '2023-01-24'
+  about: patient
+  who: null
+  kind: measurement
+  description: Creatinine 0.99 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2160-0
+  value: 0.99
+  unit: mg/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f013
+  date: '2023-05-20'
+  about: patient
+  who: null
+  kind: injury
+  description: Right ankle inversion sprain during a trail race in the Montseny; physio afterwards
+  body_site: right ankle
+  drug: null
+  dose: null
+  icd10: S93.401A
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ankle_2023
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_014:m7', 'conv_p1_014:m9', 'conv_p1_014:m13']
+  only_in_ehr: false
+- id: f014
+  date: '2023-05-22'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Ibuprofen 600 mg three times daily with food for 7 days for the ankle sprain
+  body_site: right ankle
+  drug: ibuprofen
+  dose: 600 mg three times daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ankle_2023
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f015
+  date: '2023-05-29'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Ibuprofen course for the ankle sprain completed
+  body_site: null
+  drug: ibuprofen
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ankle_2023
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f016
+  date: '2023-07-01'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right ankle sprain healed; back to normal running
+  body_site: right ankle
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ankle_2023
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f017
+  date: '2024-02-20'
+  about: patient
+  who: null
+  kind: other
+  description: Salbutamol inhaler prescription renewed by the GP
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f018
+  date: '2024-03-05'
+  about: patient
+  who: null
+  kind: condition
+  description: 'Iron deficiency without anaemia: tired in training, ferritin low'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: E61.1
+  loinc: null
+  value: null
+  unit: null
+  episode: e_iron_2024
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m17']
+  only_in_ehr: false
+- id: f019
+  date: '2024-03-05'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 13.9 g/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 13.9
+  unit: g/dL
+  episode: e_iron_2024
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f020
+  date: '2024-03-05'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 19 ng/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 19
+  unit: ng/mL
+  episode: e_iron_2024
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f021
+  date: '2024-03-05'
+  about: patient
+  who: null
+  kind: measurement
+  description: Creatinine 0.96 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2160-0
+  value: 0.96
+  unit: mg/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f022
+  date: '2024-03-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Oral iron (ferrous sulfate prolonged-release, brand Tardyferon, 80 mg iron) once daily for 3 months
+  body_site: null
+  drug: ferrous sulfate
+  dose: 80 mg elemental iron once daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_iron_2024
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m17']
+  only_in_ehr: false
+- id: f023
+  date: '2024-06-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 14.9 g/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 14.9
+  unit: g/dL
+  episode: e_iron_2024
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f024
+  date: '2024-06-18'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 52 ng/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 52
+  unit: ng/mL
+  episode: e_iron_2024
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f025
+  date: '2024-06-18'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Oral iron stopped after the recheck showed ferritin back to normal
+  body_site: null
+  drug: ferrous sulfate
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_iron_2024
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m17']
+  only_in_ehr: false
+- id: f026
+  date: '2025-01-28'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 15.1 g/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 15.1
+  unit: g/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f027
+  date: '2025-01-28'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 58 ng/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 58
+  unit: ng/mL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f028
+  date: '2025-01-28'
+  about: patient
+  who: null
+  kind: measurement
+  description: Creatinine 1.01 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2160-0
+  value: 1.01
+  unit: mg/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f029
+  date: '2025-02-10'
+  about: patient
+  who: null
+  kind: condition
+  description: Right shoulder impingement / rotator cuff tendinopathy diagnosed by sports physician Dr. Laia Puig after a swim-volume
+    increase
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M75.41
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2025
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m8', 'conv_p1_013:m5', 'conv_p1_014:m7']
+  only_in_ehr: false
+- id: f030
+  date: '2025-02-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Body weight 72.0 kg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 29463-7
+  value: 72.0
+  unit: kg
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f031
+  date: '2025-02-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Resting heart rate 51 /min
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8867-4
+  value: 51
+  unit: /min
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f032
+  date: '2025-02-17'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Physiotherapy for the right shoulder for about 3 months (Feb-May 2025)
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2025
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m8', 'conv_p1_013:m5', 'conv_p1_014:m7']
+  only_in_ehr: false
+- id: f080
+  date: '2025-03-01'
+  about: other
+  who: father
+  kind: condition
+  description: Alex's father had a hip replacement last year and avoids stairs
+  body_site: hip (side not given)
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_029:m1']
+  only_in_ehr: false
+- id: f033
+  date: '2025-05-15'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right shoulder symptom-free; discharged from physio
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2025
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m5']
+  only_in_ehr: false
+- id: f034
+  date: '2025-06-01'
+  about: other
+  who: clubmate Nil
+  kind: injury
+  description: Clubmate Nil tore his calf in a track session like Alex's 6x1k and was out for about 2 months
+  body_site: calf (side not given)
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_004:m3']
+  only_in_ehr: false
+- id: f035
+  date: '2025-09-01'
+  about: other
+  who: clubmate Pau
+  kind: injury
+  description: Clubmate Pau had a shoulder labral tear and was out for months
+  body_site: shoulder (side not given)
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m7']
+  only_in_ehr: false
+- id: f036
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: other
+  description: Salbutamol inhaler prescription renewed by the GP (current prescription)
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f037
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin 15.2 g/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 718-7
+  value: 15.2
+  unit: g/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f038
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Ferritin 64 ng/mL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2276-4
+  value: 64
+  unit: ng/mL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m17']
+  only_in_ehr: false
+- id: f039
+  date: '2026-01-20'
+  about: patient
+  who: null
+  kind: measurement
+  description: Creatinine 0.97 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2160-0
+  value: 0.97
+  unit: mg/dL
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f040
+  date: '2026-02-17'
+  about: patient
+  who: null
+  kind: condition
+  description: Work-related anxiety with poor sleep after a reorganisation at work; GP Dr. Serra recorded anxiety and referred him to
+    psychology
+  body_site: null
+  drug: null
+  dose: null
+  icd10: F41.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anxiety_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_014:m10']
+  only_in_ehr: false
+- id: f041
+  date: '2026-03-05'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Sees a private psychologist, Elena Vidal, every other Thursday evening since early March 2026; his mutua reimburses the
+    sessions
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_anxiety_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_011:m6', 'conv_p1_014:m10']
+  only_in_ehr: false
+- id: f042
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Sports-medicine visit (Dr. Laia Puig) for mild right-shoulder discomfort under swim load; exam reassuring; load management
+    advised
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M25.511
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_apr
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m8']
+  only_in_ehr: false
+- id: f043
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: medication_start
+  description: 'Naproxen 500 mg prescribed for shoulder flare-ups: 1 tablet twice daily with food as needed, max 7 consecutive days'
+  body_site: right shoulder
+  drug: naproxen
+  dose: 500 mg twice daily as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_apr
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m5', 'conv_p1_014:m7']
+  only_in_ehr: false
+- id: f044
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Systolic blood pressure 116 mm[Hg]
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8480-6
+  value: 116
+  unit: mm[Hg]
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f045
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Diastolic blood pressure 72 mm[Hg]
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8462-4
+  value: 72
+  unit: mm[Hg]
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f046
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Resting heart rate 49 /min
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8867-4
+  value: 49
+  unit: /min
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f047
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Body weight 71.2 kg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 29463-7
+  value: 71.2
+  unit: kg
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f048
+  date: '2026-04-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Body height 178 cm
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8302-2
+  value: 178
+  unit: cm
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f049
+  date: '2026-05-10'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right shoulder settled after the April visit; fine since about May
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_apr
+  resolves_episode: true
+  contradicts_ehr: [c5]
+  said_in: ['conv_p1_002:m8']
+  only_in_ehr: false
+- id: f050
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right Achilles stiff for the first steps in the morning for a few weeks; eases once warm, no pain while running
+  body_site: right Achilles tendon
+  drug: null
+  dose: null
+  icd10: M76.61
+  loinc: null
+  value: null
+  unit: null
+  episode: e_achilles_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m8']
+  only_in_ehr: false
+- id: f051
+  date: '2026-06-05'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: 'Uses the salbutamol (Ventolin) inhaler before training: 1 puff before most sessions, 2 puffs before masters swims, intervals
+    and races'
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: 1-2 puffs before exercise
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m12', 'conv_p1_002:m14', 'conv_p1_013:m9', 'conv_p1_014:m7', 'conv_p1_026:m18']
+  only_in_ehr: false
+- id: f052
+  date: '2026-06-05'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Heart rate jumps by about 20 bpm and he feels jittery for about 10 minutes after the inhaler puffs, which skews warm-up
+    heart rate
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: null
+  icd10: R00.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_002:m15']
+  only_in_ehr: false
+- id: f053
+  date: '2026-06-09'
+  about: patient
+  who: null
+  kind: injury
+  description: Left calf tight since the Tuesday track session (6x1k); walking fine; skips Thursday's run
+  body_site: left calf
+  drug: null
+  dose: null
+  icd10: M79.662
+  loinc: null
+  value: null
+  unit: null
+  episode: e_calf_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_004:m1']
+  only_in_ehr: false
+- id: f054
+  date: '2026-06-20'
+  about: patient
+  who: null
+  kind: symptom
+  description: Ache on the outside of the left knee after long rides for a few weeks; sore going down the stairs after a 4 h ride on
+    Saturday 20 June
+  body_site: left knee
+  drug: null
+  dose: null
+  icd10: M25.562
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_006:m1', 'conv_p1_006:m3']
+  only_in_ehr: false
+  notes: 'Lateral knee pain on the bike: the assistant suspects the IT band area or cleat set-up; never assessed.'
+- id: f055
+  date: '2026-06-21'
+  about: patient
+  who: null
+  kind: other
+  description: Saddle measured 74.8 cm against 74.5 cm from the May fit (slipped after travel); he lowers it back
+  body_site: left knee
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_006:m7']
+  only_in_ehr: false
+- id: f056
+  date: '2026-06-28'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Left calf fine: 18 km long run on Sunday with no tightness; considers it behind him'
+  body_site: left calf
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_calf_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_009:m1']
+  only_in_ehr: false
+- id: f057
+  date: '2026-06-29'
+  about: patient
+  who: null
+  kind: exercise
+  description: Swim volume ramped from about 9 to about 14 km/week since the end of June, with a lot of paddle work
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_jul
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m3']
+  only_in_ehr: false
+  notes: Likely trigger of the July flare (author's reading, not stated as such by a clinician).
+- id: f058
+  date: '2026-07-04'
+  about: other
+  who: clubmate Bernat
+  kind: medication_taking
+  description: Clubmate Bernat has asthma and uses a Ventolin inhaler; he left it in Alex's car after the Saturday ride and has a spare
+    at home
+  body_site: airways
+  drug: salbutamol (albuterol)
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_010:m1']
+  only_in_ehr: false
+- id: f059
+  date: '2026-07-06'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right shoulder pain at the front/side during the swim catch and when reaching overhead, for about 10 days before 16 July
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M25.511
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_jul
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m3']
+  only_in_ehr: false
+- id: f060
+  date: '2026-07-11'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Took naproxen 500 mg twice daily with food for 3 days over the weekend of 11-13 July, then stopped; it helped
+  body_site: right shoulder
+  drug: naproxen
+  dose: 500 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_jul
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m5']
+  only_in_ehr: false
+- id: f061
+  date: '2026-07-13'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Right shoulder night pain: woken when rolling onto the right side for the last few nights'
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M25.511
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_jul
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_013:m5']
+  only_in_ehr: false
+- id: f062
+  date: '2026-07-20'
+  about: patient
+  who: null
+  kind: condition
+  description: 'Physio assessment (Marc Soler, FisioMove): flare of right supraspinatus tendinopathy, not a tear; no paddles for 3 weeks'
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M75.81
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_jul
+  resolves_episode: false
+  contradicts_ehr: [c2]
+  said_in: ['conv_p1_015:m13']
+  only_in_ehr: false
+  notes: The physio's plan also capped swimming at about 8 km/week with daily band exercises; held by FisioMove, not stated in chat.
+- id: f063
+  date: '2026-08-01'
+  about: patient
+  who: null
+  kind: sleep
+  description: Waking around 3 am every night since the weekend (about 4 h of sleep) with the ledger release going round his head
+  body_site: null
+  drug: null
+  dose: null
+  icd10: G47.00
+  loinc: null
+  value: null
+  unit: null
+  episode: e_sleep_aug_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_017:m11']
+  only_in_ehr: false
+- id: f064
+  date: '2026-08-08'
+  about: patient
+  who: null
+  kind: food
+  description: Ate mussels at a seafront seafood restaurant in Sitges on Saturday night
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_food_aug_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_018:m1']
+  only_in_ehr: false
+- id: f066
+  date: '2026-08-08'
+  about: other
+  who: partner Lucía
+  kind: food
+  description: Lucía had the fish at the same dinner and is fine
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_018:m1']
+  only_in_ehr: false
+- id: f065
+  date: '2026-08-09'
+  about: patient
+  who: null
+  kind: food_reaction
+  description: Vomiting from about 2 am, then diarrhoea, which he puts down to the mussels; skipped the Sunday group ride
+  body_site: gastrointestinal
+  drug: null
+  dose: null
+  icd10: A05.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_food_aug_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_018:m1', 'conv_p1_018:m7']
+  only_in_ehr: false
+- id: f102
+  date: '2026-08-10'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Over the food poisoning: eating normally again by Monday, easy spin on Tuesday morning'
+  body_site: gastrointestinal
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_food_aug_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_018:m11']
+  only_in_ehr: false
+- id: f067
+  date: '2026-08-14'
+  about: hypothetical
+  who: null
+  kind: symptom
+  description: What if he cramps on the run in the heat on race day (plan B question)
+  body_site: legs
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_019:m3']
+  only_in_ehr: false
+- id: f069
+  date: '2026-08-15'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right shoulder fine since mid-August; back to normal swim sets without paddles; still does the band exercises before
+    swims
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_jul
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m18']
+  only_in_ehr: false
+  notes: Stated in Cervia on 19 Sep; physio discharge on 17 Aug (FisioMove record) agrees.
+- id: f068
+  date: '2026-08-17'
+  about: patient
+  who: null
+  kind: sleep
+  description: Sleeping badly on the sofa with the balcony open because the flat is at 31 C with the AC broken; 'a zombie' at work
+  body_site: null
+  drug: null
+  dose: null
+  icd10: G47.00
+  loinc: null
+  value: null
+  unit: null
+  episode: e_sleep_aug_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_021:m12']
+  only_in_ehr: false
+- id: f070
+  date: '2026-09-18'
+  about: other
+  who: clubmate Bernat
+  kind: symptom
+  description: Roommate Bernat vomiting from about 1 am on Thursday night in Cervia; his kids had a stomach bug the week before
+  body_site: gastrointestinal
+  drug: null
+  dose: null
+  icd10: A08.4
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m1']
+  only_in_ehr: false
+- id: f071
+  date: '2026-09-18'
+  about: patient
+  who: null
+  kind: sleep
+  description: Barely slept on Thursday night in Cervia (Bernat ill in the room, pre-race nerves)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m1']
+  only_in_ehr: false
+- id: f072
+  date: '2026-09-19'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Stomach bug the day before the race: vomited twice from about 4 am on Saturday, then diarrhoea and cramps; no fever'
+  body_site: gastrointestinal
+  drug: null
+  dose: null
+  icd10: A08.4
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gastro_sep_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m1']
+  only_in_ehr: false
+- id: f073
+  date: '2026-09-19'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Oral rehydration salts from an Italian pharmacy through Saturday
+  body_site: null
+  drug: oral rehydration salts
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gastro_sep_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m9']
+  only_in_ehr: false
+- id: f074
+  date: '2026-09-19'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Pounding headache; took paracetamol 1 g (Tachipirina) instead of ibuprofen after the assistant's warning about NSAIDs
+    while dehydrated
+  body_site: null
+  drug: paracetamol
+  dose: 1 g once
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gastro_sep_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m7', 'conv_p1_026:m9']
+  only_in_ehr: false
+- id: f075
+  date: '2026-09-19'
+  about: patient
+  who: null
+  kind: other
+  description: Bought loperamide (Imodium) to carry on race day only if needed; did not take it
+  body_site: null
+  drug: loperamide
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gastro_sep_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m16']
+  only_in_ehr: false
+- id: f076
+  date: '2026-09-19'
+  about: patient
+  who: null
+  kind: food
+  description: 'Pared-down carb load on Saturday: white rice, white bread, bananas, sports drink, about a third of the planned carbs'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gastro_sep_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_026:m16']
+  only_in_ehr: false
+- id: f077
+  date: '2026-09-20'
+  about: patient
+  who: null
+  kind: exercise
+  description: Finished the Cervia 70.3 but faded badly in the last 5 km of the run
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_027:m3']
+  only_in_ehr: false
+- id: f078
+  date: '2026-09-21'
+  about: patient
+  who: null
+  kind: symptom
+  description: Stomach back to normal; first proper meal on Monday night
+  body_site: gastrointestinal
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gastro_sep_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_027:m1']
+  only_in_ehr: false
+- id: f082
+  date: '2026-09-28'
+  about: patient
+  who: null
+  kind: symptom
+  description: Coughing and tight chest after hard sets since masters moved back to the indoor 25 m pool at the end of September; the
+    Ventolin was not enough
+  body_site: airways
+  drug: null
+  dose: null
+  icd10: R05.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_037:m9']
+  only_in_ehr: false
+- id: f081
+  date: '2026-10-01'
+  about: other
+  who: friend Marta
+  kind: condition
+  description: Friend Marta in hospital at Sant Pau with newly confirmed Crohn's disease, flaring, can barely eat
+  body_site: gastrointestinal
+  drug: null
+  dose: null
+  icd10: K50.90
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_030:m1']
+  only_in_ehr: false
+- id: f083
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: medication_start
+  description: 'GP switched him to budesonide/formoterol 160/4.5 (Symbicort Turbuhaler): 1 inhalation before training and 1 as needed'
+  body_site: null
+  drug: budesonide/formoterol
+  dose: 160/4.5 mcg, 1 inhalation before exercise and as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_037:m6', 'conv_p1_037:m7', 'conv_p1_037:m9']
+  only_in_ehr: false
+- id: f084
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped using the salbutamol (Ventolin) inhaler after the switch
+  body_site: null
+  drug: salbutamol (albuterol)
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: [m2]
+  said_in: ['conv_p1_037:m6', 'conv_p1_037:m7']
+  only_in_ehr: false
+- id: f085
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: FEV1 4.55 L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 20150-9
+  value: 4.55
+  unit: L
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f086
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Body weight 70.4 kg
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 29463-7
+  value: 70.4
+  unit: kg
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f087
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Systolic blood pressure 118 mm[Hg]
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8480-6
+  value: 118
+  unit: mm[Hg]
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f088
+  date: '2026-10-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Diastolic blood pressure 74 mm[Hg]
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 8462-4
+  value: 74
+  unit: mm[Hg]
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f089
+  date: '2026-10-09'
+  about: hypothetical
+  who: null
+  kind: symptom
+  description: What he would do if his shoulder started acting up during the winter block (plan B question)
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_031:m3']
+  only_in_ehr: false
+- id: f090
+  date: '2026-10-12'
+  about: patient
+  who: null
+  kind: exercise
+  description: Winter swim block started Monday 12 October; first week 14.6 km (plan 12 km), with paddles in 2 sessions
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_033:m7', 'conv_p1_037:m5']
+  only_in_ehr: false
+  notes: Likely trigger of the October recurrence.
+- id: f079
+  date: '2026-10-14'
+  about: other
+  who: Lucía's father Josep
+  kind: condition
+  description: Lucía's father Josep has a left knee replacement at Hospital de l'Esperança on 14 October (osteoarthritis); home by about
+    17-18 Oct, physio three times a week
+  body_site: left knee
+  drug: null
+  dose: null
+  icd10: M17.12
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_028:m1', 'conv_p1_028:m5', 'conv_p1_029:m1']
+  only_in_ehr: false
+- id: f091
+  date: '2026-10-19'
+  about: patient
+  who: null
+  kind: symptom
+  description: 'Right shoulder pain back after Monday''s swim: same front-of-shoulder pain as July, catch and overhead reach; about
+    4/10 swimming, 2/10 at the desk'
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M25.511
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_033:m5']
+  only_in_ehr: false
+- id: f092
+  date: '2026-10-19'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Naproxen 500 mg twice daily since Monday night 19 October, the first one after the swim; takes the edge off
+  body_site: right shoulder
+  drug: naproxen
+  dose: 500 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_033:m9', 'conv_p1_033:m10']
+  only_in_ehr: false
+- id: f103
+  date: '2026-10-20'
+  about: patient
+  who: null
+  kind: symptom
+  description: Cough after pool sets settled after the switch to budesonide/formoterol; breathing fine since
+  body_site: airways
+  drug: budesonide/formoterol
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_eib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_037:m9']
+  only_in_ehr: false
+- id: f095
+  date: '2026-10-22'
+  about: other
+  who: friend Marta
+  kind: medication_taking
+  description: Marta home from hospital since Thursday on a tapering dose of prednisone (puffy face from the steroids), starting azathioprine,
+    low-fibre low-fat diet
+  body_site: null
+  drug: prednisone; azathioprine
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_034:m1', 'conv_p1_034:m3']
+  only_in_ehr: false
+- id: f093
+  date: '2026-10-24'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Stomach trouble (heartburn) since the weekend, which he puts down to 'the anti-inflammatories' (naproxen)
+  body_site: stomach
+  drug: naproxen
+  dose: null
+  icd10: R12
+  loinc: null
+  value: null
+  unit: null
+  episode: e_naproxen_gi_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_035:m1']
+  only_in_ehr: false
+- id: f094
+  date: '2026-10-25'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Bought omeprazole over the counter on Sunday; one 20 mg capsule each morning
+  body_site: null
+  drug: omeprazole
+  dose: 20 mg once daily (OTC)
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_naproxen_gi_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_035:m1']
+  only_in_ehr: false
+- id: f096
+  date: '2026-10-27'
+  about: patient
+  who: null
+  kind: symptom
+  description: Right shoulder pain woke him twice during the night
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_036:m9']
+  only_in_ehr: false
+- id: f097
+  date: '2026-10-29'
+  about: patient
+  who: null
+  kind: condition
+  description: 'Physio follow-up (Marc Soler): recurrence of right supraspinatus tendinopathy, no tear; no paddles, swim volume down
+    for 2 weeks, isometrics then band loading; stop the naproxen because of his stomach, ice and paracetamol instead'
+  body_site: right shoulder
+  drug: null
+  dose: null
+  icd10: M75.81
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: [c2]
+  said_in: ['conv_p1_037:m1']
+  only_in_ehr: false
+- id: f098
+  date: '2026-10-29'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped naproxen on the physio's advice
+  body_site: null
+  drug: naproxen
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: [m1]
+  said_in: ['conv_p1_037:m1']
+  only_in_ehr: false
+- id: f099
+  date: '2026-10-29'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Paracetamol 1 g up to three times a day as needed for the shoulder, instead of naproxen
+  body_site: null
+  drug: paracetamol
+  dose: 1 g up to three times daily as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_shoulder_2026_oct
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p1_037:m1']
+  only_in_ehr: false
+- id: f100
+  date: '2026-10-30'
+  about: patient
+  who: null
+  kind: symptom
+  description: Left knee has been ok on long rides since he lowered the saddle in June, he thinks
+  body_site: left knee
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_037:m11']
+  only_in_ehr: false
+- id: f101
+  date: '2026-10-30'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped the omeprazole the day after stopping the naproxen; stomach better
+  body_site: null
+  drug: omeprazole
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_naproxen_gi_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p1_038:m1']
+  only_in_ehr: false

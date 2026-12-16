@@ -1,0 +1,81 @@
+{
+  "id": "conv_p7_029",
+  "persona": "p7_pregnancy",
+  "date": "2026-08-26",
+  "source_app": "general_assistant",
+  "title": "Mom's flight",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my mom is flying in from san antonio sept 12 to stay 4 weeks (la cuarentena, she's very serious about it lol). she's on insulin pens now, the glargine one. what are the TSA rules, she's nervous about it"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "She can absolutely bring her insulin on the plane. TSA rules:\n- Insulin, pens, pen needles and glucose meters are allowed in carry-on, in any amount needed, and don't have to fit in the 3-1-1 liquids bag.\n- She should tell the officer at screening that she has diabetes supplies. The pens can go through the X-ray; if she'd rather they don't, she can ask for a visual inspection.\n- Ice packs or gel packs to keep insulin cool are allowed if they're for medical use.\n- Keep it in her carry-on, never checked luggage (the cargo hold can get too cold or hot).\n\nHelpful extras: a small insulated case like a FRIO pouch, a copy of her prescription or the pharmacy label on the box, and snacks or glucose tabs in her bag in case of a low during travel. If she wants, TSA Cares (855-787-2227) can arrange assistance at the checkpoint if she calls 72 hours before."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "perfect, sending her that. she's on southwest SAT to RDU, landing 4:40pm. dan will get her"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Want me to add it to your shared calendar and set a reminder for Dan at 4:00 PM on the 12th to check the flight status?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes please. and translate the tsa part to spanish for her, she reads english fine but she'll feel better"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Adding the event and reminder.",
+      "tool_calls": [
+        {
+          "name": "calendar_create_event",
+          "arguments": {
+            "title": "Mom lands RDU (Southwest from SAT)",
+            "start": "2026-09-12T16:40:00-04:00",
+            "calendar": "Shared - Natalie & Dan",
+            "reminder_minutes_before": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "calendar_create_event",
+      "content": "{\"status\": \"created\", \"event_id\": \"ev_77210\", \"title\": \"Mom lands RDU (Southwest from SAT)\", \"start\": \"2026-09-12T16:40:00-04:00\", \"calendar\": \"Shared - Natalie & Dan\", \"reminder\": \"16:00\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Added to your shared calendar with a 4:00 PM reminder. Here's the Spanish version:\n\n\"Mami, puedes llevar tu insulina en el avión sin problema:\n- La insulina, las plumas, las agujas y el glucómetro van en tu equipaje de mano, la cantidad que necesites. No tienen que ir en la bolsita de líquidos.\n- Dile al agente de seguridad que tienes diabetes y llevas tus cosas. Las plumas pueden pasar por los rayos X; si prefieres que no, pide una inspección visual.\n- Puedes llevar hielo o gel frío para mantener la insulina fresca.\n- Nunca la pongas en la maleta documentada.\n- Lleva la receta o la caja con la etiqueta de la farmacia, y algo dulce por si te baja el azúcar.\nTe queremos. ¡Nos vemos el 12!\""
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f104"
+      ],
+      "distractor": "other_person",
+      "note": "mother now on glargine pens, flying"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

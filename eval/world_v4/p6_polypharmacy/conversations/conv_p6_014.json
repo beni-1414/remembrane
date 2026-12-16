@@ -1,0 +1,119 @@
+{
+  "id": "conv_p6_014",
+  "persona": "p6_polypharmacy",
+  "date": "2026-07-02",
+  "source_app": "general_assistant",
+  "title": "Fourth of July fireworks",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "where are the erie fireworks this year on the 4th and what time. going with my neighbor Bev and Gus"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Let me check this year's details.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Erie PA July 4 2026 fireworks time location"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Erie Fourth of July Fireworks 2026 - VisitErie\", \"url\": \"https://visiterie.example.com/events/july-4-fireworks\", \"snippet\": \"Saturday, July 4, 2026. Fireworks launch from a barge in Presque Isle Bay at approximately 9:45 PM. Best viewing: Dobbins Landing, Liberty Park, Bayfront Parkway, and Presque Isle State Park beaches. Liberty Park amphitheater concert 7:00-9:30 PM. Road closures on State St north of 2nd St from 8:00 PM.\"}, {\"title\": \"Liberty Park Fourth of July Concert | Erie Port Authority\", \"url\": \"https://porterie.example.org/liberty-park\", \"snippet\": \"Free concert and fireworks viewing. Lawn seating, bring chairs. Parking at the Bayfront Convention Center ($10) and the West Bayfront lots. Accessible viewing area near the amphitheater.\"}, {\"title\": \"Where to park for Erie fireworks - GoErie\", \"url\": \"https://goerie.example.com/fireworks-parking-2026\", \"snippet\": \"Dobbins Landing fills by 7:30. Liberty Park has the flattest walk from parking. Presque Isle beaches are farther but less crowded; traffic leaving the park can take an hour.\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Erie's fireworks are **Saturday, July 4, around 9:45 PM**, launched from a barge in Presque Isle Bay. Good viewing spots:\n\n- **Liberty Park**: free concert 7:00 to 9:30 PM, lawn seating (bring chairs), accessible viewing area near the amphitheater. Parking at the Bayfront Convention Center ($10) or the West Bayfront lots.\n- **Dobbins Landing**: classic spot, but it fills by 7:30 and State Street closes north of 2nd St at 8 PM.\n- **Presque Isle beaches**: less crowded, but traffic out of the park can take an hour."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "we want somewhere flat and close to the car. I get winded on stairs and hills lately, even with the water pill bumped up, and Bev's hip is shot, she's getting it replaced later this month, so neither of us is walking far"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Then **Liberty Park** is your best bet. The local paper says it has the flattest walk from parking, and the Bayfront Convention Center lot is right there. Arrive by about 7:00 so you get a close spot, bring folding chairs, and you'll have the concert while you wait.\n\nOne other thing, Ray: getting more winded on stairs even after your water pill was increased is something your doctor would want to hear about. Breathlessness that keeps creeping up despite a higher diuretic dose can mean fluid is building up. It's worth a call to the office this week rather than waiting for your next visit."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "yeah yeah. I'll call after the holiday"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Fair enough. If it gets worse before then, like trouble breathing lying flat, waking up short of breath, or your weight jumping a few pounds, don't wait. For Saturday: Liberty Park, park at the Convention Center lot ($10), arrive around 7, fireworks at 9:45."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "whats the weather saturday night"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Checking.",
+      "tool_calls": [
+        {
+          "name": "weather_forecast",
+          "arguments": {
+            "location": "Erie, PA",
+            "date": "2026-07-04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "tool",
+      "name": "weather_forecast",
+      "content": "{\"location\": \"Erie, PA\", \"date\": \"2026-07-04\", \"summary\": \"Clear evening after afternoon clouds\", \"high_f\": 82, \"evening_temp_f\": 71, \"precip_chance_evening\": 10, \"wind\": \"NW 5-10 mph\", \"sunset\": \"8:57 PM\"}"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Saturday evening looks clear: 71°F around fireworks time, 10% chance of rain, light northwest breeze off the lake. Sunset is 8:57, so it'll be good and dark by 9:45. Bring a light jacket for Bev, it cools off by the water."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f065",
+        "f064",
+        "f216"
+      ],
+      "note": "mixed: his own exertional breathlessness despite the increased diuretic (about: patient) and neighbor Bev's bad hip awaiting replacement (about: other)"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "assistant urges calling the doctor about worsening breathlessness despite the diuretic increase"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "deflects; no new fact"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

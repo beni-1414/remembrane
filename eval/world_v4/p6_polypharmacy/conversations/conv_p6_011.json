@@ -1,0 +1,76 @@
+{
+  "id": "conv_p6_011",
+  "persona": "p6_polypharmacy",
+  "date": "2026-06-13",
+  "source_app": "pharmacy_chat_bot",
+  "title": "Delivery while the car is in the shop",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi RAYMOND, your Med Sync order at Lakeside Pharmacy #0412 has been ready since 06/12:\n- ALLOPURINOL 100 MG TAB\n- APIXABAN 5 MG TAB\n- FUROSEMIDE 40 MG TAB (NEW)\n- LISINOPRIL 10 MG TAB\n- METFORMIN HCL 500 MG TAB\n- METOPROLOL SUCC ER 50 MG TAB\n- TAMSULOSIN 0.4 MG CAP\nTotal copay: $47.30. Reply PICKUP for store hours or DELIVER for free home delivery (age 65+)."
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "DELIVER. my car is in the shop till monday"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Great! We'll deliver to the address on file:\n3117 RIDGEWAY DR, ERIE PA 16506\nReply YES to confirm or EDIT to change the address."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Delivery times available:\n1) Today 2-5 PM\n2) Mon 06/15 10 AM-1 PM\n3) Mon 06/15 3-6 PM\nReply 1, 2 or 3."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "1. the screen door sticks, tell them to knock hard, I might be out back in the garage"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "You're scheduled for TODAY between 2-5 PM. Delivery note added: \"Knock hard - screen door sticks. May be in garage.\"\nPayment: the card on file ending in 4471 will be charged $47.30. A signature is required for delivery. Reply OK to confirm or CARD to change payment."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "OK"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Confirmed! Your driver will text when on the way. Questions about your medications? Reply PHARMACIST anytime. Thank you for choosing Lakeside Pharmacy."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [],
+      "note": "logistics; no health statement"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [],
+      "note": "confirms address"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "delivery note; no health content"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "confirms payment"
+    }
+  ]
+}

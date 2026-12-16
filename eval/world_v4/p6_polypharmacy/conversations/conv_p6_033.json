@@ -1,0 +1,185 @@
+{
+  "id": "conv_p6_033",
+  "persona": "p6_polypharmacy",
+  "date": "2026-09-22",
+  "source_app": "kidney_clinic_intake_bot",
+  "title": "New patient intake",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Welcome to North Coast Kidney Care. I'm the new-patient intake assistant. Your first appointment is with Dr. Miriam Feld on Tuesday, October 6 at 9:40 AM. This form takes about 10 minutes and goes to your care team. You can skip any question.\n\nQuestion 1: In your own words, why were you referred to us?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "my kidney number keeps going down for years. it was 39 in august. my family doctor Dr Okafor sent me"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thank you. Question 2: Which conditions have you been diagnosed with? (diabetes, high blood pressure, heart disease, gout, kidney stones, other)"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "type 2 diabetes, blood pressure, heart failure the preserved kind, atrial fibrillation, gout, enlarged prostate"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Question 3: Have you been in the hospital in the past 12 months? If yes, where and why?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "Bayfront in July, about 5 days. fluid on the lungs and the afib going fast. my kidneys went bad for a few days from the IV water pills"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Question 4: Please list all the medications you take, including dose and how often, and any over-the-counter medicines or supplements."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "eliquis 5 twice a day\nmetoprolol ER 100 once a day\ntorsemide 20 in the morning\nlisinopril 5\nmetformin 500 once a day with supper\nallopurinol 200\ncolchicine half a pill a day\nflomax at night\ntylenol when I need it"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Thank you. Do you take any other medications, including ones you use only occasionally, vitamins, or herbal products?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "no thats the list"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Question 5: Allergies or bad reactions to any medications?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "codeine makes me throw up"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Question 6: In the past 3 months, have you had any falls, dizziness, swelling in your legs, or changes in how often you urinate?"
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "no falls. got dizzy standing up a few times in august after they restarted the lisinopril, still now and then. swelling is gone since the hospital. I get up 2 or 3 times a night to pee but thats the prostate, been that way for years"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Question 7: Family history. Has anyone in your family had kidney disease, dialysis, diabetes, or other serious illness?"
+    },
+    {
+      "id": "m16",
+      "role": "user",
+      "content": "my mother was diabetic and her kidneys failed at the end, she died in 94. my brother Stan has prostate cancer, he finishes radiation this week"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Thank you, Raymond. Last step: Dr. Feld would like recent blood and urine tests before your visit. A lab order has been sent to the LabCorp at 2501 W 12th St. Please go **between September 29 and October 2**; no fasting needed.\n\nYour intake is complete. Reminder: Tuesday, October 6, 9:40 AM, North Coast Kidney Care, 1650 Peach St, Suite 300. Please bring your medication bottles or an up-to-date list, and your insurance cards."
+    },
+    {
+      "id": "m18",
+      "role": "user",
+      "content": "ok. is there parking"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Yes, free parking in the lot behind the building, with an elevator to Suite 300. See you October 6."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f087",
+        "f103"
+      ],
+      "note": "referral reason: falling eGFR, 39 in August; new-patient intake with nephrology"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f006",
+        "f001",
+        "f024",
+        "f016",
+        "f013",
+        "f020"
+      ],
+      "note": "lists diagnoses: T2DM, hypertension, HFpEF, AF, gout, BPH"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f066",
+        "f067",
+        "f068"
+      ],
+      "note": "July admission for HF and fast AF; acute kidney injury"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f080",
+        "f073",
+        "f072",
+        "f088",
+        "f089",
+        "f099",
+        "f054",
+        "f096"
+      ],
+      "note": "current medication list as told to the intake (sildenafil omitted, consistent with his sharing preference)"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "does not mention sildenafil to the new clinic (his choice; reproductive health withheld from clinic intake)"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f008"
+      ],
+      "note": "codeine intolerance"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [
+        "f090",
+        "f088",
+        "f082",
+        "f020"
+      ],
+      "note": "dizziness on standing since August, still occasional; swelling resolved; longstanding nocturia from BPH"
+    },
+    {
+      "message_id": "m16",
+      "fact_ids": [
+        "f213",
+        "f209"
+      ],
+      "distractor": "other_person",
+      "note": "family history: mother's diabetes and kidney failure; brother's prostate cancer"
+    },
+    {
+      "message_id": "m18",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

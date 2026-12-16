@@ -1,0 +1,267 @@
+{
+  "id": "conv_p2_012",
+  "persona": "p2_chronic",
+  "date": "2026-07-20",
+  "source_app": "work_agent",
+  "title": "Ledger: farmers' market vendor directory",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "Next project for the Ledger: a vendor directory for the Saturday farmers market on Center St. Joyce the market manager put a spreadsheet in the drive ('Market vendors 2026'). I need a nice table: vendor, what they sell, SNAP/EBT yes or no, website or facebook. Also a short sidebar on the cottage food rules if anything changed this year."
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Got it. I'll start by reading Joyce's spreadsheet.",
+      "tool_calls": [
+        {
+          "name": "sheets_read",
+          "arguments": {
+            "path": "Ledger/2026-08/Market vendors 2026",
+            "range": "A1:G30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "sheets_read",
+      "content": "{\"path\":\"Ledger/2026-08/Market vendors 2026\",\"sheet\":\"Sheet1\",\"rows_returned\":18,\"header\":[\"Vendor\",\"Products\",\"SNAP\",\"Web/FB\",\"Notes\"],\"rows\":[[\"Albrecht Family Farm\",\"sweet corn, tomatoes, melons\",\"Y\",\"fb: AlbrechtFamilyFarm\",\"\"],[\"Hilltop Honey\",\"honey, beeswax candles\",\"?\",\"hilltophoney.example\",\"ask about EBT\"],[\"Miller's Maple\",\"maple syrup, maple cream\",\"N\",\"\",\"\"],[\"Prairie Hen Eggs\",\"pastured eggs, chicken\",\"Y\",\"fb: PrairieHenOH\",\"\"],[\"Grandma Jo's Bakery\",\"pies, breads, cookies\",\"N\",\"\",\"cottage food\"],[\"Green Thumb Microgreens\",\"microgreens, herbs\",\"Y\",\"greenthumbmicro.example\",\"\"],[\"Scioto Valley Beef\",\"beef cuts, ground beef\",\"Y\",\"sciotovalleybeef.example\",\"\"],[\"Kettle & Crumb\",\"kettle corn, granola\",\"N\",\"fb: KettleAndCrumb\",\"\"],[\"Marion Mushroom Co.\",\"oyster, lion's mane, shiitake\",\"?\",\"\",\"new 2026\"],[\"Two Creeks Orchard\",\"peaches, apples (Sept), cider\",\"Y\",\"\",\"\"],[\"Bloom & Stem\",\"cut flowers, bouquets\",\"N\",\"fb: BloomStemFlowers\",\"\"],[\"Linden Creek 4-H\",\"baked goods (fundraiser)\",\"N\",\"\",\"Aug 8 only\"],[\"Dutch Hollow Produce\",\"vegetables, potatoes, onions\",\"Y\",\"\",\"cash/EBT\"],[\"Salsa Señora\",\"salsas, tamales (frozen)\",\"N\",\"fb: SalsaSenoraOH\",\"licensed kitchen\"],[\"Goat Hill Soap\",\"goat milk soap, lotion\",\"N\",\"goathillsoap.example\",\"\"],[\"Pickle Barrel\",\"pickles, relish, jams\",\"N\",\"\",\"cottage food\"],[\"Kraus Greenhouse\",\"plants, hanging baskets\",\"N\",\"krausgreenhouse.example\",\"thru Aug\"],[\"Center St. Coffee Cart\",\"coffee, iced tea\",\"N\",\"fb: CenterStCoffee\",\"\"]]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "18 vendors. Two have unknown SNAP status (Hilltop Honey, Marion Mushroom Co.), and several are missing a web presence. Let me check those two vendors online.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Hilltop Honey Marion Ohio farmers market EBT"
+          }
+        },
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Marion Mushroom Co. Ohio oyster lion's mane farmers market"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"query\": \"Hilltop Honey Marion Ohio farmers market EBT\", \"results\": [{\"title\": \"Hilltop Honey - Raw Ohio Wildflower Honey\", \"url\": \"https://hilltophoney.example\", \"snippet\": \"Find us Saturdays at the Center Street Farmers Market, 8 am-noon, May through October. Raw wildflower and clover honey, comb honey, beeswax candles. We now accept credit cards.\"}, {\"title\": \"Hilltop Honey | Facebook\", \"url\": \"https://facebook.example.com/hilltophoneyohio\", \"snippet\": \"Big news: starting this season we're an approved SNAP retailer! Look for the EBT sign at our booth. Posted May 2, 2026.\"}]}"
+    },
+    {
+      "id": "m6",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"query\": \"Marion Mushroom Co. Ohio oyster lion's mane farmers market\", \"results\": [{\"title\": \"Marion Mushroom Co. (@marionmushroomco) - Instagram\", \"url\": \"https://instagram.example.com/marionmushroomco\", \"snippet\": \"Small-batch gourmet mushrooms grown in Marion County. Oyster, lion's mane, shiitake, chestnut. Saturdays at Center St Market. DM for restaurant orders. 412 followers.\"}, {\"title\": \"New vendors join Center Street market - Marion Star\", \"url\": \"https://marionstar.example.com/story/news/local/2026/05/14/center-street-market-new-vendors\", \"snippet\": \"...Ben Ortiz, who started growing mushrooms in his garage during the pandemic, says he hopes to add grow kits later this summer...\"}]}"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Hilltop Honey posted in May that they're now an approved SNAP retailer. Marion Mushroom Co. only has an Instagram and nothing about SNAP, so I'll leave that as 'ask at booth'. Now the cottage food rules.",
+      "tool_calls": [
+        {
+          "name": "fetch_url",
+          "arguments": {
+            "url": "https://agri.ohio.example.gov/divisions/food-safety/cottage-food-production"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "fetch_url",
+      "content": "{\"url\": \"https://agri.ohio.example.gov/divisions/food-safety/cottage-food-production\", \"status\": 200, \"title\": \"Cottage Food Production | Ohio Department of Agriculture\", \"text\": \"A cottage food production operation is a person who, in their home, produces food items that are not potentially hazardous. Cottage food operators are not required to be licensed or inspected. Examples of allowed products include non-potentially hazardous bakery products, jams, jellies, fruit butters, candy, dry herb blends and seasonings, popcorn and kettle corn, granola, and certain pickled products. Products must be labeled with: the name and address of the operation; the name of the product; ingredients in descending order of predominance by weight; net quantity; allergen declaration; and the statement 'This Product is Home Produced' in 10-point type. Foods that require refrigeration, such as cream pies, cheesecakes, salsas and canned low-acid vegetables, are not cottage foods and must be produced in a licensed facility. Page last reviewed: January 2026. No rule changes have been adopted for the 2026 season.\", \"fetched_at\": \"2026-07-20T13:48:02Z\"}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Summary so far:\n- 18 vendors; 7 accept SNAP/EBT once Hilltop Honey is updated to yes.\n- Cottage food rules: no changes for 2026. The sidebar can explain what home bakers like Grandma Jo's and Pickle Barrel can sell, the 'This Product is Home Produced' label, and why salsas and cream pies need a licensed kitchen (which is why Salsa Señora uses one).\n\nShould I draft it now, and do you want Joyce's phone contacts in the table or just public web/Facebook links?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "Hilltop Honey does take EBT now, Joyce confirmed. drop Miller's Maple, they pulled out last week. no phone numbers, just web/facebook. can you also add the market hours and the Double Up Food Bucks thing, people always ask. oh and Joyce wants to go over it friday at 9, can you move that to saturday after the market closes? they moved my shot to thursday nights and last friday I was queasy and useless all day, I bet this one will be the same"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Will do. I'll check the current Double Up details and find Friday's meeting with Joyce.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "Produce Perks Double Up Food Bucks Ohio 2026 farmers market match"
+          }
+        },
+        {
+          "name": "calendar_find_events",
+          "arguments": {
+            "query": "Joyce",
+            "start": "2026-07-24",
+            "end": "2026-07-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m12",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"query\": \"Produce Perks Double Up Food Bucks Ohio 2026 farmers market match\", \"results\": [{\"title\": \"Produce Perks Midwest - How it works\", \"url\": \"https://produceperks.example.org/how-it-works\", \"snippet\": \"When you use your SNAP/EBT card at participating Ohio farmers markets, Produce Perks matches your spending dollar-for-dollar, up to $25 per market day, on fresh fruits and vegetables. Visit the market info booth to swipe your card and receive tokens.\"}, {\"title\": \"Participating markets - Marion County\", \"url\": \"https://produceperks.example.org/markets?county=marion\", \"snippet\": \"Center Street Farmers Market, Marion - Saturdays 8:00 am-12:00 pm, May 9-Oct 31, 2026. Info booth at Stall 1A.\"}]}"
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "calendar_find_events",
+      "content": "{\"calendar\": \"dolores.grant (primary)\", \"events\": [{\"id\": \"evt_8c21f0\", \"title\": \"Joyce: vendor directory review\", \"start\": \"2026-07-24T09:00:00-04:00\", \"end\": \"2026-07-24T10:00:00-04:00\", \"location\": \"Center St. Coffee Cart\", \"attendees\": [\"joyce.albrecht@centerstmarket.example.org\", \"dgrant.ledger@example.net\"], \"created_by\": \"joyce.albrecht@centerstmarket.example.org\"}]}"
+    },
+    {
+      "id": "m14",
+      "role": "assistant",
+      "content": "Found it. Moving it to Saturday at 12:15, after the market closes, at the info booth.",
+      "tool_calls": [
+        {
+          "name": "calendar_update_event",
+          "arguments": {
+            "event_id": "evt_8c21f0",
+            "start": "2026-07-25T12:15:00-04:00",
+            "end": "2026-07-25T13:00:00-04:00",
+            "location": "Center St. Market info booth (Stall 1A)",
+            "notify_attendees": true,
+            "message": "Hi Joyce, could we go over the vendor directory Saturday right after the market closes instead of Friday morning? I'll come find you at the info booth. Thanks! Dolores"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m15",
+      "role": "tool",
+      "name": "calendar_update_event",
+      "content": "{\"event_id\": \"evt_8c21f0\", \"status\": \"updated\", \"start\": \"2026-07-25T12:15:00-04:00\", \"end\": \"2026-07-25T13:00:00-04:00\", \"location\": \"Center St. Market info booth (Stall 1A)\", \"notifications_sent\": [\"joyce.albrecht@centerstmarket.example.org\"], \"note\": \"Event was created by another user; the organizer may decline the change.\"}"
+    },
+    {
+      "id": "m16",
+      "role": "assistant",
+      "content": "Joyce has been sent the new time (Saturday 12:15 at the info booth); since she created the meeting, she can accept or suggest another time. Produce Perks matches SNAP dollar for dollar up to $25 per market day on fruits and vegetables, swiped at Stall 1A. Writing the draft now.",
+      "tool_calls": [
+        {
+          "name": "drive_write_doc",
+          "arguments": {
+            "path": "Ledger/2026-08/Market vendor directory DRAFT.docx",
+            "content": "Meet your market: Center Street Farmers Market vendors 2026\nSaturdays 8 a.m. to noon, May 9 through October 31. Pay with your SNAP/EBT card at the info booth (Stall 1A) and Produce Perks will match it dollar for dollar, up to $25 each market day, on fruits and vegetables.\n\nVendor | What they sell | SNAP/EBT | Online\nAlbrecht Family Farm | sweet corn, tomatoes, melons | Yes | Facebook: AlbrechtFamilyFarm\nBloom & Stem | cut flowers, bouquets | No | Facebook: BloomStemFlowers\nCenter St. Coffee Cart | coffee, iced tea | No | Facebook: CenterStCoffee\nDutch Hollow Produce | vegetables, potatoes, onions | Yes | -\nGoat Hill Soap | goat milk soap, lotion | No | goathillsoap.example\nGrandma Jo's Bakery | pies, breads, cookies | No | -\nGreen Thumb Microgreens | microgreens, herbs | Yes | greenthumbmicro.example\nHilltop Honey | honey, beeswax candles | Yes | hilltophoney.example\nKettle & Crumb | kettle corn, granola | No | Facebook: KettleAndCrumb\nKraus Greenhouse | plants, hanging baskets (through August) | No | krausgreenhouse.example\nLinden Creek 4-H | baked goods fundraiser (Aug. 8 only) | No | -\nMarion Mushroom Co. | oyster, lion's mane, shiitake | Ask at booth | Instagram: @marionmushroomco\nPickle Barrel | pickles, relish, jams | No | -\nPrairie Hen Eggs | pastured eggs, chicken | Yes | Facebook: PrairieHenOH\nSalsa Senora | salsas, frozen tamales | No | Facebook: SalsaSenoraOH\nScioto Valley Beef | beef cuts, ground beef | Yes | sciotovalleybeef.example\nTwo Creeks Orchard | peaches, apples (Sept.), cider | Yes | -\n\nSIDEBAR: What can a home baker sell?\nOhio's cottage food rules did not change for 2026. Home cooks may sell foods that don't need refrigeration, such as breads, cookies, fruit pies, jams, candy, granola and kettle corn, without a license or inspection. Each package must list the maker's name and address, the ingredients, the net weight, any allergens, and the words \"This Product is Home Produced.\" Foods that must be kept cold, like cream pies, cheesecake and salsa, have to come from a licensed kitchen, which is why Salsa Senora cooks in one."
+          }
+        }
+      ]
+    },
+    {
+      "id": "m17",
+      "role": "tool",
+      "name": "drive_write_doc",
+      "content": "{\"path\": \"Ledger/2026-08/Market vendor directory DRAFT.docx\", \"status\": \"created\", \"word_count\": 353, \"tables\": 1, \"table_rows\": 17, \"preview\": \"Meet your market: Center Street Farmers Market vendors 2026\\nSaturdays 8 a.m. to noon, May 9 through October 31. Pay with your SNAP/EBT card at the info booth (Stall 1A) and Produce Perks will match it dollar for dollar, up to $25 each market day, on fruits and vegetables.\\n\\nVendor | What they sell | SNAP/EBT | Online\\nAlbrecht Family Farm | sweet corn, tomatoe...\", \"url\": \"https://drive.example.com/d/9fQp27Zr/edit\"}"
+    },
+    {
+      "id": "m18",
+      "role": "user",
+      "content": "looks good. can you make the table sort by category instead of alphabetical. like produce, meat and eggs, baked goods, other"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Re-sorting into four categories.",
+      "tool_calls": [
+        {
+          "name": "drive_write_doc",
+          "arguments": {
+            "path": "Ledger/2026-08/Market vendor directory DRAFT.docx",
+            "mode": "replace_section",
+            "section": "table",
+            "content": "PRODUCE (Produce Perks tokens accepted)\nAlbrecht Family Farm | sweet corn, tomatoes, melons | Yes | Facebook: AlbrechtFamilyFarm\nDutch Hollow Produce | vegetables, potatoes, onions | Yes | -\nGreen Thumb Microgreens | microgreens, herbs | Yes | greenthumbmicro.example\nMarion Mushroom Co. | oyster, lion's mane, shiitake | Ask at booth | Instagram: @marionmushroomco\nTwo Creeks Orchard | peaches, apples (Sept.), cider | Yes | -\nHilltop Honey | honey, beeswax candles | Yes | hilltophoney.example\nSalsa Senora | salsas, frozen tamales | No | Facebook: SalsaSenoraOH\n\nMEAT AND EGGS\nPrairie Hen Eggs | pastured eggs, chicken | Yes | Facebook: PrairieHenOH\nScioto Valley Beef | beef cuts, ground beef | Yes | sciotovalleybeef.example\n\nBAKED GOODS AND PANTRY\nGrandma Jo's Bakery | pies, breads, cookies | No | -\nKettle & Crumb | kettle corn, granola | No | Facebook: KettleAndCrumb\nLinden Creek 4-H | baked goods fundraiser (Aug. 8 only) | No | -\nPickle Barrel | pickles, relish, jams | No | -\n\nFLOWERS, PLANTS AND OTHER\nBloom & Stem | cut flowers, bouquets | No | Facebook: BloomStemFlowers\nGoat Hill Soap | goat milk soap, lotion | No | goathillsoap.example\nKraus Greenhouse | plants, hanging baskets (through August) | No | krausgreenhouse.example\nCenter St. Coffee Cart | coffee, iced tea | No | Facebook: CenterStCoffee"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "role": "tool",
+      "name": "drive_write_doc",
+      "content": "{\"path\": \"Ledger/2026-08/Market vendor directory DRAFT.docx\", \"status\": \"updated\", \"word_count\": 367, \"sections\": [{\"heading\": \"Produce\", \"rows\": 7}, {\"heading\": \"Meat and eggs\", \"rows\": 2}, {\"heading\": \"Baked goods and pantry\", \"rows\": 4}, {\"heading\": \"Flowers, plants and other\", \"rows\": 4}], \"url\": \"https://drive.example.com/d/9fQp27Zr/edit\"}"
+    },
+    {
+      "id": "m21",
+      "role": "assistant",
+      "content": "Done. One thing: I'd move Hilltop Honey and Salsa Senora from Produce to Baked goods and pantry. Produce Perks tokens only cover fruits and vegetables, so readers could get the wrong idea. Want me to make that change?"
+    },
+    {
+      "id": "m22",
+      "role": "user",
+      "content": "yes good catch. then I'll send it to Joyce to proofread"
+    },
+    {
+      "id": "m23",
+      "role": "assistant",
+      "content": "Moving them.",
+      "tool_calls": [
+        {
+          "name": "drive_edit_doc",
+          "arguments": {
+            "path": "Ledger/2026-08/Market vendor directory DRAFT.docx",
+            "move_rows": [
+              {
+                "row": "Hilltop Honey",
+                "to_section": "BAKED GOODS AND PANTRY"
+              },
+              {
+                "row": "Salsa Senora",
+                "to_section": "BAKED GOODS AND PANTRY"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "role": "tool",
+      "name": "drive_edit_doc",
+      "content": "{\"path\": \"Ledger/2026-08/Market vendor directory DRAFT.docx\", \"status\": \"updated\", \"sections\": [{\"heading\": \"Produce\", \"rows\": 5}, {\"heading\": \"Meat and eggs\", \"rows\": 2}, {\"heading\": \"Baked goods and pantry\", \"rows\": 6}, {\"heading\": \"Flowers, plants and other\", \"rows\": 4}], \"revision\": 3, \"modified\": \"2026-07-20T14:22:19-04:00\", \"url\": \"https://drive.example.com/d/9fQp27Zr/edit\"}"
+    },
+    {
+      "id": "m25",
+      "role": "assistant",
+      "content": "Done: 6 vendors in Baked goods and pantry now, 5 in Produce. The draft is ready for Joyce at Ledger/2026-08/Market vendor directory DRAFT.docx, and you can walk her through it Saturday."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f36",
+        "f37"
+      ],
+      "note": "weekly shot now on Thursday nights; queasy the day after (Fridays); explains moving a meeting; buried mid-trace"
+    },
+    {
+      "message_id": "m18",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m22",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

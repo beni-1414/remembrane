@@ -1,0 +1,157 @@
+{
+  "id": "conv_p5_015",
+  "persona": "p5_runner",
+  "date": "2026-06-29",
+  "source_app": "running_app_coach_chat",
+  "title": "Week 7 check-in: knee, heel and a weird resting HR",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "**Week 7 recap (Jun 22-28)**\n- Runs: 4 of 6 completed, 27 of 41 planned miles\n- Long run: 10.2 mi (planned 15)\n- Resting HR, 7-day average: **56 bpm** (your May baseline: 48)\n- Sleep score average: 61 (May: 78)\n\nThat's the third week in a row the long run has been cut short, and your resting HR has been climbing since mid-June. How are you feeling? Anything going on?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "yeah its been a weird couple weeks. the long run thing is my IT band, right knee. it flared on the 6th around mile 9 and i had to walk home. since then ive kept long runs to like 10 and foam roll every night and its better, just gets tight after 10ish"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "Thanks, that explains the long runs, and cutting back was the right call. With your 2019 IT band history, let's build back carefully:\n- Long runs: 11 this week, then add a mile a week if the knee stays quiet\n- Flat routes only for now (skip the hill repeats)\n- Hip and glute work 3x a week (side planks, clamshells, single-leg deadlifts)\n\nHow's the heel these days?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "heel is mostly fine now, just stiff for the first few steps in the morning. the calf stuff helped"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Great to hear. Keep the calf work going as maintenance. Now the resting HR: anything else changed lately? Sleep, stress, illness?"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "oh and im officially off the sertraline btw. done since june 8"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Thanks for letting me know, I'll update your profile. In May you mentioned starting the taper at 75 mg on May 11. Did the rest of it go to plan?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "wait no sorry. june 8 is when i went down to 25. totally off since the 15th, i skipped the last week of 25s bc i felt fine"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Got it: 25 mg from June 8, stopped completely June 15. I've updated your profile. How have you felt since stopping?"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "honestly kind of weird. the drop to 50 end of may was nothing but since i stopped i get these zaps in my head, like a little electric buzz when i move my eyes fast. and dizzy on runs sometimes. and my dreams are insane, i wake up a bunch"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "I'm glad you told me. I'm not a medical provider, but brain zaps, dizziness and vivid dreams are commonly reported when people come off SSRIs (often called discontinuation symptoms), and for many people they fade over a few weeks. Please do let your doctor know, especially if they're getting worse, lasting more than a couple of weeks, or making runs feel unsafe (dizziness plus traffic is not a great combo).\n\nFor now: no runs on busy roads while you're getting dizzy spells, and stop and walk if one hits mid-run."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "ok. i also feel kind of edgy/anxious? but honestly running is the thing keeping my head on straight rn so please dont tell me to stop running lol"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Not going to tell you to stop. Running clearly helps, and we'll keep it in. But your numbers suggest your body is under more load than the training alone explains: a resting HR 8 bpm over baseline with sleep scores in the low 60s can be accumulated fatigue (overreaching), the med change and broken sleep, or both. Either way, piling intensity on top of it is how people get hurt or sick.\n\n**This week:** 32 miles, all easy, no workouts, long run 11 on Sunday (flat). Strides only if you feel good. If resting HR comes back toward 50 and sleep improves, we bring the tempo back next week."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "ok deal. my watch said 56 again this morning which is so weird for me, im usually like 48"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "Noted. I'll watch the trend daily. Reply here any time something shifts (sleep, the zaps, the knee) and I'll adjust the week. Long runs move to Sundays starting this week, as you asked back in May."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f34",
+        "f42"
+      ],
+      "note": "right IT band flare on 6/6 at mile 9 (walked home); improving with shorter long runs and foam rolling, tight after ~10 mi"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f41"
+      ],
+      "note": "heel mostly better, only first-steps morning stiffness (last mention of the plantar episode)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f36"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says she has been off sertraline since June 8; corrected in her next message (June 8 was the step to 25 mg; she stopped on June 15)"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f36"
+      ],
+      "distractor": "correction",
+      "note": "corrects the stop date: fully stopped June 15 (skipped the last week of 25s)"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f35"
+      ],
+      "note": "25 mg from June 8 (true step date, stated while correcting)"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f33",
+        "f37",
+        "f38"
+      ],
+      "note": "50 mg step in late May was uneventful; since stopping: brain zaps, dizziness on runs, vivid dreams and broken sleep"
+    },
+    {
+      "message_id": "m11",
+      "assistant_suggestion": true,
+      "note": "coach says the zaps/dizziness sound like SSRI discontinuation symptoms and to tell her doctor"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f40"
+      ],
+      "note": "feeling edgy and anxious since stopping; running keeps her level"
+    },
+    {
+      "message_id": "m13",
+      "assistant_suggestion": true,
+      "note": "coach suggests the raised resting HR could be overreaching or the med change and poor sleep; cuts intensity"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [
+        "f39"
+      ],
+      "note": "resting HR 56 vs her usual 48 (confirms the app's data)"
+    }
+  ]
+}

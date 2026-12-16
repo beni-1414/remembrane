@@ -1,0 +1,112 @@
+{
+  "id": "conv_p8_015",
+  "persona": "p8_recovery",
+  "date": "2026-06-26",
+  "source_app": "pharmacy_chat_bot",
+  "title": "Refills before the holiday",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Hi Kevin! Welcome back to Hometown Pharmacy chat. What can I help you with today?"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "refill naltrexone and lisinopril 20 please"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "I found these on your profile:\n1. naltrexone HCl 50 mg tablet: 0 refills remaining\n2. lisinopril 40 mg tablet: 3 refills remaining (Dr. Anita Raman, 05/27/2026)\nNote: your lisinopril 20 mg prescription is inactive. Did you mean lisinopril 40 mg?"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "oh right yeah 40, she bumped it last month. forgot"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Lisinopril 40 mg is queued and will be ready Saturday 06/27 after 2 PM. Naltrexone has no refills left, so I've sent a refill request to Dr. Anita Raman. Prescriber responses usually take 1-2 business days. Note: the pharmacy will be closed Saturday 7/4 for Independence Day."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "I only have like 3 naltrexone left. can you mark it urgent"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "I've marked the refill request as time-sensitive. You can also call your prescriber's office directly to speed it up. Anything else?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "also the spine dr upped my gabapentin to 3 a day on monday, I picked it up already. make sure the old once at night one doesnt auto refill"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Your profile shows:\n- gabapentin 300 mg capsule, 1 three times daily (Dr. Gregory Hale, 06/22/2026), filled 06/22\n- gabapentin 300 mg capsule, 1 at bedtime (Dr. Anita Raman, 05/27/2026), auto-refill ON\n\nShould I turn off auto-refill and inactivate the bedtime prescription? (Yes/No)"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "yes"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Done. The bedtime gabapentin prescription is inactive in our pharmacy. This doesn't change your doctor's records. Anything else?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "no thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f047"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "asks for lisinopril 20; corrected to 40 two messages later (true fact f047)"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f047"
+      ],
+      "distractor": "correction",
+      "note": "corrects: lisinopril is 40 mg since the doctor raised it last month"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f043"
+      ],
+      "note": "about three naltrexone tablets left"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f061",
+        "f060"
+      ],
+      "note": "spine surgeon raised gabapentin to three times a day on Monday"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

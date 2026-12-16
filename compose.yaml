@@ -1,0 +1,21 @@
+# docker compose up --build   ->  http://127.0.0.1:8790
+#
+# The port is published on this machine only. To let other machines (or agents elsewhere) reach it, change the
+# "ports" line to "8790:8790" and put TLS and a firewall in front: securing it is the deployer's job.
+services:
+  remembrane:
+    build: .
+    image: remembrane:latest
+    ports:
+      - "127.0.0.1:8790:8790"
+    environment:
+      REMEMBRANE_DEMO: ${REMEMBRANE_DEMO:-1}          # 1: Natalie's synthetic demo account; 0: an empty store
+      REMEMBRANE_RESET: ${REMEMBRANE_RESET:-0}        # 1: rebuild the demo account from scratch at start
+      REMEMBRANE_PUBLIC_URL: ${REMEMBRANE_PUBLIC_URL:-}   # e.g. https://remembrane.example.org, behind a proxy
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}     # needed only for capture and free-text questions
+    volumes:
+      - remembrane-state:/state
+    restart: unless-stopped
+
+volumes:
+  remembrane-state:

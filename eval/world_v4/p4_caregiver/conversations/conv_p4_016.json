@@ -1,0 +1,97 @@
+{
+  "id": "conv_p4_016",
+  "persona": "p4_caregiver",
+  "date": "2026-06-29",
+  "source_app": "general_assistant",
+  "title": "Adult day programs near Niles",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "last monday my mom got out the front door at 5am. our neighbor found her walking down the block in her nightgown and brought her back. im still shaking. we need an adult day program and some kind of door alarm. whats near niles"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That must have been terrifying, and I'm glad your neighbor found her. Let's work on both. Searching day programs first.",
+      "tool_calls": [
+        {
+          "name": "web_search",
+          "arguments": {
+            "query": "adult day program dementia Niles Des Plaines Morton Grove Park Ridge IL"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "web_search",
+      "content": "{\"results\": [{\"title\": \"Golden Oaks Adult Day Program - Des Plaines\", \"snippet\": \"Memory-care adult day, Mon-Fri 8:30-3:30. Nurse on site, transportation within 8 miles. Accepts Community Care Program (CCP). Staff speak Polish, Spanish.\"}, {\"title\": \"Northshore Senior Center - Adult Day Services (Morton Grove)\", \"snippet\": \"Structured day program for adults with memory loss. $95/day private pay; CCP accepted. Waitlist ~3 weeks.\"}, {\"title\": \"St. Juliana Adult Day Care (Chicago, Edison Park)\", \"snippet\": \"Social model day program, light memory support, Tues/Thurs only. Parish-run.\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Three options close by:\n\n1. **Golden Oaks (Des Plaines):** memory-care focus, nurse on site, door-to-door transport within 8 miles, accepts Illinois' Community Care Program, and **staff speak Polish**.\n2. **Northshore Senior Center (Morton Grove):** solid memory program, $95/day private pay, CCP accepted, about a 3-week waitlist.\n3. **St. Juliana (Edison Park):** lighter social model, Tue/Thu only; maybe not enough support if she's wandering.\n\nOn cost: if your mom qualifies for the **Community Care Program** (Illinois Department on Aging; based on need plus an assets test), it can cover much of the day-program cost. You request an assessment through your local Care Coordination Unit."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "golden oaks has polish speaking staff?? thats huge, shes mostly polish now. tues/thurs would be perfect bc gosia is mon/wed/fri"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "That really is a big deal for someone with dementia. Being understood in her first language lowers agitation a lot. Next steps for Golden Oaks:\n1. Call and ask for a tour plus a trial day; ask about Tue/Thu availability and whether they can pick up in Niles.\n2. They'll probably want a doctor's form (diagnoses, meds, recent TB test or chest X-ray).\n3. In parallel, call the Care Coordination Unit for a CCP assessment. Even if she doesn't qualify, you'll know."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "ok. door alarm: something that chimes on my phone, NOT a siren, she'll panic"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Good instinct. Loud alarms can frighten people with dementia. Options:\n\n- **Smart door/window contact sensors** (about $20-40 each) that send a phone notification plus an optional soft chime. Set them to alert only during night hours.\n- **A wireless driveway-style chime** with a door sensor: a receiver in your bedroom plays a soft tone. No app, very reliable, about $30.\n- **A doorknob cover or a second lock up high** (above her eye line) to slow her down. Check that it doesn't block a fire exit for the household.\n- A **medical ID bracelet** with your number, and register her with your local police department's vulnerable-persons program in case she ever gets farther.\n\nMany families use a sensor plus a bedroom chime, so it works even if your phone is on silent."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "doing the sensor + bedroom chime + bracelet. calling golden oaks tomorrow. thank you, really"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "That's a solid plan. Write down Golden Oaks' answers when you call (days, transport, cost, intake forms), and I can help you compare once you hear from Northshore too. Take care of yourself this week as well."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f114",
+        "f100"
+      ],
+      "distractor": "other_person",
+      "note": "mother wandered out of the house at 5 a.m.; dementia"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f115"
+      ],
+      "distractor": "other_person",
+      "note": "mother speaks mostly Polish now"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

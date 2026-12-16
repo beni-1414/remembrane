@@ -1,0 +1,19 @@
+id: refill
+version: 1
+name: Pharmacy (refills)
+class: clinical
+categories: [med_*, allergy, lab_kidney, lab_liver, lab_coagulation, lab_glucose, lab_thyroid, lab_hiv,
+             cond_kidney_urinary, cond_digestive_liver, cond_circulatory, cond_diabetes_glucose, cond_thyroid,
+             cond_reproductive, cond_hiv_sti]
+also:
+  - name: side effects of any drug
+    kinds: [finding]
+    edge: {type: due_to, to_kind: medication}
+card:
+  - {kinds: [allergy]}
+  - {kinds: [medication], status: [active, contested]}
+  - {kinds: [medication], latest_news_within_days: 90}
+questions:
+  - "Which medicines are currently taken, and at what dose?"
+  - "Any recent changes, stops or side effects of medicines?"
+  - "Any allergies or kidney or liver problems that affect dispensing?"

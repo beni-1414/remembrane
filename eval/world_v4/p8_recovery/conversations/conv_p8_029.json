@@ -1,0 +1,138 @@
+{
+  "id": "conv_p8_029",
+  "persona": "p8_recovery",
+  "date": "2026-09-16",
+  "source_app": "general_assistant",
+  "title": "Elbow brace and planning for Mom's hip",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "my right elbow is killing me, outside part. ripped out the old yews by the porch saturday, now it hurts to pick up a coffee cup. tennis elbow?"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "That pattern, pain on the outside of the elbow that's worse when gripping or lifting a cup, fits lateral epicondylitis (\"tennis elbow\"), an overuse strain of the tendons that extend the wrist. Yanking out shrubs is a classic trigger.\n\nWhat usually helps:\n- Rest from heavy gripping for a couple of weeks\n- A counterforce strap just below the elbow\n- Ice 15 minutes a few times a day\n- Gentle wrist stretches once the worst calms down\n\nIbuprofen doesn't interact with naltrexone, but since you just had surgery, check with your doctor before taking it regularly. If it's not better in 4-6 weeks, or you get numbness in the hand, get it looked at."
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yeah back on my naltrexone since the 31st. and before you say it, the surgeon said light yard work was ok. I'm walking 2 miles a day and doing PT twice a week, I'm not a total idiot lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Ha, fair. Sounds like the back recovery is going well. Want me to find a strap?"
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "yes. also finally off the gabapentin as of yesterday, tapered down over 2 weeks. felt kinda wired the first couple nights"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Good to be off it. Feeling a little restless or wired during a gabapentin taper is common and usually passes within a week. Searching for straps.",
+      "tool_calls": [
+        {
+          "name": "product_search",
+          "arguments": {
+            "query": "tennis elbow counterforce strap",
+            "max_price": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "product_search",
+      "content": "{\"results\": [{\"title\": \"Bauerfeind EpiPoint Elbow Strap\", \"price\": 29.95, \"rating\": 4.6, \"delivery\": \"Sep 18\"}, {\"title\": \"Mueller Tennis Elbow Support\", \"price\": 11.49, \"rating\": 4.4, \"delivery\": \"Sep 17\"}, {\"title\": \"Kunto Fitness Elbow Brace (2-pack)\", \"price\": 14.99, \"rating\": 4.5, \"delivery\": \"Sep 17\"}]}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Options: Mueller strap $11.49 (tomorrow), Kunto 2-pack $14.99 (tomorrow), or Bauerfeind EpiPoint $29.95 (Friday), which has a pad that sits right on the sore tendon. For yard work, the Kunto 2-pack is a good value."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "kunto. different topic, my mom's getting her right hip replaced oct 8. me and my sister renee need to figure out who stays with her the first week"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Ordered the Kunto 2-pack, arriving tomorrow.\n\nFor your mom: after a hip replacement most people go home within a day and need someone around for the first week, especially nights and bathroom trips. A common split: whoever lives closer takes days 1-3 (most help needed), the other takes days 4-7. Worth asking the hospital whether she qualifies for home PT and a raised toilet seat or walker before discharge. Want a shared calendar for you and Renee?",
+      "tool_calls": [
+        {
+          "name": "place_order",
+          "arguments": {
+            "item": "Kunto Fitness Elbow Brace (2-pack)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes make a shared calendar, ill send renee the link"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Created 'Mom - hip surgery Oct 8' with blocks for Oct 8-15 (day and night shifts) and a pre-op checklist. Here's the share link for Renee: https://cal.example.com/s/mom-hip-oct8.",
+      "tool_calls": [
+        {
+          "name": "create_calendar",
+          "arguments": {
+            "name": "Mom - hip surgery Oct 8",
+            "share": true
+          }
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [
+        "f089"
+      ],
+      "note": "right outer elbow pain since pulling out shrubs on Saturday; hurts to grip"
+    },
+    {
+      "message_id": "m2",
+      "assistant_suggestion": true,
+      "note": "assistant suggests the elbow pain is tennis elbow (lateral epicondylitis)"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f085",
+        "f088"
+      ],
+      "note": "back on naltrexone since 31 August; walking two miles a day and physical therapy twice a week"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f087"
+      ],
+      "note": "finished tapering off gabapentin yesterday; felt wired for a couple of nights"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [
+        "f127"
+      ],
+      "distractor": "other_person",
+      "note": "mother's right hip replacement on 8 October (other person)"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "conv_p4_025",
+  "persona": "p4_caregiver",
+  "date": "2026-08-07",
+  "source_app": "clinic_portal_bot",
+  "title": "Request appointment: racing heart",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "assistant",
+      "content": "Northwest Family Medicine. Hi Joanna, how can I help today?\n1. Schedule an appointment\n2. Message my care team\n3. Prescription refill\n4. Billing"
+    },
+    {
+      "id": "m2",
+      "role": "user",
+      "content": "1. heart racing on and off for like a week, and im waking up at 3am wide awake every night"
+    },
+    {
+      "id": "m3",
+      "role": "assistant",
+      "content": "I'm sorry you're dealing with that. A few questions to find the right appointment.\n\nAre you having any of these RIGHT NOW: chest pain or pressure, fainting or nearly fainting, severe shortness of breath, or a heartbeat that won't slow down?\nReply YES or NO."
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "NO"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thank you. If any of those happen, call 911.\n\nDo any of these apply? (list all that apply)\nA. Caffeine, energy drinks or decongestants\nB. Dizziness or lightheadedness\nC. A new medication or a recent dose change\nD. A known heart condition\nE. None of these"
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "C i guess? i'm on levo for my thyroid, they raised it to 88 this spring. coffee yes but same as always. also im jittery and hot all the time and lost like 4 lbs without trying which, fine, but. im 52 so who knows lol"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Thank you. Because you take a thyroid medication and your dose changed recently, I'd recommend a visit with your primary care provider within the next few days. I see you already have a lab appointment (TSH) on Tue 08/11 at 7:30 AM at the Park Ridge Lab.\n\nAvailable visits with Dr. Raghunathan:\n1. Tue 08/11 8:15 AM (Park Ridge)\n2. Tue 08/11 3:40 PM (Park Ridge)\n3. Wed 08/12 10:00 AM (video)\nReply with a number."
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "1, right after the lab. perfect"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Booked: Office visit with Dr. Anita Raghunathan, Tue 08/11/2026 at 8:15 AM, Park Ridge, reason: palpitations, recent levothyroxine dose change. Please arrive 10 minutes early.\n\nTo help your provider prepare, is there anything else you'd like to add? (optional)"
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "ive been on the 88 since april i think"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "no wait, mid may, after the bloodwork. april was when my mom was in the hospital, everything blurs. and ive been taking it the RIGHT way since then, 5:30 with water, coffee not til after 6:30. so maybe its working too well?"
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "also my mom's on levo too, 50 now. a few years ago when her dose was too high she went into afib, she was on 75 then, same as i was before the 88. thats why im a little freaked"
+    },
+    {
+      "id": "m13",
+      "role": "assistant",
+      "content": "Thank you, I've added these notes for Dr. Raghunathan:\n- On levothyroxine 88 mcg since mid-May 2026; taking it on an empty stomach at 5:30 AM, coffee after 6:30\n- Palpitations about 1 week, 3 AM waking, heat intolerance, shakiness, about 4 lb unintentional weight loss\n- Family history: mother with atrial fibrillation (2022) during thyroid over-replacement\n\nPlease bring your medication bottles to the visit. Do not change your dose before your appointment unless your provider tells you to. If you develop chest pain, fainting or a racing heartbeat that won't settle, call 911."
+    },
+    {
+      "id": "m14",
+      "role": "user",
+      "content": "ok thank you"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "You're welcome, Joanna. See you Tuesday at 8:15. Northwest Family Medicine"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m2",
+      "fact_ids": [
+        "f058",
+        "f059"
+      ],
+      "distractor": "past_already_known",
+      "note": "palpitations for about a week and 3 a.m. waking (stated to the work agent in 024; new to the clinic)"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f040",
+        "f060"
+      ],
+      "note": "levothyroxine raised to 88 this spring; jittery, heat intolerance, ~4 lb weight loss"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [
+        "f040"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says she's been on 88 'since April'; corrected in m11 (since mid-May)"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f040",
+        "f041"
+      ],
+      "distractor": "correction",
+      "note": "corrects: on 88 since mid-May; now takes levothyroxine at 5:30 with water, coffee after 6:30"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [
+        "f103",
+        "f116",
+        "f032"
+      ],
+      "note": "mother on levothyroxine 50 now; mother had AFib in 2022 on 75 mcg (other); Joanna was on 75 before the 88 (patient). Mixed message, so no distractor tag"
+    },
+    {
+      "message_id": "m14",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

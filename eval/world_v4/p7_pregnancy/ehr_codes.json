@@ -1,0 +1,92 @@
+[
+ {
+  "drug": "ferrous sulfate 325 MG Oral Tablet",
+  "authored_rxcui": "310325",
+  "rxcui": "310325",
+  "rxnorm_name": "ferrous sulfate 325 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.05 MG Oral Tablet",
+  "authored_rxcui": "966221",
+  "rxcui": "966221",
+  "rxnorm_name": "levothyroxine sodium 0.05 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.075 MG Oral Tablet",
+  "authored_rxcui": "966222",
+  "rxcui": "966222",
+  "rxnorm_name": "levothyroxine sodium 0.075 MG Oral Tablet"
+ },
+ {
+  "drug": "ascorbic acid 120 MG / calcium citrate 125 MG / cholecalciferol 400 UNT / folic acid 1 MG / iron carbonyl 20 MG / pyridoxine hydrochloride 25 MG Oral Tablet",
+  "authored_rxcui": "1100262",
+  "rxcui": "1100262",
+  "rxnorm_name": "ascorbic acid 120 MG / calcium citrate 125 MG / cholecalciferol 400 UNT / folic acid 1 MG / iron carbonyl 20 MG / pyridoxine hydrochloride 25 MG Oral Tablet"
+ },
+ {
+  "drug": "doxylamine succinate 10 MG / pyridoxine hydrochloride 10 MG Delayed Release Oral Tablet",
+  "authored_rxcui": "1375948",
+  "rxcui": "1375948",
+  "rxnorm_name": "doxylamine succinate 10 MG / pyridoxine hydrochloride 10 MG Delayed Release Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.088 MG Oral Tablet",
+  "authored_rxcui": "966253",
+  "rxcui": "966253",
+  "rxnorm_name": "levothyroxine sodium 0.088 MG Oral Tablet"
+ },
+ {
+  "drug": "levothyroxine sodium 0.1 MG Oral Tablet",
+  "authored_rxcui": "892246",
+  "rxcui": "892246",
+  "rxnorm_name": "levothyroxine sodium 0.1 MG Oral Tablet"
+ },
+ {
+  "drug": "3 ML insulin isophane, human 100 UNT/ML Pen Injector [Humulin N]",
+  "authored_rxcui": "847199",
+  "rxcui": "847199",
+  "rxnorm_name": "3 ML insulin isophane, human 100 UNT/ML Pen Injector [Humulin N]"
+ },
+ {
+  "drug": "ferrous sulfate 325 MG Oral Tablet",
+  "authored_rxcui": "310325",
+  "rxcui": "310325",
+  "rxnorm_name": "ferrous sulfate 325 MG Oral Tablet"
+ },
+ {
+  "drug": "3 ML insulin lispro 100 UNT/ML Pen Injector [Humalog]",
+  "authored_rxcui": "1652640",
+  "rxcui": "1652640",
+  "rxnorm_name": "3 ML insulin lispro 100 UNT/ML Pen Injector [Humalog]"
+ },
+ {
+  "drug": "levothyroxine sodium 0.075 MG Oral Tablet",
+  "authored_rxcui": "966222",
+  "rxcui": "966222",
+  "rxnorm_name": "levothyroxine sodium 0.075 MG Oral Tablet"
+ },
+ {
+  "drug": "ibuprofen 600 MG Oral Tablet",
+  "authored_rxcui": "197806",
+  "rxcui": "197806",
+  "rxnorm_name": "ibuprofen 600 MG Oral Tablet"
+ },
+ {
+  "drug": "docusate sodium 100 MG Oral Capsule",
+  "authored_rxcui": "1115005",
+  "rxcui": "1115005",
+  "rxnorm_name": "docusate sodium 100 MG Oral Capsule"
+ },
+ {
+  "drug": "cephalexin 500 MG Oral Capsule",
+  "authored_rxcui": "309114",
+  "rxcui": "309114",
+  "rxnorm_name": "cephalexin 500 MG Oral Capsule"
+ },
+ {
+  "drug": "norethindrone 0.35 MG Oral Tablet",
+  "authored_rxcui": "198042",
+  "rxcui": "198042",
+  "rxnorm_name": "norethindrone 0.35 MG Oral Tablet"
+ }
+]

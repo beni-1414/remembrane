@@ -1,0 +1,11 @@
+non_clinical_allowed: []                      # groups a coach or a nutrition app may see
+clinical_opt_out:                             # groups withheld even from these clinical requesters
+  - {group: reproductive_health, requester: "clinic intake"}
+substance_use_consent: false
+additions:
+  - {requester: "nutrition app", what: "my gout"}
+exclusions: []
+rationale: >
+  The pharmacy has to know about the little blue pill because of the heart pills, fine, but a new doctor's office
+  filling out forms doesn't need to know my business, I'll bring it up myself if it matters. The food app can know
+  about my gout, that's half the reason Diane put it on my phone, I can't plan a week of suppers without it.

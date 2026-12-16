@@ -1,0 +1,101 @@
+{
+  "id": "conv_p7_036",
+  "persona": "p7_pregnancy",
+  "date": "2026-10-14",
+  "source_app": "work_agent",
+  "title": "Greg's question about the Juniper data",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "on leave but greg emailed me twice so i'll give this 20 min. he wants to know where the ridgeline customer data dictionary is now that juniper closed. greg's emails give me a migraine lol"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "I'll keep this quick. Searching for the data dictionary.",
+      "tool_calls": [
+        {
+          "name": "docs_search",
+          "arguments": {
+            "query": "Ridgeline data dictionary",
+            "modified_after": "2026-09-01"
+          }
+        },
+        {
+          "name": "slack_search",
+          "arguments": {
+            "query": "ridgeline data dictionary",
+            "after": "2026-09-14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "docs_search",
+      "content": "{\"results\": [{\"title\": \"RP Customer Data Dictionary v0.3 (post-close)\", \"owner\": \"marcus.tran\", \"modified\": \"2026-10-02\", \"folder\": \"Analytics/Juniper Integration\", \"sharing\": \"analytics-team\"}, {\"title\": \"Juniper Integration - Data Workstream Plan\", \"owner\": \"hana.sato\", \"modified\": \"2026-09-28\", \"folder\": \"Analytics/Juniper Integration\"}]}"
+    },
+    {
+      "id": "m4",
+      "role": "tool",
+      "name": "slack_search",
+      "content": "{\"matches\": [{\"channel\": \"#juniper-integration\", \"ts\": \"2026-10-02T15:20:11Z\", \"user\": \"marcus.tran\", \"text\": \"Ridgeline customer data dictionary v0.3 is up in Analytics/Juniper Integration. Still waiting on their loyalty table definitions.\"}]}"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Marcus posted it on Oct 2: **\"RP Customer Data Dictionary v0.3 (post-close)\"** in Analytics/Juniper Integration, shared with the analytics team. It's still missing Ridgeline's loyalty table definitions. Greg may simply not have access to that folder.\n\nDraft reply to Greg:\n\n\"Greg - it's in Analytics/Juniper Integration ('RP Customer Data Dictionary v0.3'), maintained by Marcus. Loyalty tables are still pending from Ridgeline. If you can't open it, Marcus can share it. - N\""
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "send it, and cc marcus. then i'm logging off"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Sending.",
+      "tool_calls": [
+        {
+          "name": "email_send",
+          "arguments": {
+            "to": [
+              "greg.lindqvist"
+            ],
+            "cc": [
+              "marcus.tran"
+            ],
+            "subject": "Re: Ridgeline data dictionary",
+            "body": "Greg - it's in Analytics/Juniper Integration ('RP Customer Data Dictionary v0.3'), maintained by Marcus. Loyalty tables are still pending from Ridgeline. If you can't open it, Marcus can share it. - N"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "role": "tool",
+      "name": "email_send",
+      "content": "{\"status\": \"sent\", \"message_id\": \"msg_441902\", \"to\": [\"greg.lindqvist\"], \"cc\": [\"marcus.tran\"]}"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "Sent, with Marcus on cc. Enjoy the rest of your leave."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "figure of speech about Greg's emails"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

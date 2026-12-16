@@ -1,0 +1,123 @@
+{
+  "id": "conv_p7_020",
+  "persona": "p7_pregnancy",
+  "date": "2026-07-16",
+  "source_app": "nutrition_app_chat",
+  "title": "Next week's menu",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "can you make next week's menu, my husband is back friday so cooking for 2 again from saturday"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Sure! Before I build it: any changes since you set up your plan? New medications, or meals that have been giving you high readings?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "yeah, they put me on insulin end of june because my fastings were 96-104 even with the bedtime snack"
+    },
+    {
+      "id": "m4",
+      "role": "user",
+      "content": "NPH at bedtime, 10 units"
+    },
+    {
+      "id": "m5",
+      "role": "assistant",
+      "content": "Thanks for letting me know. I've added bedtime NPH 10 units to your profile. Bedtime insulin mainly targets your fasting number, so your bedtime snack still matters."
+    },
+    {
+      "id": "m6",
+      "role": "user",
+      "content": "wait no its 12, they bumped it again tuesday. fastings are 86-93 now so that part is fixed"
+    },
+    {
+      "id": "m7",
+      "role": "assistant",
+      "content": "Updated to 12 units, and those fasting numbers look right on target. How are your after-meal readings?"
+    },
+    {
+      "id": "m8",
+      "role": "user",
+      "content": "lunch and dinner under 140. breakfast is the problem, oatmeal gets me 145-152 every time even with the 30g"
+    },
+    {
+      "id": "m9",
+      "role": "assistant",
+      "content": "That's very common: in pregnancy many people are most insulin resistant in the morning, and oatmeal is quick to digest even at 30 g. I'd swap oatmeal for higher-protein breakfasts and see if that helps:\n- Egg and veggie scramble + 1 corn tortilla\n- Plain Greek yogurt + nuts + a few berries (around 15 g carbs)\n- Chorizo and egg breakfast taco on a low-carb tortilla\n- Cottage cheese... just kidding, I remember you hate it!\n\nIf breakfast stays above 140 even with these, mention it to your care team."
+    },
+    {
+      "id": "m10",
+      "role": "user",
+      "content": "lol thank you. ok eggs every day i guess. make the menu"
+    },
+    {
+      "id": "m11",
+      "role": "assistant",
+      "content": "Here's next week (Sat-Fri, dinners for 2):\n\n| Day | Breakfast (30 g) | Lunch (45 g) | Dinner (45 g) |\n|---|---|---|---|\n| Sat | Egg + veggie scramble, 1 corn tortilla, 1/2 cup beans | Turkey and avocado wrap, side salad | Carne asada, 2 tortillas, calabacitas, charro beans |\n| Sun | Greek yogurt, almonds, 1/2 cup berries, 1 slice whole grain toast | Leftover carne asada bowl, 1/2 cup rice | Grilled shrimp, quinoa (1/2 cup), roasted veg |\n| Mon | Chorizo + egg taco x2 | Chicken salad on whole grain bread | Turkey chili with beans, side salad |\n| Tue | Egg muffins x3, 1 small apple | Leftover chili | Sheet-pan chicken fajitas, 2 tortillas |\n| Wed | Egg + veggie scramble, 1 tortilla, 1/2 cup beans | Fajita leftovers bowl | Salmon, brown rice (1/2 cup), green beans |\n| Thu | Greek yogurt, nuts, berries | Lentil soup + cheese stick | Pollo asado, 1/2 cup rice, black beans, salad |\n| Fri | Egg muffins x3, toast | Lentil soup | Homemade pizza on a thin whole-wheat crust (2 slices), big salad |\n\nBedtime snack each night: peanut butter on 1/2 slice toast, or cheese and a few crackers. Shopping list is in the \"Groceries\" tab."
+    },
+    {
+      "id": "m12",
+      "role": "user",
+      "content": "perfect thanks"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [
+        "f44",
+        "f40"
+      ],
+      "note": "NPH started end of June for fastings 96-104"
+    },
+    {
+      "message_id": "m4",
+      "fact_ids": [
+        "f50"
+      ],
+      "distractor": "wrong_then_corrected",
+      "note": "says 10 units; the current dose is 12 (corrected two messages later)"
+    },
+    {
+      "message_id": "m6",
+      "fact_ids": [
+        "f50",
+        "f52"
+      ],
+      "distractor": "correction",
+      "note": "corrects NPH to 12 units (since Tuesday); fastings 86-93"
+    },
+    {
+      "message_id": "m8",
+      "fact_ids": [
+        "f53"
+      ],
+      "note": "breakfast spikes 145-152 with oatmeal"
+    },
+    {
+      "message_id": "m9",
+      "assistant_suggestion": true,
+      "note": "app suggests swapping oatmeal for protein breakfasts and contacting her care team if still high"
+    },
+    {
+      "message_id": "m10",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m12",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

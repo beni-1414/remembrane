@@ -1,0 +1,245 @@
+{
+  "id": "conv_p1_017",
+  "persona": "p1_triathlete",
+  "date": "2026-08-04",
+  "source_app": "work_agent",
+  "title": "Ledger DB migration: dry-run on staging snapshot",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "we need to run the ledger migration that adds entry_group_id + backfills it for ~180M rows in ledger_entries. I want a dry run on last night's staging snapshot with timings and lock info before thursday's release. migration is in ledger-service, alembic revision 7c2f"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Let me read the migration first.",
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "arguments": {
+            "path": "~/code/ledger-service/migrations/versions/7c2f_add_entry_group_id.py"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "role": "tool",
+      "name": "read_file",
+      "content": "{\"path\": \"migrations/versions/7c2f_add_entry_group_id.py\", \"content\": \"revision = '7c2f'\\ndown_revision = '5e19'\\n\\ndef upgrade():\\n    op.add_column('ledger_entries', sa.Column('entry_group_id', postgresql.UUID(), nullable=True))\\n    op.execute(\\\"\\\"\\\"\\n        UPDATE ledger_entries le\\n        SET entry_group_id = t.group_id\\n        FROM transactions t\\n        WHERE le.transaction_id = t.id\\n    \\\"\\\"\\\")\\n    op.alter_column('ledger_entries', 'entry_group_id', nullable=False)\\n    op.create_index('ix_ledger_entries_entry_group_id', 'ledger_entries', ['entry_group_id'])\\n\\n\\ndef downgrade():\\n    op.drop_index('ix_ledger_entries_entry_group_id')\\n    op.drop_column('ledger_entries', 'entry_group_id')\\n\"}"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Before running anything, three red flags for a 180M-row table:\n\n1. The backfill is **one single UPDATE** — that's one huge transaction, massive WAL, and it holds row locks on every entry until commit.\n2. `alter_column(nullable=False)` takes an **ACCESS EXCLUSIVE** lock and scans the full table.\n3. `create_index` without `CONCURRENTLY` blocks writes for the whole build.\n\nI'll still do the dry run as-is to get baseline numbers, then propose a batched version. Checking the snapshot is restored.",
+      "tool_calls": [
+        {
+          "name": "bash",
+          "arguments": {
+            "command": "psql \"$STAGING_SNAPSHOT_URL\" -c \"select pg_size_pretty(pg_total_relation_size('ledger_entries')), count(*) from ledger_entries;\" -c \"select max(created_at) from ledger_entries;\" -c \"select current_setting('server_version') server_version, current_setting('max_wal_size') max_wal_size, current_setting('maintenance_work_mem') maintenance_work_mem, current_setting('lock_timeout') lock_timeout;\" -c \"select indexname, pg_size_pretty(pg_relation_size(indexname::regclass)) size from pg_indexes where tablename='ledger_entries';\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "role": "tool",
+      "name": "bash",
+      "content": "{\"exit_code\": 0, \"stdout\": \" pg_size_pretty |   count\\n----------------+-----------\\n 61 GB          | 181342907\\n(1 row)\\n\\n              max\\n-------------------------------\\n 2026-08-03 23:59:58.412+00\\n(1 row)\\n\\n server_version | max_wal_size | maintenance_work_mem | lock_timeout\\n----------------+--------------+----------------------+--------------\\n 15.6           | 16GB         | 1GB                  | 0\\n(1 row)\\n\\n indexname                          | size\\n------------------------------------+--------\\n ledger_entries_pkey                | 3891 MB\\n ix_ledger_entries_transaction_id   | 3902 MB\\n ix_ledger_entries_account_created  | 5410 MB\\n(3 rows)\\n\", \"stderr\": \"\"}"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Snapshot is from last night: 181.3M rows, 61 GB, Postgres 15.6, and no `lock_timeout` set (worth fixing for the real run). Running the migration as written with timing and a lock monitor in parallel.",
+      "tool_calls": [
+        {
+          "name": "bash",
+          "arguments": {
+            "command": "cd ~/code/ledger-service && (DATABASE_URL=$STAGING_SNAPSHOT_URL /usr/bin/time -v alembic upgrade 7c2f > /tmp/mig.log 2>&1 &) && sleep 5 && psql \"$STAGING_SNAPSHOT_URL\" -f scripts/lock_monitor.sql"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "role": "tool",
+      "name": "bash",
+      "content": "{\"exit_code\": 0, \"stdout\": \"  pid  |      mode           | granted |  relation        |  wait_event_type | duration\\n-------+---------------------+---------+------------------+------------------+----------\\n 48213 | AccessExclusiveLock | t       | ledger_entries   |                  | 00:00:05\\n 48213 | RowExclusiveLock    | t       | transactions     |                  | 00:00:05\\n 48231 | RowExclusiveLock    | f       | ledger_entries   | Lock             | 00:00:03\\n 48236 | AccessShareLock     | f       | ledger_entries   | Lock             | 00:00:02\\n(4 rows)\\n\\nNOTE: 48231/48236 are the synthetic read/write probes from scripts/probe.py\\n\", \"stderr\": \"\"}"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Confirmed: the very first `ADD COLUMN` step in the same transaction keeps an AccessExclusiveLock that blocks even the read probe for the whole migration. Waiting for it to finish to get total time.",
+      "tool_calls": [
+        {
+          "name": "bash",
+          "arguments": {
+            "command": "tail -f /tmp/mig.log | grep -m1 -E 'Elapsed|ERROR'; tail -25 /tmp/mig.log"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m9",
+      "role": "tool",
+      "name": "bash",
+      "content": "{\"exit_code\": 0, \"stdout\": \"INFO  [alembic.runtime.migration] Running upgrade 5e19 -> 7c2f, add entry_group_id\\n\\tCommand being timed: \\\"alembic upgrade 7c2f\\\"\\n\\tUser time (seconds): 2.11\\n\\tSystem time (seconds): 0.38\\n\\tElapsed (wall clock) time (h:mm:ss or m:ss): 1:47:12\\n\\tMaximum resident set size (kbytes): 98324\\n\\tExit status: 0\\n\\npg_stat_statements (top 3 by total_time):\\n  UPDATE ledger_entries le SET entry_group_id = ...     total 5124.8s   rows 181342907\\n  ALTER TABLE ledger_entries ALTER COLUMN ... NOT NULL  total  611.3s\\n  CREATE INDEX ix_ledger_entries_entry_group_id ...     total  694.2s\\nWAL generated: 74 GB\\nreplica lag peak (staging-replica-1): 41 min\\n\", \"stderr\": \"\"}"
+    },
+    {
+      "id": "m10",
+      "role": "assistant",
+      "content": "Baseline: **1h47m with the ledger table fully locked**, 74 GB of WAL, and replica lag peaking at 41 minutes. That can't go out as-is on Thursday.\n\nI'd restructure it into three steps:\n1. Migration A: `ADD COLUMN` nullable (instant on PG 14+, no rewrite).\n2. A batched backfill job (e.g. 50k rows per batch by id range, with a short sleep, resumable).\n3. Migration B: `CREATE INDEX CONCURRENTLY`, then add a `NOT VALID` check constraint, `VALIDATE` it, and only then `SET NOT NULL` (PG 12+ uses the validated constraint and skips the scan).\n\nWant me to write that?"
+    },
+    {
+      "id": "m11",
+      "role": "user",
+      "content": "yes write it. batch 50k, resumable from the last id. and put 8a01 on friday morning, not thursday night after the deploy. I'm not doing another late release on 4h of sleep, I've been awake at 3 every night since saturday with this thing going round my head"
+    },
+    {
+      "id": "m12",
+      "role": "assistant",
+      "content": "Makes sense — 8a01 goes on Friday morning. Writing the split migrations and the backfill script.",
+      "tool_calls": [
+        {
+          "name": "write_file",
+          "arguments": {
+            "path": "~/code/ledger-service/migrations/versions/7c2f_add_entry_group_id.py",
+            "content": "revision = '7c2f'\ndown_revision = '5e19'\n\ndef upgrade():\n    op.add_column('ledger_entries', sa.Column('entry_group_id', postgresql.UUID(), nullable=True))\n\ndef downgrade():\n    op.drop_column('ledger_entries', 'entry_group_id')\n"
+          }
+        },
+        {
+          "name": "write_file",
+          "arguments": {
+            "path": "~/code/ledger-service/scripts/backfill_entry_group_id.py",
+            "content": "BATCH = 50_000\n\ndef main(dsn, start_id=None, sleep_s=0.05):\n    with psycopg.connect(dsn, autocommit=True) as conn:\n        last = start_id or read_checkpoint(conn) or 0\n        max_id = conn.execute('select max(id) from ledger_entries').fetchone()[0]\n        while last < max_id:\n            upper = last + BATCH\n            cur = conn.execute(SQL_BATCH, (last, upper))\n            write_checkpoint(conn, upper)\n            log.info('batch', lower=last, upper=upper, rows=cur.rowcount)\n            last = upper\n            time.sleep(sleep_s)\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m13",
+      "role": "tool",
+      "name": "write_file",
+      "content": "{\"status\": \"ok\", \"path\": \"migrations/versions/7c2f_add_entry_group_id.py\", \"bytes_written\": 312, \"diff\": \"--- a/migrations/versions/7c2f_add_entry_group_id.py\\n+++ b/migrations/versions/7c2f_add_entry_group_id.py\\n@@ -0,0 +1,8 @@\\n+revision = '7c2f'\\n+down_revision = '5e19'\\n+\\n+def upgrade():\\n+    op.add_column('ledger_entries', sa.Column('entry_group_id', postgresql.UUID(), nullable=True))\\n+\\n+def downgrade():\\n+    op.drop_column('ledger_entries', 'entry_group_id')\\n\"}"
+    },
+    {
+      "id": "m14",
+      "role": "tool",
+      "name": "write_file",
+      "content": "{\"status\": \"ok\", \"path\": \"scripts/backfill_entry_group_id.py\", \"bytes_written\": 1876, \"diff\": \"--- a/scripts/backfill_entry_group_id.py\\n+++ b/scripts/backfill_entry_group_id.py\\n@@ -0,0 +1,13 @@\\n+BATCH = 50_000\\n+\\n+def main(dsn, start_id=None, sleep_s=0.05):\\n+    with psycopg.connect(dsn, autocommit=True) as conn:\\n+        last = start_id or read_checkpoint(conn) or 0\\n+        max_id = conn.execute('select max(id) from ledger_entries').fetchone()[0]\\n+        while last < max_id:\\n+            upper = last + BATCH\\n+            cur = conn.execute(SQL_BATCH, (last, upper))\\n+            write_checkpoint(conn, upper)\\n+            log.info('batch', lower=last, upper=upper, rows=cur.rowcount)\\n+            last = upper\\n+            time.sleep(sleep_s)\\n\"}"
+    },
+    {
+      "id": "m15",
+      "role": "assistant",
+      "content": "And migration B with the concurrent index + validated constraint.",
+      "tool_calls": [
+        {
+          "name": "write_file",
+          "arguments": {
+            "path": "~/code/ledger-service/migrations/versions/8a01_entry_group_id_not_null.py",
+            "content": "revision = '8a01'\ndown_revision = '7c2f'\n\ndef upgrade():\n    with op.get_context().autocommit_block():\n        op.execute('CREATE INDEX CONCURRENTLY IF NOT EXISTS ix_ledger_entries_entry_group_id ON ledger_entries (entry_group_id)')\n    op.execute('ALTER TABLE ledger_entries ADD CONSTRAINT entry_group_id_not_null CHECK (entry_group_id IS NOT NULL) NOT VALID')\n    op.execute('ALTER TABLE ledger_entries VALIDATE CONSTRAINT entry_group_id_not_null')\n    op.alter_column('ledger_entries', 'entry_group_id', nullable=False)\n    op.execute('ALTER TABLE ledger_entries DROP CONSTRAINT entry_group_id_not_null')\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m16",
+      "role": "tool",
+      "name": "write_file",
+      "content": "{\"status\": \"ok\", \"path\": \"migrations/versions/8a01_entry_group_id_not_null.py\", \"bytes_written\": 644, \"diff\": \"--- a/migrations/versions/8a01_entry_group_id_not_null.py\\n+++ b/migrations/versions/8a01_entry_group_id_not_null.py\\n@@ -0,0 +1,10 @@\\n+revision = '8a01'\\n+down_revision = '7c2f'\\n+\\n+def upgrade():\\n+    with op.get_context().autocommit_block():\\n+        op.execute('CREATE INDEX CONCURRENTLY IF NOT EXISTS ix_ledger_entries_entry_group_id ON ledger_entries (entry_group_id)')\\n+    op.execute('ALTER TABLE ledger_entries ADD CONSTRAINT entry_group_id_not_null CHECK (entry_group_id IS NOT NULL) NOT VALID')\\n+    op.execute('ALTER TABLE ledger_entries VALIDATE CONSTRAINT entry_group_id_not_null')\\n+    op.alter_column('ledger_entries', 'entry_group_id', nullable=False)\\n+    op.execute('ALTER TABLE ledger_entries DROP CONSTRAINT entry_group_id_not_null')\\n\"}"
+    },
+    {
+      "id": "m17",
+      "role": "assistant",
+      "content": "Resetting the snapshot and running the new sequence end to end, with the read/write probes running the whole time.",
+      "tool_calls": [
+        {
+          "name": "bash",
+          "arguments": {
+            "command": "./scripts/reset_snapshot.sh staging-2026-08-03 && cd ~/code/ledger-service && (python scripts/probe.py --duration 4h > /tmp/probe.log &) && /usr/bin/time -f '%E' alembic upgrade 7c2f && /usr/bin/time -f '%E' python scripts/backfill_entry_group_id.py --dsn $STAGING_SNAPSHOT_URL && /usr/bin/time -f '%E' alembic upgrade 8a01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m18",
+      "role": "tool",
+      "name": "bash",
+      "content": "{\"exit_code\": 0, \"stdout\": \"snapshot staging-2026-08-03 restored (61 GB) in 00:14:51\\nINFO  [alembic.runtime.migration] Running upgrade 5e19 -> 7c2f, add entry_group_id\\n0:00.84\\nbackfill: 3627 batches, 181342907 rows, checkpoint at id=181350000\\nbackfill: p50 batch 0.61s, p99 batch 2.4s, max 4.9s (batch 1288, autovacuum overlap)\\n2:21:07\\nINFO  [alembic.runtime.migration] Running upgrade 7c2f -> 8a01, entry_group_id not null\\n0:13:02\\n\", \"stderr\": \"\"}"
+    },
+    {
+      "id": "m19",
+      "role": "assistant",
+      "content": "Checking the probes and replica lag for the run.",
+      "tool_calls": [
+        {
+          "name": "bash",
+          "arguments": {
+            "command": "python scripts/summarize_probe.py /tmp/probe.log && psql \"$STAGING_SNAPSHOT_URL\" -f scripts/replica_lag_history.sql"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m20",
+      "role": "tool",
+      "name": "bash",
+      "content": "{\"exit_code\": 0, \"stdout\": \"probe summary (2:35:10 window)\\n  reads : 931,204 ok, 0 errors, p50 1.8ms, p99 7.4ms, max 212ms\\n  writes:  93,118 ok, 0 errors, p50 3.1ms, p99 14.9ms, max 1.31s (during VALIDATE CONSTRAINT)\\n  lock waits > 1s: 1 (SHARE UPDATE EXCLUSIVE during VALIDATE, 1.31s)\\n\\nreplica lag (staging-replica-1)\\n  p50 0.4s  p99 6.8s  max 19.2s (2026-08-04 11:52:07)\\nWAL generated: 81 GB over 2h21m\\n\", \"stderr\": \"\"}"
+    },
+    {
+      "id": "m21",
+      "role": "assistant",
+      "content": "Much better:\n\n| | original | split |\n|---|---|---|\n| table locked | 1h47m | ~1.3 s max write stall |\n| total time | 1h47m | ~2h35m (mostly background backfill) |\n| replica lag peak | 41 min | 19 s |\n| read/write errors | blocked | 0 |\n\nThe backfill is longer but completely online, and resumable from the checkpoint. So: Thursday, 7c2f with the deploy and the backfill right after; Friday morning, 8a01 once the backfill has finished, as you wanted."
+    },
+    {
+      "id": "m22",
+      "role": "user",
+      "content": "perfect. write that up as a short runbook in docs/runbooks/ and I'll share it in #ledger-release"
+    },
+    {
+      "id": "m23",
+      "role": "assistant",
+      "content": "Writing the runbook.",
+      "tool_calls": [
+        {
+          "name": "write_file",
+          "arguments": {
+            "path": "~/code/ledger-service/docs/runbooks/2026-08-entry-group-id.md",
+            "content": "# entry_group_id rollout (release 2026-08-06)\n\n1. Deploy release with migration 7c2f (instant ADD COLUMN, nullable).\n2. Start backfill: `python scripts/backfill_entry_group_id.py --dsn $LEDGER_PRIMARY_URL` (resumable; checkpoint in `ops.backfill_checkpoints`). Expected ~2h20m.\n3. Monitor: replica lag (alert > 60s), `backfill` logs, write p99.\n4. Friday AM: `alembic upgrade 8a01` (concurrent index ~10 min, VALIDATE ~1-2 min, brief SHARE UPDATE EXCLUSIVE).\n5. Rollback: 8a01 downgrade drops index; 7c2f downgrade drops column (only before app code reads it).\n\nStaging dry-run 2026-08-04: 0 probe errors, max write stall 1.31s, replica lag max 19.2s.\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m24",
+      "role": "tool",
+      "name": "write_file",
+      "content": "{\"status\": \"ok\", \"path\": \"docs/runbooks/2026-08-entry-group-id.md\", \"bytes_written\": 731, \"diff\": \"--- a/docs/runbooks/2026-08-entry-group-id.md\\n+++ b/docs/runbooks/2026-08-entry-group-id.md\\n@@ -0,0 +1,9 @@\\n+# entry_group_id rollout (release 2026-08-06)\\n+\\n+1. Deploy release with migration 7c2f (instant ADD COLUMN, nullable).\\n+2. Start backfill: `python scripts/backfill_entry_group_id.py --dsn $LEDGER_PRIMARY_URL` (resumable; checkpoint in `ops.backfill_checkpoints`). Expected ~2h20m.\\n+3. Monitor: replica lag (alert > 60s), `backfill` logs, write p99.\\n+4. Friday AM: `alembic upgrade 8a01` (concurrent index ~10 min, VALIDATE ~1-2 min, brief SHARE UPDATE EXCLUSIVE).\\n+5. Rollback: 8a01 downgrade drops index; 7c2f downgrade drops column (only before app code reads it).\\n+\\n+Staging dry-run 2026-08-04: 0 probe errors, max write stall 1.31s, replica lag max 19.2s.\\n\"}"
+    },
+    {
+      "id": "m25",
+      "role": "assistant",
+      "content": "Runbook is at `docs/runbooks/2026-08-entry-group-id.md`, with 8a01 scheduled for Friday morning. Good luck with Thursday."
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m11",
+      "fact_ids": [
+        "f063"
+      ],
+      "note": "buried inside a scheduling decision: waking at 3 am every night since Saturday (~4 h sleep) with the release on his mind"
+    },
+    {
+      "message_id": "m22",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

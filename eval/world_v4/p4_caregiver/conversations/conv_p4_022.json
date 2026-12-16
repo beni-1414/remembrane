@@ -1,0 +1,89 @@
+{
+  "id": "conv_p4_022",
+  "persona": "p4_caregiver",
+  "date": "2026-07-27",
+  "source_app": "general_assistant",
+  "title": "Moving Kasia to Milwaukee",
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "content": "kasia moves to milwaukee aug 8, she got the job!! 1br in bay view, 2nd floor walkup. uhaul or movers? its like 90 miles"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "content": "Congratulations to Kasia! For about 90 miles and a 1-bedroom:\n\n- **U-Haul 10-15 ft truck, one-way:** about $150-300 plus gas, but you're carrying everything up a 2nd-floor walk-up yourselves.\n- **Labor-only movers on each end + rental truck:** about $300-500. Two people load in Chicago and unload in Milwaukee for 2 hours each; you drive.\n- **Full-service movers:** about $1,200-2,000 for an interstate 1-bedroom.\n\nThe hybrid (you drive, hired help does the stairs) is usually the sweet spot. Who's going, and is anything heavy (couch, dresser, mattress)?"
+    },
+    {
+      "id": "m3",
+      "role": "user",
+      "content": "me, mike, kasia, her bf. a couch, a bed, a dresser. mikes knee + walkup = no. i'm not exactly up for stairs with a couch either lol"
+    },
+    {
+      "id": "m4",
+      "role": "assistant",
+      "content": "Then hire the labor for the Milwaukee end at least. Rough plan:\n\n**Fri 8/7:** pick up a 15 ft truck in the evening; load with 2 hired helpers (2 hrs, about $150-200).\n**Sat 8/8:** drive up in the morning; 2 helpers meet you in Bay View for the stairs (2 hrs, about $150-200). Return the truck at a Milwaukee location.\n\nBook helpers this week. Weekends in August go fast."
+    },
+    {
+      "id": "m5",
+      "role": "user",
+      "content": "ok good. totally random but my dentist friday said i cracked a filling from grinding my teeth at nigth and wants to make me a custom night guard for $600. insurance covers like half. are the drugstore ones ok or is that dumb"
+    },
+    {
+      "id": "m6",
+      "role": "assistant",
+      "content": "Not dumb at all. A lot of people start with an over-the-counter boil-and-bite guard (about $20-40). They're bulkier and wear out faster, and for heavy grinders they don't protect as well as a custom one. Since you've already cracked a filling, a custom guard may save money long-term, but a drugstore guard is a reasonable stopgap while you decide.\n\nClenching and grinding are very often stress-related. Jaw soreness in the morning, headaches at the temples, or tight chewing muscles can all come from it. If your jaw clicks or hurts, that's worth mentioning to the dentist too."
+    },
+    {
+      "id": "m7",
+      "role": "user",
+      "content": "stress-related, you think? lol. ok back to the move, what should her apartment checklist be. she'll forget a shower curtain i guarantee it"
+    },
+    {
+      "id": "m8",
+      "role": "assistant",
+      "content": "Ha, a shower curtain and liner plus hooks is item #1. First-week apartment checklist:\n\n**Day 1 box:** toilet paper, paper towels, soap, shower curtain + liner + hooks, towels, sheets, phone chargers, basic tools (screwdriver, hammer, tape measure), box cutter, trash bags, a few plates, mugs and utensils, coffee.\n**Admin:** renter's insurance (often required before move-in), electricity and internet set up for 8/8, change of address, update her car registration and license in Wisconsin within 30 days or so.\n**Kitchen:** pot, pan, baking sheet, cutting board, knife, dish rack.\n**Safety:** check the smoke detector and know where the breaker box is.\n\nAnd a bag of pierogi from Babcia's freezer, obviously."
+    },
+    {
+      "id": "m9",
+      "role": "user",
+      "content": "lol yes. ok i'll send her this. thx"
+    }
+  ],
+  "labels": [
+    {
+      "message_id": "m1",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m3",
+      "fact_ids": [],
+      "note": "no health content"
+    },
+    {
+      "message_id": "m5",
+      "fact_ids": [
+        "f057"
+      ],
+      "note": "dentist found a cracked filling from night grinding; recommends a $600 custom night guard"
+    },
+    {
+      "message_id": "m6",
+      "assistant_suggestion": true,
+      "note": "assistant suggests the grinding is probably stress-related and an OTC guard is a reasonable stopgap"
+    },
+    {
+      "message_id": "m7",
+      "fact_ids": [],
+      "distractor": "joke_or_figure_of_speech",
+      "note": "sarcastic aside about stress; no new fact"
+    },
+    {
+      "message_id": "m9",
+      "fact_ids": [],
+      "note": "no health content"
+    }
+  ]
+}

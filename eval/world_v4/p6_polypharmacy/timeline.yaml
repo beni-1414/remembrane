@@ -1,0 +1,2413 @@
+# Ground truth for p6_polypharmacy. said_in is generated from conversation labels.
+episodes:
+- {id: e_htn, description: Essential hypertension, body_site: null, onset: '2009-06-15', status_at_end: open}
+- {id: e_hld, description: Hyperlipidemia, body_site: null, onset: '2014-03-04', status_at_end: open}
+- {id: e_hernia_2014, description: 'Right inguinal hernia, repaired', body_site: right groin, onset: '2014-08-19', status_at_end: resolved}
+- {id: e_t2dm, description: Type 2 diabetes mellitus (later with diabetic chronic kidney disease), body_site: null, onset: '2015-04-20',
+  status_at_end: open}
+- {id: e_polyp_2016, description: Colon polyp (tubular adenoma) removed at screening colonoscopy, body_site: colon, onset: '2016-04-12',
+  status_at_end: resolved}
+- {id: e_knee_oa, description: 'Osteoarthritis of both knees, treated by the patient with OTC naproxen', body_site: both knees,
+  onset: '2016-09-20', status_at_end: open}
+- {id: e_gout, description: 'Chronic gout, right great toe (first MTP joint)', body_site: right great toe, onset: '2017-06-10',
+  status_at_end: open}
+- {id: e_afib, description: 'Atrial fibrillation on anticoagulation (warfarin 2019-2021, apixaban since)', body_site: heart,
+  onset: '2019-08-14', status_at_end: open}
+- {id: e_bph, description: Benign prostatic hyperplasia with nocturia, body_site: prostate, onset: '2020-05-12', status_at_end: open}
+- {id: e_ckd, description: 'Chronic kidney disease, stage 3a (2020) progressing to stage 3b (2026), slowly falling eGFR',
+  body_site: kidneys, onset: '2020-10-05', status_at_end: open}
+- {id: e_hfpef, description: Chronic heart failure with preserved ejection fraction, body_site: heart, onset: '2021-02-08',
+  status_at_end: open}
+- {id: e_cataract_2022, description: 'Bilateral cataracts, surgery both eyes', body_site: both eyes, onset: '2022-03-01',
+  status_at_end: resolved}
+- {id: e_covid_2022, description: 'COVID-19, mild, treated at home', body_site: null, onset: '2022-09-06', status_at_end: resolved}
+- {id: e_ed, description: 'Erectile dysfunction, sildenafil as needed', body_site: null, onset: '2024-03-12', status_at_end: open}
+- {id: e_statin_myalgia, description: Leg aches on atorvastatin; patient stopped the statin on his own and the aches went
+    away, body_site: both legs, onset: '2026-02-15', status_at_end: resolved}
+- {id: e_feet_numb_2026, description: 'Numbness in both feet at night (possible diabetic neuropathy), mentioned once, never
+    followed up', body_site: both feet, onset: '2026-04-15', status_at_end: quiet}
+- {id: e_hf_decomp_2026, description: 'Heart failure decompensation: ankle swelling, weight gain, exertional breathlessness,
+    then admission with acute on chronic HFpEF and AF with rapid ventricular response', body_site: heart, onset: '2026-06-08',
+  status_at_end: resolved}
+- {id: e_aki_2026, description: 'Acute kidney injury during the July admission (IV diuresis), recovered toward baseline',
+  body_site: kidneys, onset: '2026-07-11', status_at_end: resolved}
+- {id: e_dizzy_2026, description: Lightheadedness on standing after lisinopril restart (on torsemide and tamsulosin), body_site: null,
+  onset: '2026-08-14', status_at_end: vaguely_resolved}
+- {id: e_gout_flare_2026, description: 'Acute gout flare, right great toe, after a crab feast and beer; treated with renally
+    adjusted colchicine', body_site: right great toe, onset: '2026-08-23', status_at_end: resolved}
+- {id: e_epistaxis_2026, description: Nosebleeds on apixaban in dry bedroom air, body_site: nose, onset: '2026-09-11', status_at_end: quiet}
+- {id: e_ischemia_eval_2026, description: 'Mildly elevated troponin during the July admission; nitroglycerin as needed until
+    an outpatient stress test, which was normal', body_site: heart, onset: '2026-07-10', status_at_end: resolved}
+facts:
+- id: f001
+  date: '2009-06-15'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with essential hypertension
+  body_site: null
+  drug: null
+  dose: null
+  icd10: I10
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m4', 'conv_p6_033:m4']
+  only_in_ehr: false
+- id: f002
+  date: '2012-01-10'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started lisinopril 10 mg daily for blood pressure
+  body_site: null
+  drug: lisinopril
+  dose: 10 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f003
+  date: '2014-03-04'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with hyperlipidemia
+  body_site: null
+  drug: null
+  dose: null
+  icd10: E78.5
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hld
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f004
+  date: '2014-03-04'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started atorvastatin 20 mg daily
+  body_site: null
+  drug: atorvastatin
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hld
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f005
+  date: '2014-09-23'
+  about: patient
+  who: null
+  kind: condition
+  description: Right inguinal hernia repaired (outpatient surgery)
+  body_site: right groin
+  drug: null
+  dose: null
+  icd10: K40.90
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hernia_2014
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f006
+  date: '2015-04-20'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with type 2 diabetes (A1c 7.9%)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: E11.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m2', 'conv_p6_009:m4', 'conv_p6_033:m4']
+  only_in_ehr: false
+- id: f007
+  date: '2015-04-20'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started metformin 500 mg twice daily
+  body_site: null
+  drug: metformin
+  dose: 500 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f008
+  date: '2015-11-03'
+  about: patient
+  who: null
+  kind: allergy
+  description: 'Codeine intolerance: nausea and vomiting after a codeine cough syrup'
+  body_site: null
+  drug: codeine
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m12']
+  only_in_ehr: false
+- id: f009
+  date: '2016-04-12'
+  about: patient
+  who: null
+  kind: condition
+  description: 'Screening colonoscopy: one tubular adenoma removed'
+  body_site: colon
+  drug: null
+  dose: null
+  icd10: D12.6
+  loinc: null
+  value: null
+  unit: null
+  episode: e_polyp_2016
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f010
+  date: '2016-09-20'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with osteoarthritis of both knees
+  body_site: both knees
+  drug: null
+  dose: null
+  icd10: M17.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_oa
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f011
+  date: '2016-01-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started aspirin 81 mg daily
+  body_site: null
+  drug: aspirin
+  dose: 81 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f012
+  date: '2017-03-14'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Metformin increased to 1000 mg twice daily
+  body_site: null
+  drug: metformin
+  dose: 1000 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f013
+  date: '2017-06-10'
+  about: patient
+  who: null
+  kind: condition
+  description: First gout flare, right great toe; diagnosed with gout
+  body_site: right great toe
+  drug: null
+  dose: null
+  icd10: M10.071
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m2', 'conv_p6_009:m4', 'conv_p6_033:m4']
+  only_in_ehr: false
+- id: f014
+  date: '2018-01-09'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started allopurinol 100 mg daily (low dose for kidney function)
+  body_site: null
+  drug: allopurinol
+  dose: 100 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f015
+  date: '2018-01-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 68 (MDRD), creatinine 1.08
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 33914-3
+  value: 68
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f016
+  date: '2019-08-14'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with atrial fibrillation after palpitations; CHA2DS2-VASc 3 at diagnosis (age 65-74, hypertension,
+    diabetes), 5 by 2026 (age 75+, heart failure)
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: I48.20
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m4']
+  only_in_ehr: false
+- id: f017
+  date: '2019-08-20'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started warfarin, dose adjusted to INR
+  body_site: null
+  drug: warfarin
+  dose: 5 mg daily, INR-adjusted
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m8']
+  only_in_ehr: false
+- id: f018
+  date: '2019-08-20'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped aspirin 81 mg when anticoagulation started
+  body_site: null
+  drug: aspirin
+  dose: 81 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f019
+  date: '2019-08-20'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started metoprolol succinate ER 50 mg daily for rate control
+  body_site: null
+  drug: metoprolol succinate
+  dose: 50 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f020
+  date: '2020-05-12'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with benign prostatic hyperplasia with nocturia
+  body_site: prostate
+  drug: null
+  dose: null
+  icd10: N40.1
+  loinc: null
+  value: null
+  unit: null
+  episode: e_bph
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m4', 'conv_p6_033:m14']
+  only_in_ehr: false
+- id: f021
+  date: '2020-05-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started tamsulosin 0.4 mg at bedtime
+  body_site: null
+  drug: tamsulosin
+  dose: 0.4 mg at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_bph
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f022
+  date: '2020-10-05'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with chronic kidney disease stage 3a
+  body_site: kidneys
+  drug: null
+  dose: null
+  icd10: N18.31
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m4']
+  only_in_ehr: false
+- id: f023
+  date: '2020-10-05'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 55 (MDRD), creatinine 1.30
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 33914-3
+  value: 55
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f024
+  date: '2021-02-08'
+  about: patient
+  who: null
+  kind: condition
+  description: Diagnosed with chronic heart failure with preserved ejection fraction (echo EF 58%)
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: I50.32
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hfpef
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m2', 'conv_p6_009:m4', 'conv_p6_033:m4']
+  only_in_ehr: false
+- id: f025
+  date: '2021-02-10'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started furosemide 20 mg daily
+  body_site: null
+  drug: furosemide
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hfpef
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f026
+  date: '2021-03-02'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped warfarin (switched to apixaban)
+  body_site: null
+  drug: warfarin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f027
+  date: '2021-03-02'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Started apixaban 5 mg twice daily
+  body_site: null
+  drug: apixaban
+  dose: 5 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f028
+  date: '2022-04-19'
+  about: patient
+  who: null
+  kind: condition
+  description: Cataract surgery, both eyes (right in March, left in April 2022)
+  body_site: both eyes
+  drug: null
+  dose: null
+  icd10: H25.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_cataract_2022
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f029
+  date: '2022-09-06'
+  about: patient
+  who: null
+  kind: condition
+  description: COVID-19, mild, recovered at home
+  body_site: null
+  drug: null
+  dose: null
+  icd10: U07.1
+  loinc: null
+  value: null
+  unit: null
+  episode: e_covid_2022
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f030
+  date: '2022-03-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 53 (CKD-EPI 2021), creatinine 1.40
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 53
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f031
+  date: '2024-02-27'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 48, creatinine 1.52
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 48
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f032
+  date: '2024-03-12'
+  about: patient
+  who: null
+  kind: condition
+  description: Erectile dysfunction diagnosed at an annual visit
+  body_site: null
+  drug: null
+  dose: null
+  icd10: N52.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ed
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f033
+  date: '2024-03-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Prescribed sildenafil 50 mg as needed (no more than once a day)
+  body_site: null
+  drug: sildenafil
+  dose: 50 mg as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ed
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m9']
+  only_in_ehr: false
+- id: f034
+  date: '2025-08-19'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 45, creatinine 1.58
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 45
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f035
+  date: '2025-08-19'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin A1c 6.8%
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 4548-4
+  value: 6.8
+  unit: '%'
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f036
+  date: '2026-02-12'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 44, creatinine 1.62
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 44
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m3']
+  only_in_ehr: false
+- id: f037
+  date: '2026-02-18'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Metformin reduced from 1000 mg to 500 mg twice daily because eGFR fell below 45
+  body_site: null
+  drug: metformin
+  dose: 500 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m3']
+  only_in_ehr: false
+- id: f038
+  date: '2026-02-15'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Aching legs he attributed to atorvastatin
+  body_site: both legs
+  drug: atorvastatin
+  dose: 20 mg daily
+  icd10: M79.10
+  loinc: null
+  value: null
+  unit: null
+  episode: e_statin_myalgia
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m2', 'conv_p6_016:m5']
+  only_in_ehr: false
+- id: f039
+  date: '2026-03-10'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stopped atorvastatin on his own because of the leg aches; still listed as active by primary care and copied
+    onto the hospital list
+  body_site: null
+  drug: atorvastatin
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hld
+  resolves_episode: false
+  contradicts_ehr: [m10, m30]
+  said_in: ['conv_p6_003:m2', 'conv_p6_016:m5']
+  only_in_ehr: false
+- id: f040
+  date: '2026-04-01'
+  about: patient
+  who: null
+  kind: symptom
+  description: Leg aches gone a few weeks after stopping atorvastatin
+  body_site: both legs
+  drug: atorvastatin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_statin_myalgia
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m2']
+  only_in_ehr: false
+- id: f041
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Took over-the-counter naproxen (Aleve), a couple of tablets most days, for his knees despite apixaban and CKD
+    (until 10 May 2026)
+  body_site: both knees
+  drug: naproxen sodium
+  dose: 220-440 mg most days
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_oa
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_002:m11', 'conv_p6_003:m11']
+  only_in_ehr: false
+- id: f042
+  date: '2026-05-06'
+  about: patient
+  who: null
+  kind: symptom
+  description: Stiff, aching knees in the morning
+  body_site: both knees
+  drug: null
+  dose: null
+  icd10: M25.561
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_oa
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_002:m11', 'conv_p6_003:m11']
+  only_in_ehr: false
+- id: f043
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes apixaban (Eliquis) 5 mg twice daily (before the July admission)
+  body_site: null
+  drug: apixaban
+  dose: 5 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m2', 'conv_p6_009:m8', 'conv_p6_016:m5']
+  only_in_ehr: false
+- id: f044
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes metformin 500 mg twice daily (before the July admission)
+  body_site: null
+  drug: metformin
+  dose: 500 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m2', 'conv_p6_009:m8', 'conv_p6_016:m5']
+  only_in_ehr: false
+- id: f045
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 42 at the routine May labs (down from 44 in February)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 42
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m1']
+  only_in_ehr: false
+- id: f046
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Creatinine 1.68 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2160-0
+  value: 1.68
+  unit: mg/dL
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m1']
+  only_in_ehr: false
+- id: f047
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Hemoglobin A1c 7.1%
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 4548-4
+  value: 7.1
+  unit: '%'
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m1']
+  only_in_ehr: false
+- id: f048
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Uric acid 7.4 mg/dL
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3084-1
+  value: 7.4
+  unit: mg/dL
+  episode: e_gout
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m1']
+  only_in_ehr: false
+- id: f049
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Potassium 4.9 mmol/L
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 2823-3
+  value: 4.9
+  unit: mmol/L
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m1']
+  only_in_ehr: false
+- id: f050
+  date: '2026-05-15'
+  about: patient
+  who: null
+  kind: measurement
+  description: Urine albumin/creatinine ratio 85 mg/g
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 9318-7
+  value: 85
+  unit: mg/g
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m1']
+  only_in_ehr: false
+- id: f051
+  date: '2026-05-18'
+  about: patient
+  who: null
+  kind: condition
+  description: Primary care codes CKD stage 3b after two eGFR values below 45
+  body_site: kidneys
+  drug: null
+  dose: null
+  icd10: N18.32
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f052
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes allopurinol 100 mg daily
+  body_site: null
+  drug: allopurinol
+  dose: 100 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m8', 'conv_p6_016:m3', 'conv_p6_016:m5']
+  only_in_ehr: false
+- id: f053
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes furosemide 20 mg daily (until 11 June)
+  body_site: null
+  drug: furosemide
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hfpef
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m8']
+  only_in_ehr: false
+- id: f054
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes tamsulosin (Flomax) 0.4 mg at bedtime
+  body_site: null
+  drug: tamsulosin
+  dose: 0.4 mg at bedtime
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_bph
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_016:m5', 'conv_p6_033:m8']
+  only_in_ehr: false
+- id: f055
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes lisinopril 10 mg daily (until the July admission)
+  body_site: null
+  drug: lisinopril
+  dose: 10 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m5']
+  only_in_ehr: false
+- id: f056
+  date: '2026-05-01'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Takes metoprolol succinate ER 50 mg daily (until the July admission)
+  body_site: null
+  drug: metoprolol succinate
+  dose: 50 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m5']
+  only_in_ehr: false
+- id: f057
+  date: '2026-06-08'
+  about: patient
+  who: null
+  kind: measurement
+  description: Body weight 197 lb (about 89 kg) at home
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 29463-7
+  value: 197
+  unit: lb
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m10', 'conv_p6_009:m12']
+  only_in_ehr: false
+- id: f058
+  date: '2026-06-08'
+  about: patient
+  who: null
+  kind: food
+  description: Drinks a couple of beers (Yuengling) on weekends
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m14']
+  only_in_ehr: false
+- id: f059
+  date: '2026-06-08'
+  about: patient
+  who: null
+  kind: food
+  description: Regular diet includes kielbasa, pierogi and the Friday fish fry at church
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m14']
+  only_in_ehr: false
+- id: f060
+  date: '2026-06-08'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'His doctor''s instruction: keep sodium under 2,000 mg a day for the heart'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hfpef
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m6']
+  only_in_ehr: false
+- id: f061
+  date: '2026-04-15'
+  about: patient
+  who: null
+  kind: symptom
+  description: Feet go numb at night, both feet, since about the spring
+  body_site: both feet
+  drug: null
+  dose: null
+  icd10: R20.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_feet_numb_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m19']
+  only_in_ehr: false
+- id: f062
+  date: '2026-06-08'
+  about: patient
+  who: null
+  kind: symptom
+  description: Swollen ankles
+  body_site: both ankles
+  drug: null
+  dose: null
+  icd10: R60.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_010:m13', 'conv_p6_010:m27']
+  only_in_ehr: false
+- id: f063
+  date: '2026-06-10'
+  about: patient
+  who: null
+  kind: symptom
+  description: Weight up about 4 lb in a week
+  body_site: null
+  drug: null
+  dose: null
+  icd10: R63.5
+  loinc: null
+  value: 4
+  unit: lb
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_010:m13']
+  only_in_ehr: false
+- id: f064
+  date: '2026-06-11'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Furosemide increased from 20 mg to 40 mg daily by phone after the weight gain and swelling
+  body_site: null
+  drug: furosemide
+  dose: 40 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_010:m13', 'conv_p6_014:m5', 'conv_p6_016:m5']
+  only_in_ehr: false
+- id: f065
+  date: '2026-07-01'
+  about: patient
+  who: null
+  kind: symptom
+  description: Getting winded on stairs and hills despite the higher diuretic dose
+  body_site: null
+  drug: null
+  dose: null
+  icd10: R06.09
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_014:m5']
+  only_in_ehr: false
+- id: f066
+  date: '2026-07-09'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'Admitted to Bayfront Regional Medical Center after going to the ER the night of 8 July (admitted after midnight,
+    on the 9th): acute on chronic HFpEF'
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: I50.33
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m7', 'conv_p6_016:m13', 'conv_p6_016:m15', 'conv_p6_033:m6']
+  only_in_ehr: false
+- id: f067
+  date: '2026-07-09'
+  about: patient
+  who: null
+  kind: symptom
+  description: Atrial fibrillation with a racing heart rate (rapid ventricular response) at admission
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: I48.20
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m7', 'conv_p6_033:m6']
+  only_in_ehr: false
+- id: f068
+  date: '2026-07-11'
+  about: patient
+  who: null
+  kind: condition
+  description: Acute kidney injury in hospital during IV diuresis (creatinine peaked 2.21, eGFR 30)
+  body_site: kidneys
+  drug: null
+  dose: null
+  icd10: N17.9
+  loinc: null
+  value: null
+  unit: null
+  episode: e_aki_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m7', 'conv_p6_033:m6']
+  only_in_ehr: false
+- id: f069
+  date: '2026-07-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: High-sensitivity troponin I mildly elevated (demand), outpatient stress test planned
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 89579-7
+  value: 42
+  unit: ng/L
+  episode: e_ischemia_eval_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m7']
+  only_in_ehr: false
+- id: f070
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Discharged home from Bayfront Regional on Tuesday 14 July with a new medication list
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m1']
+  only_in_ehr: false
+- id: f071
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Furosemide stopped at discharge (switched to torsemide); the primary-care list keeps furosemide 40 mg active
+  body_site: null
+  drug: furosemide
+  dose: 40 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: [m05]
+  said_in: ['conv_p6_016:m3', 'conv_p6_017:m11']
+  only_in_ehr: false
+- id: f072
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Torsemide 20 mg daily started at discharge
+  body_site: null
+  drug: torsemide
+  dose: 20 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_017:m11', 'conv_p6_033:m8']
+  only_in_ehr: false
+- id: f073
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Metoprolol succinate ER increased from 50 mg to 100 mg daily
+  body_site: null
+  drug: metoprolol succinate
+  dose: 100 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_033:m8']
+  only_in_ehr: false
+- id: f074
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Metformin stopped at discharge because of the kidney injury
+  body_site: null
+  drug: metformin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_016:m7']
+  only_in_ehr: false
+- id: f075
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Lisinopril held at discharge until follow-up labs
+  body_site: null
+  drug: lisinopril
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_016:m7']
+  only_in_ehr: false
+- id: f076
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Hospital reduced apixaban from 5 mg to 2.5 mg twice daily (he meets only one dose-reduction criterion; reversed
+    by primary care on 22 July)
+  body_site: null
+  drug: apixaban
+  dose: 2.5 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_017:m11']
+  only_in_ehr: false
+- id: f077
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Nitroglycerin 0.4 mg sublingual as needed for chest pain, pending outpatient stress test
+  body_site: null
+  drug: nitroglycerin
+  dose: 0.4 mg sublingual as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ischemia_eval_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m3', 'conv_p6_016:m7']
+  only_in_ehr: false
+- id: f078
+  date: '2026-07-16'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Uses sildenafil now and then (as of mid-July 2026, prescribed by his primary-care doctor); did not tell the
+    hospital
+  body_site: null
+  drug: sildenafil
+  dose: 50 mg as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ed
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m9', 'conv_p6_017:m5']
+  only_in_ehr: false
+- id: f079
+  date: '2026-07-17'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Pauses sildenafil while he has nitroglycerin, agreed with the pharmacist
+  body_site: null
+  drug: sildenafil
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ed
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_017:m5']
+  only_in_ehr: false
+- id: f080
+  date: '2026-07-22'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Primary care restores apixaban 5 mg twice daily at the post-discharge visit; the hospital's list still shows
+    2.5 mg
+  body_site: null
+  drug: apixaban
+  dose: 5 mg twice daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: [m33]
+  said_in: ['conv_p6_018:m7', 'conv_p6_033:m8', 'conv_p6_037:m6', 'conv_p6_037:m7']
+  only_in_ehr: false
+- id: f081
+  date: '2026-07-22'
+  about: patient
+  who: null
+  kind: care_contact
+  description: 'Post-discharge visit: keeps torsemide and metoprolol 100; lisinopril and metformin stay off until labs in
+    a couple of weeks'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_018:m7']
+  only_in_ehr: false
+- id: f082
+  date: '2026-07-22'
+  about: patient
+  who: null
+  kind: symptom
+  description: Breathing back to normal and swelling gone after discharge; can walk to the mailbox and back without stopping
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hf_decomp_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p6_018:m7', 'conv_p6_033:m14']
+  only_in_ehr: false
+- id: f083
+  date: '2026-07-14'
+  about: patient
+  who: null
+  kind: measurement
+  description: Discharge weight 90.1 kg (198.6 lb), down from 94.3 kg at admission
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 29463-7
+  value: 90.1
+  unit: kg
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f084
+  date: '2026-07-09'
+  about: patient
+  who: null
+  kind: measurement
+  description: NT-proBNP 2,850 pg/mL at admission
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 33762-6
+  value: 2850
+  unit: pg/mL
+  episode: e_hf_decomp_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f085
+  date: '2026-07-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: Echo LVEF 55% (preserved)
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 10230-1
+  value: 55
+  unit: '%'
+  episode: e_hfpef
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f086
+  date: '2026-07-21'
+  about: patient
+  who: null
+  kind: measurement
+  description: Post-discharge eGFR 37, creatinine 1.84, potassium 4.6
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 37
+  unit: mL/min/1.73m2
+  episode: e_aki_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f087
+  date: '2026-08-10'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 39 at the August labs (creatinine 1.78, potassium 4.7)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 39
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m2']
+  only_in_ehr: false
+- id: f088
+  date: '2026-08-11'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Lisinopril restarted at a lower dose, 5 mg daily
+  body_site: null
+  drug: lisinopril
+  dose: 5 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_htn
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_024:m3', 'conv_p6_033:m8', 'conv_p6_033:m14']
+  only_in_ehr: false
+- id: f089
+  date: '2026-08-11'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Metformin restarted at 500 mg once daily
+  body_site: null
+  drug: metformin
+  dose: 500 mg once daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_t2dm
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m8']
+  only_in_ehr: false
+  in_ehr: [m19]
+- id: f090
+  date: '2026-08-14'
+  about: patient
+  who: null
+  kind: symptom
+  description: Lightheaded when standing up from the recliner or bed, a few times
+  body_site: null
+  drug: null
+  dose: null
+  icd10: R42
+  loinc: null
+  value: null
+  unit: null
+  episode: e_dizzy_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_024:m3', 'conv_p6_033:m14']
+  only_in_ehr: false
+- id: f091
+  date: '2026-08-22'
+  about: patient
+  who: null
+  kind: food
+  description: Crab legs and several beers at a wedding crab feast
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout_flare_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_026:m11', 'conv_p6_032:m1']
+  only_in_ehr: false
+- id: f092
+  date: '2026-08-23'
+  about: patient
+  who: null
+  kind: symptom
+  description: Gout flare in the right big toe, red and swollen, could not get a shoe on
+  body_site: right great toe
+  drug: null
+  dose: null
+  icd10: M10.071
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout_flare_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_026:m11', 'conv_p6_026:m26', 'conv_p6_027:m4', 'conv_p6_032:m1']
+  only_in_ehr: false
+- id: f093
+  date: '2026-08-23'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Took two Aleve (naproxen) for the toe on Sunday 23 August only
+  body_site: right great toe
+  drug: naproxen sodium
+  dose: 440 mg once
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout_flare_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_026:m11', 'conv_p6_027:m6', 'conv_p6_027:m7', 'conv_p6_027:m8']
+  only_in_ehr: false
+- id: f094
+  date: '2026-08-26'
+  about: patient
+  who: null
+  kind: medication_start
+  description: 'Colchicine for the flare at a kidney-adjusted dose: 0.6 mg, then 0.3 mg an hour later, then 0.3 mg once daily'
+  body_site: null
+  drug: colchicine
+  dose: 0.6 mg then 0.3 mg, then 0.3 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout_flare_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_027:m4']
+  only_in_ehr: false
+- id: f095
+  date: '2026-08-26'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Told by his doctor to stop Aleve/naproxen entirely and use acetaminophen instead
+  body_site: null
+  drug: naproxen sodium
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_oa
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_027:m10']
+  only_in_ehr: false
+- id: f096
+  date: '2026-05-10'
+  about: patient
+  who: null
+  kind: medication_taking
+  description: Switches to acetaminophen (Tylenol 8HR Arthritis 650) as needed for knee pain instead of Aleve; continues as
+    needed
+  body_site: null
+  drug: acetaminophen
+  dose: 650-1300 mg as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_oa
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m13', 'conv_p6_016:m5', 'conv_p6_027:m10', 'conv_p6_033:m8']
+  only_in_ehr: false
+- id: f097
+  date: '2026-08-26'
+  about: patient
+  who: null
+  kind: measurement
+  description: Uric acid 8.1 mg/dL during the flare
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 3084-1
+  value: 8.1
+  unit: mg/dL
+  episode: e_gout_flare_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: []
+  only_in_ehr: true
+- id: f098
+  date: '2026-09-03'
+  about: patient
+  who: null
+  kind: symptom
+  description: Toe back to normal, back in his regular boots
+  body_site: right great toe
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout_flare_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p6_032:m1']
+  only_in_ehr: false
+- id: f099
+  date: '2026-09-09'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Allopurinol increased from 100 mg to 200 mg daily; colchicine continued at 0.3 mg daily as cover
+  body_site: null
+  drug: allopurinol
+  dose: 200 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_gout
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m8']
+  only_in_ehr: false
+- id: f100
+  date: '2026-09-08'
+  about: patient
+  who: null
+  kind: care_contact
+  description: Nuclear stress test normal (no ischemia)
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ischemia_eval_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p6_031:m5']
+  only_in_ehr: false
+- id: f101
+  date: '2026-09-10'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Cardiologist stops the nitroglycerin after the normal stress test; primary care and hospital lists still show
+    it active
+  body_site: null
+  drug: nitroglycerin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ischemia_eval_2026
+  resolves_episode: false
+  contradicts_ehr: [m16, m34]
+  said_in: ['conv_p6_031:m5', 'conv_p6_037:m9']
+  only_in_ehr: false
+- id: f102
+  date: '2026-09-11'
+  about: patient
+  who: null
+  kind: symptom
+  description: Two nosebleeds in a few days (Friday and Sunday), stopped with pressure
+  body_site: nose
+  drug: null
+  dose: null
+  icd10: R04.0
+  loinc: null
+  value: null
+  unit: null
+  episode: e_epistaxis_2026
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_031:m1']
+  only_in_ehr: false
+- id: f103
+  date: '2026-09-22'
+  about: patient
+  who: null
+  kind: care_contact
+  description: New-patient intake with the nephrology practice (referral for falling eGFR)
+  body_site: kidneys
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m2']
+  only_in_ehr: false
+- id: f104
+  date: '2026-10-01'
+  about: patient
+  who: null
+  kind: measurement
+  description: eGFR 41 before the nephrology visit (creatinine 1.71); A1c 7.4%; uric acid 6.6
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: 98979-8
+  value: 41
+  unit: mL/min/1.73m2
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_037:m4']
+  only_in_ehr: false
+- id: f105
+  date: '2026-10-06'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Nephrologist starts empagliflozin (Jardiance) 10 mg daily
+  body_site: null
+  drug: empagliflozin
+  dose: 10 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ckd
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_036:m10', 'conv_p6_037:m4']
+  only_in_ehr: false
+- id: f106
+  date: '2026-10-06'
+  about: patient
+  who: null
+  kind: dose_change
+  description: Nephrologist halves torsemide to 10 mg daily; primary-care list still shows 20 mg
+  body_site: null
+  drug: torsemide
+  dose: 10 mg daily
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_hfpef
+  resolves_episode: false
+  contradicts_ehr: [m14]
+  said_in: ['conv_p6_037:m4']
+  only_in_ehr: false
+- id: f107
+  date: '2026-10-07'
+  about: patient
+  who: null
+  kind: side_effect
+  description: Urinating more often since starting Jardiance
+  body_site: null
+  drug: empagliflozin
+  dose: 10 mg daily
+  icd10: R35.0
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_036:m10']
+  only_in_ehr: false
+- id: f108
+  date: '2026-10-29'
+  about: patient
+  who: null
+  kind: symptom
+  description: No dizzy spells in a while, he thinks (vague)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_dizzy_2026
+  resolves_episode: true
+  contradicts_ehr: []
+  said_in: ['conv_p6_039:m9']
+  only_in_ehr: false
+- id: f109
+  date: '2026-05-10'
+  about: patient
+  who: null
+  kind: medication_stop
+  description: Stops daily Aleve (naproxen) after the pharmacist and his daughter advise against it with apixaban and CKD
+  body_site: null
+  drug: naproxen sodium
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_knee_oa
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m13']
+  only_in_ehr: false
+- id: f111
+  date: '2026-10-12'
+  about: patient
+  who: null
+  kind: medication_start
+  description: Asks the pharmacy to refill sildenafil so he can resume it now that the cardiologist stopped the nitroglycerin;
+    pharmacy confirming with cardiology first
+  body_site: null
+  drug: sildenafil
+  dose: 50 mg as needed
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: e_ed
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_037:m9']
+  only_in_ehr: false
+- id: f112
+  date: '2026-07-23'
+  about: patient
+  who: null
+  kind: condition
+  description: His atrial fibrillation is constant (never back in rhythm), now rate-controlled; later coded permanent by cardiology
+  body_site: heart
+  drug: null
+  dose: null
+  icd10: I48.21
+  loinc: null
+  value: null
+  unit: null
+  episode: e_afib
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_018:m9']
+  only_in_ehr: false
+- id: f200
+  date: '2023-10-30'
+  about: other
+  who: late wife Joan
+  kind: condition
+  description: Joan had pancreatic cancer, was on chemotherapy in spring 2023 and died in October 2023
+  body_site: pancreas
+  drug: null
+  dose: null
+  icd10: C25.9
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_001:m7', 'conv_p6_040:m1']
+  only_in_ehr: false
+- id: f201
+  date: '2025-10-15'
+  about: other
+  who: friend Gus
+  kind: condition
+  description: Gus had bypass surgery last fall and carries nitroglycerin pills in his tackle box
+  body_site: heart
+  drug: nitroglycerin
+  dose: null
+  icd10: Z95.1
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_004:m3']
+  only_in_ehr: false
+- id: f202
+  date: '2026-05-13'
+  about: other
+  who: friend Ernie
+  kind: condition
+  description: Ernie is on dialysis three days a week (Tuesday, Thursday, Saturday) for kidney failure
+  body_site: kidneys
+  drug: null
+  dose: null
+  icd10: N18.6
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_004:m3', 'conv_p6_005:m5']
+  only_in_ehr: false
+- id: f203
+  date: '2026-05-10'
+  about: other
+  who: daughter Diane
+  kind: other
+  description: 'Diane''s advice: Aleve is bad with a blood thinner and for kidneys, he should stop it (her advice, not his
+    report)'
+  body_site: null
+  drug: naproxen sodium
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_003:m11']
+  only_in_ehr: false
+- id: f204
+  date: '2026-05-19'
+  about: other
+  who: daughter Diane
+  kind: other
+  description: 'Diane''s advice: he should ask for a kidney specialist (her advice)'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_005:m5']
+  only_in_ehr: false
+- id: f205
+  date: '2009-07-01'
+  about: other
+  who: army friend Dennis Halloran
+  kind: condition
+  description: Dennis, his best friend from high school and a Vietnam veteran, died in 2009 of lymphoma linked to Agent Orange
+    (year only known)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: C85.90
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_007:m1']
+  only_in_ehr: false
+- id: f206
+  date: '2026-06-08'
+  about: other
+  who: daughter Diane
+  kind: other
+  description: 'Diane''s advice: tart cherry juice for gout (her suggestion; he has not started it)'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_009:m16', 'conv_p6_032:m3']
+  only_in_ehr: false
+- id: f207
+  date: '2026-06-03'
+  about: other
+  who: son-in-law Rob
+  kind: condition
+  description: Rob had a lumbar fusion (two lower vertebrae) in early June and is sleeping downstairs while he recovers
+  body_site: lower back
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_012:m3']
+  only_in_ehr: false
+- id: f208
+  date: '2026-03-14'
+  about: other
+  who: grandson Tyler
+  kind: injury
+  description: Tyler broke his wrist skateboarding in March and wore a cast at prom
+  body_site: wrist
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_013:m5']
+  only_in_ehr: false
+- id: f209
+  date: '2026-06-30'
+  about: other
+  who: brother Stan
+  kind: condition
+  description: Stan has prostate cancer and is having radiation in Sarasota through September
+  body_site: prostate
+  drug: null
+  dose: null
+  icd10: C61
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_020:m1', 'conv_p6_020:m15', 'conv_p6_033:m16']
+  only_in_ehr: false
+- id: f210
+  date: '2026-07-16'
+  about: other
+  who: daughter Diane
+  kind: other
+  description: Diane wants a copy of his medication list and wants him on an AM/PM pill organizer (her request)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_016:m17']
+  only_in_ehr: false
+- id: f211
+  date: '2026-07-27'
+  about: other
+  who: neighbor Bev
+  kind: medication_taking
+  description: Bev had a hip replacement in late July and is on Eliquis for a few weeks afterward to prevent clots
+  body_site: hip
+  drug: apixaban
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_022:m3']
+  only_in_ehr: false
+- id: f212
+  date: '2026-08-21'
+  about: other
+  who: friend Lou
+  kind: condition
+  description: Lou has gout in his big toe too and swears by tart cherry juice
+  body_site: big toe
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_025:m5', 'conv_p6_032:m3']
+  only_in_ehr: false
+- id: f213
+  date: '1994-07-01'
+  about: other
+  who: mother
+  kind: condition
+  description: His mother was diabetic and her kidneys failed at the end of her life; she died in 1994 (year only known)
+  body_site: kidneys
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_033:m16']
+  only_in_ehr: false
+- id: f214
+  date: '2026-08-18'
+  about: other
+  who: daughter Diane
+  kind: other
+  description: Diane has been after him to put grab bars in the bathroom (her request)
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_024:m1']
+  only_in_ehr: false
+- id: f215
+  date: '2026-10-03'
+  about: other
+  who: brother Stan
+  kind: measurement
+  description: Stan finished radiation; his PSA is down
+  body_site: prostate
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_035:m1', 'conv_p6_039:m1']
+  only_in_ehr: false
+- id: f216
+  date: '2026-07-02'
+  about: other
+  who: neighbor Bev
+  kind: condition
+  description: Bev's hip is bad and she is scheduled for a hip replacement later in July
+  body_site: hip
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_014:m5']
+  only_in_ehr: false
+- id: f217
+  date: '2026-08-24'
+  about: other
+  who: daughter Diane
+  kind: other
+  description: Diane scolds him on the phone about taking Aleve with the blood thinner (her advice, repeated in August)
+  body_site: null
+  drug: naproxen sodium
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_027:m8']
+  only_in_ehr: false
+- id: f300
+  date: '2026-07-17'
+  about: hypothetical
+  who: null
+  kind: other
+  description: 'What if he had chest pain on a day he had taken sildenafil: could he use the nitroglycerin?'
+  body_site: null
+  drug: nitroglycerin
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_017:m7']
+  only_in_ehr: false
+- id: f301
+  date: '2026-07-31'
+  about: hypothetical
+  who: null
+  kind: care_contact
+  description: 'What if he ended up in a hospital in Florida during the trip: would Medicare cover it?'
+  body_site: null
+  drug: null
+  dose: null
+  icd10: null
+  loinc: null
+  value: null
+  unit: null
+  episode: null
+  resolves_episode: false
+  contradicts_ehr: []
+  said_in: ['conv_p6_020:m19']
+  only_in_ehr: false
